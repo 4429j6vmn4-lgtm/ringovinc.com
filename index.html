@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ringovinc — Dino Ringov</title>
+<meta name="description" content="Ringovinc — personal site of Dino Ringov, software engineer.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body { font-family: 'Inter', sans-serif; }
+.gradient-text { background: linear-gradient(135deg,#6366f1,#8b5cf6,#ec4899); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+.glass { background: rgba(255,255,255,.06); backdrop-filter: blur(12px); border:1px solid rgba(255,255,255,.1); }
+</style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased">
+<nav class="fixed top-0 w-full z-50 glass">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+    <a href="#" class="text-xl font-bold gradient-text">ringovinc</a>
+    <div class="hidden md:flex gap-6 text-sm text-slate-300">
+      <a href="#about" class="hover:text-white">About</a>
+      <a href="#skills" class="hover:text-white">Skills</a>
+      <a href="#work" class="hover:text-white">Work</a>
+      <a href="#contact" class="hover:text-white">Contact</a>
+    </div>
+  </div>
+</nav>
+<section class="min-h-screen flex items-center justify-center px-6 pt-20">
+  <div class="max-w-4xl text-center">
+    <p class="text-indigo-400 font-medium mb-4">Hello, I'm</p>
+    <h1 class="text-5xl md:text-7xl font-extrabold mb-6">Dino Ringov</h1>
+    <p class="text-2xl md:text-3xl gradient-text font-semibold mb-6">Software Engineer · AI &amp; Creative Tech</p>
+    <p class="text-slate-400 max-w-2xl mx-auto mb-8">19+ years building systems, networks and software. Exploring AI filmmaking, generative media and modern web.</p>
+    <div class="flex gap-4 justify-center">
+      <a href="#contact" class="px-6 py-3 rounded-full bg-indigo-600 hover:bg-indigo-500 font-medium">Get in touch</a>
+      <a href="#work" class="px-6 py-3 rounded-full glass hover:bg-white/10 font-medium">See work</a>
+    </div>
+  </div>
+</section>
+<section id="about" class="py-24 px-6">
+  <div class="max-w-4xl mx-auto">
+    <h2 class="text-3xl font-bold mb-6 gradient-text">About</h2>
+    <p class="text-slate-300 leading-relaxed text-lg">Software engineer based in Skopje, North Macedonia. 19+ years across systems administration, networking and software development. Currently at Info-kod Macedonia. Passionate about AI tools, generative video and creative technology.</p>
+  </div>
+</section>
+<section id="skills" class="py-24 px-6 bg-slate-900/50">
+  <div class="max-w-4xl mx-auto">
+    <h2 class="text-3xl font-bold mb-8 gradient-text">Skills</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="glass rounded-xl p-4 text-center">Systems Admin</div>
+      <div class="glass rounded-xl p-4 text-center">Networking</div>
+      <div class="glass rounded-xl p-4 text-center">Red Hat / Linux</div>
+      <div class="glass rounded-xl p-4 text-center">Software Eng.</div>
+      <div class="glass rounded-xl p-4 text-center">AI Tools</div>
+      <div class="glass rounded-xl p-4 text-center">Generative Video</div>
+      <div class="glass rounded-xl p-4 text-center">Web Dev</div>
+      <div class="glass rounded-xl p-4 text-center">Cloud</div>
+    </div>
+  </div>
+</section>
+<section id="work" class="py-24 px-6">
+  <div class="max-w-4xl mx-auto">
+    <h2 class="text-3xl font-bold mb-8 gradient-text">Work</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="glass rounded-2xl p-6">
+        <h3 class="text-xl font-semibold mb-2">ringovinc.com</h3>
+        <p class="text-slate-400">Personal brand &amp; portfolio site.</p>
+      </div>
+      <div class="glass rounded-2xl p-6">
+        <h3 class="text-xl font-semibold mb-2">AI Filmmaking</h3>
+        <p class="text-slate-400">Exploring Runway, Pika, Midjourney &amp; Sora for cinematic content.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="contact" class="py-24 px-6 bg-slate-900/50">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-3xl font-bold mb-6 gradient-text">Contact</h2>
+    <p class="text-slate-400 mb-6">Let's connect.</p>
+    <div class="flex gap-4 justify-center flex-wrap">
+      <a href="https://www.linkedin.com/in/dinoringov" class="glass px-5 py-2 rounded-full hover:bg-white/10">LinkedIn</a>
+      <a href="https://github.com/dinoringov" class="glass px-5 py-2 rounded-full hover:bg-white/10">GitHub</a>
+    </div>
+  </div>
+</section>
+<footer class="py-8 text-center text-slate-500 text-sm">© 2026 Ringovinc — Dino Ringov</footer>
+</body>
+</html>
