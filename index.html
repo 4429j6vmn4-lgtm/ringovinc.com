@@ -92,20 +92,51 @@
     .grid2 { grid-template-columns: 1fr 1fr; }
     .tv { padding: 1.15rem; }
   }
-  .promo {
-    display: flex; align-items: center; justify-content: center; gap: .5rem;
-    min-height: 2.75rem; padding: .5rem 1rem; text-align: center;
-    font-weight: 650; letter-spacing: .02em; text-decoration: none;
+  .ticker {
+    display: flex; align-items: stretch; min-height: 2.6rem;
+    color: #fff; text-decoration: none; overflow: hidden; font-weight: 600;
   }
-  .promo small { font-weight: 500; opacity: .85; }
-  .promo-nlb { background: #008a4b; color: #fff; }
-  .promo-temu { background: #fb7701; color: #fff; }
-  .promo:hover { filter: brightness(1.08); }
+  .ticker-tag {
+    flex: none; display: flex; align-items: center; gap: .45rem;
+    padding: 0 .9rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
+    font-size: .8rem; background: rgba(0,0,0,.22);
+  }
+  .ticker-tag::before {
+    content: ""; width: .5rem; height: .5rem; border-radius: 999px;
+    background: #fff; box-shadow: 0 0 8px rgba(255,255,255,.9);
+    animation: blink 1.4s ease-in-out infinite;
+  }
+  .ticker-win { position: relative; flex: 1; overflow: hidden; }
+  .ticker-move {
+    display: inline-flex; white-space: nowrap; align-items: center; height: 100%;
+    will-change: transform; animation: ticker 26s linear infinite;
+  }
+  .ticker-move span { padding: 0 2.25rem; }
+  .ticker:hover .ticker-move { animation-play-state: paused; }
+  .ticker-nlb { background: #0a4aa0; }
+  .ticker-temu { background: #fb7701; }
+  .ticker:hover { filter: brightness(1.07); }
+  @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+  @media (prefers-reduced-motion: reduce) {
+    .ticker-move { animation: none; }
+    .ticker-tag::before { animation: none; }
+  }
 </style>
 </head>
 <body>
-<a class="promo promo-nlb" href="https://www.nlb.mk/" target="_blank" rel="noopener noreferrer">NLB Banka <small>nlb.mk</small></a>
-<a class="promo promo-temu" href="https://www.temu.com/" target="_blank" rel="noopener noreferrer">Shop on Temu <small>temu.com</small></a>
+<a class="ticker ticker-nlb" href="https://www.nlb.mk/" target="_blank" rel="noopener noreferrer" aria-label="NLB Banka — nlb.mk">
+  <span class="ticker-tag">NLB</span>
+  <span class="ticker-win"><span class="ticker-move" aria-hidden="true">
+    <span>NLB Banka — accounts, cards and loans in North Macedonia</span><span>Online and mobile banking at nlb.mk</span><span>NLB Banka — accounts, cards and loans in North Macedonia</span><span>Online and mobile banking at nlb.mk</span>
+  </span></span>
+</a>
+<a class="ticker ticker-temu" href="https://www.temu.com/" target="_blank" rel="noopener noreferrer" aria-label="Shop on Temu — temu.com">
+  <span class="ticker-tag">Temu</span>
+  <span class="ticker-win"><span class="ticker-move" aria-hidden="true">
+    <span>Shop deals on everything at temu.com</span><span>Free-delivery offers and daily discounts</span><span>Shop deals on everything at temu.com</span><span>Free-delivery offers and daily discounts</span>
+  </span></span>
+</a>
 <div class="bar"></div>
 <div class="wrap">
   <header>
