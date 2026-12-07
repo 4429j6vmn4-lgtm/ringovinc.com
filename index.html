@@ -92,9 +92,20 @@
     .grid2 { grid-template-columns: 1fr 1fr; }
     .tv { padding: 1.15rem; }
   }
+  .promo {
+    display: flex; align-items: center; justify-content: center; gap: .5rem;
+    min-height: 2.75rem; padding: .5rem 1rem; text-align: center;
+    font-weight: 650; letter-spacing: .02em; text-decoration: none;
+  }
+  .promo small { font-weight: 500; opacity: .85; }
+  .promo-nlb { background: #008a4b; color: #fff; }
+  .promo-temu { background: #fb7701; color: #fff; }
+  .promo:hover { filter: brightness(1.08); }
 </style>
 </head>
 <body>
+<a class="promo promo-nlb" href="https://www.nlb.mk/" target="_blank" rel="noopener noreferrer">NLB Banka <small>nlb.mk</small></a>
+<a class="promo promo-temu" href="https://www.temu.com/" target="_blank" rel="noopener noreferrer">Shop on Temu <small>temu.com</small></a>
 <div class="bar"></div>
 <div class="wrap">
   <header>
