@@ -2,124 +2,243 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ringovinc — Dino Ringov</title>
-<meta name="description" content="Ringovinc — personal site of Dino Ringov, software engineer.">
-<script src="https://cdn.tailwindcss.com"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ringov Inc — Dino Ringov</title>
+<meta name="description" content="Dino Ringov on ringovinc.com. Large DinoRingovAI TV, plus Mixcloud, SoundCloud and GitHub.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-body { font-family: 'Inter', sans-serif; }
-.gradient-text { background: linear-gradient(135deg,#6366f1,#8b5cf6,#ec4899); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
-.glass { background: rgba(255,255,255,.06); backdrop-filter: blur(12px); border:1px solid rgba(255,255,255,.1); }
+  :root {
+    --ink: #101114;
+    --paper: #f4efe6;
+    --mist: #a39c92;
+    --panel: #1b1d24;
+    --panel-2: #262933;
+    --line: #343742;
+    --amber: #e8a04a;
+    --on-amber: #1c1308;
+    --live: #e24b4b;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--ink);
+    color: var(--paper);
+    font-family: Outfit, system-ui, sans-serif;
+    line-height: 1.5;
+  }
+  a { color: inherit; }
+  .bar { height: 4px; background: var(--amber); }
+  .wrap { max-width: 64rem; margin: 0 auto; padding: 0 1rem 4rem; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 0; }
+  .brand { font-family: "Instrument Serif", Georgia, serif; font-size: 1.75rem; text-decoration: none; }
+  h1, h2 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; line-height: 0.95; margin: 0; text-wrap: balance; }
+  h1 { font-size: clamp(2.6rem, 10vw, 3.5rem); }
+  h2 { font-size: clamp(2.2rem, 8vw, 3rem); }
+  .kicker { color: var(--amber); font-size: .75rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; margin: 0; }
+  .mist { color: var(--mist); }
+  .lede { max-width: 38rem; font-size: 1.05rem; }
+  section { margin-top: 2.75rem; }
+  .pay, .sub {
+    display: inline-flex; min-height: 3rem; align-items: center; justify-content: center;
+    padding: 0 1.1rem; border-radius: 999px; font-weight: 650; text-decoration: none; font-size: 1rem;
+  }
+  .pay { background: var(--amber); color: var(--on-amber); }
+  .sub { background: var(--live); color: var(--paper); }
+  .tv { background: var(--panel-2); border: 1px solid var(--line); border-radius: 1.6rem; padding: .85rem; }
+  .screen { position: relative; aspect-ratio: 16/9; background: #000; border-radius: 1rem; overflow: hidden; }
+  .screen iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .bezel { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .9rem .35rem .2rem; }
+  .set-name { display: flex; align-items: center; gap: .6rem; font-size: 1.25rem; font-weight: 650; }
+  .led { width: .8rem; height: .8rem; border-radius: 999px; background: var(--live); box-shadow: 0 0 10px var(--live); flex: none; }
+  .stand { width: 7rem; height: 1rem; margin: .35rem auto 0; background: var(--panel-2); border-radius: 0 0 .7rem .7rem; }
+  .foot { width: 12rem; height: .5rem; margin: 0 auto; background: var(--line); border-radius: 999px; }
+  .picks { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin-top: .85rem; }
+  .pick, .big, .card, .chip {
+    border: 1px solid var(--line); background: var(--panel); color: var(--paper);
+    border-radius: 1rem; font: inherit;
+  }
+  .pick {
+    min-height: 4rem; padding: .7rem .8rem; text-align: left; cursor: pointer;
+    display: flex; flex-direction: column; justify-content: center;
+  }
+  .pick[aria-pressed="true"] { border-color: var(--amber); background: var(--panel-2); }
+  .pick strong { font-size: 1rem; }
+  .pick span, .big em { color: var(--mist); font-style: normal; }
+  .big {
+    display: flex; align-items: center; gap: 1rem; min-height: 7.5rem;
+    padding: 1rem 1.15rem; margin-top: .75rem; text-decoration: none; border-radius: 1.4rem;
+  }
+  .big:hover, .pick:hover, .chip:hover, .card-link:hover { border-color: var(--amber); }
+  .mark {
+    width: 4.25rem; height: 4.25rem; border-radius: 1rem; background: var(--panel-2); color: var(--amber);
+    display: flex; align-items: center; justify-content: center; flex: none;
+  }
+  .mark svg { width: 2rem; height: 2rem; display: block; }
+  .big strong { display: block; font-family: "Instrument Serif", Georgia, serif; font-size: 2.4rem; font-weight: 400; line-height: 1; }
+  .chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .chip { min-height: 3rem; display: inline-flex; align-items: center; padding: 0 1rem; text-decoration: none; border-radius: 999px; }
+  .grid2, .grid4 { display: grid; gap: .6rem; }
+  .grid4 { grid-template-columns: 1fr 1fr; }
+  .card { padding: 1rem 1.05rem; }
+  .card h3 { margin: 0 0 .35rem; font-size: 1.05rem; }
+  .card p { margin: 0; }
+  footer { margin-top: 2.75rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+  footer a { text-decoration: underline; text-underline-offset: 3px; }
+  @media (min-width: 700px) {
+    .picks, .grid4 { grid-template-columns: repeat(4, 1fr); }
+    .grid2 { grid-template-columns: 1fr 1fr; }
+    .tv { padding: 1.15rem; }
+  }
 </style>
 </head>
-<body class="bg-slate-950 text-slate-100 antialiased">
-<nav class="fixed top-0 w-full z-50 glass">
-  <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-    <a href="#" class="text-xl font-bold gradient-text">ringovinc</a>
-    <div class="hidden md:flex gap-6 text-sm text-slate-300">
-      <a href="#about" class="hover:text-white">About</a>
-      <a href="#skills" class="hover:text-white">Skills</a>
-      <a href="#work" class="hover:text-white">Work</a>
-      <a href="games/snake.html" class="hover:text-white">Games</a>
-      <a href="#contact" class="hover:text-white">Contact</a>
-    </div>
-  </div>
-</nav>
-<section class="min-h-screen flex items-center justify-center px-6 pt-20">
-  <div class="max-w-4xl text-center">
-    <p class="text-indigo-400 font-medium mb-4">Hello, I'm</p>
-    <h1 class="text-5xl md:text-7xl font-extrabold mb-6">Dino Ringov</h1>
-    <p class="text-2xl md:text-3xl gradient-text font-semibold mb-6">Software Engineer · AI &amp; Creative Tech</p>
-    <p class="text-slate-400 max-w-2xl mx-auto mb-8">19+ years building systems, networks and software. Exploring AI filmmaking, generative media and modern web.</p>
-    <div class="flex gap-4 justify-center">
-      <a href="#contact" class="px-6 py-3 rounded-full bg-indigo-600 hover:bg-indigo-500 font-medium">Get in touch</a>
-      <a href="https://www.paypal.com/paypalme/dinoringov" class="px-6 py-3 rounded-full bg-emerald-600 hover:bg-emerald-500 font-medium">Buy / Pay</a>
-      <a href="#work" class="px-6 py-3 rounded-full glass hover:bg-white/10 font-medium">See work</a>
-    </div>
-  </div>
-</section>
-<section id="about" class="py-24 px-6">
-  <div class="max-w-4xl mx-auto">
-    <h2 class="text-3xl font-bold mb-6 gradient-text">About</h2>
-    <p class="text-slate-300 leading-relaxed text-lg">Software engineer based in Skopje, North Macedonia. 19+ years across systems administration, networking and software development. Currently at Info-kod Macedonia. Passionate about AI tools, generative video and creative technology.</p>
-  </div>
-</section>
-<section id="skills" class="py-24 px-6 bg-slate-900/50">
-  <div class="max-w-4xl mx-auto">
-    <h2 class="text-3xl font-bold mb-8 gradient-text">Skills</h2>
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-      <div class="glass rounded-xl p-4 text-center">Systems Admin</div>
-      <div class="glass rounded-xl p-4 text-center">Networking</div>
-      <div class="glass rounded-xl p-4 text-center">Red Hat / Linux</div>
-      <div class="glass rounded-xl p-4 text-center">Software Eng.</div>
-      <div class="glass rounded-xl p-4 text-center">AI Tools</div>
-      <div class="glass rounded-xl p-4 text-center">Generative Video</div>
-      <div class="glass rounded-xl p-4 text-center">Web Dev</div>
-      <div class="glass rounded-xl p-4 text-center">Cloud</div>
-    </div>
-  </div>
-</section>
-<section id="work" class="py-24 px-6">
-  <div class="max-w-4xl mx-auto">
-    <h2 class="text-3xl font-bold mb-8 gradient-text">Work</h2>
-    <div class="grid md:grid-cols-2 gap-6">
-      <div class="glass rounded-2xl p-6">
-        <h3 class="text-xl font-semibold mb-2">ringovinc.com</h3>
-        <p class="text-slate-400">Personal brand &amp; portfolio site.</p>
+<body>
+<div class="bar"></div>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#top">Ringov Inc</a>
+    <a class="pay" href="https://www.paypal.com/paypalme/dinoringov">PayPal</a>
+  </header>
+
+  <main id="top">
+    <p class="kicker">Skopje · ringovinc.com</p>
+    <h1 style="margin-top:.4rem">Dino Ringov</h1>
+    <p class="lede mist">Minimal, tech house and deep house on the DinoRingovAI screen. Mixcloud, SoundCloud and GitHub are the large buttons under the set.</p>
+
+    <section id="screen" aria-label="DinoRingovAI television">
+      <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:.75rem;margin-bottom:1rem">
+        <div>
+          <p class="kicker">On air</p>
+          <h2 style="margin-top:.35rem">DinoRingovAI</h2>
+        </div>
+        <a class="sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1">Subscribe</a>
       </div>
-      <div class="glass rounded-2xl p-6">
-        <h3 class="text-xl font-semibold mb-2">AI Filmmaking</h3>
-        <p class="text-slate-400">Exploring Runway, Pika, Midjourney &amp; Sora for cinematic content.</p>
+      <div class="tv">
+        <div class="screen">
+          <iframe id="yt" src="https://www.youtube-nocookie.com/embed/dx-_Jcbs2T8?rel=0&modestbranding=1&playsinline=1" title="Codify — Dino Ringov on DinoRingovAI" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <div class="bezel">
+          <span class="set-name"><span class="led" aria-hidden="true"></span> DinoRingovAI</span>
+          <span class="kicker">TV</span>
+        </div>
       </div>
-    </div>
-  </div>
-</section>
-    <h2 class="text-3xl font-bold mb-6 gradient-text">Instagram</h2>
-    <p class="text-slate-400 mb-6">Follow @dinoringov on Instagram.</p>
-    <a href="https://www.instagram.com/dinoringov" class="glass px-5 py-2 rounded-full hover:bg-white/10">Open Instagram</a>
-  </div>
-</section>
-    <h2 class="text-3xl font-bold mb-6 gradient-text">Mobile Games</h2>
-    <p class="text-slate-400 mb-6">Download our games on your phone.</p>
-    <div class="flex gap-4 justify-center flex-wrap">
-      <a href="https://play.google.com/store/search?q=ringovinc" class="glass px-5 py-3 rounded-xl hover:bg-white/10">Google Play</a>
-      <a href="https://apps.apple.com/search?term=ringovinc" class="glass px-5 py-3 rounded-xl hover:bg-white/10">App Store</a>
-    </div>
-  </div>
-</section>
-    <h2 class="text-3xl font-bold mb-6 gradient-text">Connect</h2>
-    <p class="text-slate-400 mb-6">Reach me on any platform.</p>
-    <div class="flex gap-3 justify-center flex-wrap">
-      <a href="https://teams.microsoft.com" class="glass px-4 py-2 rounded-full hover:bg-white/10">Teams</a>
-      <a href="https://zoom.us" class="glass px-4 py-2 rounded-full hover:bg-white/10">Zoom</a>
-      <a href="https://m.me/dinoringov" class="glass px-4 py-2 rounded-full hover:bg-white/10">Messenger</a>
-      <a href="https://www.instagram.com/dinoringov" class="glass px-4 py-2 rounded-full hover:bg-white/10">Instagram</a>
-      <a href="https://messages.google.com" class="glass px-4 py-2 rounded-full hover:bg-white/10">Google Messages</a>
-      <a href="sms:+38970235878" class="glass px-4 py-2 rounded-full hover:bg-white/10">SMS</a>
-    </div>
-  </div>
-</section>
-<section id="video" class="py-24 px-6">
-  <div class="max-w-4xl mx-auto text-center">
-    <h2 class="text-3xl font-bold mb-6 gradient-text">Featured Video</h2>
-    <div class="aspect-video w-full mb-6">
-      <iframe class="w-full h-full rounded-2xl" src="https://www.youtube.com/embed/dx-_Jcbs2T8" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-    </div>
-    <a href="https://www.youtube.com/@dinoringovai?sub_confirmation=1" class="px-6 py-3 rounded-full bg-red-600 hover:bg-red-500 font-medium">Subscribe to dinoringovai</a>
-  </div>
-</section>
-<section id="contact" class="py-24 px-6 bg-slate-900/50">
-  <div class="max-w-4xl mx-auto text-center">
-    <h2 class="text-3xl font-bold mb-6 gradient-text">Contact</h2>
-    <p class="text-slate-400 mb-6">Let's connect.</p>
-    <div class="flex gap-4 justify-center flex-wrap">
-      <a href="https://www.linkedin.com/in/dinoringov" class="glass px-5 py-2 rounded-full hover:bg-white/10">LinkedIn</a>
-      <a href="https://github.com/dinoringov" class="glass px-5 py-2 rounded-full hover:bg-white/10">GitHub</a>
-    </div>
-  </div>
-</section>
-<footer class="py-8 text-center text-slate-500 text-sm">© 2026 Ringovinc — Dino Ringov</footer>
+      <div class="stand"></div>
+      <div class="foot"></div>
+      <p id="now" class="mist">Now on the screen: <span style="color:var(--paper)">Codify</span> · 50-minute tech house and minimal</p>
+      <div class="picks" id="picks"></div>
+    </section>
+
+    <section id="listen" aria-label="Mixcloud, SoundCloud and GitHub">
+      <h2>Listen and code</h2>
+      <p class="mist">Three large buttons. Each one opens in a new tab.</p>
+      <a class="big" href="https://www.mixcloud.com/DinoRingov/" target="_blank" rel="noopener noreferrer">
+        <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6.2 15.6a3.2 3.2 0 0 1-.3-6.4 4.4 4.4 0 0 1 8.5-1.2 3.5 3.5 0 0 1 1.4 6.7H6.2zm8.7-2.2a1.7 1.7 0 0 0-.7-3.2 2.6 2.6 0 0 0-5 .6 1.4 1.4 0 0 0 .2 2.6h5.5z"/></svg></span>
+        <span><strong>Mixcloud</strong><em>Dino Ringov mixes</em></span>
+      </a>
+      <a class="big" href="https://soundcloud.com/dino-ringov-342532007" target="_blank" rel="noopener noreferrer">
+        <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8.2 16.8V9.4a.7.7 0 0 1 1.4 0v7.4a.7.7 0 0 1-1.4 0zm-2.2 0v-5a.7.7 0 0 1 1.4 0v5a.7.7 0 0 1-1.4 0zm-2.2 0v-3.2a.7.7 0 0 1 1.4 0v3.2a.7.7 0 0 1-1.4 0zM10.4 16.8V8.1a.7.7 0 0 1 1.4 0v8.7a.7.7 0 0 1-1.4 0zm8.2-1.1a2.9 2.9 0 0 1-2.6 1.1h-2.6V8.6a3.4 3.4 0 0 1 2.5-1.1 3.2 3.2 0 0 1 2.7 4.7 2.9 2.9 0 0 1 0 3.5z"/></svg></span>
+        <span><strong>SoundCloud</strong><em>Tracks and reposts</em></span>
+      </a>
+      <a class="big" href="https://github.com/dinoringov" target="_blank" rel="noopener noreferrer">
+        <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.1-1.47-1.1-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.56 9.56 0 0 1 12 6.8c.85 0 1.7.11 2.5.34 1.9-1.3 2.74-1.03 2.74-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.86v2.76c0 .26.18.58.69.48A10 10 0 0 0 12 2z"/></svg></span>
+        <span><strong>GitHub</strong><em>dinoringov</em></span>
+      </a>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p class="lede mist">Software engineer in Skopje. 19+ years across systems, networking and software, now at Info-kod Macedonia. The same desk runs AI tools, generative video, and the DinoRingovAI mixes.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="grid4" style="margin-top:1rem">
+        <div class="card">Systems Admin</div>
+        <div class="card">Networking</div>
+        <div class="card">Red Hat / Linux</div>
+        <div class="card">Software Eng.</div>
+        <div class="card">AI Tools</div>
+        <div class="card">Generative Video</div>
+        <div class="card">Web Dev</div>
+        <div class="card">Cloud</div>
+      </div>
+    </section>
+
+    <section id="work">
+      <h2>Work</h2>
+      <div class="grid2" style="margin-top:1rem">
+        <div class="card">
+          <h3>ringovinc.com</h3>
+          <p class="mist">Personal brand, the DinoRingovAI screen, and this page.</p>
+        </div>
+        <div class="card">
+          <h3>AI filmmaking</h3>
+          <p class="mist">Runway, Pika, Midjourney and Sora, used for cinematic tests.</p>
+        </div>
+        <a class="card card-link" href="dinoringovtv/" style="text-decoration:none">
+          <h3>DinoRingovTV</h3>
+          <p class="mist">Android TV app for the channel. Privacy policy lives with it.</p>
+        </a>
+        <a class="card card-link" href="games/snake.html" style="text-decoration:none">
+          <h3>Games</h3>
+          <p class="mist">A small snake game on this domain, plus store search links below.</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="connect">
+      <h2>Connect</h2>
+      <div class="chips" style="margin-top:1rem">
+        <a class="chip" href="https://www.instagram.com/dinoringov">Instagram</a>
+        <a class="chip" href="https://x.com/RingovDino">X</a>
+        <a class="chip" href="https://www.linkedin.com/in/dinoringov">LinkedIn</a>
+        <a class="chip" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1">YouTube</a>
+        <a class="chip" href="https://m.me/dinoringov">Messenger</a>
+        <a class="chip" href="sms:+38970235878">SMS</a>
+        <a class="chip" href="https://play.google.com/store/search?q=ringovinc">Google Play</a>
+        <a class="chip" href="https://apps.apple.com/search?term=ringovinc">App Store</a>
+        <a class="chip" href="mailto:dinoringov@gmail.com">dinoringov@gmail.com</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>Ringov Inc · Dino Ringov · Skopje</p>
+      <p class="chips" style="margin-top:.6rem">
+        <a href="dinoringovtv/privacy.html">DinoRingovTV privacy</a>
+      </p>
+    </footer>
+  </main>
+</div>
+<script>
+  const videos = [
+    { id: "dx-_Jcbs2T8", title: "Codify", detail: "50-minute tech house and minimal", length: "49:20" },
+    { id: "9ndvdxiYTFc", title: "My Love", detail: "One-hour tech house and minimal", length: "58:56" },
+    { id: "c84hbjYj3yc", title: "X", detail: "Original mix", length: "2:50" },
+    { id: "6H07c0g_Qc8", title: "Vinyl session", detail: "Minimal deep house groove", length: "2:12" }
+  ];
+  const frame = document.getElementById("yt");
+  const now = document.getElementById("now");
+  const picks = document.getElementById("picks");
+  function show(video) {
+    frame.src = "https://www.youtube-nocookie.com/embed/" + video.id + "?rel=0&modestbranding=1&playsinline=1";
+    frame.title = video.title + " — Dino Ringov on DinoRingovAI";
+    now.innerHTML = 'Now on the screen: <span style="color:var(--paper)">' + video.title + "</span> · " + video.detail;
+    for (const button of picks.querySelectorAll("button")) {
+      button.setAttribute("aria-pressed", button.dataset.id === video.id ? "true" : "false");
+    }
+  }
+  for (const video of videos) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "pick";
+    button.dataset.id = video.id;
+    button.setAttribute("aria-pressed", video.id === videos[0].id ? "true" : "false");
+    button.innerHTML = "<strong>" + video.title + "</strong><span>" + video.length + "</span>";
+    button.addEventListener("click", function () { show(video); });
+    picks.appendChild(button);
+  }
+</script>
 </body>
 </html>
