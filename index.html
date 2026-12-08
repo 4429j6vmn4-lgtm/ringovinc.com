@@ -189,6 +189,51 @@
   .link-body .arrow { margin-left: auto; color: var(--muted); transition: transform .2s, color .2s; }
   .link:hover .arrow { color: var(--text); transform: translate(2px, -2px); }
 
+  /* Dota 2 heroes in 3D */
+  .arena { display: grid; gap: 1rem; }
+  @media (min-width: 900px) { .arena { grid-template-columns: 1fr 14rem; } }
+  .stage { position: relative; aspect-ratio: 4/5; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: #07080a; isolation: isolate; }
+  @media (min-width: 560px) { .stage { aspect-ratio: 16/10; } }
+  .stage-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .3; z-index: -3; animation: kenburns 30s ease-in-out infinite alternate; }
+  .stage::before {
+    content: ""; position: absolute; inset: 0; z-index: -2; pointer-events: none;
+    background: radial-gradient(60% 70% at 12% 100%, rgba(205,45,30,.5), transparent 70%), radial-gradient(55% 60% at 92% 0%, rgba(60,180,95,.32), transparent 70%);
+    animation: clash 7s ease-in-out infinite alternate;
+  }
+  .stage::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(to top, rgba(7,8,10,.95), rgba(7,8,10,.4) 35%, transparent 60%); }
+  #hero-vid { position: absolute; left: 50%; bottom: 0; height: 100%; width: 100%; object-fit: contain; object-position: 50% 100%; transform: translateX(-50%); transition: opacity .5s; }
+  @media (min-width: 560px) { #hero-vid { left: auto; right: -4%; width: 75%; transform: none; } }
+  #hero-vid.loading { opacity: 0; }
+  .sparks span {
+    position: absolute; bottom: -8px; left: var(--x); width: var(--s); height: var(--s); border-radius: 50%; z-index: 0; pointer-events: none;
+    background: #ffb36b; box-shadow: 0 0 8px 2px rgba(255,140,60,.8); opacity: 0;
+    animation: sparkrise var(--t) linear var(--d) infinite;
+  }
+  .stage-info { position: absolute; left: 0; bottom: 0; z-index: 2; padding: 1.25rem 1.4rem; max-width: min(28rem, 100%); }
+  .stage-info h3 { margin-top: .3rem; font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -0.035em; line-height: 1.05; }
+  .stage-info h3.swap { animation: enter .5s cubic-bezier(.2,.7,.2,1); }
+  .stage-info .chips { margin-top: 1rem; }
+  .stage-info .chip { background: rgba(20,22,27,.75); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+  .roster { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; align-content: start; }
+  @media (min-width: 900px) { .roster { grid-template-columns: 1fr 1fr; } }
+  .hero-btn { padding: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface); color: var(--text); font: inherit; text-align: left; cursor: pointer; transition: border-color .2s; }
+  .hero-btn img { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; transition: transform .4s; }
+  .hero-btn span { display: block; padding: .35rem .5rem; font-size: .78rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .hero-btn:hover { border-color: var(--line-2); }
+  .hero-btn:hover img { transform: scale(1.07); }
+  .hero-btn[aria-pressed="true"] { border-color: #d2452f; box-shadow: 0 0 0 1px #d2452f; }
+  /* Unreal-style real-time terrain */
+  .ue { position: relative; margin-top: 1rem; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); aspect-ratio: 4/3; background: #07080a; }
+  @media (min-width: 700px) { .ue { aspect-ratio: 21/8; } }
+  .ue canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .ue-info { position: absolute; left: 0; bottom: 0; padding: 1.25rem 1.4rem; }
+  .ue-info h3 { margin-top: .3rem; font-size: clamp(1.5rem, 3.5vw, 2.2rem); letter-spacing: -0.03em; }
+  .ue-info .chips { margin-top: .9rem; }
+  @keyframes kenburns { from { transform: scale(1.04); } to { transform: scale(1.18) translate(-2%, 1%); } }
+  @keyframes clash { to { opacity: .55; } }
+  @keyframes sparkrise { 0% { transform: translate(0, 0); opacity: 0; } 12% { opacity: 1; } 100% { transform: translate(var(--dx), -480px); opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .stage-bg, .stage::before, .sparks span, .stage-info h3.swap { animation: none; } }
+
   /* About, skills, work */
   .about { display: grid; gap: 2rem; }
   @media (min-width: 800px) { .about { grid-template-columns: 1.3fr 1fr; gap: 4rem; } }
@@ -241,6 +286,7 @@
       <a href="#screen">Watch</a>
       <a href="#fly">Fly</a>
       <a href="#listen">Listen</a>
+      <a href="#play">Heroes</a>
       <a href="#about">About</a>
       <a href="#work">Work</a>
       <a href="#connect">Contact</a>
@@ -398,6 +444,46 @@
         </span>
       </a>
     </div>
+  </section>
+
+  <section id="play" aria-label="Dota 2 heroes in 3D and real-time 3D">
+    <div class="head">
+      <div>
+        <p class="label">Steam · Dota 2</p>
+        <h2 style="margin-top:.4rem">Heroes in 3D</h2>
+        <p class="muted">Dota 2's animated hero models. Pick a hero and it steps onto the stage.</p>
+      </div>
+    </div>
+    <div class="arena">
+      <div class="stage" id="stage">
+        <img class="stage-bg" src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/capsule_616x353.jpg"
+          srcset="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/capsule_616x353.jpg 616w, https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/library_hero.jpg 1920w"
+          sizes="(min-width: 900px) 52rem, 100vw" alt="" loading="lazy" decoding="async">
+        <span class="sparks" id="sparks" aria-hidden="true"></span>
+        <video id="hero-vid" class="loading" muted loop playsinline preload="none" aria-hidden="true"></video>
+        <div class="stage-info">
+          <p class="label">Dota 2 hero</p>
+          <h3 id="hero-name">Juggernaut</h3>
+          <div class="chips">
+            <a class="chip" href="https://store.steampowered.com/app/570/Dota_2/" target="_blank" rel="noopener noreferrer">Play free on Steam</a>
+            <a class="chip" href="https://www.dota2.com/heroes" target="_blank" rel="noopener noreferrer">All heroes</a>
+            <a class="chip" href="https://steamcommunity.com/id/ringovinc/" target="_blank" rel="noopener noreferrer">My Steam</a>
+          </div>
+        </div>
+      </div>
+      <div class="roster" id="roster" aria-label="Choose a hero"></div>
+    </div>
+    <div class="ue">
+      <canvas id="ue" aria-hidden="true"></canvas>
+      <div class="ue-info">
+        <p class="label">Unreal Engine</p>
+        <h3>Real-time 3D</h3>
+        <div class="chips">
+          <a class="chip" href="https://www.unrealengine.com/" target="_blank" rel="noopener noreferrer">unrealengine.com</a>
+        </div>
+      </div>
+    </div>
+    <p class="muted small" style="margin-top:1rem">Dota 2 hero models and artwork © Valve Corporation, shown from Valve's own servers. The terrain animation is drawn live on this page. ringovinc.com isn't affiliated with Valve or Epic Games.</p>
   </section>
 
   <section id="about">
@@ -629,6 +715,146 @@
     const tickClock = () => { clock.textContent = time.format(new Date()); };
     tickClock();
     setInterval(tickClock, 15000);
+  })();
+
+  // Dota 2 heroes: the official animated 3D renders, one at a time, only while the stage is on screen.
+  (function heroes() {
+    const stage = document.getElementById("stage");
+    if (!stage) return;
+    const cdn = "https://cdn.cloudflare.steamstatic.com/apps/dota2/";
+    const list = [["juggernaut", "Juggernaut"], ["invoker", "Invoker"], ["pudge", "Pudge"],
+      ["antimage", "Anti-Mage"], ["axe", "Axe"], ["phantom_assassin", "Phantom Assassin"]];
+    // Safari needs the HEVC file for see-through video; other browsers use WebM.
+    const safari = /^((?!chrome|chromium|crios|fxios|edg|android).)*safari/i.test(navigator.userAgent);
+    const vid = document.getElementById("hero-vid");
+    const name = document.getElementById("hero-name");
+    const roster = document.getElementById("roster");
+    let active = null, visible = false;
+    function pick(hero) {
+      if (active === hero) return;
+      active = hero;
+      name.textContent = hero[1];
+      name.classList.remove("swap"); void name.offsetWidth; name.classList.add("swap");
+      for (const b of roster.children) b.setAttribute("aria-pressed", b.dataset.id === hero[0] ? "true" : "false");
+      vid.classList.add("loading");
+      vid.preload = "auto";
+      vid.src = cdn + "videos/dota_react/heroes/renders/" + hero[0] + (safari ? ".mov" : ".webm");
+      if (visible && !reduce) vid.play().catch(() => {});
+    }
+    vid.addEventListener("loadeddata", () => vid.classList.remove("loading"));
+    for (const hero of list) {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "hero-btn"; b.dataset.id = hero[0];
+      b.setAttribute("aria-pressed", "false");
+      b.innerHTML = '<img src="' + cdn + "images/dota_react/heroes/" + hero[0] + '.png" alt="" width="256" height="144" loading="lazy" decoding="async"><span>' + hero[1] + "</span>";
+      b.addEventListener("click", () => pick(hero));
+      roster.appendChild(b);
+    }
+    if (!reduce) {
+      const sparks = document.getElementById("sparks");
+      for (let i = 0; i < 18; i++) {
+        const s = document.createElement("span");
+        s.style.cssText = "--x:" + (Math.random() * 100).toFixed(1) + "%;--s:" + (2 + Math.random() * 3).toFixed(1) + "px;--t:" + (4 + Math.random() * 5).toFixed(1)
+          + "s;--d:" + (-Math.random() * 8).toFixed(1) + "s;--dx:" + ((Math.random() - 0.5) * 120).toFixed(0) + "px";
+        sparks.appendChild(s);
+      }
+    }
+    const watch = () => {
+      if (visible && !document.hidden) { if (!active) pick(list[0]); else if (!reduce) vid.play().catch(() => {}); }
+      else if (!vid.paused) vid.pause();
+    };
+    if ("IntersectionObserver" in window) new IntersectionObserver(([e]) => { visible = e.isIntersecting; watch(); }, { rootMargin: "200px" }).observe(stage);
+    else { visible = true; watch(); }
+    document.addEventListener("visibilitychange", watch);
+  })();
+
+  // Unreal-style terrain: a wireframe landscape flying toward a low sun, drawn live at about 30 frames a second.
+  (function terrain() {
+    const canvas = document.getElementById("ue");
+    if (!canvas) return;
+    const ctx = canvas.getContext("2d");
+    let w = 0, h = 0, raf = 0, last = 0, visible = false;
+    const cols = 44, rows = 34;
+    const height = (x, z) => {
+      const valley = Math.pow(Math.min(1, Math.abs(x) / 14), 1.6);
+      return (Math.sin(x * 0.33 + z * 0.21) * 0.8 + Math.sin(x * 0.12 - z * 0.37) * 1.3 + Math.cos(z * 0.1 + x * 0.05) * 1.1 + 1.6) * (0.15 + valley * 1.9);
+    };
+    function resize() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+      w = canvas.clientWidth; h = canvas.clientHeight;
+      canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      draw(last || 0);
+    }
+    function draw(t) {
+      const horizon = h * 0.42, f = Math.max(w, h * 1.4) * 0.55, camH = 3.4;
+      const sky = ctx.createLinearGradient(0, 0, 0, horizon);
+      sky.addColorStop(0, "#07080a"); sky.addColorStop(1, "#2a1608");
+      ctx.fillStyle = sky; ctx.fillRect(0, 0, w, horizon + 1);
+      ctx.fillStyle = "#07080a"; ctx.fillRect(0, horizon, w, h - horizon);
+      // Sun with a soft bloom and slowly turning light shafts
+      const sx = w * 0.62, sr = Math.min(w, h) * 0.12;
+      const bloom = ctx.createRadialGradient(sx, horizon, 0, sx, horizon, sr * 5);
+      bloom.addColorStop(0, "rgba(255,190,110,.55)"); bloom.addColorStop(1, "rgba(255,150,60,0)");
+      ctx.fillStyle = bloom; ctx.fillRect(0, 0, w, h);
+      ctx.save(); ctx.translate(sx, horizon); ctx.rotate(t / 26000);
+      ctx.fillStyle = "rgba(255,200,130,.05)";
+      for (let i = 0; i < 9; i++) { ctx.rotate(Math.PI * 2 / 9); ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(w, -w * 0.06); ctx.lineTo(w, w * 0.06); ctx.fill(); }
+      ctx.restore();
+      ctx.fillStyle = "#ffcf8a"; ctx.beginPath(); ctx.arc(sx, horizon, sr, Math.PI, 0); ctx.fill();
+      // Terrain rows, far to near
+      const travel = t * 0.0016, base = Math.floor(travel), frac = travel - base;
+      let prev = null;
+      for (let i = rows; i >= 1; i--) {
+        const zc = i - frac;
+        if (zc < 0.7) continue;
+        const pts = [];
+        for (let j = 0; j <= cols; j++) {
+          const x = j - cols / 2;
+          const y = height(x, base + i);
+          pts.push([w / 2 + x * f / zc, horizon + (camH - y) * f / zc]);
+        }
+        const a = Math.max(0, 1 - zc / rows);
+        // Fill the strip so near hills hide far ones
+        if (prev) {
+          ctx.fillStyle = "#07080a"; ctx.beginPath();
+          ctx.moveTo(pts[0][0], pts[0][1]);
+          for (const p of pts) ctx.lineTo(p[0], p[1]);
+          for (let j = prev.length - 1; j >= 0; j--) ctx.lineTo(prev[j][0], prev[j][1]);
+          ctx.fill();
+          ctx.strokeStyle = "rgba(232,160,74," + (a * 0.55).toFixed(3) + ")"; ctx.lineWidth = 1;
+          ctx.beginPath();
+          for (let j = 0; j < pts.length; j++) { ctx.moveTo(prev[j][0], prev[j][1]); ctx.lineTo(pts[j][0], pts[j][1]); }
+          ctx.stroke();
+        }
+        ctx.strokeStyle = "rgba(255,200,130," + (a * 0.9).toFixed(3) + ")"; ctx.lineWidth = 1.2;
+        ctx.beginPath(); ctx.moveTo(pts[0][0], pts[0][1]);
+        for (const p of pts) ctx.lineTo(p[0], p[1]);
+        ctx.stroke();
+        prev = pts;
+      }
+      // Haze over the horizon
+      const haze = ctx.createLinearGradient(0, horizon - h * 0.05, 0, horizon + h * 0.2);
+      haze.addColorStop(0, "rgba(255,170,90,0)"); haze.addColorStop(0.4, "rgba(255,170,90,.12)"); haze.addColorStop(1, "rgba(255,170,90,0)");
+      ctx.fillStyle = haze; ctx.fillRect(0, horizon - h * 0.05, w, h * 0.25);
+      const fade = ctx.createLinearGradient(0, h * 0.55, 0, h);
+      fade.addColorStop(0, "rgba(7,8,10,0)"); fade.addColorStop(1, "rgba(7,8,10,.85)");
+      ctx.fillStyle = fade; ctx.fillRect(0, h * 0.55, w, h * 0.45);
+    }
+    function tick(t) {
+      raf = requestAnimationFrame(tick);
+      if (t - last < 33) return;
+      last = t; draw(t);
+    }
+    const run = () => {
+      cancelAnimationFrame(raf);
+      if (visible && !document.hidden && !reduce) raf = requestAnimationFrame(tick);
+    };
+    resize();
+    if ("ResizeObserver" in window) new ResizeObserver(resize).observe(canvas); else addEventListener("resize", resize);
+    if ("IntersectionObserver" in window) new IntersectionObserver(([e]) => { visible = e.isIntersecting; run(); }).observe(canvas);
+    else { visible = true; run(); }
+    document.addEventListener("visibilitychange", run);
   })();
 
   // A site icon on every small button.
