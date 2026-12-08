@@ -246,16 +246,6 @@
   .phone-screen img.on { opacity: 1; transform: none; }
   .phone::after { content: ""; position: absolute; top: 1rem; left: 50%; width: .55rem; height: .55rem; margin-left: -.275rem; border-radius: 50%; background: #05060a; box-shadow: 0 0 0 2px #1d2027; }
   .phone.tv::after { display: none; }
-  .mock { position: absolute; inset: 0; padding: 2.4rem .9rem .9rem; background: #12141a; font-size: .68rem; line-height: 1.35; overflow: hidden; opacity: 0; transition: opacity .45s; }
-  .mock.on { opacity: 1; }
-  .mock b { display: block; font-size: .95rem; margin-bottom: .4rem; }
-  .mock .tabs { display: flex; gap: .8rem; border-bottom: 1px solid #2a2e38; margin-bottom: .6rem; color: var(--muted); }
-  .mock .tabs span:first-child { color: #7cc4ff; border-bottom: 2px solid #7cc4ff; padding-bottom: .3rem; }
-  .mock .row { display: flex; gap: .5rem; padding: .45rem .5rem; margin-bottom: .35rem; border-radius: .45rem; background: #1a1d25; }
-  .mock .row i { flex: none; width: .8rem; height: .8rem; margin-top: .1rem; border: 1.5px solid #6b7385; border-radius: .2rem; }
-  .mock .row.done i { background: #4cc38a; border-color: #4cc38a; }
-  .mock .row small { display: block; color: var(--muted); font-size: .6rem; }
-  .mock .note { position: absolute; left: .9rem; right: .9rem; bottom: .8rem; color: var(--muted); font-size: .58rem; text-align: center; }
   .controls { display: flex; align-items: center; gap: .5rem; }
   .ctl { width: 2.5rem; height: 2.5rem; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; border: 1px solid var(--line-2); background: var(--surface); color: var(--text); cursor: pointer; font: inherit; font-size: .95rem; transition: border-color .2s, background-color .2s; }
   .ctl:hover { border-color: var(--muted); background: var(--surface-2); }
@@ -276,7 +266,7 @@
   .app-pick button[aria-pressed="true"] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
   .app-pick img, .app-pick .ph { flex: none; width: 2rem; height: 2rem; border-radius: .5rem; object-fit: cover; object-position: top; background: #1b1e24; }
   .app-info .swap { animation: enter .45s cubic-bezier(.2,.7,.2,1); }
-  @media (prefers-reduced-motion: reduce) { .phone-screen img, .mock { transition: none; } .app-info .swap { animation: none; } .app-pick button:hover { transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .phone-screen img { transition: none; } .app-info .swap { animation: none; } .app-pick button:hover { transform: none; } }
 
   /* Dota 2 heroes in 3D */
   .arena { display: grid; gap: 1rem; }
@@ -361,6 +351,17 @@
   .group + .group { margin-top: 1.75rem; }
   .group .label { margin-bottom: .75rem; }
 
+  .sos-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); gap: .6rem; }
+  .sos { display: flex; align-items: center; gap: .75rem; padding: .8rem 1rem; border: 1px solid rgba(239,68,68,.45); border-radius: 12px; background: rgba(127,29,29,.28); color: var(--text); text-decoration: none; transition: background .2s, transform .2s, border-color .2s; }
+  .sos:hover, .sos:focus-visible { background: rgba(185,28,28,.5); border-color: #ef4444; transform: translateY(-2px); }
+  .sos b { font-size: 1.6rem; line-height: 1; font-variant-numeric: tabular-nums; color: #fecaca; min-width: 2.6ch; }
+  .sos span { display: flex; flex-direction: column; font-weight: 600; font-size: .9rem; }
+  .sos small { font-weight: 400; color: var(--muted); font-size: .75rem; }
+  .sos.main { grid-column: 1 / -1; background: #b91c1c; border-color: #ef4444; }
+  .sos.main b { color: #fff; font-size: 2.2rem; }
+  .sos.main small { color: #fee2e2; }
+  .nav a.nav-sos { color: #fca5a5; }
+  @media (prefers-reduced-motion: reduce) { .sos, .sos:hover { transition: none; transform: none; } }
   footer { border-top: 1px solid var(--line); padding: 2rem 0 3rem; color: var(--muted); font-size: .85rem; }
   footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
   footer a { color: var(--muted); text-underline-offset: 3px; }
@@ -411,6 +412,7 @@
       <a href="#about">About</a>
       <a href="#work">Work</a>
       <a href="#connect">Contact</a>
+      <a href="#sos" class="nav-sos">SOS</a>
     </nav>
     <a class="pay" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=U64LS73HTUZG4&amp;item_name=ringovinc.com&amp;currency_code=USD&amp;no_shipping=1" target="_blank" rel="noopener noreferrer">PayPal</a>
   </div>
@@ -726,6 +728,23 @@
     </div>
   </section>
 
+  <section id="sos" aria-labelledby="sos-title">
+    <div class="head">
+      <div>
+        <p class="label">Emergency</p>
+        <h2 id="sos-title" style="margin-top:.4rem">Emergency numbers · North Macedonia</h2>
+        <p class="muted">Tap a number to call it from your phone. Calls are free.</p>
+      </div>
+    </div>
+    <div class="sos-grid">
+      <a class="sos main" href="tel:112" aria-label="Call 112, general emergency"><b>112</b><span>Emergency<small>Any emergency · Итен повик</small></span></a>
+      <a class="sos" href="tel:192" aria-label="Call 192, police"><b>192</b><span>Police<small>Полиција</small></span></a>
+      <a class="sos" href="tel:193" aria-label="Call 193, fire brigade"><b>193</b><span>Fire<small>Пожарна</small></span></a>
+      <a class="sos" href="tel:194" aria-label="Call 194, ambulance"><b>194</b><span>Ambulance<small>Брза помош</small></span></a>
+      <a class="sos" href="tel:196" aria-label="Call 196, AMSM road help"><b>196</b><span>Road help<small>AMSM · Помош на пат</small></span></a>
+    </div>
+  </section>
+
   <section id="find">
     <div class="head">
       <div>
@@ -773,7 +792,7 @@
 <footer>
   <div class="wrap">
     <p>© Ringov Inc · Dino Ringov · Skopje</p>
-    <p><a href="dinoringovtv/privacy.html">DinoRingovTV privacy</a></p>
+    <p><a href="apps/privacy.html">Apps privacy</a> · <a href="dinoringovtv/privacy.html">DinoRingovTV privacy</a></p>
   </div>
 </footer>
 <script>
@@ -897,35 +916,26 @@
   // Android apps: a phone that plays each app's real screenshots, with controls, and a PayPal Buy button per app.
   (function apps() {
     const list = [
-      { id: "ai", name: "Dino Ringov AI", tag: "Chat with Claude on your phone, using your own Anthropic API key.",
-        features: ["Chat with Claude Opus 5.5", "Your API key stays on your phone", "Clear the chat with one tap"], shots: ["ai-1"] },
       { id: "beatpad", name: "Beat Pad", tag: "A 16-step drum machine: kick, snare, clap and hi-hat, synthesised on the phone.",
-        features: ["House, Techno, Breakbeat and Hip-hop patterns", "Tempo, swing and volume for each drum", "No samples or internet needed"], shots: ["beatpad-1", "beatpad-2"] },
+        features: ["House, Techno, Breakbeat and Hip-hop patterns", "Tempo, swing and volume for each drum", "No samples or internet needed"], shots: ["beatpad-1", "beatpad-2"], icon: "icon-beatpad" },
       { id: "dodge", name: "Neon Dodge", kind: "Android game", tag: "Drag to steer, dodge the pink blocks, catch the gold stars for +5.",
-        features: ["One-finger controls", "Your best score is kept"], shots: ["dodge-1", "dodge-2", "dodge-3"] },
+        features: ["One-finger controls", "Your best score is kept"], shots: ["dodge-1", "dodge-2", "dodge-3"], icon: "icon-dodge" },
       { id: "music", name: "Dino Ringov Music", tag: "Your own library of mixes and tracks from YouTube, SoundCloud and Mixcloud links.",
-        features: ["Add any link", "Filter by YouTube, SoundCloud or Mixcloud"], shots: ["music-1"] },
+        features: ["Add any link", "Filter by YouTube, SoundCloud or Mixcloud"], shots: ["music-1", "music-2"], icon: "icon-music" },
       { id: "search", name: "Quick Search", tag: "One box to search the web, images, YouTube, maps, translations and news.",
-        features: ["Six places to search from one box", "Recent searches stay on your phone"], shots: ["search-1"] },
+        features: ["Six places to search from one box", "Recent searches stay on your phone"], shots: ["search-1", "search-2"], icon: "icon-search" },
       { id: "security", name: "Dino Ringov Security", tag: "A step-by-step security checklist for your accounts, phone and home Wi-Fi, plus a password check.",
-        features: ["Checklist: 2-step sign-in, passkeys, screen lock, updates, Wi-Fi, backups", "Password check tab", "Blocks screenshots so nothing private leaks"], mock: true },
+        features: ["Checklist: 2-step sign-in, passkeys, screen lock, updates, Wi-Fi, backups", "Password check tab", "Blocks screenshots so nothing private leaks"], shots: ["security-1", "security-2"], icon: "icon-security" },
       { id: "study", name: "Study Planner", tag: "Track study hours per course against a weekly goal.",
-        features: ["Weekly hours goal and streak", "Log +25 min or +1 h with one tap, with undo", "A shortcut to your course website"], shots: ["study-1", "study-2"] },
+        features: ["Weekly hours goal and streak", "Log +25 min or +1 h with one tap, with undo", "A shortcut to your course website"], shots: ["study-1", "study-2"], icon: "icon-study" },
       { id: "tourclock", name: "Tour Clock", tag: "The local time in every city on your tour. Slide to plan a set time everywhere at once.",
-        features: ["Add any city", "Slide to see a future time in all cities"], shots: ["tourclock-1"] },
+        features: ["Add any city", "Slide to see a future time in all cities"], shots: ["tourclock-1", "tourclock-2"], icon: "icon-tourclock" },
       { id: "setlist", name: "Setlist Builder", tag: "Four DJ tools in one app: setlist builder, BPM tools, gig checklist and gig fee calculator.",
         features: ["Setlists with BPM and Camelot key matching", "Tap tempo, delay and reverb times, pitch matching", "Gig packing checklist and booking quotes with travel and VAT"],
-        shots: ["setlist-1", "setlist-2", "setlist-3", "setlist-4", "setlist-5"] },
+        shots: ["setlist-1", "setlist-2", "setlist-3", "setlist-4", "setlist-5"], icon: "icon-setlist" },
       { id: "tv", name: "Dino Ringov TV", kind: "Android TV app", tag: "The DinoRingovAI channel on Android TV and Google TV: tech house, deep house and minimal sets on the big screen.",
         features: ["Built for Android TV and Google TV", "One tap to the DinoRingovAI channel", "No sign-in needed to watch"], shots: ["tv-1", "tv-2"], tv: true, icon: "tv-icon" }
     ];
-    const securityMock = '<div class="mock on"><b>Dino Ringov Security</b><div class="tabs"><span>Checklist</span><span>Password check</span></div>'
-      + [["Two-step sign-in on your main email", "Your email resets every other password.", 1], ["Use a password manager", "A different long password for every site.", 1],
-         ["Switch to passkeys where offered", "They can't be phished or reused.", 0], ["Screen lock with a 6+ digit PIN", "", 1],
-         ["Install system and app updates", "Most attacks use holes an update already fixed.", 0], ["Turn on Find My Device", "", 0],
-         ["Use WPA2 or WPA3 on home Wi-Fi", "", 0], ["Back up photos and files", "", 0]]
-        .map(([t, s, d]) => '<div class="row' + (d ? " done" : "") + '"><i></i><span>' + t + (s ? "<small>" + s + "</small>" : "") + "</span></div>").join("")
-      + '<p class="note">Illustration: the app blocks screenshots for your privacy.</p></div>';
     const $ = (id) => document.getElementById(id);
     const phone = $("phone"), screen = $("phone-screen"), dots = $("shot-dots"), count = $("shot-count"), pick = $("app-pick"), info = $("app-info");
     const playBtn = $("shot-play");
@@ -934,7 +944,7 @@
       + encodeURIComponent(a.name + " — Android app (APK) by Dino Ringov");
 
     function show(n) {
-      const total = app.mock ? 1 : app.shots.length;
+      const total = app.shots.length;
       i = (n + total) % total;
       [...screen.children].forEach((el, k) => el.classList.toggle("on", k === i));
       [...dots.children].forEach((d, k) => d.setAttribute("aria-current", k === i ? "true" : "false"));
@@ -944,8 +954,7 @@
       app = a;
       phone.classList.toggle("tv", !!a.tv);
       screen.innerHTML = ""; dots.innerHTML = "";
-      if (a.mock) screen.innerHTML = securityMock;
-      else a.shots.forEach((s, k) => {
+      a.shots.forEach((s, k) => {
         const img = new Image();
         img.src = "media/apps/" + s + ".webp"; img.alt = a.name + " screen " + (k + 1); img.decoding = "async";
         if (k > 0) img.loading = "lazy";
