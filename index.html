@@ -194,6 +194,23 @@
     border-width: 1.05rem 0 1.05rem 1.6rem; border-color: transparent transparent transparent var(--on-amber);
   }
 
+  /* Subscribe prompts */
+  .subcta {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1rem;
+    margin-top: 1rem; padding: 1rem 1.1rem; border-radius: 1.2rem;
+    border: 1px solid rgba(226,75,75,.45); background: linear-gradient(100deg, rgba(226,75,75,.16), rgba(27,29,36,.9) 60%);
+  }
+  .subcta p { margin: 0; }
+  .float-sub {
+    position: fixed; right: 1rem; bottom: 1rem; z-index: 5;
+    box-shadow: 0 10px 30px -8px rgba(226,75,75,.65);
+    transform: translateY(160%); opacity: 0; pointer-events: none; transition: transform .45s cubic-bezier(.2,.7,.2,1), opacity .45s ease;
+  }
+  .float-sub.show { transform: none; opacity: 1; pointer-events: auto; animation: nudge 6s ease-in-out 1.5s infinite; }
+  @keyframes nudge { 0%, 86%, 100% { transform: none; } 90% { transform: translateY(-5px); } 94% { transform: translateY(0); } 97% { transform: translateY(-2px); } }
+  @media (max-width: 699px) { .float-sub { left: 50%; right: auto; transform: translate(-50%, 160%); } .float-sub.show { transform: translateX(-50%); animation: none; } }
+  @media (prefers-reduced-motion: reduce) { .float-sub, .float-sub.show { transition: none; animation: none; } }
+
   /* Two smaller TVs under the main one */
   .tvs { display: grid; gap: 1.75rem; margin-top: .9rem; }
   .mini { margin: 0; }
@@ -260,6 +277,7 @@
   </span></span>
 </a>
 <div class="bar"></div>
+<a class="sub float-sub" id="float-sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe to DinoRingovAI</a>
 <div class="wrap">
   <header>
     <a class="brand" href="#top">Ringov Inc</a>
@@ -295,6 +313,14 @@
       <div class="foot"></div>
       <p id="now" class="mist">Now on the screen: <span style="color:var(--paper)">Codify</span> · 50-minute tech house and minimal</p>
       <div class="picks" id="picks"></div>
+
+      <div class="subcta">
+        <p><strong>Like the set?</strong> New mixes and Shorts every week on DinoRingovAI.</p>
+        <div class="chips">
+          <a class="sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe</a>
+          <a class="chip" href="https://www.youtube.com/@DinoRingovAI/shorts" target="_blank" rel="noopener noreferrer">Watch the Shorts</a>
+        </div>
+      </div>
 
       <p class="kicker" style="margin-top:2.25rem">More screens</p>
       <div class="tvs">
@@ -517,6 +543,14 @@
     play(video);
   }
   facade.addEventListener("click", () => play(current));
+  // Floating Subscribe button: shows once the main TV has scrolled off the top of the screen.
+  const floatSub = document.getElementById("float-sub");
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(([entry]) => {
+      floatSub.classList.toggle("show", !entry.isIntersecting && entry.boundingClientRect.top < 0);
+    }).observe(document.querySelector("#screen .tv"));
+  }
+
   // The smaller TVs: swap the thumbnail for the player on click.
   for (const button of document.querySelectorAll(".mini .facade")) {
     button.addEventListener("click", () => {
