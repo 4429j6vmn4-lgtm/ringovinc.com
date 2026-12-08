@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="media/thumbs/dx-_Jcbs2T8-lg.webp" fetchpriority="high">
 <style>
   :root {
     --ink: #101114;
@@ -131,14 +132,27 @@
   }
   .vbox > .bgv.on { opacity: .6; }
   .vbox:hover > .bgv.on { opacity: .95; }
+  /* Scrim plus a cursor-following light (--mx/--my set by script) */
   .vbox::before {
     content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-    background: linear-gradient(100deg, rgba(16,17,20,.8), rgba(16,17,20,.35));
+    background:
+      radial-gradient(280px circle at var(--mx, 50%) var(--my, 50%), rgba(232,160,74,var(--glow, 0)), transparent 70%),
+      linear-gradient(100deg, rgba(16,17,20,.8), rgba(16,17,20,.35));
   }
+  .vbox:hover { --glow: .22; }
+  /* Light sweep across the box on hover */
+  .vbox::after {
+    content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+    background: linear-gradient(105deg, transparent 38%, rgba(255,236,210,.14) 50%, transparent 62%);
+    transform: translateX(-130%);
+  }
+  .vbox:hover::after { transform: translateX(130%); transition: transform 1s cubic-bezier(.2,.7,.2,1); }
 
-  /* Minimal motion */
-  .big, .card, .pick, .chip { transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
+  /* Motion */
+  .big, .card, .pick, .chip, .pay, .sub { transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
   .big:hover, .card:hover, .pick:hover { transform: translateY(-3px); box-shadow: 0 12px 30px -14px rgba(232,160,74,.45); }
+  .chip:hover, .pay:hover, .sub:hover { transform: translateY(-2px); }
+  .tilt:hover { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-3px); }
   .card:hover { border-color: var(--amber); }
   .mark { transition: transform .3s ease; }
   .big:hover .mark { transform: rotate(-6deg) scale(1.06); }
@@ -146,16 +160,81 @@
   .bar { background: linear-gradient(90deg, var(--amber), #f3c27f, var(--amber)); background-size: 200% 100%; animation: shimmer 6s linear infinite; }
   .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease var(--d, 0ms), transform .7s cubic-bezier(.2,.7,.2,1) var(--d, 0ms); }
   .reveal.in { opacity: 1; transform: none; }
+  .rise { opacity: 0; filter: blur(8px); transform: translateY(8px); transition: opacity .9s ease, filter .9s ease, transform .9s cubic-bezier(.2,.7,.2,1); }
+  .rise.in { opacity: 1; filter: none; transform: none; }
+  h1 { text-shadow: 0 0 36px rgba(232,160,74,.28); }
+
+  /* Embers canvas and light rays behind everything */
+  #fx { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
+  .ticker, .bar, .wrap { position: relative; z-index: 1; }
+  .rays { position: absolute; left: 0; right: 0; top: 0; height: 120vh; z-index: 0; pointer-events: none; overflow: hidden; }
+  .rays::before {
+    content: ""; position: absolute; left: -30%; right: -30%; top: -40vh; height: 160vh;
+    background: repeating-conic-gradient(from 160deg at 70% 0%, rgba(232,160,74,.08) 0deg 3deg, transparent 3deg 11deg);
+    -webkit-mask-image: radial-gradient(ellipse 60% 70% at 70% 0%, #000 20%, transparent 75%);
+    mask-image: radial-gradient(ellipse 60% 70% at 70% 0%, #000 20%, transparent 75%);
+    filter: blur(10px); transform-origin: 70% 0%; animation: sway 16s ease-in-out infinite alternate;
+  }
+
+  /* TV: soft glow and a click-to-play thumbnail */
+  .tv { position: relative; }
+  .tv::before {
+    content: ""; position: absolute; inset: -1px; border-radius: inherit; z-index: -1; pointer-events: none;
+    box-shadow: 0 0 70px 4px rgba(232,160,74,.28); opacity: .55; animation: breathe 5s ease-in-out infinite;
+  }
+  .facade { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; cursor: pointer; background: #000; }
+  .facade img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 6s ease, filter .4s ease; }
+  .facade:hover img { transform: scale(1.04); filter: brightness(1.08); }
+  .play {
+    position: absolute; left: 50%; top: 50%; width: 5.2rem; height: 5.2rem; margin: -2.6rem 0 0 -2.6rem;
+    border-radius: 999px; background: rgba(232,160,74,.92); animation: ring 2.4s ease-out infinite;
+  }
+  .play::after {
+    content: ""; position: absolute; left: 1.95rem; top: 1.55rem; border-style: solid;
+    border-width: 1.05rem 0 1.05rem 1.6rem; border-color: transparent transparent transparent var(--on-amber);
+  }
+
+  /* Thumbnails on every button */
+  .thumb {
+    flex: none; margin-left: auto; width: 3.6rem; height: 3.6rem; border-radius: .9rem; object-fit: cover;
+    border: 1px solid var(--line); background: var(--panel-2); transition: transform .35s ease, box-shadow .35s ease;
+  }
+  .cthumb, .pthumb { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; transition: transform .35s ease, box-shadow .35s ease; }
+  .cthumb { border-radius: .7rem; margin-bottom: .75rem; border: 1px solid var(--line); }
+  .pthumb { border-radius: .65rem; margin-bottom: .45rem; }
+  .pick { padding: .45rem; justify-content: flex-start; }
+  .pick strong, .pick > span { padding: 0 .35rem; }
+  .pick[aria-pressed="true"] .pthumb { box-shadow: 0 0 0 2px var(--amber); }
+  .big:hover .thumb, .card-link:hover .cthumb, .pick:hover .pthumb { transform: scale(1.04); box-shadow: 0 0 0 1px var(--amber), 0 10px 24px -10px rgba(232,160,74,.6); }
+  .ico { width: 1.15rem; height: 1.15rem; border-radius: .3rem; margin-right: .55rem; flex: none; object-fit: contain; }
+  svg.ico { color: var(--amber); }
+  .ticker-tag .ico { width: 1rem; height: 1rem; margin: 0; border-radius: .2rem; background: #fff; padding: 1px; }
+  @media (max-width: 699px) {
+    .mark { width: 3.4rem; height: 3.4rem; }
+    .big { gap: .8rem; }
+    .big strong { font-size: clamp(1.6rem, 7.2vw, 2.4rem); }
+  }
+  @media (min-width: 700px) { .thumb { width: 8.5rem; height: 4.8rem; } }
+
+  /* Faster first paint: skip rendering sections until they are near the screen */
+  #about, #skills, #work, #shop, #find, #connect { content-visibility: auto; contain-intrinsic-size: auto 520px; }
+
   @keyframes pulse { 0%, 100% { box-shadow: 0 0 6px var(--live); opacity: 1; } 50% { box-shadow: 0 0 16px var(--live); opacity: .7; } }
   @keyframes shimmer { from { background-position: 0 0; } to { background-position: 200% 0; } }
+  @keyframes sway { from { transform: rotate(-5deg); } to { transform: rotate(5deg); } }
+  @keyframes breathe { 50% { opacity: 1; } }
+  @keyframes ring { 0% { box-shadow: 0 0 0 0 rgba(232,160,74,.55); } 100% { box-shadow: 0 0 0 22px rgba(232,160,74,0); } }
   @media (prefers-reduced-motion: reduce) {
-    .reveal { opacity: 1; transform: none; transition: none; }
-    .led, .bar { animation: none; }
-    .big:hover, .card:hover, .pick:hover, .big:hover .mark { transform: none; }
+    .reveal, .rise { opacity: 1; filter: none; transform: none; transition: none; }
+    .led, .bar, .rays::before, .tv::before, .play { animation: none; }
+    .vbox:hover::after { transition: none; }
+    .big:hover, .card:hover, .pick:hover, .chip:hover, .pay:hover, .sub:hover, .big:hover .mark, .facade:hover img { transform: none; }
   }
 </style>
 </head>
 <body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="rays" aria-hidden="true"></div>
 <a class="ticker ticker-nlb" href="https://www.nlb.mk/" target="_blank" rel="noopener noreferrer" aria-label="NLB Banka — nlb.mk">
   <span class="ticker-tag">NLB</span>
   <span class="ticker-win"><span class="ticker-move" aria-hidden="true">
@@ -189,8 +268,11 @@
         <a class="sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1">Subscribe</a>
       </div>
       <div class="tv">
-        <div class="screen">
-          <iframe id="yt" src="https://www.youtube-nocookie.com/embed/dx-_Jcbs2T8?rel=0&modestbranding=1&playsinline=1" title="Codify — Dino Ringov on DinoRingovAI" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        <div class="screen" id="screen-box">
+          <button class="facade" id="facade" type="button" aria-label="Play Codify">
+            <img id="poster" src="media/thumbs/dx-_Jcbs2T8-lg.webp" alt="" width="960" height="540" fetchpriority="high" decoding="async">
+            <span class="play" aria-hidden="true"></span>
+          </button>
         </div>
         <div class="bezel">
           <span class="set-name"><span class="led" aria-hidden="true"></span> DinoRingovAI</span>
@@ -203,32 +285,38 @@
       <div class="picks" id="picks"></div>
     </section>
 
-    <section id="listen" aria-label="Mixcloud, SoundCloud and GitHub">
+    <section id="listen" aria-label="Music, code and games">
       <h2>Listen and code</h2>
       <p class="mist">Music, code and games. Each one opens in a new tab.</p>
       <a class="big" href="https://www.mixcloud.com/DinoRingov/" target="_blank" rel="noopener noreferrer">
         <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6.2 15.6a3.2 3.2 0 0 1-.3-6.4 4.4 4.4 0 0 1 8.5-1.2 3.5 3.5 0 0 1 1.4 6.7H6.2zm8.7-2.2a1.7 1.7 0 0 0-.7-3.2 2.6 2.6 0 0 0-5 .6 1.4 1.4 0 0 0 .2 2.6h5.5z"/></svg></span>
         <span><strong>Mixcloud</strong><em>Dino Ringov mixes</em></span>
+        <img class="thumb" src="media/thumbs/mixcloud.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
       </a>
       <a class="big" href="https://soundcloud.com/dino-ringov-342532007" target="_blank" rel="noopener noreferrer">
         <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8.2 16.8V9.4a.7.7 0 0 1 1.4 0v7.4a.7.7 0 0 1-1.4 0zm-2.2 0v-5a.7.7 0 0 1 1.4 0v5a.7.7 0 0 1-1.4 0zm-2.2 0v-3.2a.7.7 0 0 1 1.4 0v3.2a.7.7 0 0 1-1.4 0zM10.4 16.8V8.1a.7.7 0 0 1 1.4 0v8.7a.7.7 0 0 1-1.4 0zm8.2-1.1a2.9 2.9 0 0 1-2.6 1.1h-2.6V8.6a3.4 3.4 0 0 1 2.5-1.1 3.2 3.2 0 0 1 2.7 4.7 2.9 2.9 0 0 1 0 3.5z"/></svg></span>
         <span><strong>SoundCloud</strong><em>Tracks and reposts</em></span>
+        <img class="thumb" src="media/thumbs/soundcloud.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
       </a>
       <a class="big" href="https://github.com/dinoringov" target="_blank" rel="noopener noreferrer">
         <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.1-1.47-1.1-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.56 9.56 0 0 1 12 6.8c.85 0 1.7.11 2.5.34 1.9-1.3 2.74-1.03 2.74-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.86v2.76c0 .26.18.58.69.48A10 10 0 0 0 12 2z"/></svg></span>
         <span><strong>GitHub</strong><em>dinoringov</em></span>
+        <img class="thumb" src="media/thumbs/github.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
       </a>
       <a class="big" href="https://steamcommunity.com/id/ringovinc/" target="_blank" rel="noopener noreferrer">
         <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-9.96 9.2l5.37 2.22a2.8 2.8 0 0 1 1.57-.48l2.39-3.46v-.05a3.73 3.73 0 1 1 3.73 3.73h-.09l-3.4 2.43a2.8 2.8 0 0 1-5.56.54l-3.84-1.59A10 10 0 1 0 12 2zm-4.3 15.17.98.4a2.1 2.1 0 1 0 1.17-2.75l1.02.42a1.55 1.55 0 1 1-1.17 2.86l-2-.93zm8.03-6.68a2.49 2.49 0 1 0 0-4.98 2.49 2.49 0 0 0 0 4.98z"/></svg></span>
         <span><strong>Steam</strong><em>ringovinc</em></span>
+        <img class="thumb" src="media/thumbs/steam.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
       </a>
       <a class="big" href="https://open.spotify.com/user/31ercdslye23mspes3d7tsgtlfd4" target="_blank" rel="noopener noreferrer">
         <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.59 14.43a.62.62 0 0 1-.86.21c-2.35-1.44-5.3-1.76-8.79-.96a.62.62 0 1 1-.28-1.21c3.81-.87 7.08-.5 9.72 1.11.29.18.39.57.21.85zm1.22-2.72a.78.78 0 0 1-1.07.26c-2.69-1.65-6.79-2.13-9.97-1.17a.78.78 0 1 1-.45-1.49c3.63-1.1 8.15-.56 11.24 1.33.37.23.49.71.25 1.07zm.11-2.84C14.8 8.96 9.5 8.77 6.42 9.71a.93.93 0 1 1-.54-1.79c3.53-1.07 9.39-.86 13.09 1.34a.93.93 0 1 1-.95 1.6z"/></svg></span>
         <span><strong>Spotify</strong><em>Dino Ringov</em></span>
+        <img class="thumb" src="media/thumbs/spotify.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
       </a>
       <a class="big" href="https://www.unrealengine.com/" target="_blank" rel="noopener noreferrer">
         <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 1.8a8.2 8.2 0 1 1 0 16.4 8.2 8.2 0 0 1 0-16.4zM8.4 7v5.2a3.6 3.6 0 0 0 7.2 0V7h-1.9v5.2a1.7 1.7 0 0 1-3.4 0V7z"/></svg></span>
         <span><strong>Unreal Engine</strong><em>unrealengine.com</em></span>
+        <img class="thumb" src="media/thumbs/unreal.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
       </a>
     </section>
 
@@ -263,10 +351,12 @@
           <p class="mist">Runway, Pika, Midjourney and Sora, used for cinematic tests.</p>
         </div>
         <a class="card card-link" href="dinoringovtv/" style="text-decoration:none">
+          <img class="cthumb" src="media/thumbs/dinoringovtv.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
           <h3>DinoRingovTV</h3>
           <p class="mist">Android TV app for the channel. Privacy policy lives with it.</p>
         </a>
         <a class="card card-link" href="games/snake.html" style="text-decoration:none">
+          <img class="cthumb" src="media/thumbs/games.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
           <h3>Games</h3>
           <p class="mist">A small snake game on this domain, plus store search links below.</p>
         </a>
@@ -329,46 +419,105 @@
     { id: "c84hbjYj3yc", title: "X", detail: "Original mix", length: "2:50" },
     { id: "6H07c0g_Qc8", title: "Vinyl session", detail: "Minimal deep house groove", length: "2:12" }
   ];
-  const frame = document.getElementById("yt");
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const finePointer = matchMedia("(hover: hover) and (pointer: fine)").matches;
+  const screenBox = document.getElementById("screen-box");
+  const facade = document.getElementById("facade");
+  const poster = document.getElementById("poster");
   const now = document.getElementById("now");
   const picks = document.getElementById("picks");
-  function show(video) {
-    frame.src = "https://www.youtube-nocookie.com/embed/" + video.id + "?rel=0&modestbranding=1&playsinline=1";
+  let current = videos[0];
+  let frame = null;
+
+  // The YouTube player only loads when someone presses play.
+  function play(video) {
+    if (!frame) {
+      frame = document.createElement("iframe");
+      frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      frame.allowFullscreen = true;
+      screenBox.appendChild(frame);
+      facade.remove();
+    }
     frame.title = video.title + " — Dino Ringov on DinoRingovAI";
+    frame.src = "https://www.youtube-nocookie.com/embed/" + video.id + "?rel=0&modestbranding=1&playsinline=1&autoplay=1";
+  }
+  function show(video) {
+    current = video;
     now.innerHTML = 'Now on the screen: <span style="color:var(--paper)">' + video.title + "</span> · " + video.detail;
     for (const button of picks.querySelectorAll("button")) {
       button.setAttribute("aria-pressed", button.dataset.id === video.id ? "true" : "false");
     }
+    play(video);
   }
+  facade.addEventListener("click", () => play(current));
   for (const video of videos) {
     const button = document.createElement("button");
     button.type = "button";
     button.className = "pick";
     button.dataset.id = video.id;
     button.setAttribute("aria-pressed", video.id === videos[0].id ? "true" : "false");
-    button.innerHTML = "<strong>" + video.title + "</strong><span>" + video.length + "</span>";
-    button.addEventListener("click", function () { show(video); });
+    button.innerHTML = '<img class="pthumb" src="media/thumbs/' + video.id + '.webp" alt="" width="320" height="180" loading="lazy" decoding="async">'
+      + "<strong>" + video.title + "</strong><span>" + video.length + "</span>";
+    button.addEventListener("click", () => show(video));
     picks.appendChild(button);
   }
 
+  // A site icon on every small button.
+  const iconFiles = ["paypal.com", "info-kod.mk", "maps.google.com", "maps.apple.com", "apps.apple.com", "play.google.com",
+    "x.com", "linkedin.com", "youtube.com", "messenger.com", "mail.google.com", "nlb.mk", "temu.com"];
+  const svgIcons = {
+    sms: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>',
+    shop: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 10.2h10.2L20 7H6.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="9" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg>'
+  };
+  function iconFor(link) {
+    const href = link.getAttribute("href");
+    if (href.startsWith("sms:")) return { svg: svgIcons.sms };
+    if (href.startsWith("mailto:")) return { file: "mail.google.com" };
+    const url = new URL(link.href);
+    const host = url.hostname.replace(/^www\./, "");
+    if (host.endsWith("myshopify.com")) return { svg: svgIcons.shop };
+    if (host === "google.com" && url.pathname.startsWith("/maps")) return { file: "maps.google.com" };
+    if (host === "m.me") return { file: "messenger.com" };
+    return iconFiles.includes(host) ? { file: host } : null;
+  }
+  for (const link of document.querySelectorAll(".chip, .pay, .sub, .ticker")) {
+    const icon = iconFor(link);
+    if (!icon) continue;
+    const target = link.classList.contains("ticker") ? link.querySelector(".ticker-tag") : link;
+    if (icon.svg) { target.insertAdjacentHTML("afterbegin", icon.svg); continue; }
+    const img = new Image(32, 32);
+    img.className = "ico"; img.alt = ""; img.decoding = "async";
+    img.src = "media/icons/" + icon.file + ".webp";
+    target.prepend(img);
+  }
+
   // A looping clip behind every box; boxes fade in as you scroll.
-  // Clips only play while their box is on screen.
+  // Clips only play while their box is on screen and the tab is visible.
   const clips = ["glow", "grid", "wave"];
-  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const boxes = document.querySelectorAll(".big, .card, .pick");
+  const onScreen = new Set();
   const settle = (box) => setTimeout(() => box.classList.remove("reveal", "in"), 1200);
   const io = "IntersectionObserver" in window ? new IntersectionObserver((entries) => {
     for (const entry of entries) {
       const box = entry.target;
       const clip = box.querySelector(":scope > .bgv");
       if (entry.isIntersecting) {
+        onScreen.add(box);
         if (box.classList.contains("reveal") && !box.classList.contains("in")) { box.classList.add("in"); settle(box); }
-        if (!reduce) clip.play().catch(() => {});
-      } else if (!clip.paused) {
-        clip.pause();
+        if (!reduce && !document.hidden) clip.play().catch(() => {});
+      } else {
+        onScreen.delete(box);
+        if (!clip.paused) clip.pause();
       }
     }
   }, { rootMargin: "80px" }) : null;
+  document.addEventListener("visibilitychange", () => {
+    for (const box of onScreen) {
+      const clip = box.querySelector(":scope > .bgv");
+      if (document.hidden) clip.pause();
+      else if (!reduce) clip.play().catch(() => {});
+    }
+  });
   boxes.forEach((box, i) => {
     const name = clips[i % clips.length];
     const clip = document.createElement("video");
@@ -387,7 +536,97 @@
       box.style.setProperty("--d", (i % 4) * 70 + "ms");
     }
     if (io) io.observe(box);
+    // 3D tilt and a light that follows the cursor (mouse only)
+    if (finePointer && !reduce) {
+      box.classList.add("tilt");
+      let pending = 0;
+      box.addEventListener("pointermove", (e) => {
+        if (pending) return;
+        pending = requestAnimationFrame(() => {
+          pending = 0;
+          const r = box.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+          box.style.setProperty("--mx", (x * 100).toFixed(1) + "%");
+          box.style.setProperty("--my", (y * 100).toFixed(1) + "%");
+          box.style.setProperty("--rx", ((0.5 - y) * 6).toFixed(2) + "deg");
+          box.style.setProperty("--ry", ((x - 0.5) * 7).toFixed(2) + "deg");
+        });
+      });
+      box.addEventListener("pointerleave", () => { box.style.setProperty("--rx", "0deg"); box.style.setProperty("--ry", "0deg"); });
+    }
   });
+
+  // Headings come into focus as you reach them.
+  if (io && !reduce) {
+    const headIo = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) { entry.target.classList.add("in"); headIo.unobserve(entry.target); }
+      }
+    }, { rootMargin: "-40px" });
+    for (const h of document.querySelectorAll("main h2")) { h.classList.add("rise"); headIo.observe(h); }
+  }
+
+  // Glowing embers drifting up behind the page, with a little scroll parallax.
+  (function embers() {
+    const canvas = document.getElementById("fx");
+    if (!canvas || reduce) return;
+    const ctx = canvas.getContext("2d");
+    const sprite = (rgb) => {
+      const s = document.createElement("canvas");
+      s.width = s.height = 32;
+      const g = s.getContext("2d");
+      const grad = g.createRadialGradient(16, 16, 0, 16, 16, 16);
+      grad.addColorStop(0, "rgba(" + rgb + ",1)");
+      grad.addColorStop(0.25, "rgba(" + rgb + ",.55)");
+      grad.addColorStop(1, "rgba(" + rgb + ",0)");
+      g.fillStyle = grad; g.fillRect(0, 0, 32, 32);
+      return s;
+    };
+    const amber = sprite("240,170,90"), violet = sprite("140,120,255");
+    let w = 0, h = 0, last = 0, raf = 0;
+    const parts = [];
+    const spawn = (anywhere) => ({
+      x: Math.random() * w, y: anywhere ? Math.random() * h : h + 20,
+      s: 4 + Math.random() * 10, vy: 0.2 + Math.random() * 0.6, vx: (Math.random() - 0.5) * 0.2,
+      a: 0.25 + Math.random() * 0.5, p: Math.random() * 6.28,
+      img: Math.random() < 0.82 ? amber : violet, depth: 0.3 + Math.random() * 0.7
+    });
+    function resize() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+      w = innerWidth; h = innerHeight;
+      canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const n = Math.round(Math.min(70, (w * h) / 18000));
+      while (parts.length < n) parts.push(spawn(true));
+      parts.length = n;
+    }
+    function tick(t) {
+      raf = requestAnimationFrame(tick);
+      if (t - last < 33) return; // about 30 frames a second is plenty
+      const dt = Math.min(3, (t - last) / 16.7);
+      last = t;
+      ctx.clearRect(0, 0, w, h);
+      ctx.globalCompositeOperation = "lighter";
+      const sy = scrollY;
+      for (const q of parts) {
+        q.y -= q.vy * dt;
+        q.x += (q.vx + Math.sin(t / 1800 + q.p) * 0.25) * dt;
+        if (q.y < -20) Object.assign(q, spawn(false));
+        const y = ((q.y - sy * 0.12 * q.depth) % (h + 40) + (h + 40)) % (h + 40) - 20;
+        const s = q.s * q.depth;
+        ctx.globalAlpha = q.a * (0.55 + 0.45 * Math.sin(t / 600 + q.p));
+        ctx.drawImage(q.img, q.x - s, y - s, s * 2, s * 2);
+      }
+      ctx.globalAlpha = 1;
+    }
+    resize();
+    addEventListener("resize", resize, { passive: true });
+    raf = requestAnimationFrame(tick);
+    document.addEventListener("visibilitychange", () => {
+      cancelAnimationFrame(raf);
+      if (!document.hidden) raf = requestAnimationFrame(tick);
+    });
+  })();
 </script>
 </body>
 </html>
