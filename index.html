@@ -5,297 +5,222 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ringov Inc — Dino Ringov</title>
 <meta name="description" content="Dino Ringov on ringovinc.com. Large DinoRingovAI TV, plus Mixcloud, SoundCloud and GitHub.">
+<meta name="theme-color" content="#0d0e11">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="media/thumbs/dx-_Jcbs2T8-lg.webp" fetchpriority="high">
 <style>
   :root {
-    --ink: #101114;
-    --paper: #f4efe6;
-    --mist: #a39c92;
-    --panel: #1b1d24;
-    --panel-2: #262933;
-    --line: #343742;
-    --amber: #e8a04a;
-    --on-amber: #1c1308;
-    --live: #e24b4b;
+    --bg: #0d0e11;
+    --surface: #14161b;
+    --surface-2: #1b1e24;
+    --line: #262932;
+    --line-2: #343844;
+    --text: #f1ede6;
+    --muted: #9b978f;
+    --accent: #e8a04a;
+    --on-accent: #1c1308;
+    --live: #e5484d;
+    --radius: 12px;
   }
   * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
   body {
-    margin: 0;
-    background: var(--ink);
-    color: var(--paper);
-    font-family: Outfit, system-ui, sans-serif;
-    line-height: 1.5;
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased;
   }
   a { color: inherit; }
-  .bar { height: 4px; background: var(--amber); }
-  .wrap { max-width: 64rem; margin: 0 auto; padding: 0 1rem 4rem; }
-  header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 0; }
-  .brand { font-family: "Instrument Serif", Georgia, serif; font-size: 1.75rem; text-decoration: none; }
-  h1, h2 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; line-height: 0.95; margin: 0; text-wrap: balance; }
-  h1 { font-size: clamp(2.6rem, 10vw, 3.5rem); }
-  h2 { font-size: clamp(2.2rem, 8vw, 3rem); }
-  .kicker { color: var(--amber); font-size: .75rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; margin: 0; }
-  .mist { color: var(--mist); }
-  .lede { max-width: 38rem; font-size: 1.05rem; }
-  section { margin-top: 2.75rem; }
-  .pay, .sub {
-    display: inline-flex; min-height: 3rem; align-items: center; justify-content: center;
-    padding: 0 1.1rem; border-radius: 999px; font-weight: 650; text-decoration: none; font-size: 1rem;
-  }
-  .pay { background: var(--amber); color: var(--on-amber); }
-  .sub { background: var(--live); color: var(--paper); }
-  .tv { background: var(--panel-2); border: 1px solid var(--line); border-radius: 1.6rem; padding: .85rem; }
-  .screen { position: relative; aspect-ratio: 16/9; background: #000; border-radius: 1rem; overflow: hidden; }
-  .screen iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-  .bezel { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .9rem .35rem .2rem; }
-  .set-name { display: flex; align-items: center; gap: .6rem; font-size: 1.25rem; font-weight: 650; }
-  .led { width: .8rem; height: .8rem; border-radius: 999px; background: var(--live); box-shadow: 0 0 10px var(--live); flex: none; }
-  .stand { width: 7rem; height: 1rem; margin: .35rem auto 0; background: var(--panel-2); border-radius: 0 0 .7rem .7rem; }
-  .foot { width: 12rem; height: .5rem; margin: 0 auto; background: var(--line); border-radius: 999px; }
-  .picks { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin-top: .85rem; }
-  .pick, .big, .card, .chip {
-    border: 1px solid var(--line); background: var(--panel); color: var(--paper);
-    border-radius: 1rem; font: inherit;
-  }
-  .pick {
-    min-height: 4rem; padding: .7rem .8rem; text-align: left; cursor: pointer;
-    display: flex; flex-direction: column; justify-content: center;
-  }
-  .pick[aria-pressed="true"] { border-color: var(--amber); background: var(--panel-2); }
-  .pick strong { font-size: 1rem; }
-  .pick span, .big em { color: var(--mist); font-style: normal; }
-  .big {
-    display: flex; align-items: center; gap: 1rem; min-height: 7.5rem;
-    padding: 1rem 1.15rem; margin-top: .75rem; text-decoration: none; border-radius: 1.4rem;
-  }
-  .big:hover, .pick:hover, .chip:hover, .card-link:hover { border-color: var(--amber); }
-  .mark {
-    width: 4.25rem; height: 4.25rem; border-radius: 1rem; background: var(--panel-2); color: var(--amber);
-    display: flex; align-items: center; justify-content: center; flex: none;
-  }
-  .mark svg { width: 2rem; height: 2rem; display: block; }
-  .big strong { display: block; font-family: "Instrument Serif", Georgia, serif; font-size: 2.4rem; font-weight: 400; line-height: 1; }
-  .chips { display: flex; flex-wrap: wrap; gap: .5rem; }
-  .chip { min-height: 3rem; display: inline-flex; align-items: center; padding: 0 1rem; text-decoration: none; border-radius: 999px; }
-  .grid2, .grid4 { display: grid; gap: .6rem; }
-  .grid4 { grid-template-columns: 1fr 1fr; }
-  .card { padding: 1rem 1.05rem; }
-  .card h3 { margin: 0 0 .35rem; font-size: 1.05rem; }
-  .card p { margin: 0; }
-  footer { margin-top: 2.75rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
-  footer a { text-decoration: underline; text-underline-offset: 3px; }
-  @media (min-width: 700px) {
-    .picks, .grid4 { grid-template-columns: repeat(4, 1fr); }
-    .grid2 { grid-template-columns: 1fr 1fr; }
-    .tv { padding: 1.15rem; }
-  }
-  .ticker {
-    display: flex; align-items: stretch; min-height: 2.6rem;
-    color: #fff; text-decoration: none; overflow: hidden; font-weight: 600;
-  }
-  .ticker-tag {
-    flex: none; display: flex; align-items: center; gap: .45rem;
-    padding: 0 .9rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
-    font-size: .8rem; background: rgba(0,0,0,.22);
-  }
-  .ticker-tag::before {
-    content: ""; width: .5rem; height: .5rem; border-radius: 999px;
-    background: #fff; box-shadow: 0 0 8px rgba(255,255,255,.9);
-    animation: blink 1.4s ease-in-out infinite;
-  }
-  .ticker-win { position: relative; flex: 1; overflow: hidden; }
-  .ticker-move {
-    display: inline-flex; white-space: nowrap; align-items: center; height: 100%;
-    will-change: transform; animation: ticker 26s linear infinite;
-  }
-  .ticker-move span { padding: 0 2.25rem; }
-  .ticker:hover .ticker-move { animation-play-state: paused; }
+  img { max-width: 100%; }
+  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
+  h1, h2, h3 { margin: 0; font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; text-wrap: balance; }
+  h1 { font-size: clamp(2.5rem, 7vw, 4.25rem); letter-spacing: -0.035em; line-height: 1.02; }
+  h2 { font-size: clamp(1.5rem, 3.2vw, 2rem); }
+  h3 { font-size: 1rem; }
+  p { margin: 0; }
+  .label { color: var(--muted); font-size: .75rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+  .muted { color: var(--muted); }
+  .small { font-size: .85rem; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+  /* News tickers: NLB blue, Temu orange */
+  .ticker { display: flex; align-items: stretch; height: 2.1rem; color: #fff; text-decoration: none; overflow: hidden; font-size: .85rem; font-weight: 500; }
   .ticker-nlb { background: #0a4aa0; }
   .ticker-temu { background: #fb7701; }
-  .ticker:hover { filter: brightness(1.07); }
+  .ticker-tag {
+    flex: none; display: flex; align-items: center; gap: .5rem; padding: 0 1rem;
+    font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; background: rgba(0,0,0,.18);
+  }
+  .ticker-tag .ico { width: 1rem; height: 1rem; margin: 0; border-radius: 3px; background: #fff; padding: 1px; }
+  .ticker-win { flex: 1; overflow: hidden; }
+  .ticker-move { display: inline-flex; align-items: center; height: 100%; white-space: nowrap; will-change: transform; animation: ticker 30s linear infinite; }
+  .ticker-move span { padding: 0 2rem; }
+  .ticker-move span + span::before { content: "·"; margin-right: 2rem; opacity: .6; }
+  .ticker:hover .ticker-move { animation-play-state: paused; }
   @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-  @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
-  @media (prefers-reduced-motion: reduce) {
-    .ticker-move { animation: none; }
-    .ticker-tag::before { animation: none; }
-  }
 
-  /* Video behind every box */
-  .vbox { position: relative; overflow: hidden; isolation: isolate; }
-  .vbox > .bgv {
-    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
-    z-index: -2; opacity: 0; transition: opacity .9s ease; pointer-events: none;
-  }
-  .vbox > .bgv.on { opacity: .6; }
-  .vbox:hover > .bgv.on { opacity: .95; }
-  /* Scrim plus a cursor-following light (--mx/--my set by script) */
-  .vbox::before {
-    content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-    background:
-      radial-gradient(280px circle at var(--mx, 50%) var(--my, 50%), rgba(232,160,74,var(--glow, 0)), transparent 70%),
-      linear-gradient(100deg, rgba(16,17,20,.8), rgba(16,17,20,.35));
-  }
-  .vbox:hover { --glow: .22; }
-  /* Light sweep across the box on hover */
-  .vbox::after {
-    content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-    background: linear-gradient(105deg, transparent 38%, rgba(255,236,210,.14) 50%, transparent 62%);
-    transform: translateX(-130%);
-  }
-  .vbox:hover::after { transform: translateX(130%); transition: transform 1s cubic-bezier(.2,.7,.2,1); }
+  /* Header */
+  .top { position: sticky; top: 0; z-index: 10; background: rgba(13,14,17,.82); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; gap: 1.5rem; height: 3.75rem; }
+  .brand { font-weight: 700; letter-spacing: -0.01em; text-decoration: none; font-size: 1.05rem; }
+  .brand span { color: var(--accent); }
+  .nav { display: flex; gap: 1.4rem; margin-left: auto; font-size: .9rem; }
+  .nav a { color: var(--muted); text-decoration: none; transition: color .2s; }
+  .nav a:hover { color: var(--text); }
+  @media (max-width: 799px) { .nav { display: none; } .top .pay { margin-left: auto; } }
 
-  /* Motion */
-  .big, .card, .pick, .chip, .pay, .sub { transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
-  .big:hover, .card:hover, .pick:hover { transform: translateY(-3px); box-shadow: 0 12px 30px -14px rgba(232,160,74,.45); }
-  .chip:hover, .pay:hover, .sub:hover { transform: translateY(-2px); }
-  .tilt:hover { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-3px); }
-  .card:hover { border-color: var(--amber); }
-  .mark { transition: transform .3s ease; }
-  .big:hover .mark { transform: rotate(-6deg) scale(1.06); }
-  .led { animation: pulse 2s ease-in-out infinite; }
-  .bar { background: linear-gradient(90deg, var(--amber), #f3c27f, var(--amber)); background-size: 200% 100%; animation: shimmer 6s linear infinite; }
-  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease var(--d, 0ms), transform .7s cubic-bezier(.2,.7,.2,1) var(--d, 0ms); }
-  .reveal.in { opacity: 1; transform: none; }
-  .rise { opacity: 0; filter: blur(8px); transform: translateY(8px); transition: opacity .9s ease, filter .9s ease, transform .9s cubic-bezier(.2,.7,.2,1); }
-  .rise.in { opacity: 1; filter: none; transform: none; }
-  h1 { text-shadow: 0 0 36px rgba(232,160,74,.28); }
-
-  /* Embers canvas and light rays behind everything */
-  #fx { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
-  .ticker, .bar, .wrap { position: relative; z-index: 1; }
-  .rays { position: absolute; left: 0; right: 0; top: 0; height: 120vh; z-index: 0; pointer-events: none; overflow: hidden; }
-  .rays::before {
-    content: ""; position: absolute; left: -30%; right: -30%; top: -40vh; height: 160vh;
-    background: repeating-conic-gradient(from 160deg at 70% 0%, rgba(232,160,74,.08) 0deg 3deg, transparent 3deg 11deg);
-    -webkit-mask-image: radial-gradient(ellipse 60% 70% at 70% 0%, #000 20%, transparent 75%);
-    mask-image: radial-gradient(ellipse 60% 70% at 70% 0%, #000 20%, transparent 75%);
-    filter: blur(10px); transform-origin: 70% 0%; animation: sway 16s ease-in-out infinite alternate;
+  /* Buttons */
+  .pay, .sub, .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 2.6rem; padding: 0 1.1rem;
+    border-radius: 8px; font-weight: 600; font-size: .9rem; text-decoration: none; border: 1px solid transparent;
+    transition: background-color .2s, border-color .2s, color .2s;
   }
-
-  /* TV: soft glow and a click-to-play thumbnail */
-  .tv { position: relative; }
-  .tv::before {
-    content: ""; position: absolute; inset: -1px; border-radius: inherit; z-index: -1; pointer-events: none;
-    box-shadow: 0 0 70px 4px rgba(232,160,74,.28); opacity: .55; animation: breathe 5s ease-in-out infinite;
+  .pay { background: var(--accent); color: var(--on-accent); }
+  .pay:hover { background: #f0b467; }
+  .sub { background: var(--live); color: #fff; }
+  .sub:hover { background: #ee5b60; }
+  .btn { border-color: var(--line-2); color: var(--text); }
+  .btn:hover { border-color: var(--muted); }
+  .chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .chip {
+    display: inline-flex; align-items: center; min-height: 2.5rem; padding: 0 .95rem; border-radius: 8px;
+    border: 1px solid var(--line); background: var(--surface); text-decoration: none; font-size: .9rem;
+    transition: border-color .2s, background-color .2s;
   }
+  .chip:hover { border-color: var(--line-2); background: var(--surface-2); }
+  .ico { width: 1.05rem; height: 1.05rem; border-radius: 3px; margin-right: .1rem; flex: none; object-fit: contain; }
+  svg.ico { color: var(--accent); }
+
+  /* Hero */
+  .hero { padding: 4.5rem 0 3.5rem; animation: enter .8s cubic-bezier(.2,.7,.2,1) both; }
+  .hero h1 { margin-top: .9rem; }
+  .hero .lede { margin-top: 1.25rem; max-width: 40rem; font-size: 1.1rem; color: var(--muted); }
+  .hero .chips { margin-top: 2rem; }
+  @keyframes enter { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+  /* Sections */
+  section { padding: 4rem 0; border-top: 1px solid var(--line); scroll-margin-top: 3.75rem; }
+  .head { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; margin-bottom: 1.75rem; }
+  .head p { margin-top: .5rem; max-width: 38rem; }
+
+  /* Video player */
+  .screen { position: relative; aspect-ratio: 16/9; background: #000; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); }
+  .screen iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   .facade { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; cursor: pointer; background: #000; }
-  .facade img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 6s ease, filter .4s ease; }
-  .facade:hover img { transform: scale(1.04); filter: brightness(1.08); }
+  .facade img { width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity .3s; }
+  .facade:hover img { opacity: .85; }
   .play {
-    position: absolute; left: 50%; top: 50%; width: 5.2rem; height: 5.2rem; margin: -2.6rem 0 0 -2.6rem;
-    border-radius: 999px; background: rgba(232,160,74,.92); animation: ring 2.4s ease-out infinite;
+    position: absolute; left: 50%; top: 50%; width: 4.25rem; height: 4.25rem; margin: -2.125rem 0 0 -2.125rem;
+    border-radius: 999px; background: rgba(255,255,255,.94); box-shadow: 0 8px 30px rgba(0,0,0,.35); transition: transform .25s;
   }
   .play::after {
-    content: ""; position: absolute; left: 1.95rem; top: 1.55rem; border-style: solid;
-    border-width: 1.05rem 0 1.05rem 1.6rem; border-color: transparent transparent transparent var(--on-amber);
+    content: ""; position: absolute; left: 1.65rem; top: 1.3rem; border-style: solid;
+    border-width: .83rem 0 .83rem 1.25rem; border-color: transparent transparent transparent #111;
+  }
+  .facade:hover .play { transform: scale(1.06); }
+  #now { margin-top: 1rem; font-size: .9rem; }
+  #now strong { color: var(--text); font-weight: 600; }
+  .picks { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-top: 1rem; }
+  .pick {
+    display: block; padding: 0; border: 0; background: none; color: var(--text); font: inherit; text-align: left; cursor: pointer;
+  }
+  .pthumb { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); transition: border-color .2s, opacity .2s; }
+  .pick strong { display: block; margin-top: .5rem; font-size: .9rem; font-weight: 600; }
+  .pick span { font-size: .8rem; color: var(--muted); }
+  .pick:hover .pthumb { opacity: .85; }
+  .pick[aria-pressed="true"] .pthumb { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+  .subcta {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;
+    margin-top: 2rem; padding: 1.1rem 1.25rem; border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface);
+  }
+  .more { margin-top: 3rem; }
+  .tvs { display: grid; gap: 1.5rem; margin-top: 1rem; }
+  .mini { margin: 0; }
+  .mini figcaption { margin-top: .75rem; font-size: .85rem; color: var(--muted); }
+  .mini figcaption strong { display: block; color: var(--text); font-size: .95rem; font-weight: 600; }
+  .mini figcaption a { color: var(--text); text-underline-offset: 3px; }
+  .mini .play { transform: scale(.85); }
+  .mini .facade:hover .play { transform: scale(.9); }
+  @media (min-width: 700px) {
+    .picks { grid-template-columns: repeat(4, 1fr); }
+    .tvs { grid-template-columns: 1fr 1fr; }
+    .under-avp { grid-column: 2; }
   }
 
-  /* Subscribe prompts */
-  .subcta {
-    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1rem;
-    margin-top: 1rem; padding: 1rem 1.1rem; border-radius: 1.2rem;
-    border: 1px solid rgba(226,75,75,.45); background: linear-gradient(100deg, rgba(226,75,75,.16), rgba(27,29,36,.9) 60%);
-  }
-  .subcta p { margin: 0; }
+  /* Floating subscribe */
   .float-sub {
-    position: fixed; right: 1rem; bottom: 1rem; z-index: 5;
-    box-shadow: 0 10px 30px -8px rgba(226,75,75,.65);
-    transform: translateY(160%); opacity: 0; pointer-events: none; transition: transform .45s cubic-bezier(.2,.7,.2,1), opacity .45s ease;
+    position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 20; box-shadow: 0 10px 30px -10px rgba(0,0,0,.6);
+    transform: translateY(150%); opacity: 0; pointer-events: none; transition: transform .4s cubic-bezier(.2,.7,.2,1), opacity .4s;
   }
-  .float-sub.show { transform: none; opacity: 1; pointer-events: auto; animation: nudge 6s ease-in-out 1.5s infinite; }
-  @keyframes nudge { 0%, 86%, 100% { transform: none; } 90% { transform: translateY(-5px); } 94% { transform: translateY(0); } 97% { transform: translateY(-2px); } }
-  @media (max-width: 699px) { .float-sub { left: 50%; right: auto; transform: translate(-50%, 160%); } .float-sub.show { transform: translateX(-50%); animation: none; } }
-  @media (prefers-reduced-motion: reduce) { .float-sub, .float-sub.show { transition: none; animation: none; } }
+  .float-sub.show { transform: none; opacity: 1; pointer-events: auto; }
+  @media (max-width: 699px) { .float-sub { left: 50%; right: auto; transform: translate(-50%, 150%); } .float-sub.show { transform: translateX(-50%); } }
 
   /* Wizz Air departures board */
-  .board {
-    display: block; margin-top: 1rem; border-radius: 1.4rem; overflow: hidden; text-decoration: none; color: var(--paper);
-    background: #0b0b10; border: 1px solid #3a1030;
-    box-shadow: 0 0 0 1px rgba(198,0,126,.25), 0 20px 60px -25px rgba(198,0,126,.55);
-    transition: transform .25s ease, box-shadow .25s ease;
-  }
-  .board:hover { transform: translateY(-3px); box-shadow: 0 0 0 1px rgba(198,0,126,.6), 0 24px 70px -20px rgba(198,0,126,.75); }
-  .board-head {
-    display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .9rem 1.2rem;
-    background: linear-gradient(90deg, #c6007e, #7a0a6e); font-weight: 800; letter-spacing: .14em; text-transform: uppercase; font-size: .85rem;
-  }
-  .board-clock { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 1.15rem; letter-spacing: .08em; font-variant-numeric: tabular-nums; }
-  .board-cols, .board-row { display: grid; grid-template-columns: 1.4fr 1fr auto; gap: .75rem; align-items: center; padding: .55rem 1.2rem; }
-  .board-cols { color: var(--mist); font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; border-bottom: 1px solid #22222c; }
-  .board-rows { display: block; padding: .3rem 0; }
-  .board-row {
-    border-bottom: 1px dashed #1d1d26; text-transform: uppercase; letter-spacing: .06em;
-    font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: clamp(1rem, 3.6vw, 1.5rem); color: #ffd27a;
-  }
-  .board-row .cty { color: #cfc8bd; font-size: .7em; }
-  .board-row .st {
-    font-family: Outfit, system-ui, sans-serif; font-size: .7rem; font-weight: 800; letter-spacing: .14em;
-    padding: .3rem .6rem; border-radius: .4rem; background: #c6007e; color: #fff; animation: blink 1.8s ease-in-out infinite;
-  }
-  .board-row.flip { animation: flip .55s cubic-bezier(.2,.7,.2,1); transform-origin: 50% 0; }
-  .board-foot { display: flex; justify-content: flex-end; padding: .9rem 1.2rem; }
-  .board-cta { background: #c6007e; color: #fff; padding: .6rem 1.1rem; border-radius: 999px; font-weight: 700; }
-  .small { font-size: .85rem; }
-  @keyframes flip { 0% { transform: perspective(600px) rotateX(85deg); opacity: .3; } 100% { transform: none; opacity: 1; } }
-  @media (prefers-reduced-motion: reduce) { .board-row .st, .board-row.flip { animation: none; } .board:hover { transform: none; } }
+  .board { display: block; border-radius: var(--radius); overflow: hidden; text-decoration: none; color: var(--text); background: var(--surface); border: 1px solid var(--line); transition: border-color .2s; }
+  .board:hover { border-color: #c6007e; }
+  .board-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .85rem 1.25rem; background: #c6007e; color: #fff; font-weight: 600; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; }
+  .board-clock { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 1rem; letter-spacing: .06em; font-variant-numeric: tabular-nums; }
+  .board-cols, .board-row { display: grid; grid-template-columns: 1.4fr 1fr auto; gap: .75rem; align-items: center; padding: .6rem 1.25rem; }
+  .board-cols { color: var(--muted); font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; border-bottom: 1px solid var(--line); }
+  .board-rows { display: block; }
+  .board-row { border-bottom: 1px solid var(--line); text-transform: uppercase; letter-spacing: .05em; font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: clamp(.95rem, 3.2vw, 1.25rem); color: #f5cf7a; }
+  .board-row .cty { color: var(--muted); font-size: .72em; }
+  .board-row .st { font-family: Inter, system-ui, sans-serif; font-size: .68rem; font-weight: 600; letter-spacing: .12em; padding: .25rem .6rem; border-radius: 6px; border: 1px solid rgba(198,0,126,.7); color: #ff7ac8; }
+  .board-row.flip { animation: flip .5s cubic-bezier(.2,.7,.2,1); transform-origin: 50% 0; }
+  .board-foot { display: flex; justify-content: flex-end; padding: .9rem 1.25rem; }
+  .board-cta { font-weight: 600; font-size: .9rem; color: #ff7ac8; }
+  @keyframes flip { from { transform: perspective(600px) rotateX(80deg); opacity: .3; } to { transform: none; opacity: 1; } }
 
-  /* Two smaller TVs under the main one */
-  .tvs { display: grid; gap: 1.75rem; margin-top: .9rem; }
-  .mini { margin: 0; }
-  .mini .set-name { font-size: 1.05rem; }
-  .mini .play { transform: scale(.8); }
-  .mini .stand { width: 5rem; }
-  .mini .foot { width: 8rem; }
-  .mini figcaption { margin-top: .6rem; font-size: .9rem; }
-  .mini figcaption a { color: var(--paper); text-underline-offset: 3px; }
-  @media (min-width: 700px) { .tvs { grid-template-columns: 1fr 1fr; } .under-avp { grid-column: 2; } }
+  /* Link cards */
+  .links { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+  @media (min-width: 600px) { .links { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 940px) { .links { grid-template-columns: repeat(3, 1fr); } }
+  .link {
+    display: flex; flex-direction: column; border: 1px solid var(--line); background: var(--surface); border-radius: var(--radius);
+    overflow: hidden; text-decoration: none; transition: border-color .2s, transform .2s;
+  }
+  .link:hover { border-color: var(--line-2); transform: translateY(-2px); }
+  .link .thumb { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; border-bottom: 1px solid var(--line); }
+  .link-body { display: flex; align-items: center; gap: .75rem; padding: 1rem 1.1rem; }
+  .link-body svg { width: 1.4rem; height: 1.4rem; color: var(--accent); flex: none; }
+  .link-body strong { display: block; font-weight: 600; }
+  .link-body em { display: block; font-style: normal; font-size: .85rem; color: var(--muted); }
+  .link-body .arrow { margin-left: auto; color: var(--muted); transition: transform .2s, color .2s; }
+  .link:hover .arrow { color: var(--text); transform: translate(2px, -2px); }
 
-  /* Thumbnails on every button */
-  .thumb {
-    flex: none; margin-left: auto; width: 3.6rem; height: 3.6rem; border-radius: .9rem; object-fit: cover;
-    border: 1px solid var(--line); background: var(--panel-2); transition: transform .35s ease, box-shadow .35s ease;
-  }
-  .cthumb, .pthumb { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; transition: transform .35s ease, box-shadow .35s ease; }
-  .cthumb { border-radius: .7rem; margin-bottom: .75rem; border: 1px solid var(--line); }
-  .pthumb { border-radius: .65rem; margin-bottom: .45rem; }
-  .pick { padding: .45rem; justify-content: flex-start; }
-  .pick strong, .pick > span { padding: 0 .35rem; }
-  .pick[aria-pressed="true"] .pthumb { box-shadow: 0 0 0 2px var(--amber); }
-  .big:hover .thumb, .card-link:hover .cthumb, .pick:hover .pthumb { transform: scale(1.04); box-shadow: 0 0 0 1px var(--amber), 0 10px 24px -10px rgba(232,160,74,.6); }
-  .ico { width: 1.15rem; height: 1.15rem; border-radius: .3rem; margin-right: .55rem; flex: none; object-fit: contain; }
-  svg.ico { color: var(--amber); }
-  .ticker-tag .ico { width: 1rem; height: 1rem; margin: 0; border-radius: .2rem; background: #fff; padding: 1px; }
-  @media (max-width: 699px) {
-    .mark { width: 3.4rem; height: 3.4rem; }
-    .big { gap: .8rem; }
-    .big strong { font-size: clamp(1.6rem, 7.2vw, 2.4rem); }
-    .thumb.tile { object-position: 92% 18%; }
-  }
-  @media (min-width: 700px) { .thumb { width: 8.5rem; height: 4.8rem; } }
+  /* About, skills, work */
+  .about { display: grid; gap: 2rem; }
+  @media (min-width: 800px) { .about { grid-template-columns: 1.3fr 1fr; gap: 4rem; } }
+  .about .lede { font-size: 1.1rem; color: var(--muted); }
+  .tags { display: flex; flex-wrap: wrap; gap: .5rem; margin: .9rem 0 0; padding: 0; list-style: none; }
+  .tags li { padding: .35rem .75rem; border-radius: 999px; border: 1px solid var(--line); font-size: .85rem; color: var(--text); }
+  .grid2 { display: grid; gap: 1rem; }
+  @media (min-width: 700px) { .grid2 { grid-template-columns: 1fr 1fr; } }
+  .card { display: block; padding: 1.25rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); text-decoration: none; transition: border-color .2s; }
+  .card p { margin-top: .4rem; color: var(--muted); font-size: .92rem; }
+  .card-link:hover { border-color: var(--line-2); }
+  .cthumb { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; border-radius: 8px; margin-bottom: 1rem; border: 1px solid var(--line); }
+  .group + .group { margin-top: 1.75rem; }
+  .group .label { margin-bottom: .75rem; }
+
+  footer { border-top: 1px solid var(--line); padding: 2rem 0 3rem; color: var(--muted); font-size: .85rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+  footer a { color: var(--muted); text-underline-offset: 3px; }
+  footer a:hover { color: var(--text); }
 
   /* Faster first paint: skip rendering sections until they are near the screen */
-  #about, #skills, #work, #shop, #find, #connect { content-visibility: auto; contain-intrinsic-size: auto 520px; }
+  #listen, #about, #work, #shop, #find, #connect { content-visibility: auto; contain-intrinsic-size: auto 560px; }
 
-  @keyframes pulse { 0%, 100% { box-shadow: 0 0 6px var(--live); opacity: 1; } 50% { box-shadow: 0 0 16px var(--live); opacity: .7; } }
-  @keyframes shimmer { from { background-position: 0 0; } to { background-position: 200% 0; } }
-  @keyframes sway { from { transform: rotate(-5deg); } to { transform: rotate(5deg); } }
-  @keyframes breathe { 50% { opacity: 1; } }
-  @keyframes ring { 0% { box-shadow: 0 0 0 0 rgba(232,160,74,.55); } 100% { box-shadow: 0 0 0 22px rgba(232,160,74,0); } }
   @media (prefers-reduced-motion: reduce) {
-    .reveal, .rise { opacity: 1; filter: none; transform: none; transition: none; }
-    .led, .bar, .rays::before, .tv::before, .play { animation: none; }
-    .vbox:hover::after { transition: none; }
-    .big:hover, .card:hover, .pick:hover, .chip:hover, .pay:hover, .sub:hover, .big:hover .mark, .facade:hover img { transform: none; }
+    html { scroll-behavior: auto; }
+    .ticker-move, .hero, .board-row.flip { animation: none; }
+    .float-sub, .link, .play { transition: none; }
+    .link:hover, .facade:hover .play { transform: none; }
   }
 </style>
 </head>
 <body>
-<canvas id="fx" aria-hidden="true"></canvas>
-<div class="rays" aria-hidden="true"></div>
 <a class="ticker ticker-nlb" href="https://www.nlb.mk/" target="_blank" rel="noopener noreferrer" aria-label="NLB Banka — nlb.mk">
   <span class="ticker-tag">NLB</span>
   <span class="ticker-win"><span class="ticker-move" aria-hidden="true">
@@ -308,215 +233,243 @@
     <span>Shop deals on everything at temu.com</span><span>Free-delivery offers and daily discounts</span><span>Shop deals on everything at temu.com</span><span>Free-delivery offers and daily discounts</span>
   </span></span>
 </a>
-<div class="bar"></div>
-<a class="sub float-sub" id="float-sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe to DinoRingovAI</a>
-<div class="wrap">
-  <header>
-    <a class="brand" href="#top">Ringov Inc</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Ringov<span>.</span>Inc</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#screen">Watch</a>
+      <a href="#fly">Fly</a>
+      <a href="#listen">Listen</a>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#connect">Contact</a>
+    </nav>
     <a class="pay" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=U64LS73HTUZG4&amp;item_name=ringovinc.com&amp;currency_code=USD&amp;no_shipping=1" target="_blank" rel="noopener noreferrer">PayPal</a>
-  </header>
+  </div>
+</header>
 
-  <main id="top">
-    <p class="kicker">Skopje · ringovinc.com</p>
-    <h1 style="margin-top:.4rem">Dino Ringov</h1>
-    <p class="lede mist">Minimal, tech house and deep house on the DinoRingovAI screen. Mixcloud, SoundCloud, Spotify, GitHub, Steam and Unreal are the large buttons under the set.</p>
+<a class="sub float-sub" id="float-sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe to DinoRingovAI</a>
 
-    <section id="screen" aria-label="DinoRingovAI television">
-      <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:.75rem;margin-bottom:1rem">
-        <div>
-          <p class="kicker">On air</p>
-          <h2 style="margin-top:.35rem">DinoRingovAI</h2>
-        </div>
-        <a class="sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1">Subscribe</a>
+<main id="top" class="wrap">
+  <div class="hero">
+    <p class="label">Skopje · North Macedonia</p>
+    <h1>Dino Ringov</h1>
+    <p class="lede">Software engineer and DJ. Minimal, tech house and deep house on DinoRingovAI, plus code, games and AI video.</p>
+    <div class="chips">
+      <a class="btn" href="#screen">Watch DinoRingovAI</a>
+      <a class="sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe</a>
+    </div>
+  </div>
+
+  <section id="screen" aria-label="DinoRingovAI television">
+    <div class="head">
+      <div>
+        <p class="label">On air</p>
+        <h2 style="margin-top:.4rem">DinoRingovAI</h2>
       </div>
-      <div class="tv">
-        <div class="screen" id="screen-box">
-          <button class="facade" id="facade" type="button" aria-label="Play Codify">
-            <img id="poster" src="media/thumbs/dx-_Jcbs2T8-lg.webp" alt="" width="960" height="540" fetchpriority="high" decoding="async">
-            <span class="play" aria-hidden="true"></span>
-          </button>
-        </div>
-        <div class="bezel">
-          <span class="set-name"><span class="led" aria-hidden="true"></span> DinoRingovAI</span>
-          <span class="kicker">TV</span>
-        </div>
-      </div>
-      <div class="stand"></div>
-      <div class="foot"></div>
-      <p id="now" class="mist">Now on the screen: <span style="color:var(--paper)">Codify</span> · 50-minute tech house and minimal</p>
-      <div class="picks" id="picks"></div>
+    </div>
+    <div class="screen" id="screen-box">
+      <button class="facade" id="facade" type="button" aria-label="Play Codify">
+        <img id="poster" src="media/thumbs/dx-_Jcbs2T8-lg.webp" alt="" width="960" height="540" fetchpriority="high" decoding="async">
+        <span class="play" aria-hidden="true"></span>
+      </button>
+    </div>
+    <p id="now" class="muted">Now playing: <strong>Codify</strong> · 50-minute tech house and minimal</p>
+    <div class="picks" id="picks"></div>
 
-      <div class="subcta">
-        <p><strong>Like the set?</strong> New mixes and Shorts every week on DinoRingovAI.</p>
-        <div class="chips">
-          <a class="sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe</a>
-          <a class="chip" href="https://www.youtube.com/@DinoRingovAI/shorts" target="_blank" rel="noopener noreferrer">Watch the Shorts</a>
-        </div>
+    <div class="subcta">
+      <p><strong>Like the set?</strong> <span class="muted">New mixes and Shorts every week on DinoRingovAI.</span></p>
+      <div class="chips">
+        <a class="sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe</a>
+        <a class="chip" href="https://www.youtube.com/@DinoRingovAI/shorts" target="_blank" rel="noopener noreferrer">Watch the Shorts</a>
       </div>
+    </div>
 
-      <p class="kicker" style="margin-top:2.25rem">More screens</p>
+    <div class="more">
+      <p class="label">More screens</p>
       <div class="tvs">
         <figure class="mini">
-          <div class="tv">
-            <div class="screen">
-              <button class="facade" type="button" data-yt="BorKVKOPeW0" aria-label="Play Mortal Kombat 11, Scorpion fatalities, by CJR Gaming">
-                <img src="https://i.ytimg.com/vi/BorKVKOPeW0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
-                <span class="play" aria-hidden="true"></span>
-              </button>
-            </div>
-            <div class="bezel">
-              <span class="set-name"><span class="led" aria-hidden="true"></span> Mortal Kombat</span>
-              <span class="kicker">TV 2</span>
-            </div>
+          <div class="screen">
+            <button class="facade" type="button" data-yt="BorKVKOPeW0" aria-label="Play Mortal Kombat 11, Scorpion fatalities, by CJR Gaming">
+              <img src="https://i.ytimg.com/vi/BorKVKOPeW0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+              <span class="play" aria-hidden="true"></span>
+            </button>
           </div>
-          <div class="stand"></div>
-          <div class="foot"></div>
-          <figcaption class="mist">Mortal Kombat 11 · Scorpion fatalities. Video by <a href="https://www.youtube.com/@CJRGaming95" target="_blank" rel="noopener noreferrer">CJR Gaming</a></figcaption>
+          <figcaption><strong>Mortal Kombat</strong>Mortal Kombat 11 · Scorpion fatalities. Video by <a href="https://www.youtube.com/@CJRGaming95" target="_blank" rel="noopener noreferrer">CJR Gaming</a></figcaption>
         </figure>
         <figure class="mini">
-          <div class="tv">
-            <div class="screen">
-              <button class="facade" type="button" data-yt="MOra-v2wCEA" data-start="30" aria-label="Play Alien vs. Predator, Predator history on Earth, by Cyber Chaos Crew">
-                <img src="https://i.ytimg.com/vi/MOra-v2wCEA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
-                <span class="play" aria-hidden="true"></span>
-              </button>
-            </div>
-            <div class="bezel">
-              <span class="set-name"><span class="led" aria-hidden="true"></span> Alien vs. Predator</span>
-              <span class="kicker">TV 3</span>
-            </div>
+          <div class="screen">
+            <button class="facade" type="button" data-yt="MOra-v2wCEA" data-start="30" aria-label="Play Alien vs. Predator, Predator history on Earth, by Cyber Chaos Crew">
+              <img src="https://i.ytimg.com/vi/MOra-v2wCEA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+              <span class="play" aria-hidden="true"></span>
+            </button>
           </div>
-          <div class="stand"></div>
-          <div class="foot"></div>
-          <figcaption class="mist">Alien vs. Predator · Predator history on Earth. Video by <a href="https://www.youtube.com/@CyberChaosCrew" target="_blank" rel="noopener noreferrer">Cyber Chaos Crew</a></figcaption>
+          <figcaption><strong>Alien vs. Predator</strong>Predator history on Earth. Video by <a href="https://www.youtube.com/@CyberChaosCrew" target="_blank" rel="noopener noreferrer">Cyber Chaos Crew</a></figcaption>
         </figure>
         <figure class="mini under-avp">
-          <div class="tv">
-            <div class="screen">
-              <button class="facade" type="button" data-yt="kR84ccGSfKE" aria-label="Play Micka Lifa, Auto Škola, official music video, by Surreal">
-                <img src="https://i.ytimg.com/vi/kR84ccGSfKE/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
-                <span class="play" aria-hidden="true"></span>
-              </button>
-            </div>
-            <div class="bezel">
-              <span class="set-name"><span class="led" aria-hidden="true"></span> Auto Škola</span>
-              <span class="kicker">TV 4</span>
-            </div>
+          <div class="screen">
+            <button class="facade" type="button" data-yt="kR84ccGSfKE" aria-label="Play Micka Lifa, Auto Škola, official music video, by Surreal">
+              <img src="https://i.ytimg.com/vi/kR84ccGSfKE/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+              <span class="play" aria-hidden="true"></span>
+            </button>
           </div>
-          <div class="stand"></div>
-          <div class="foot"></div>
-          <figcaption class="mist">Micka Lifa · Auto Škola (official music video). Video by <a href="https://www.youtube.com/@surrealfyd011" target="_blank" rel="noopener noreferrer">Surreal</a></figcaption>
+          <figcaption><strong>Auto Škola</strong>Micka Lifa · official music video. Video by <a href="https://www.youtube.com/@surrealfyd011" target="_blank" rel="noopener noreferrer">Surreal</a></figcaption>
         </figure>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="fly" aria-label="Wizz Air flights from Skopje">
-      <p class="kicker">Wizz Air · Skopje SKP</p>
-      <h2 style="margin-top:.35rem">Fly out of Macedonia</h2>
-      <a class="board" href="https://wizzair.com/en-gb" target="_blank" rel="noopener noreferrer" aria-label="Book Wizz Air flights from Skopje on wizzair.com">
-        <span class="board-head"><span>✈ Departures · Skopje</span><span class="board-clock" id="board-clock" aria-hidden="true">--:--</span></span>
-        <span class="board-cols" aria-hidden="true"><span>Destination</span><span>Country</span><span>Status</span></span>
-        <span class="board-rows" id="board-rows"></span>
-        <span class="board-foot"><span class="board-cta">Book on wizzair.com →</span></span>
-      </a>
-      <div class="chips" style="margin-top:1rem">
-        <a class="chip" href="https://wizzair.com/en-gb" target="_blank" rel="noopener noreferrer">Book a flight</a>
-        <a class="chip" href="https://wizzair.com/en-gb/flights/timetable" target="_blank" rel="noopener noreferrer">Wizz Air timetable</a>
+  <section id="fly" aria-label="Wizz Air flights from Skopje">
+    <div class="head">
+      <div>
+        <p class="label">Wizz Air · Skopje SKP</p>
+        <h2 style="margin-top:.4rem">Fly out of Macedonia</h2>
       </div>
-      <p class="mist small">Destinations Wizz Air and Skopje airport announced for 2026. Some are seasonal and routes change, so check dates when you book. ringovinc.com isn't affiliated with Wizz Air.</p>
-    </section>
+    </div>
+    <a class="board" href="https://wizzair.com/en-gb" target="_blank" rel="noopener noreferrer" aria-label="Book Wizz Air flights from Skopje on wizzair.com">
+      <span class="board-head"><span>✈ Departures · Skopje</span><span class="board-clock" id="board-clock" aria-hidden="true">--:--</span></span>
+      <span class="board-cols" aria-hidden="true"><span>Destination</span><span>Country</span><span>Status</span></span>
+      <span class="board-rows" id="board-rows"></span>
+      <span class="board-foot"><span class="board-cta">Book on wizzair.com →</span></span>
+    </a>
+    <div class="chips" style="margin-top:1rem">
+      <a class="chip" href="https://wizzair.com/en-gb" target="_blank" rel="noopener noreferrer">Book a flight</a>
+      <a class="chip" href="https://wizzair.com/en-gb/flights/timetable" target="_blank" rel="noopener noreferrer">Wizz Air timetable</a>
+    </div>
+    <p class="muted small" style="margin-top:1rem">Destinations Wizz Air and Skopje airport announced for 2026. Some are seasonal and routes change, so check dates when you book. ringovinc.com isn't affiliated with Wizz Air.</p>
+  </section>
 
-    <section id="listen" aria-label="Music, code and games">
-      <h2>Listen and code</h2>
-      <p class="mist">Music, code and games. Each one opens in a new tab.</p>
-      <a class="big" href="https://www.mixcloud.com/DinoRingov/" target="_blank" rel="noopener noreferrer">
-        <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6.2 15.6a3.2 3.2 0 0 1-.3-6.4 4.4 4.4 0 0 1 8.5-1.2 3.5 3.5 0 0 1 1.4 6.7H6.2zm8.7-2.2a1.7 1.7 0 0 0-.7-3.2 2.6 2.6 0 0 0-5 .6 1.4 1.4 0 0 0 .2 2.6h5.5z"/></svg></span>
-        <span><strong>Mixcloud</strong><em>Dino Ringov mixes</em></span>
+  <section id="listen" aria-label="Music, code and games">
+    <div class="head">
+      <div>
+        <p class="label">Elsewhere</p>
+        <h2 style="margin-top:.4rem">Listen, code and play</h2>
+        <p class="muted">Music, code and games. Each one opens in a new tab.</p>
+      </div>
+    </div>
+    <div class="links">
+      <a class="link big" href="https://www.mixcloud.com/DinoRingov/" target="_blank" rel="noopener noreferrer">
         <img class="thumb" src="media/thumbs/mixcloud.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
+        <span class="link-body">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.2 15.6a3.2 3.2 0 0 1-.3-6.4 4.4 4.4 0 0 1 8.5-1.2 3.5 3.5 0 0 1 1.4 6.7H6.2zm8.7-2.2a1.7 1.7 0 0 0-.7-3.2 2.6 2.6 0 0 0-5 .6 1.4 1.4 0 0 0 .2 2.6h5.5z"/></svg>
+          <span><strong>Mixcloud</strong><em>Dino Ringov mixes</em></span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </span>
       </a>
-      <a class="big" href="https://soundcloud.com/dino-ringov-342532007" target="_blank" rel="noopener noreferrer">
-        <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8.2 16.8V9.4a.7.7 0 0 1 1.4 0v7.4a.7.7 0 0 1-1.4 0zm-2.2 0v-5a.7.7 0 0 1 1.4 0v5a.7.7 0 0 1-1.4 0zm-2.2 0v-3.2a.7.7 0 0 1 1.4 0v3.2a.7.7 0 0 1-1.4 0zM10.4 16.8V8.1a.7.7 0 0 1 1.4 0v8.7a.7.7 0 0 1-1.4 0zm8.2-1.1a2.9 2.9 0 0 1-2.6 1.1h-2.6V8.6a3.4 3.4 0 0 1 2.5-1.1 3.2 3.2 0 0 1 2.7 4.7 2.9 2.9 0 0 1 0 3.5z"/></svg></span>
-        <span><strong>SoundCloud</strong><em>Tracks and reposts</em></span>
+      <a class="link big" href="https://soundcloud.com/dino-ringov-342532007" target="_blank" rel="noopener noreferrer">
         <img class="thumb" src="media/thumbs/soundcloud.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
+        <span class="link-body">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8.2 16.8V9.4a.7.7 0 0 1 1.4 0v7.4a.7.7 0 0 1-1.4 0zm-2.2 0v-5a.7.7 0 0 1 1.4 0v5a.7.7 0 0 1-1.4 0zm-2.2 0v-3.2a.7.7 0 0 1 1.4 0v3.2a.7.7 0 0 1-1.4 0zM10.4 16.8V8.1a.7.7 0 0 1 1.4 0v8.7a.7.7 0 0 1-1.4 0zm8.2-1.1a2.9 2.9 0 0 1-2.6 1.1h-2.6V8.6a3.4 3.4 0 0 1 2.5-1.1 3.2 3.2 0 0 1 2.7 4.7 2.9 2.9 0 0 1 0 3.5z"/></svg>
+          <span><strong>SoundCloud</strong><em>Tracks and reposts</em></span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </span>
       </a>
-      <a class="big" href="https://github.com/dinoringov" target="_blank" rel="noopener noreferrer">
-        <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.1-1.47-1.1-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.56 9.56 0 0 1 12 6.8c.85 0 1.7.11 2.5.34 1.9-1.3 2.74-1.03 2.74-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.86v2.76c0 .26.18.58.69.48A10 10 0 0 0 12 2z"/></svg></span>
-        <span><strong>GitHub</strong><em>dinoringov</em></span>
+      <a class="link big" href="https://open.spotify.com/user/31ercdslye23mspes3d7tsgtlfd4" target="_blank" rel="noopener noreferrer">
+        <img class="thumb" src="media/thumbs/spotify.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
+        <span class="link-body">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.59 14.43a.62.62 0 0 1-.86.21c-2.35-1.44-5.3-1.76-8.79-.96a.62.62 0 1 1-.28-1.21c3.81-.87 7.08-.5 9.72 1.11.29.18.39.57.21.85zm1.22-2.72a.78.78 0 0 1-1.07.26c-2.69-1.65-6.79-2.13-9.97-1.17a.78.78 0 1 1-.45-1.49c3.63-1.1 8.15-.56 11.24 1.33.37.23.49.71.25 1.07zm.11-2.84C14.8 8.96 9.5 8.77 6.42 9.71a.93.93 0 1 1-.54-1.79c3.53-1.07 9.39-.86 13.09 1.34a.93.93 0 1 1-.95 1.6z"/></svg>
+          <span><strong>Spotify</strong><em>Dino Ringov</em></span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </span>
+      </a>
+      <a class="link big" href="https://github.com/dinoringov" target="_blank" rel="noopener noreferrer">
         <img class="thumb" src="media/thumbs/github.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
+        <span class="link-body">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.1-1.47-1.1-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.56 9.56 0 0 1 12 6.8c.85 0 1.7.11 2.5.34 1.9-1.3 2.74-1.03 2.74-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.86v2.76c0 .26.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+          <span><strong>GitHub</strong><em>dinoringov</em></span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </span>
       </a>
-      <a class="big" href="https://steamcommunity.com/id/ringovinc/" target="_blank" rel="noopener noreferrer">
-        <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-9.96 9.2l5.37 2.22a2.8 2.8 0 0 1 1.57-.48l2.39-3.46v-.05a3.73 3.73 0 1 1 3.73 3.73h-.09l-3.4 2.43a2.8 2.8 0 0 1-5.56.54l-3.84-1.59A10 10 0 1 0 12 2zm-4.3 15.17.98.4a2.1 2.1 0 1 0 1.17-2.75l1.02.42a1.55 1.55 0 1 1-1.17 2.86l-2-.93zm8.03-6.68a2.49 2.49 0 1 0 0-4.98 2.49 2.49 0 0 0 0 4.98z"/></svg></span>
-        <span><strong>Steam</strong><em>ringovinc</em></span>
+      <a class="link big" href="https://steamcommunity.com/id/ringovinc/" target="_blank" rel="noopener noreferrer">
         <img class="thumb" src="media/thumbs/steam.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
+        <span class="link-body">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-9.96 9.2l5.37 2.22a2.8 2.8 0 0 1 1.57-.48l2.39-3.46v-.05a3.73 3.73 0 1 1 3.73 3.73h-.09l-3.4 2.43a2.8 2.8 0 0 1-5.56.54l-3.84-1.59A10 10 0 1 0 12 2zm-4.3 15.17.98.4a2.1 2.1 0 1 0 1.17-2.75l1.02.42a1.55 1.55 0 1 1-1.17 2.86l-2-.93zm8.03-6.68a2.49 2.49 0 1 0 0-4.98 2.49 2.49 0 0 0 0 4.98z"/></svg>
+          <span><strong>Steam</strong><em>ringovinc</em></span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </span>
       </a>
-      <a class="big" href="https://open.spotify.com/user/31ercdslye23mspes3d7tsgtlfd4" target="_blank" rel="noopener noreferrer">
-        <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.59 14.43a.62.62 0 0 1-.86.21c-2.35-1.44-5.3-1.76-8.79-.96a.62.62 0 1 1-.28-1.21c3.81-.87 7.08-.5 9.72 1.11.29.18.39.57.21.85zm1.22-2.72a.78.78 0 0 1-1.07.26c-2.69-1.65-6.79-2.13-9.97-1.17a.78.78 0 1 1-.45-1.49c3.63-1.1 8.15-.56 11.24 1.33.37.23.49.71.25 1.07zm.11-2.84C14.8 8.96 9.5 8.77 6.42 9.71a.93.93 0 1 1-.54-1.79c3.53-1.07 9.39-.86 13.09 1.34a.93.93 0 1 1-.95 1.6z"/></svg></span>
-        <span><strong>Spotify</strong><em>Dino Ringov</em></span>
-        <img class="thumb tile" src="media/thumbs/spotify.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
+      <a class="link big" href="https://www.unrealengine.com/" target="_blank" rel="noopener noreferrer">
+        <img class="thumb" src="media/thumbs/unreal.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
+        <span class="link-body">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 1.8a8.2 8.2 0 1 1 0 16.4 8.2 8.2 0 0 1 0-16.4zM8.4 7v5.2a3.6 3.6 0 0 0 7.2 0V7h-1.9v5.2a1.7 1.7 0 0 1-3.4 0V7z"/></svg>
+          <span><strong>Unreal Engine</strong><em>unrealengine.com</em></span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </span>
       </a>
-      <a class="big" href="https://www.unrealengine.com/" target="_blank" rel="noopener noreferrer">
-        <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 1.8a8.2 8.2 0 1 1 0 16.4 8.2 8.2 0 0 1 0-16.4zM8.4 7v5.2a3.6 3.6 0 0 0 7.2 0V7h-1.9v5.2a1.7 1.7 0 0 1-3.4 0V7z"/></svg></span>
-        <span><strong>Unreal Engine</strong><em>unrealengine.com</em></span>
-        <img class="thumb tile" src="media/thumbs/unreal.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="about">
+      <div>
+        <p class="label">About</p>
+        <h2 style="margin-top:.4rem">Systems, code and music</h2>
+        <p class="lede" style="margin-top:1rem">Software engineer in Skopje. 19+ years across systems, networking and software, now at Info-kod Macedonia. The same desk runs AI tools, generative video, and the DinoRingovAI mixes.</p>
+      </div>
+      <div id="skills">
+        <p class="label">Skills</p>
+        <ul class="tags">
+          <li>Systems Admin</li><li>Networking</li><li>Red Hat / Linux</li><li>Software Eng.</li>
+          <li>AI Tools</li><li>Generative Video</li><li>Web Dev</li><li>Cloud</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="head">
+      <div>
+        <p class="label">Work</p>
+        <h2 style="margin-top:.4rem">Projects</h2>
+      </div>
+    </div>
+    <div class="grid2">
+      <a class="card card-link" href="dinoringovtv/">
+        <img class="cthumb" src="media/thumbs/dinoringovtv.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
+        <h3>DinoRingovTV</h3>
+        <p>Android TV app for the channel. Privacy policy lives with it.</p>
       </a>
-    </section>
-
-    <section id="about">
-      <h2>About</h2>
-      <p class="lede mist">Software engineer in Skopje. 19+ years across systems, networking and software, now at Info-kod Macedonia. The same desk runs AI tools, generative video, and the DinoRingovAI mixes.</p>
-    </section>
-
-    <section id="skills">
-      <h2>Skills</h2>
-      <div class="grid4" style="margin-top:1rem">
-        <div class="card">Systems Admin</div>
-        <div class="card">Networking</div>
-        <div class="card">Red Hat / Linux</div>
-        <div class="card">Software Eng.</div>
-        <div class="card">AI Tools</div>
-        <div class="card">Generative Video</div>
-        <div class="card">Web Dev</div>
-        <div class="card">Cloud</div>
+      <a class="card card-link" href="games/snake.html">
+        <img class="cthumb" src="media/thumbs/games.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
+        <h3>Games</h3>
+        <p>A small snake game on this domain, plus store search links below.</p>
+      </a>
+      <div class="card">
+        <h3>ringovinc.com</h3>
+        <p>Personal brand, the DinoRingovAI screen, and this page.</p>
       </div>
-    </section>
-
-    <section id="work">
-      <h2>Work</h2>
-      <div class="grid2" style="margin-top:1rem">
-        <div class="card">
-          <h3>ringovinc.com</h3>
-          <p class="mist">Personal brand, the DinoRingovAI screen, and this page.</p>
-        </div>
-        <div class="card">
-          <h3>AI filmmaking</h3>
-          <p class="mist">Runway, Pika, Midjourney and Sora, used for cinematic tests.</p>
-        </div>
-        <a class="card card-link" href="dinoringovtv/" style="text-decoration:none">
-          <img class="cthumb" src="media/thumbs/dinoringovtv.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
-          <h3>DinoRingovTV</h3>
-          <p class="mist">Android TV app for the channel. Privacy policy lives with it.</p>
-        </a>
-        <a class="card card-link" href="games/snake.html" style="text-decoration:none">
-          <img class="cthumb" src="media/thumbs/games.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
-          <h3>Games</h3>
-          <p class="mist">A small snake game on this domain, plus store search links below.</p>
-        </a>
+      <div class="card">
+        <h3>AI filmmaking</h3>
+        <p>Runway, Pika, Midjourney and Sora, used for cinematic tests.</p>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="shop">
-      <h2>Shop</h2>
-      <p class="mist">Websites, AI applications and consultations. Pay with PayPal.</p>
-      <div class="chips" style="margin-top:1rem">
-        <a class="chip" href="https://ringovinc.myshopify.com" target="_blank" rel="noopener noreferrer">Open the shop</a>
-        <a class="chip" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=U64LS73HTUZG4&amp;item_name=ringovinc.com&amp;currency_code=USD&amp;no_shipping=1" target="_blank" rel="noopener noreferrer">Pay with PayPal</a>
+  <section id="shop">
+    <div class="head">
+      <div>
+        <p class="label">Shop</p>
+        <h2 style="margin-top:.4rem">Websites, AI apps and consultations</h2>
+        <p class="muted">Pay with PayPal.</p>
       </div>
-    </section>
+    </div>
+    <div class="chips">
+      <a class="chip" href="https://ringovinc.myshopify.com" target="_blank" rel="noopener noreferrer">Open the shop</a>
+      <a class="chip" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=U64LS73HTUZG4&amp;item_name=ringovinc.com&amp;currency_code=USD&amp;no_shipping=1" target="_blank" rel="noopener noreferrer">Pay with PayPal</a>
+    </div>
+  </section>
 
-    <section id="find">
-      <h2>Find us</h2>
-      <p class="mist">Skopje, North Macedonia. Open it in your maps app, or call a taxi.</p>
-      <div class="chips" style="margin-top:1rem">
+  <section id="find">
+    <div class="head">
+      <div>
+        <p class="label">Find us</p>
+        <h2 style="margin-top:.4rem">Skopje, North Macedonia</h2>
+        <p class="muted">Open it in your maps app, or call a taxi.</p>
+      </div>
+    </div>
+    <div class="group">
+      <div class="chips">
         <a class="chip" href="https://info-kod.mk" target="_blank" rel="noopener noreferrer">Info-kod website</a>
         <a class="chip" href="https://www.google.com/maps/dir/?api=1&amp;destination=Info-kod%20Skopje" target="_blank" rel="noopener noreferrer">Info-kod directions</a>
         <a class="chip" href="https://www.google.com/maps/search/?api=1&amp;query=Skopje%2C%20North%20Macedonia" target="_blank" rel="noopener noreferrer">Google Maps</a>
@@ -525,34 +478,41 @@
         <a class="chip" href="https://play.google.com/store/search?q=Wizi%20taxi&amp;c=apps" target="_blank" rel="noopener noreferrer">Wizi taxi (Android)</a>
         <a class="chip" href="https://www.google.com/maps/search/?api=1&amp;query=Global%20Taxi%20Skopje" target="_blank" rel="noopener noreferrer">Global Taxi Skopje</a>
       </div>
-      <p class="mist" style="margin-top:1rem">Feeling dizzy or unwell? Directions to the Psychiatric Hospital in Skopje:</p>
-      <div class="chips" style="margin-top:.6rem">
+    </div>
+    <div class="group">
+      <p class="muted" style="margin-bottom:.75rem">Feeling dizzy or unwell? Directions to the Psychiatric Hospital in Skopje:</p>
+      <div class="chips">
         <a class="chip" href="https://www.google.com/maps/dir/?api=1&amp;destination=Psihijatriska%20bolnica%20Skopje" target="_blank" rel="noopener noreferrer">JZU Psihijatrija directions</a>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="connect">
-      <h2>Connect</h2>
-      <div class="chips" style="margin-top:1rem">
-        <a class="chip" href="https://x.com/RingovDino">X</a>
-        <a class="chip" href="https://www.linkedin.com/in/dinoringov">LinkedIn</a>
-        <a class="chip" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1">YouTube</a>
-        <a class="chip" href="https://m.me/dinoringov">Messenger</a>
-        <a class="chip" href="sms:+38970235878">SMS</a>
-        <a class="chip" href="https://play.google.com/store/search?q=ringovinc">Google Play</a>
-        <a class="chip" href="https://info-kod.mk" target="_blank" rel="noopener noreferrer">Info-kod</a>
-        <a class="chip" href="mailto:dinoringov@gmail.com">dinoringov@gmail.com</a>
+  <section id="connect">
+    <div class="head">
+      <div>
+        <p class="label">Contact</p>
+        <h2 style="margin-top:.4rem">Connect</h2>
       </div>
-    </section>
+    </div>
+    <div class="chips">
+      <a class="chip" href="https://x.com/RingovDino">X</a>
+      <a class="chip" href="https://www.linkedin.com/in/dinoringov">LinkedIn</a>
+      <a class="chip" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1">YouTube</a>
+      <a class="chip" href="https://m.me/dinoringov">Messenger</a>
+      <a class="chip" href="sms:+38970235878">SMS</a>
+      <a class="chip" href="https://play.google.com/store/search?q=ringovinc">Google Play</a>
+      <a class="chip" href="https://info-kod.mk" target="_blank" rel="noopener noreferrer">Info-kod</a>
+      <a class="chip" href="mailto:dinoringov@gmail.com">dinoringov@gmail.com</a>
+    </div>
+  </section>
+</main>
 
-    <footer>
-      <p>Ringov Inc · Dino Ringov · Skopje</p>
-      <p class="chips" style="margin-top:.6rem">
-        <a href="dinoringovtv/privacy.html">DinoRingovTV privacy</a>
-      </p>
-    </footer>
-  </main>
-</div>
+<footer>
+  <div class="wrap">
+    <p>© Ringov Inc · Dino Ringov · Skopje</p>
+    <p><a href="dinoringovtv/privacy.html">DinoRingovTV privacy</a></p>
+  </div>
+</footer>
 <script>
   const videos = [
     { id: "dx-_Jcbs2T8", title: "Codify", detail: "50-minute tech house and minimal", length: "49:20" },
@@ -561,12 +521,11 @@
     { id: "6H07c0g_Qc8", title: "Vinyl session", detail: "Minimal deep house groove", length: "2:12" }
   ];
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const finePointer = matchMedia("(hover: hover) and (pointer: fine)").matches;
   const screenBox = document.getElementById("screen-box");
   const facade = document.getElementById("facade");
-  const poster = document.getElementById("poster");
   const now = document.getElementById("now");
   const picks = document.getElementById("picks");
+  const allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
   let current = videos[0];
   let frame = null;
 
@@ -574,7 +533,7 @@
   function play(video) {
     if (!frame) {
       frame = document.createElement("iframe");
-      frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      frame.allow = allow;
       frame.allowFullscreen = true;
       screenBox.appendChild(frame);
       facade.remove();
@@ -584,19 +543,44 @@
   }
   function show(video) {
     current = video;
-    now.innerHTML = 'Now on the screen: <span style="color:var(--paper)">' + video.title + "</span> · " + video.detail;
+    now.innerHTML = "Now playing: <strong>" + video.title + "</strong> · " + video.detail;
     for (const button of picks.querySelectorAll("button")) {
       button.setAttribute("aria-pressed", button.dataset.id === video.id ? "true" : "false");
     }
     play(video);
   }
   facade.addEventListener("click", () => play(current));
-  // Floating Subscribe button: shows once the main TV has scrolled off the top of the screen.
+  for (const video of videos) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "pick";
+    button.dataset.id = video.id;
+    button.setAttribute("aria-pressed", video.id === videos[0].id ? "true" : "false");
+    button.innerHTML = '<img class="pthumb" src="media/thumbs/' + video.id + '.webp" alt="" width="320" height="180" loading="lazy" decoding="async">'
+      + "<strong>" + video.title + "</strong><span>" + video.length + "</span>";
+    button.addEventListener("click", () => show(video));
+    picks.appendChild(button);
+  }
+
+  // The smaller screens: swap the thumbnail for the player on click.
+  for (const button of document.querySelectorAll(".mini .facade")) {
+    button.addEventListener("click", () => {
+      const player = document.createElement("iframe");
+      player.allow = allow;
+      player.allowFullscreen = true;
+      player.title = button.getAttribute("aria-label").replace(/^Play /, "");
+      player.src = "https://www.youtube-nocookie.com/embed/" + button.dataset.yt + "?rel=0&modestbranding=1&playsinline=1&autoplay=1"
+        + (button.dataset.start ? "&start=" + button.dataset.start : "");
+      button.replaceWith(player);
+    });
+  }
+
+  // Floating Subscribe button: shows once the main player has scrolled off the top of the screen.
   const floatSub = document.getElementById("float-sub");
   if ("IntersectionObserver" in window) {
     new IntersectionObserver(([entry]) => {
       floatSub.classList.toggle("show", !entry.isIntersecting && entry.boundingClientRect.top < 0);
-    }).observe(document.querySelector("#screen .tv"));
+    }).observe(screenBox);
   }
 
   // Wizz Air departures board: Skopje clock, and destinations that flip in like a split-flap display.
@@ -615,18 +599,17 @@
       const row = document.createElement("span");
       row.className = "board-row";
       row.innerHTML = '<span class="city"></span><span class="cty"></span><span class="st">Book</span>';
-      row.querySelector(".st").style.animationDelay = (i * 0.3) + "s";
       rowsBox.appendChild(row);
       rows.push(row);
     }
     const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
     function scramble(el, text) {
       if (reduce) { el.textContent = text; return; }
-      let frame = 0;
+      let step = 0;
       const timer = setInterval(() => {
-        frame++;
-        el.textContent = [...text].map((ch, i) => (ch === " " || frame > i + 3) ? ch : letters[Math.floor(Math.random() * 26)]).join("");
-        if (frame > text.length + 3) clearInterval(timer);
+        step++;
+        el.textContent = [...text].map((ch, i) => (ch === " " || step > i + 3) ? ch : letters[Math.floor(Math.random() * 26)]).join("");
+        if (step > text.length + 3) clearInterval(timer);
       }, 45);
     }
     function setRow(row, place) {
@@ -641,36 +624,12 @@
       if (document.hidden) return;
       setRow(rows[slot], places[next++ % places.length]);
       slot = (slot + 1) % shown;
-    }, 2200);
+    }, 3000);
     const time = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Skopje", hour: "2-digit", minute: "2-digit" });
     const tickClock = () => { clock.textContent = time.format(new Date()); };
     tickClock();
     setInterval(tickClock, 15000);
   })();
-
-  // The smaller TVs: swap the thumbnail for the player on click.
-  for (const button of document.querySelectorAll(".mini .facade")) {
-    button.addEventListener("click", () => {
-      const player = document.createElement("iframe");
-      player.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
-      player.allowFullscreen = true;
-      player.title = button.getAttribute("aria-label").replace(/^Play /, "");
-      player.src = "https://www.youtube-nocookie.com/embed/" + button.dataset.yt + "?rel=0&modestbranding=1&playsinline=1&autoplay=1"
-        + (button.dataset.start ? "&start=" + button.dataset.start : "");
-      button.replaceWith(player);
-    });
-  }
-  for (const video of videos) {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = "pick";
-    button.dataset.id = video.id;
-    button.setAttribute("aria-pressed", video.id === videos[0].id ? "true" : "false");
-    button.innerHTML = '<img class="pthumb" src="media/thumbs/' + video.id + '.webp" alt="" width="320" height="180" loading="lazy" decoding="async">'
-      + "<strong>" + video.title + "</strong><span>" + video.length + "</span>";
-    button.addEventListener("click", () => show(video));
-    picks.appendChild(button);
-  }
 
   // A site icon on every small button.
   const iconFiles = ["paypal.com", "info-kod.mk", "maps.google.com", "maps.apple.com", "apps.apple.com", "play.google.com",
@@ -681,6 +640,7 @@
   };
   function iconFor(link) {
     const href = link.getAttribute("href");
+    if (href.startsWith("#")) return null;
     if (href.startsWith("sms:")) return { svg: svgIcons.sms };
     if (href.startsWith("mailto:")) return { file: "mail.google.com" };
     const url = new URL(link.href);
@@ -690,7 +650,7 @@
     if (host === "m.me") return { file: "messenger.com" };
     return iconFiles.includes(host) ? { file: host } : null;
   }
-  for (const link of document.querySelectorAll(".chip, .pay, .sub, .ticker")) {
+  for (const link of document.querySelectorAll(".chip, .ticker")) {
     const icon = iconFor(link);
     if (!icon) continue;
     const target = link.classList.contains("ticker") ? link.querySelector(".ticker-tag") : link;
@@ -700,143 +660,6 @@
     img.src = "media/icons/" + icon.file + ".webp";
     target.prepend(img);
   }
-
-  // A looping clip behind every box; boxes fade in as you scroll.
-  // Clips only play while their box is on screen and the tab is visible.
-  const clips = ["glow", "grid", "wave"];
-  const boxes = document.querySelectorAll(".big, .card, .pick");
-  const onScreen = new Set();
-  const settle = (box) => setTimeout(() => box.classList.remove("reveal", "in"), 1200);
-  const io = "IntersectionObserver" in window ? new IntersectionObserver((entries) => {
-    for (const entry of entries) {
-      const box = entry.target;
-      const clip = box.querySelector(":scope > .bgv");
-      if (entry.isIntersecting) {
-        onScreen.add(box);
-        if (box.classList.contains("reveal") && !box.classList.contains("in")) { box.classList.add("in"); settle(box); }
-        if (!reduce && !document.hidden) clip.play().catch(() => {});
-      } else {
-        onScreen.delete(box);
-        if (!clip.paused) clip.pause();
-      }
-    }
-  }, { rootMargin: "80px" }) : null;
-  document.addEventListener("visibilitychange", () => {
-    for (const box of onScreen) {
-      const clip = box.querySelector(":scope > .bgv");
-      if (document.hidden) clip.pause();
-      else if (!reduce) clip.play().catch(() => {});
-    }
-  });
-  boxes.forEach((box, i) => {
-    const name = clips[i % clips.length];
-    const clip = document.createElement("video");
-    clip.className = "bgv";
-    clip.muted = true; clip.loop = true; clip.playsInline = true;
-    clip.setAttribute("muted", ""); clip.setAttribute("playsinline", ""); clip.setAttribute("aria-hidden", "true");
-    clip.preload = "none";
-    clip.poster = "media/" + name + ".jpg";
-    clip.src = "media/" + name + ".mp4";
-    clip.addEventListener("loadeddata", () => { clip.currentTime = (i * 1.7) % 6; clip.classList.add("on"); }, { once: true });
-    if (reduce) clip.classList.add("on");
-    box.classList.add("vbox");
-    box.prepend(clip);
-    if (io && !reduce) {
-      box.classList.add("reveal");
-      box.style.setProperty("--d", (i % 4) * 70 + "ms");
-    }
-    if (io) io.observe(box);
-    // 3D tilt and a light that follows the cursor (mouse only)
-    if (finePointer && !reduce) {
-      box.classList.add("tilt");
-      let pending = 0;
-      box.addEventListener("pointermove", (e) => {
-        if (pending) return;
-        pending = requestAnimationFrame(() => {
-          pending = 0;
-          const r = box.getBoundingClientRect();
-          const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
-          box.style.setProperty("--mx", (x * 100).toFixed(1) + "%");
-          box.style.setProperty("--my", (y * 100).toFixed(1) + "%");
-          box.style.setProperty("--rx", ((0.5 - y) * 6).toFixed(2) + "deg");
-          box.style.setProperty("--ry", ((x - 0.5) * 7).toFixed(2) + "deg");
-        });
-      });
-      box.addEventListener("pointerleave", () => { box.style.setProperty("--rx", "0deg"); box.style.setProperty("--ry", "0deg"); });
-    }
-  });
-
-  // Headings come into focus as you reach them.
-  if (io && !reduce) {
-    const headIo = new IntersectionObserver((entries) => {
-      for (const entry of entries) {
-        if (entry.isIntersecting) { entry.target.classList.add("in"); headIo.unobserve(entry.target); }
-      }
-    }, { rootMargin: "-40px" });
-    for (const h of document.querySelectorAll("main h2")) { h.classList.add("rise"); headIo.observe(h); }
-  }
-
-  // Glowing embers drifting up behind the page, with a little scroll parallax.
-  (function embers() {
-    const canvas = document.getElementById("fx");
-    if (!canvas || reduce) return;
-    const ctx = canvas.getContext("2d");
-    const sprite = (rgb) => {
-      const s = document.createElement("canvas");
-      s.width = s.height = 32;
-      const g = s.getContext("2d");
-      const grad = g.createRadialGradient(16, 16, 0, 16, 16, 16);
-      grad.addColorStop(0, "rgba(" + rgb + ",1)");
-      grad.addColorStop(0.25, "rgba(" + rgb + ",.55)");
-      grad.addColorStop(1, "rgba(" + rgb + ",0)");
-      g.fillStyle = grad; g.fillRect(0, 0, 32, 32);
-      return s;
-    };
-    const amber = sprite("240,170,90"), violet = sprite("140,120,255");
-    let w = 0, h = 0, last = 0, raf = 0;
-    const parts = [];
-    const spawn = (anywhere) => ({
-      x: Math.random() * w, y: anywhere ? Math.random() * h : h + 20,
-      s: 4 + Math.random() * 10, vy: 0.2 + Math.random() * 0.6, vx: (Math.random() - 0.5) * 0.2,
-      a: 0.25 + Math.random() * 0.5, p: Math.random() * 6.28,
-      img: Math.random() < 0.82 ? amber : violet, depth: 0.3 + Math.random() * 0.7
-    });
-    function resize() {
-      const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-      w = innerWidth; h = innerHeight;
-      canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      const n = Math.round(Math.min(70, (w * h) / 18000));
-      while (parts.length < n) parts.push(spawn(true));
-      parts.length = n;
-    }
-    function tick(t) {
-      raf = requestAnimationFrame(tick);
-      if (t - last < 33) return; // about 30 frames a second is plenty
-      const dt = Math.min(3, (t - last) / 16.7);
-      last = t;
-      ctx.clearRect(0, 0, w, h);
-      ctx.globalCompositeOperation = "lighter";
-      const sy = scrollY;
-      for (const q of parts) {
-        q.y -= q.vy * dt;
-        q.x += (q.vx + Math.sin(t / 1800 + q.p) * 0.25) * dt;
-        if (q.y < -20) Object.assign(q, spawn(false));
-        const y = ((q.y - sy * 0.12 * q.depth) % (h + 40) + (h + 40)) % (h + 40) - 20;
-        const s = q.s * q.depth;
-        ctx.globalAlpha = q.a * (0.55 + 0.45 * Math.sin(t / 600 + q.p));
-        ctx.drawImage(q.img, q.x - s, y - s, s * 2, s * 2);
-      }
-      ctx.globalAlpha = 1;
-    }
-    resize();
-    addEventListener("resize", resize, { passive: true });
-    raf = requestAnimationFrame(tick);
-    document.addEventListener("visibilitychange", () => {
-      cancelAnimationFrame(raf);
-      if (!document.hidden) raf = requestAnimationFrame(tick);
-    });
-  })();
 </script>
 </body>
 </html>
