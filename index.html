@@ -194,6 +194,17 @@
     border-width: 1.05rem 0 1.05rem 1.6rem; border-color: transparent transparent transparent var(--on-amber);
   }
 
+  /* Two smaller TVs under the main one */
+  .tvs { display: grid; gap: 1.75rem; margin-top: .9rem; }
+  .mini { margin: 0; }
+  .mini .set-name { font-size: 1.05rem; }
+  .mini .play { transform: scale(.8); }
+  .mini .stand { width: 5rem; }
+  .mini .foot { width: 8rem; }
+  .mini figcaption { margin-top: .6rem; font-size: .9rem; }
+  .mini figcaption a { color: var(--paper); text-underline-offset: 3px; }
+  @media (min-width: 700px) { .tvs { grid-template-columns: 1fr 1fr; } .under-avp { grid-column: 2; } }
+
   /* Thumbnails on every button */
   .thumb {
     flex: none; margin-left: auto; width: 3.6rem; height: 3.6rem; border-radius: .9rem; object-fit: cover;
@@ -284,6 +295,61 @@
       <div class="foot"></div>
       <p id="now" class="mist">Now on the screen: <span style="color:var(--paper)">Codify</span> · 50-minute tech house and minimal</p>
       <div class="picks" id="picks"></div>
+
+      <p class="kicker" style="margin-top:2.25rem">More screens</p>
+      <div class="tvs">
+        <figure class="mini">
+          <div class="tv">
+            <div class="screen">
+              <button class="facade" type="button" data-yt="BorKVKOPeW0" aria-label="Play Mortal Kombat 11, Scorpion fatalities, by CJR Gaming">
+                <img src="https://i.ytimg.com/vi/BorKVKOPeW0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+                <span class="play" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="bezel">
+              <span class="set-name"><span class="led" aria-hidden="true"></span> Mortal Kombat</span>
+              <span class="kicker">TV 2</span>
+            </div>
+          </div>
+          <div class="stand"></div>
+          <div class="foot"></div>
+          <figcaption class="mist">Mortal Kombat 11 · Scorpion fatalities. Video by <a href="https://www.youtube.com/@CJRGaming95" target="_blank" rel="noopener noreferrer">CJR Gaming</a></figcaption>
+        </figure>
+        <figure class="mini">
+          <div class="tv">
+            <div class="screen">
+              <button class="facade" type="button" data-yt="MOra-v2wCEA" data-start="30" aria-label="Play Alien vs. Predator, Predator history on Earth, by Cyber Chaos Crew">
+                <img src="https://i.ytimg.com/vi/MOra-v2wCEA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+                <span class="play" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="bezel">
+              <span class="set-name"><span class="led" aria-hidden="true"></span> Alien vs. Predator</span>
+              <span class="kicker">TV 3</span>
+            </div>
+          </div>
+          <div class="stand"></div>
+          <div class="foot"></div>
+          <figcaption class="mist">Alien vs. Predator · Predator history on Earth. Video by <a href="https://www.youtube.com/@CyberChaosCrew" target="_blank" rel="noopener noreferrer">Cyber Chaos Crew</a></figcaption>
+        </figure>
+        <figure class="mini under-avp">
+          <div class="tv">
+            <div class="screen">
+              <button class="facade" type="button" data-yt="kR84ccGSfKE" aria-label="Play Micka Lifa, Auto Škola, official music video, by Surreal">
+                <img src="https://i.ytimg.com/vi/kR84ccGSfKE/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+                <span class="play" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="bezel">
+              <span class="set-name"><span class="led" aria-hidden="true"></span> Auto Škola</span>
+              <span class="kicker">TV 4</span>
+            </div>
+          </div>
+          <div class="stand"></div>
+          <div class="foot"></div>
+          <figcaption class="mist">Micka Lifa · Auto Škola (official music video). Video by <a href="https://www.youtube.com/@surrealfyd011" target="_blank" rel="noopener noreferrer">Surreal</a></figcaption>
+        </figure>
+      </div>
     </section>
 
     <section id="listen" aria-label="Music, code and games">
@@ -451,6 +517,18 @@
     play(video);
   }
   facade.addEventListener("click", () => play(current));
+  // The smaller TVs: swap the thumbnail for the player on click.
+  for (const button of document.querySelectorAll(".mini .facade")) {
+    button.addEventListener("click", () => {
+      const player = document.createElement("iframe");
+      player.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      player.allowFullscreen = true;
+      player.title = button.getAttribute("aria-label").replace(/^Play /, "");
+      player.src = "https://www.youtube-nocookie.com/embed/" + button.dataset.yt + "?rel=0&modestbranding=1&playsinline=1&autoplay=1"
+        + (button.dataset.start ? "&start=" + button.dataset.start : "");
+      button.replaceWith(player);
+    });
+  }
   for (const video of videos) {
     const button = document.createElement("button");
     button.type = "button";
