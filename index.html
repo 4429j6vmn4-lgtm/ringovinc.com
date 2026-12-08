@@ -122,6 +122,37 @@
     .ticker-move { animation: none; }
     .ticker-tag::before { animation: none; }
   }
+
+  /* Video behind every box */
+  .vbox { position: relative; overflow: hidden; isolation: isolate; }
+  .vbox > .bgv {
+    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+    z-index: -2; opacity: 0; transition: opacity .9s ease; pointer-events: none;
+  }
+  .vbox > .bgv.on { opacity: .6; }
+  .vbox:hover > .bgv.on { opacity: .95; }
+  .vbox::before {
+    content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+    background: linear-gradient(100deg, rgba(16,17,20,.8), rgba(16,17,20,.35));
+  }
+
+  /* Minimal motion */
+  .big, .card, .pick, .chip { transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
+  .big:hover, .card:hover, .pick:hover { transform: translateY(-3px); box-shadow: 0 12px 30px -14px rgba(232,160,74,.45); }
+  .card:hover { border-color: var(--amber); }
+  .mark { transition: transform .3s ease; }
+  .big:hover .mark { transform: rotate(-6deg) scale(1.06); }
+  .led { animation: pulse 2s ease-in-out infinite; }
+  .bar { background: linear-gradient(90deg, var(--amber), #f3c27f, var(--amber)); background-size: 200% 100%; animation: shimmer 6s linear infinite; }
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease var(--d, 0ms), transform .7s cubic-bezier(.2,.7,.2,1) var(--d, 0ms); }
+  .reveal.in { opacity: 1; transform: none; }
+  @keyframes pulse { 0%, 100% { box-shadow: 0 0 6px var(--live); opacity: 1; } 50% { box-shadow: 0 0 16px var(--live); opacity: .7; } }
+  @keyframes shimmer { from { background-position: 0 0; } to { background-position: 200% 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+    .led, .bar { animation: none; }
+    .big:hover, .card:hover, .pick:hover, .big:hover .mark { transform: none; }
+  }
 </style>
 </head>
 <body>
@@ -147,7 +178,7 @@
   <main id="top">
     <p class="kicker">Skopje · ringovinc.com</p>
     <h1 style="margin-top:.4rem">Dino Ringov</h1>
-    <p class="lede mist">Minimal, tech house and deep house on the DinoRingovAI screen. Mixcloud, SoundCloud and GitHub are the large buttons under the set.</p>
+    <p class="lede mist">Minimal, tech house and deep house on the DinoRingovAI screen. Mixcloud, SoundCloud, Spotify, GitHub, Steam and Unreal are the large buttons under the set.</p>
 
     <section id="screen" aria-label="DinoRingovAI television">
       <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:.75rem;margin-bottom:1rem">
@@ -174,7 +205,7 @@
 
     <section id="listen" aria-label="Mixcloud, SoundCloud and GitHub">
       <h2>Listen and code</h2>
-      <p class="mist">Three large buttons. Each one opens in a new tab.</p>
+      <p class="mist">Music, code and games. Each one opens in a new tab.</p>
       <a class="big" href="https://www.mixcloud.com/DinoRingov/" target="_blank" rel="noopener noreferrer">
         <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6.2 15.6a3.2 3.2 0 0 1-.3-6.4 4.4 4.4 0 0 1 8.5-1.2 3.5 3.5 0 0 1 1.4 6.7H6.2zm8.7-2.2a1.7 1.7 0 0 0-.7-3.2 2.6 2.6 0 0 0-5 .6 1.4 1.4 0 0 0 .2 2.6h5.5z"/></svg></span>
         <span><strong>Mixcloud</strong><em>Dino Ringov mixes</em></span>
@@ -319,6 +350,44 @@
     button.addEventListener("click", function () { show(video); });
     picks.appendChild(button);
   }
+
+  // A looping clip behind every box; boxes fade in as you scroll.
+  // Clips only play while their box is on screen.
+  const clips = ["glow", "grid", "wave"];
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const boxes = document.querySelectorAll(".big, .card, .pick");
+  const settle = (box) => setTimeout(() => box.classList.remove("reveal", "in"), 1200);
+  const io = "IntersectionObserver" in window ? new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      const box = entry.target;
+      const clip = box.querySelector(":scope > .bgv");
+      if (entry.isIntersecting) {
+        if (box.classList.contains("reveal") && !box.classList.contains("in")) { box.classList.add("in"); settle(box); }
+        if (!reduce) clip.play().catch(() => {});
+      } else if (!clip.paused) {
+        clip.pause();
+      }
+    }
+  }, { rootMargin: "80px" }) : null;
+  boxes.forEach((box, i) => {
+    const name = clips[i % clips.length];
+    const clip = document.createElement("video");
+    clip.className = "bgv";
+    clip.muted = true; clip.loop = true; clip.playsInline = true;
+    clip.setAttribute("muted", ""); clip.setAttribute("playsinline", ""); clip.setAttribute("aria-hidden", "true");
+    clip.preload = "none";
+    clip.poster = "media/" + name + ".jpg";
+    clip.src = "media/" + name + ".mp4";
+    clip.addEventListener("loadeddata", () => { clip.currentTime = (i * 1.7) % 6; clip.classList.add("on"); }, { once: true });
+    if (reduce) clip.classList.add("on");
+    box.classList.add("vbox");
+    box.prepend(clip);
+    if (io && !reduce) {
+      box.classList.add("reveal");
+      box.style.setProperty("--d", (i % 4) * 70 + "ms");
+    }
+    if (io) io.observe(box);
+  });
 </script>
 </body>
 </html>
