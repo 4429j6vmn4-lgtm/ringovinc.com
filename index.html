@@ -211,6 +211,38 @@
   @media (max-width: 699px) { .float-sub { left: 50%; right: auto; transform: translate(-50%, 160%); } .float-sub.show { transform: translateX(-50%); animation: none; } }
   @media (prefers-reduced-motion: reduce) { .float-sub, .float-sub.show { transition: none; animation: none; } }
 
+  /* Wizz Air departures board */
+  .board {
+    display: block; margin-top: 1rem; border-radius: 1.4rem; overflow: hidden; text-decoration: none; color: var(--paper);
+    background: #0b0b10; border: 1px solid #3a1030;
+    box-shadow: 0 0 0 1px rgba(198,0,126,.25), 0 20px 60px -25px rgba(198,0,126,.55);
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+  .board:hover { transform: translateY(-3px); box-shadow: 0 0 0 1px rgba(198,0,126,.6), 0 24px 70px -20px rgba(198,0,126,.75); }
+  .board-head {
+    display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .9rem 1.2rem;
+    background: linear-gradient(90deg, #c6007e, #7a0a6e); font-weight: 800; letter-spacing: .14em; text-transform: uppercase; font-size: .85rem;
+  }
+  .board-clock { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 1.15rem; letter-spacing: .08em; font-variant-numeric: tabular-nums; }
+  .board-cols, .board-row { display: grid; grid-template-columns: 1.4fr 1fr auto; gap: .75rem; align-items: center; padding: .55rem 1.2rem; }
+  .board-cols { color: var(--mist); font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; border-bottom: 1px solid #22222c; }
+  .board-rows { display: block; padding: .3rem 0; }
+  .board-row {
+    border-bottom: 1px dashed #1d1d26; text-transform: uppercase; letter-spacing: .06em;
+    font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: clamp(1rem, 3.6vw, 1.5rem); color: #ffd27a;
+  }
+  .board-row .cty { color: #cfc8bd; font-size: .7em; }
+  .board-row .st {
+    font-family: Outfit, system-ui, sans-serif; font-size: .7rem; font-weight: 800; letter-spacing: .14em;
+    padding: .3rem .6rem; border-radius: .4rem; background: #c6007e; color: #fff; animation: blink 1.8s ease-in-out infinite;
+  }
+  .board-row.flip { animation: flip .55s cubic-bezier(.2,.7,.2,1); transform-origin: 50% 0; }
+  .board-foot { display: flex; justify-content: flex-end; padding: .9rem 1.2rem; }
+  .board-cta { background: #c6007e; color: #fff; padding: .6rem 1.1rem; border-radius: 999px; font-weight: 700; }
+  .small { font-size: .85rem; }
+  @keyframes flip { 0% { transform: perspective(600px) rotateX(85deg); opacity: .3; } 100% { transform: none; opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .board-row .st, .board-row.flip { animation: none; } .board:hover { transform: none; } }
+
   /* Two smaller TVs under the main one */
   .tvs { display: grid; gap: 1.75rem; margin-top: .9rem; }
   .mini { margin: 0; }
@@ -376,6 +408,22 @@
           <figcaption class="mist">Micka Lifa · Auto Škola (official music video). Video by <a href="https://www.youtube.com/@surrealfyd011" target="_blank" rel="noopener noreferrer">Surreal</a></figcaption>
         </figure>
       </div>
+    </section>
+
+    <section id="fly" aria-label="Wizz Air flights from Skopje">
+      <p class="kicker">Wizz Air · Skopje SKP</p>
+      <h2 style="margin-top:.35rem">Fly out of Macedonia</h2>
+      <a class="board" href="https://wizzair.com/en-gb" target="_blank" rel="noopener noreferrer" aria-label="Book Wizz Air flights from Skopje on wizzair.com">
+        <span class="board-head"><span>✈ Departures · Skopje</span><span class="board-clock" id="board-clock" aria-hidden="true">--:--</span></span>
+        <span class="board-cols" aria-hidden="true"><span>Destination</span><span>Country</span><span>Status</span></span>
+        <span class="board-rows" id="board-rows"></span>
+        <span class="board-foot"><span class="board-cta">Book on wizzair.com →</span></span>
+      </a>
+      <div class="chips" style="margin-top:1rem">
+        <a class="chip" href="https://wizzair.com/en-gb" target="_blank" rel="noopener noreferrer">Book a flight</a>
+        <a class="chip" href="https://wizzair.com/en-gb/flights/timetable" target="_blank" rel="noopener noreferrer">Wizz Air timetable</a>
+      </div>
+      <p class="mist small">Destinations Wizz Air and Skopje airport announced for 2026. Some are seasonal and routes change, so check dates when you book. ringovinc.com isn't affiliated with Wizz Air.</p>
     </section>
 
     <section id="listen" aria-label="Music, code and games">
@@ -551,6 +599,55 @@
     }).observe(document.querySelector("#screen .tv"));
   }
 
+  // Wizz Air departures board: Skopje clock, and destinations that flip in like a split-flap display.
+  (function board() {
+    const rowsBox = document.getElementById("board-rows");
+    const clock = document.getElementById("board-clock");
+    if (!rowsBox) return;
+    // Wizz Air routes from Skopje named in 2026 announcements (Wizz Air, TAV Macedonia, the Civil Aviation Agency).
+    const places = [["Budapest", "Hungary"], ["Naples", "Italy"], ["Milan", "Italy"], ["Wrocław", "Poland"],
+      ["Katowice", "Poland"], ["Barcelona", "Spain"], ["Lyon", "France"], ["Stuttgart", "Germany"],
+      ["Dortmund", "Germany"], ["Brussels", "Belgium"], ["Paris", "France"], ["Berlin", "Germany"],
+      ["Malta", "Malta"], ["Larnaca", "Cyprus"], ["Stockholm", "Sweden"], ["Zurich", "Switzerland"]];
+    const shown = 6;
+    const rows = [];
+    for (let i = 0; i < shown; i++) {
+      const row = document.createElement("span");
+      row.className = "board-row";
+      row.innerHTML = '<span class="city"></span><span class="cty"></span><span class="st">Book</span>';
+      row.querySelector(".st").style.animationDelay = (i * 0.3) + "s";
+      rowsBox.appendChild(row);
+      rows.push(row);
+    }
+    const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+    function scramble(el, text) {
+      if (reduce) { el.textContent = text; return; }
+      let frame = 0;
+      const timer = setInterval(() => {
+        frame++;
+        el.textContent = [...text].map((ch, i) => (ch === " " || frame > i + 3) ? ch : letters[Math.floor(Math.random() * 26)]).join("");
+        if (frame > text.length + 3) clearInterval(timer);
+      }, 45);
+    }
+    function setRow(row, place) {
+      row.classList.remove("flip"); void row.offsetWidth; row.classList.add("flip");
+      scramble(row.querySelector(".city"), place[0]);
+      row.querySelector(".cty").textContent = place[1];
+    }
+    let next = 0;
+    rows.forEach((row) => setRow(row, places[next++ % places.length]));
+    let slot = 0;
+    if (!reduce) setInterval(() => {
+      if (document.hidden) return;
+      setRow(rows[slot], places[next++ % places.length]);
+      slot = (slot + 1) % shown;
+    }, 2200);
+    const time = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Skopje", hour: "2-digit", minute: "2-digit" });
+    const tickClock = () => { clock.textContent = time.format(new Date()); };
+    tickClock();
+    setInterval(tickClock, 15000);
+  })();
+
   // The smaller TVs: swap the thumbnail for the player on click.
   for (const button of document.querySelectorAll(".mini .facade")) {
     button.addEventListener("click", () => {
@@ -577,7 +674,7 @@
 
   // A site icon on every small button.
   const iconFiles = ["paypal.com", "info-kod.mk", "maps.google.com", "maps.apple.com", "apps.apple.com", "play.google.com",
-    "x.com", "linkedin.com", "youtube.com", "messenger.com", "mail.google.com", "nlb.mk", "temu.com"];
+    "x.com", "linkedin.com", "youtube.com", "messenger.com", "mail.google.com", "nlb.mk", "temu.com", "wizzair.com"];
   const svgIcons = {
     sms: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>',
     shop: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 10.2h10.2L20 7H6.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="9" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg>'
