@@ -59,6 +59,40 @@
   .ticker-move span + span::before { content: "·"; margin-right: 2rem; opacity: .6; }
   .ticker:hover .ticker-move { animation-play-state: paused; }
   @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  /* Weather and news banners */
+  .ticker-wx { background: linear-gradient(90deg, #0067b8, #0078d4); }
+  .ticker-cnn { background: #cc0000; }
+  .ticker-bbc { background: #b80000; }
+  .ticker-timemk { background: #1f2a44; }
+  .ticker-bbc .ticker-tag, .ticker-cnn .ticker-tag { background: rgba(0,0,0,.25); }
+  a.ticker-tag { color: #fff; text-decoration: none; }
+  .ticker-move a { color: #fff; text-decoration: none; padding: 0 2rem; }
+  .ticker-move a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .ticker-move a + a::before { content: "·"; margin-right: 2rem; opacity: .6; display: inline-block; text-decoration: none; }
+  .ticker-move .src { opacity: .7; }
+  .news-tickers:empty { display: none; }
+  /* Animated weather icon */
+  .wxi { position: relative; width: 1.35rem; height: 1.1rem; flex: none; }
+  .wxi i { position: absolute; display: block; }
+  .wxi .sun { left: .1rem; top: .05rem; width: .8rem; height: .8rem; border-radius: 50%; background: #ffd34d; box-shadow: 0 0 6px #ffd34d; }
+  .wxi .sun::before { content: ""; position: absolute; inset: -.22rem; border-radius: 50%; border: 2px dotted #ffd34d; animation: spin 8s linear infinite; }
+  .wxi .moon { left: .1rem; top: .05rem; width: .8rem; height: .8rem; border-radius: 50%; box-shadow: inset -.22rem -.1rem 0 0 #f4f1c9; transform: rotate(-20deg); }
+  .wxi .cloud { left: .3rem; top: .35rem; width: 1rem; height: .5rem; border-radius: .3rem; background: #fff; animation: drift 4s ease-in-out infinite alternate; }
+  .wxi .cloud::before { content: ""; position: absolute; left: .2rem; top: -.28rem; width: .5rem; height: .5rem; border-radius: 50%; background: #fff; }
+  .wxi .drop { top: .9rem; width: 2px; height: .3rem; border-radius: 2px; background: #9fd0ff; animation: fall .8s linear infinite; }
+  .wxi .flake { top: .9rem; width: .22rem; height: .22rem; border-radius: 50%; background: #fff; animation: fall 1.8s linear infinite; }
+  .wxi .bolt { left: .65rem; top: .8rem; width: .3rem; height: .45rem; background: #ffd34d; clip-path: polygon(60% 0, 0 60%, 45% 60%, 30% 100%, 100% 35%, 55% 35%); animation: bolt 2.4s steps(1) infinite; }
+  .wxi .fog { left: .1rem; height: 2px; width: 1.1rem; border-radius: 2px; background: #e8eef5; animation: drift 3s ease-in-out infinite alternate; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes drift { from { transform: translateX(-2px); } to { transform: translateX(2px); } }
+  @keyframes fall { from { transform: translateY(-2px); opacity: 1; } to { transform: translateY(6px); opacity: 0; } }
+  @keyframes bolt { 0%, 70%, 100% { opacity: 0; } 72%, 78% { opacity: 1; } }
+  /* Weather effects over the 3D panels */
+  .wx { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; }
+  .wx-pick { margin-top: 1rem; align-items: center; }
+  .wx-pick .label { margin-right: .4rem; }
+  .wx-pick button { font: inherit; color: var(--text); cursor: pointer; }
+  .wx-pick button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
 
   /* Header */
   .top { position: sticky; top: 0; z-index: 10; background: rgba(13,14,17,.82); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
@@ -191,7 +225,6 @@
 
   /* Dota 2 heroes in 3D */
   .arena { display: grid; gap: 1rem; }
-  @media (min-width: 900px) { .arena { grid-template-columns: 1fr 14rem; } }
   .stage { position: relative; aspect-ratio: 4/5; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: #07080a; isolation: isolate; }
   @media (min-width: 560px) { .stage { aspect-ratio: 16/10; } }
   .stage-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .3; z-index: -3; animation: kenburns 30s ease-in-out infinite alternate; }
@@ -214,8 +247,8 @@
   .stage-info h3.swap { animation: enter .5s cubic-bezier(.2,.7,.2,1); }
   .stage-info .chips { margin-top: 1rem; }
   .stage-info .chip { background: rgba(20,22,27,.75); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
-  .roster { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; align-content: start; }
-  @media (min-width: 900px) { .roster { grid-template-columns: 1fr 1fr; } }
+  .roster { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.4rem, 1fr)); gap: .5rem; align-content: start; }
+  @media (min-width: 700px) { .roster { grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr)); } }
   .hero-btn { padding: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface); color: var(--text); font: inherit; text-align: left; cursor: pointer; transition: border-color .2s; }
   .hero-btn img { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; transition: transform .4s; }
   .hero-btn span { display: block; padding: .35rem .5rem; font-size: .78rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -259,13 +292,19 @@
 
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .ticker-move, .hero, .board-row.flip { animation: none; }
+    .ticker-move, .hero, .board-row.flip, .wxi i, .wxi i::before { animation: none; }
     .float-sub, .link, .play { transition: none; }
     .link:hover, .facade:hover .play { transform: none; }
   }
 </style>
 </head>
 <body>
+<a class="ticker ticker-wx" id="wx-ticker" href="https://www.msn.com/en-us/weather/forecast/in-Skopje,Skopje" target="_blank" rel="noopener noreferrer" aria-label="Skopje weather — full forecast on MSN Weather from Microsoft">
+  <span class="ticker-tag"><img class="ico" src="media/icons/msn.com.webp" alt="" width="32" height="32"><span class="wxi" id="wx-icon" aria-hidden="true"></span>Weather</span>
+  <span class="ticker-win"><span class="ticker-move" id="wx-move">
+    <span>Skopje weather</span><span>Full forecast on MSN Weather from Microsoft</span><span>Skopje weather</span><span>Full forecast on MSN Weather from Microsoft</span>
+  </span></span>
+</a>
 <a class="ticker ticker-nlb" href="https://www.nlb.mk/" target="_blank" rel="noopener noreferrer" aria-label="NLB Banka — nlb.mk">
   <span class="ticker-tag">NLB</span>
   <span class="ticker-win"><span class="ticker-move" aria-hidden="true">
@@ -278,6 +317,7 @@
     <span>Shop deals on everything at temu.com</span><span>Free-delivery offers and daily discounts</span><span>Shop deals on everything at temu.com</span><span>Free-delivery offers and daily discounts</span>
   </span></span>
 </a>
+<div class="news-tickers" id="news-tickers"></div>
 
 <header class="top">
   <div class="wrap">
@@ -482,6 +522,9 @@
           <a class="chip" href="https://www.unrealengine.com/" target="_blank" rel="noopener noreferrer">unrealengine.com</a>
         </div>
       </div>
+    </div>
+    <div class="chips wx-pick" id="wx-pick" role="group" aria-label="Weather on the 3D panels">
+      <span class="label">Weather</span>
     </div>
     <p class="muted small" style="margin-top:1rem">Dota 2 hero models and artwork © Valve Corporation, shown from Valve's own servers. The terrain animation is drawn live on this page. ringovinc.com isn't affiliated with Valve or Epic Games.</p>
   </section>
@@ -723,7 +766,13 @@
     if (!stage) return;
     const cdn = "https://cdn.cloudflare.steamstatic.com/apps/dota2/";
     const list = [["juggernaut", "Juggernaut"], ["invoker", "Invoker"], ["pudge", "Pudge"],
-      ["antimage", "Anti-Mage"], ["axe", "Axe"], ["phantom_assassin", "Phantom Assassin"]];
+      ["antimage", "Anti-Mage"], ["axe", "Axe"], ["phantom_assassin", "Phantom Assassin"],
+      ["crystal_maiden", "Crystal Maiden"], ["lina", "Lina"], ["sniper", "Sniper"], ["drow_ranger", "Drow Ranger"],
+      ["sven", "Sven"], ["earthshaker", "Earthshaker"], ["lion", "Lion"], ["zuus", "Zeus"],
+      ["windrunner", "Windranger"], ["queenofpain", "Queen of Pain"], ["nevermore", "Shadow Fiend"], ["slark", "Slark"],
+      ["tiny", "Tiny"], ["mirana", "Mirana"], ["legion_commander", "Legion Commander"], ["void_spirit", "Void Spirit"],
+      ["bristleback", "Bristleback"], ["faceless_void", "Faceless Void"], ["templar_assassin", "Templar Assassin"],
+      ["storm_spirit", "Storm Spirit"], ["ember_spirit", "Ember Spirit"], ["kunkka", "Kunkka"]];
     // Safari needs the HEVC file for see-through video; other browsers use WebM.
     const safari = /^((?!chrome|chromium|crios|fxios|edg|android).)*safari/i.test(navigator.userAgent);
     const vid = document.getElementById("hero-vid");
@@ -857,6 +906,204 @@
     document.addEventListener("visibilitychange", run);
   })();
 
+  // Banners scroll at the same reading speed whatever their length.
+  function tickerSpeed(move) {
+    requestAnimationFrame(() => { move.style.animationDuration = Math.max(20, move.scrollWidth / 2 / 55) + "s"; });
+  }
+
+  // News banners: CNN, BBC News and TIME.mk headlines, refreshed every 30 minutes by a GitHub Action.
+  (function news() {
+    const box = document.getElementById("news-tickers");
+    const sources = [
+      { key: "cnn", name: "CNN", home: "https://edition.cnn.com/", icon: "cnn.com" },
+      { key: "bbc", name: "BBC News", home: "https://www.bbc.com/news", icon: "bbc.co.uk" },
+      { key: "timemk", name: "TIME.mk", home: "https://time.mk/", icon: "time.mk" }
+    ];
+    const live = "https://raw.githubusercontent.com/4429j6vmn4-lgtm/ringovinc.com/news/news.json?t=" + Math.floor(Date.now() / 3e5);
+    const get = (url) => fetch(url).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+    get(live).catch(() => get("news.json")).then((data) => {
+      for (const s of sources) {
+        const items = (data[s.key] || []).filter((i) => /^https?:\/\//.test(i.link));
+        if (!items.length) continue;
+        const bar = document.createElement("div");
+        bar.className = "ticker ticker-" + s.key;
+        bar.setAttribute("role", "region");
+        bar.setAttribute("aria-label", s.name + " headlines");
+        const tag = document.createElement("a");
+        tag.className = "ticker-tag"; tag.href = s.home; tag.target = "_blank"; tag.rel = "noopener noreferrer";
+        tag.innerHTML = '<img class="ico" src="media/icons/' + s.icon + '.webp" alt="" width="32" height="32">';
+        tag.append(s.name);
+        const win = document.createElement("span"); win.className = "ticker-win";
+        const move = document.createElement("span"); move.className = "ticker-move";
+        for (const copy of [0, 1]) {
+          for (const item of items) {
+            const a = document.createElement("a");
+            a.href = item.link; a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = item.title;
+            if (copy) { a.tabIndex = -1; a.setAttribute("aria-hidden", "true"); }
+            move.appendChild(a);
+          }
+        }
+        win.appendChild(move); bar.append(tag, win); box.appendChild(bar);
+        tickerSpeed(move);
+      }
+    }).catch(() => {});
+  })();
+
+  // Skopje weather: live conditions from Open-Meteo in the Microsoft-blue banner, and matching weather on the 3D panels.
+  const wx = { live: "clear", pick: "live", listeners: [] };
+  wx.kind = () => (wx.pick === "live" ? wx.live : wx.pick);
+  (function weather() {
+    const kinds = (c) => c <= 1 ? "clear" : c <= 3 ? "cloudy" : c <= 48 ? "fog" : (c >= 71 && c <= 77) || c === 85 || c === 86 ? "snow" : c >= 95 ? "storm" : "rain";
+    const words = { 0: "clear sky", 1: "mainly clear", 2: "partly cloudy", 3: "overcast", 45: "fog", 48: "freezing fog",
+      51: "light drizzle", 53: "drizzle", 55: "heavy drizzle", 56: "freezing drizzle", 57: "freezing drizzle",
+      61: "light rain", 63: "rain", 65: "heavy rain", 66: "freezing rain", 67: "freezing rain",
+      71: "light snow", 73: "snow", 75: "heavy snow", 77: "snow grains", 80: "rain showers", 81: "rain showers", 82: "heavy showers",
+      85: "snow showers", 86: "heavy snow showers", 95: "thunderstorm", 96: "thunderstorm with hail", 99: "thunderstorm with hail" };
+    const icons = {
+      clear: '<i class="sun"></i>', night: '<i class="moon"></i>',
+      cloudy: '<i class="sun" style="transform:scale(.8)"></i><i class="cloud"></i>',
+      fog: '<i class="fog" style="top:.25rem"></i><i class="fog" style="top:.55rem;animation-delay:-1s"></i><i class="fog" style="top:.85rem;animation-delay:-2s"></i>',
+      rain: '<i class="cloud" style="top:.1rem;left:.15rem"></i><i class="drop" style="left:.4rem;top:.7rem"></i><i class="drop" style="left:.75rem;top:.7rem;animation-delay:-.3s"></i><i class="drop" style="left:1.1rem;top:.7rem;animation-delay:-.55s"></i>',
+      snow: '<i class="cloud" style="top:.1rem;left:.15rem"></i><i class="flake" style="left:.4rem;top:.7rem"></i><i class="flake" style="left:.8rem;top:.7rem;animation-delay:-.7s"></i><i class="flake" style="left:1.15rem;top:.7rem;animation-delay:-1.3s"></i>',
+      storm: '<i class="cloud" style="top:.1rem;left:.15rem"></i><i class="bolt" style="top:.6rem"></i><i class="drop" style="left:.35rem;top:.7rem"></i><i class="drop" style="left:1.1rem;top:.7rem;animation-delay:-.4s"></i>'
+    };
+    const icon = document.getElementById("wx-icon");
+    const move = document.getElementById("wx-move");
+    icon.innerHTML = icons.clear;
+    const url = "https://api.open-meteo.com/v1/forecast?latitude=41.9981&longitude=21.4254&timezone=Europe%2FSkopje&forecast_days=2"
+      + "&current=temperature_2m,apparent_temperature,weather_code,is_day,wind_speed_10m,relative_humidity_2m&daily=weather_code,temperature_2m_max,temperature_2m_min";
+    const deg = (n) => Math.round(n) + "°";
+    function load() {
+      fetch(url).then((r) => r.json()).then((d) => {
+        const c = d.current, day = d.daily;
+        const kind = kinds(c.weather_code);
+        wx.live = kind;
+        icon.innerHTML = kind === "clear" && !c.is_day ? icons.night : icons[kind];
+        const parts = [
+          "Skopje now " + deg(c.temperature_2m) + "C, " + (words[c.weather_code] || "—"),
+          "Feels like " + deg(c.apparent_temperature) + " · Wind " + Math.round(c.wind_speed_10m) + " km/h · Humidity " + c.relative_humidity_2m + "%",
+          "Today " + deg(day.temperature_2m_max[0]) + " / " + deg(day.temperature_2m_min[0]),
+          "Tomorrow " + deg(day.temperature_2m_max[1]) + " / " + deg(day.temperature_2m_min[1]) + ", " + (words[day.weather_code[1]] || ""),
+          "Full forecast on MSN Weather from Microsoft",
+          "Live data: Open-Meteo"
+        ];
+        move.innerHTML = "";
+        for (const copy of [0, 1]) for (const p of parts) { const s = document.createElement("span"); s.textContent = p; move.appendChild(s); }
+        tickerSpeed(move);
+        wx.listeners.forEach((f) => f());
+      }).catch(() => {});
+    }
+    load();
+    setInterval(() => { if (!document.hidden) load(); }, 15 * 60e3);
+  })();
+
+  // Weather effects drawn over the hero stage and the terrain.
+  (function weatherFx() {
+    const hosts = [document.getElementById("stage"), document.querySelector(".ue")].filter(Boolean);
+    const pickBox = document.getElementById("wx-pick");
+    const choices = [["live", "Live"], ["clear", "Clear"], ["cloudy", "Cloudy"], ["rain", "Rain"], ["snow", "Snow"], ["storm", "Storm"], ["fog", "Fog"]];
+    const names = { clear: "Clear", cloudy: "Cloudy", rain: "Rain", snow: "Snow", storm: "Storm", fog: "Fog" };
+    const buttons = choices.map(([k, label]) => {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "chip"; b.dataset.k = k; b.textContent = label;
+      b.setAttribute("aria-pressed", k === "live" ? "true" : "false");
+      b.addEventListener("click", () => { wx.pick = k; sync(); });
+      pickBox.appendChild(b);
+      return b;
+    });
+    function sync() {
+      for (const b of buttons) b.setAttribute("aria-pressed", b.dataset.k === wx.pick ? "true" : "false");
+      buttons[0].textContent = "Live: " + names[wx.live];
+      layers.forEach((l) => l.reset());
+    }
+    wx.listeners.push(sync);
+    const layers = hosts.map((host) => {
+      const canvas = document.createElement("canvas");
+      canvas.className = "wx"; canvas.setAttribute("aria-hidden", "true");
+      host.appendChild(canvas);
+      const ctx = canvas.getContext("2d");
+      let w = 0, h = 0, parts = [], flash = 0, raf = 0, last = 0, visible = false, kind = "";
+      function resize() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+        w = canvas.clientWidth; h = canvas.clientHeight;
+        canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        reset();
+      }
+      function make(k, anywhere) {
+        const r = Math.random;
+        if (k === "rain" || k === "storm") return { x: r() * w * 1.2, y: anywhere ? r() * h : -30, len: 10 + r() * 14, v: 520 + r() * 320 };
+        if (k === "snow") return { x: r() * w, y: anywhere ? r() * h : -6, s: 1 + r() * 2.4, v: 22 + r() * 40, p: r() * 6.28 };
+        if (k === "fog" || k === "cloudy") return { x: r() * w, y: k === "fog" ? h * (0.3 + r() * 0.7) : h * r() * 0.35, s: w * (0.2 + r() * 0.25), v: 6 + r() * 14 };
+        return { x: r() * w, y: anywhere ? r() * h : h + 5, s: 0.8 + r() * 1.6, v: 6 + r() * 12, p: r() * 6.28 };
+      }
+      function reset() {
+        kind = wx.kind();
+        const area = w * h;
+        const n = kind === "rain" ? area / 2200 : kind === "storm" ? area / 1500 : kind === "snow" ? area / 2600 : kind === "fog" ? 7 : kind === "cloudy" ? 5 : 24;
+        parts = Array.from({ length: Math.min(420, Math.round(n)) }, () => make(kind, true));
+        if (reduce) draw(0, 0);
+      }
+      function draw(t, dt) {
+        ctx.clearRect(0, 0, w, h);
+        if (kind === "rain" || kind === "storm") {
+          ctx.strokeStyle = "rgba(175,205,255,.5)"; ctx.lineWidth = 1; ctx.beginPath();
+          for (const q of parts) {
+            q.y += q.v * dt; q.x -= q.v * 0.18 * dt;
+            if (q.y > h) Object.assign(q, make(kind, false));
+            ctx.moveTo(q.x, q.y); ctx.lineTo(q.x + q.len * 0.18, q.y - q.len);
+          }
+          ctx.stroke();
+          if (kind === "storm") {
+            if (!reduce && Math.random() < 0.006) flash = 0.55;
+            if (flash > 0.01) { ctx.fillStyle = "rgba(220,230,255," + flash.toFixed(3) + ")"; ctx.fillRect(0, 0, w, h); flash *= 0.82; }
+          }
+        } else if (kind === "snow") {
+          ctx.fillStyle = "rgba(255,255,255,.85)";
+          for (const q of parts) {
+            q.y += q.v * dt; q.x += Math.sin(t / 900 + q.p) * 18 * dt;
+            if (q.y > h + 6) Object.assign(q, make(kind, false));
+            ctx.beginPath(); ctx.arc(q.x, q.y, q.s, 0, 6.283); ctx.fill();
+          }
+        } else if (kind === "fog" || kind === "cloudy") {
+          for (const q of parts) {
+            q.x += q.v * dt;
+            if (q.x - q.s > w) q.x = -q.s;
+            const g = ctx.createRadialGradient(q.x, q.y, 0, q.x, q.y, q.s);
+            const a = kind === "fog" ? 0.13 : 0.22, col = kind === "fog" ? "225,232,240" : "60,66,80";
+            g.addColorStop(0, "rgba(" + col + "," + a + ")"); g.addColorStop(1, "rgba(" + col + ",0)");
+            ctx.fillStyle = g; ctx.fillRect(q.x - q.s, q.y - q.s, q.s * 2, q.s * 2);
+          }
+        } else {
+          ctx.fillStyle = "rgba(255,214,140,.55)";
+          for (const q of parts) {
+            q.y -= q.v * dt; q.x += Math.sin(t / 1500 + q.p) * 6 * dt;
+            if (q.y < -5) Object.assign(q, make(kind, false));
+            ctx.globalAlpha = 0.35 + 0.35 * Math.sin(t / 700 + q.p);
+            ctx.beginPath(); ctx.arc(q.x, q.y, q.s, 0, 6.283); ctx.fill();
+          }
+          ctx.globalAlpha = 1;
+        }
+      }
+      function tick(t) {
+        raf = requestAnimationFrame(tick);
+        if (t - last < 33) return;
+        const dt = last ? Math.min(0.1, (t - last) / 1000) : 0.033;
+        last = t; draw(t, dt);
+      }
+      const run = () => {
+        cancelAnimationFrame(raf); last = 0;
+        if (visible && !document.hidden && !reduce) raf = requestAnimationFrame(tick);
+      };
+      if ("ResizeObserver" in window) new ResizeObserver(resize).observe(canvas); else { addEventListener("resize", resize); resize(); }
+      if ("IntersectionObserver" in window) new IntersectionObserver(([e]) => { visible = e.isIntersecting; run(); }).observe(host);
+      else { visible = true; run(); }
+      document.addEventListener("visibilitychange", run);
+      return { reset };
+    });
+    sync();
+  })();
+
   // A site icon on every small button.
   const iconFiles = ["paypal.com", "info-kod.mk", "maps.google.com", "maps.apple.com", "apps.apple.com", "play.google.com",
     "x.com", "linkedin.com", "youtube.com", "messenger.com", "mail.google.com", "nlb.mk", "temu.com", "wizzair.com"];
@@ -866,7 +1113,7 @@
   };
   function iconFor(link) {
     const href = link.getAttribute("href");
-    if (href.startsWith("#")) return null;
+    if (!href || href.startsWith("#")) return null;
     if (href.startsWith("sms:")) return { svg: svgIcons.sms };
     if (href.startsWith("mailto:")) return { file: "mail.google.com" };
     const url = new URL(link.href);
