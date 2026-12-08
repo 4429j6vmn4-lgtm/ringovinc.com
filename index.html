@@ -229,6 +229,55 @@
   .link-body .arrow { margin-left: auto; color: var(--muted); transition: transform .2s, color .2s; }
   .link:hover .arrow { color: var(--text); transform: translate(2px, -2px); }
 
+  /* Android apps: phone player with controls, details and PayPal */
+  .shop-apps { display: grid; gap: 1.5rem; align-items: start; }
+  @media (min-width: 860px) { .shop-apps { grid-template-columns: minmax(0, 20rem) 1fr; gap: 3rem; } }
+  .player { display: flex; flex-direction: column; align-items: center; gap: .9rem; }
+  .phone {
+    position: relative; width: min(100%, 17rem); aspect-ratio: 9/20; border-radius: 2.2rem; padding: .55rem;
+    background: linear-gradient(145deg, #2a2d36, #15171c); border: 1px solid var(--line-2);
+    box-shadow: 0 30px 60px -25px rgba(0,0,0,.9), inset 0 0 0 2px rgba(255,255,255,.04); outline: none;
+  }
+  .phone:focus-visible { box-shadow: 0 0 0 2px var(--accent), 0 30px 60px -25px rgba(0,0,0,.9); }
+  .phone.tv { width: min(100%, 30rem); aspect-ratio: 16/9; border-radius: .9rem; padding: .45rem; }
+  .phone-screen { position: relative; width: 100%; height: 100%; border-radius: 1.7rem; overflow: hidden; background: #000; touch-action: pan-y; }
+  .phone.tv .phone-screen { border-radius: .5rem; }
+  .phone-screen img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; opacity: 0; transition: opacity .45s ease, transform .45s ease; transform: scale(1.02); }
+  .phone-screen img.on { opacity: 1; transform: none; }
+  .phone::after { content: ""; position: absolute; top: 1rem; left: 50%; width: .55rem; height: .55rem; margin-left: -.275rem; border-radius: 50%; background: #05060a; box-shadow: 0 0 0 2px #1d2027; }
+  .phone.tv::after { display: none; }
+  .mock { position: absolute; inset: 0; padding: 2.4rem .9rem .9rem; background: #12141a; font-size: .68rem; line-height: 1.35; overflow: hidden; opacity: 0; transition: opacity .45s; }
+  .mock.on { opacity: 1; }
+  .mock b { display: block; font-size: .95rem; margin-bottom: .4rem; }
+  .mock .tabs { display: flex; gap: .8rem; border-bottom: 1px solid #2a2e38; margin-bottom: .6rem; color: var(--muted); }
+  .mock .tabs span:first-child { color: #7cc4ff; border-bottom: 2px solid #7cc4ff; padding-bottom: .3rem; }
+  .mock .row { display: flex; gap: .5rem; padding: .45rem .5rem; margin-bottom: .35rem; border-radius: .45rem; background: #1a1d25; }
+  .mock .row i { flex: none; width: .8rem; height: .8rem; margin-top: .1rem; border: 1.5px solid #6b7385; border-radius: .2rem; }
+  .mock .row.done i { background: #4cc38a; border-color: #4cc38a; }
+  .mock .row small { display: block; color: var(--muted); font-size: .6rem; }
+  .mock .note { position: absolute; left: .9rem; right: .9rem; bottom: .8rem; color: var(--muted); font-size: .58rem; text-align: center; }
+  .controls { display: flex; align-items: center; gap: .5rem; }
+  .ctl { width: 2.5rem; height: 2.5rem; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; border: 1px solid var(--line-2); background: var(--surface); color: var(--text); cursor: pointer; font: inherit; font-size: .95rem; transition: border-color .2s, background-color .2s; }
+  .ctl:hover { border-color: var(--muted); background: var(--surface-2); }
+  .dots { display: flex; gap: .35rem; }
+  .dots button { width: .5rem; height: .5rem; padding: 0; border: 0; border-radius: 999px; background: var(--line-2); cursor: pointer; transition: width .3s, background-color .3s; }
+  .dots button[aria-current="true"] { width: 1.3rem; background: var(--accent); }
+  .shot-count { font-size: .8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .app-info h3 { font-size: clamp(1.6rem, 3.4vw, 2.2rem); letter-spacing: -0.03em; margin-top: .3rem; }
+  .app-info .tagline { margin-top: .6rem; color: var(--muted); max-width: 34rem; }
+  .app-info ul { margin: 1rem 0 0; padding-left: 1.1rem; }
+  .app-info li { margin: .25rem 0; }
+  .buy { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; margin-top: 1.4rem; }
+  .price { font-size: 1.6rem; font-weight: 700; letter-spacing: -0.02em; }
+  .price small { font-size: .8rem; font-weight: 500; color: var(--muted); margin-left: .3rem; }
+  .app-pick { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: .5rem; margin-top: 2rem; }
+  .app-pick button { display: flex; align-items: center; gap: .55rem; padding: .45rem .6rem .45rem .45rem; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; font-size: .82rem; font-weight: 600; text-align: left; cursor: pointer; transition: border-color .2s, transform .25s; }
+  .app-pick button:hover { border-color: var(--line-2); transform: translateY(-2px); }
+  .app-pick button[aria-pressed="true"] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+  .app-pick img, .app-pick .ph { flex: none; width: 2rem; height: 2rem; border-radius: .5rem; object-fit: cover; object-position: top; background: #1b1e24; }
+  .app-info .swap { animation: enter .45s cubic-bezier(.2,.7,.2,1); }
+  @media (prefers-reduced-motion: reduce) { .phone-screen img, .mock { transition: none; } .app-info .swap { animation: none; } .app-pick button:hover { transform: none; } }
+
   /* Dota 2 heroes in 3D */
   .arena { display: grid; gap: 1rem; }
   .stage { position: relative; aspect-ratio: 4/5; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: #07080a; isolation: isolate; }
@@ -357,6 +406,7 @@
       <a href="#screen">Watch</a>
       <a href="#fly">Fly</a>
       <a href="#listen">Listen</a>
+      <a href="#apps">Apps</a>
       <a href="#play">Heroes</a>
       <a href="#about">About</a>
       <a href="#work">Work</a>
@@ -530,6 +580,42 @@
         </span>
       </a>
     </div>
+  </section>
+
+  <section id="apps" aria-label="Android apps by Dino Ringov">
+    <div class="head">
+      <div>
+        <p class="label">Android apps</p>
+        <h2 style="margin-top:.4rem">Apps I built</h2>
+        <p class="muted">Preview each app on the phone below, then buy it with PayPal. After payment I email you the APK with install steps.</p>
+      </div>
+    </div>
+    <div class="shop-apps">
+      <div class="player">
+        <div class="phone" id="phone" tabindex="0" role="group" aria-roledescription="carousel" aria-label="App screenshots. Use the arrow keys to move.">
+          <div class="phone-screen" id="phone-screen" aria-live="polite"></div>
+        </div>
+        <div class="controls">
+          <button class="ctl" type="button" id="shot-prev" aria-label="Previous screen">‹</button>
+          <button class="ctl" type="button" id="shot-play" aria-label="Pause the preview">❚❚</button>
+          <button class="ctl" type="button" id="shot-next" aria-label="Next screen">›</button>
+        </div>
+        <div class="dots" id="shot-dots"></div>
+        <span class="shot-count" id="shot-count"></span>
+      </div>
+      <div class="app-info" id="app-info">
+        <p class="label" id="app-kind">Android app</p>
+        <h3 id="app-name"></h3>
+        <p class="tagline" id="app-tagline"></p>
+        <ul id="app-features"></ul>
+        <div class="buy">
+          <span class="price">$50<small>USD · one-time</small></span>
+          <a class="pay" id="app-buy" href="#" target="_blank" rel="noopener noreferrer">Buy with PayPal</a>
+        </div>
+        <p class="muted small" style="margin-top:1rem">Pay with PayPal, then I send the APK to your PayPal email, usually within a day. Android 8 or newer; you allow "install unknown apps" once. Questions: <a href="mailto:dinoringov@gmail.com">dinoringov@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="app-pick" id="app-pick" role="group" aria-label="Choose an app"></div>
   </section>
 
   <section id="play" aria-label="Dota 2 heroes in 3D and real-time 3D">
@@ -806,6 +892,112 @@
     const tickClock = () => { clock.textContent = time.format(new Date()); };
     tickClock();
     setInterval(tickClock, 15000);
+  })();
+
+  // Android apps: a phone that plays each app's real screenshots, with controls, and a PayPal Buy button per app.
+  (function apps() {
+    const list = [
+      { id: "ai", name: "Dino Ringov AI", tag: "Chat with Claude on your phone, using your own Anthropic API key.",
+        features: ["Chat with Claude Opus 5.5", "Your API key stays on your phone", "Clear the chat with one tap"], shots: ["ai-1"] },
+      { id: "beatpad", name: "Beat Pad", tag: "A 16-step drum machine: kick, snare, clap and hi-hat, synthesised on the phone.",
+        features: ["House, Techno, Breakbeat and Hip-hop patterns", "Tempo, swing and volume for each drum", "No samples or internet needed"], shots: ["beatpad-1", "beatpad-2"] },
+      { id: "dodge", name: "Neon Dodge", kind: "Android game", tag: "Drag to steer, dodge the pink blocks, catch the gold stars for +5.",
+        features: ["One-finger controls", "Your best score is kept"], shots: ["dodge-1", "dodge-2", "dodge-3"] },
+      { id: "music", name: "Dino Ringov Music", tag: "Your own library of mixes and tracks from YouTube, SoundCloud and Mixcloud links.",
+        features: ["Add any link", "Filter by YouTube, SoundCloud or Mixcloud"], shots: ["music-1"] },
+      { id: "search", name: "Quick Search", tag: "One box to search the web, images, YouTube, maps, translations and news.",
+        features: ["Six places to search from one box", "Recent searches stay on your phone"], shots: ["search-1"] },
+      { id: "security", name: "Dino Ringov Security", tag: "A step-by-step security checklist for your accounts, phone and home Wi-Fi, plus a password check.",
+        features: ["Checklist: 2-step sign-in, passkeys, screen lock, updates, Wi-Fi, backups", "Password check tab", "Blocks screenshots so nothing private leaks"], mock: true },
+      { id: "study", name: "Study Planner", tag: "Track study hours per course against a weekly goal.",
+        features: ["Weekly hours goal and streak", "Log +25 min or +1 h with one tap, with undo", "A shortcut to your course website"], shots: ["study-1", "study-2"] },
+      { id: "tourclock", name: "Tour Clock", tag: "The local time in every city on your tour. Slide to plan a set time everywhere at once.",
+        features: ["Add any city", "Slide to see a future time in all cities"], shots: ["tourclock-1"] },
+      { id: "setlist", name: "Setlist Builder", tag: "Four DJ tools in one app: setlist builder, BPM tools, gig checklist and gig fee calculator.",
+        features: ["Setlists with BPM and Camelot key matching", "Tap tempo, delay and reverb times, pitch matching", "Gig packing checklist and booking quotes with travel and VAT"],
+        shots: ["setlist-1", "setlist-2", "setlist-3", "setlist-4", "setlist-5"] },
+      { id: "tv", name: "Dino Ringov TV", kind: "Android TV app", tag: "The DinoRingovAI channel on Android TV and Google TV: tech house, deep house and minimal sets on the big screen.",
+        features: ["Built for Android TV and Google TV", "One tap to the DinoRingovAI channel", "No sign-in needed to watch"], shots: ["tv-1", "tv-2"], tv: true, icon: "tv-icon" }
+    ];
+    const securityMock = '<div class="mock on"><b>Dino Ringov Security</b><div class="tabs"><span>Checklist</span><span>Password check</span></div>'
+      + [["Two-step sign-in on your main email", "Your email resets every other password.", 1], ["Use a password manager", "A different long password for every site.", 1],
+         ["Switch to passkeys where offered", "They can't be phished or reused.", 0], ["Screen lock with a 6+ digit PIN", "", 1],
+         ["Install system and app updates", "Most attacks use holes an update already fixed.", 0], ["Turn on Find My Device", "", 0],
+         ["Use WPA2 or WPA3 on home Wi-Fi", "", 0], ["Back up photos and files", "", 0]]
+        .map(([t, s, d]) => '<div class="row' + (d ? " done" : "") + '"><i></i><span>' + t + (s ? "<small>" + s + "</small>" : "") + "</span></div>").join("")
+      + '<p class="note">Illustration: the app blocks screenshots for your privacy.</p></div>';
+    const $ = (id) => document.getElementById(id);
+    const phone = $("phone"), screen = $("phone-screen"), dots = $("shot-dots"), count = $("shot-count"), pick = $("app-pick"), info = $("app-info");
+    const playBtn = $("shot-play");
+    let app = list[0], i = 0, playing = !reduce, timer = 0, visible = false;
+    const pay = (a) => "https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=U64LS73HTUZG4&currency_code=USD&amount=50.00&no_shipping=1&item_name="
+      + encodeURIComponent(a.name + " — Android app (APK) by Dino Ringov");
+
+    function show(n) {
+      const total = app.mock ? 1 : app.shots.length;
+      i = (n + total) % total;
+      [...screen.children].forEach((el, k) => el.classList.toggle("on", k === i));
+      [...dots.children].forEach((d, k) => d.setAttribute("aria-current", k === i ? "true" : "false"));
+      count.textContent = (i + 1) + " / " + total;
+    }
+    function load(a) {
+      app = a;
+      phone.classList.toggle("tv", !!a.tv);
+      screen.innerHTML = ""; dots.innerHTML = "";
+      if (a.mock) screen.innerHTML = securityMock;
+      else a.shots.forEach((s, k) => {
+        const img = new Image();
+        img.src = "media/apps/" + s + ".webp"; img.alt = a.name + " screen " + (k + 1); img.decoding = "async";
+        if (k > 0) img.loading = "lazy";
+        screen.appendChild(img);
+        const d = document.createElement("button");
+        d.type = "button"; d.setAttribute("aria-label", "Screen " + (k + 1));
+        d.addEventListener("click", () => { show(k); restart(); });
+        dots.appendChild(d);
+      });
+      $("app-kind").textContent = a.kind || "Android app";
+      $("app-name").textContent = a.name;
+      $("app-tagline").textContent = a.tag;
+      $("app-features").innerHTML = "";
+      for (const f of a.features) { const li = document.createElement("li"); li.textContent = f; $("app-features").appendChild(li); }
+      $("app-buy").href = pay(a);
+      $("app-buy").setAttribute("aria-label", "Buy " + a.name + " with PayPal for 50 US dollars");
+      info.classList.remove("swap"); void info.offsetWidth; info.classList.add("swap");
+      for (const b of pick.children) b.setAttribute("aria-pressed", b.dataset.id === a.id ? "true" : "false");
+      show(0); restart();
+    }
+    function restart() {
+      clearInterval(timer);
+      if (playing && visible && !document.hidden) timer = setInterval(() => show(i + 1), 3200);
+      playBtn.textContent = playing ? "❚❚" : "▶";
+      playBtn.setAttribute("aria-label", playing ? "Pause the preview" : "Play the preview");
+    }
+    $("shot-prev").addEventListener("click", () => { show(i - 1); restart(); });
+    $("shot-next").addEventListener("click", () => { show(i + 1); restart(); });
+    playBtn.addEventListener("click", () => { playing = !playing; restart(); });
+    phone.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowLeft") { show(i - 1); restart(); e.preventDefault(); }
+      if (e.key === "ArrowRight") { show(i + 1); restart(); e.preventDefault(); }
+      if (e.key === " ") { playing = !playing; restart(); e.preventDefault(); }
+    });
+    let sx = null;
+    screen.addEventListener("pointerdown", (e) => { sx = e.clientX; });
+    screen.addEventListener("pointerup", (e) => { if (sx !== null && Math.abs(e.clientX - sx) > 30) { show(i + (e.clientX < sx ? 1 : -1)); restart(); } sx = null; });
+    phone.addEventListener("mouseenter", () => clearInterval(timer));
+    phone.addEventListener("mouseleave", restart);
+    for (const a of list) {
+      const b = document.createElement("button");
+      b.type = "button"; b.dataset.id = a.id;
+      const thumb = a.icon || (a.shots ? a.shots[0] : "");
+      b.innerHTML = thumb ? '<img src="media/apps/' + thumb + '.webp" alt="" width="64" height="64" loading="lazy" decoding="async">' : '<span class="ph" style="background:#1a2a3a"></span>';
+      b.append(a.name);
+      b.addEventListener("click", () => load(a));
+      pick.appendChild(b);
+    }
+    if ("IntersectionObserver" in window) new IntersectionObserver(([e]) => { visible = e.isIntersecting; restart(); }).observe(phone);
+    else visible = true;
+    document.addEventListener("visibilitychange", restart);
+    load(list[0]);
   })();
 
   // Dota 2 heroes: the official animated 3D renders, one at a time, only while the stage is on screen.
