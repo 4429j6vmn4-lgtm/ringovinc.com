@@ -87,6 +87,12 @@
   @keyframes drift { from { transform: translateX(-2px); } to { transform: translateX(2px); } }
   @keyframes fall { from { transform: translateY(-2px); opacity: 1; } to { transform: translateY(6px); opacity: 0; } }
   @keyframes bolt { 0%, 70%, 100% { opacity: 0; } 72%, 78% { opacity: 1; } }
+  /* Full-page weather wallpaper */
+  #wall { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+  .wall-info { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; margin-top: 1.75rem; font-size: .9rem; color: var(--muted); }
+  .wall-info #wall-text { color: var(--text); }
+  .wall-info button { font: inherit; color: var(--text); cursor: pointer; }
+  .wall-info button:disabled { cursor: default; opacity: .7; }
   /* Weather effects over the 3D panels */
   .wx { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; }
   .wx-pick { margin-top: 1rem; align-items: center; }
@@ -234,9 +240,29 @@
     animation: clash 7s ease-in-out infinite alternate;
   }
   .stage::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(to top, rgba(7,8,10,.95), rgba(7,8,10,.4) 35%, transparent 60%); }
-  #hero-vid { position: absolute; left: 50%; bottom: 0; height: 100%; width: 100%; object-fit: contain; object-position: 50% 100%; transform: translateX(-50%); transition: opacity .5s; }
-  @media (min-width: 560px) { #hero-vid { left: auto; right: -4%; width: 75%; transform: none; } }
+  /* 3D hero: the rig tilts with the pointer, the spin layer plays the entrance, the video sways like a turntable */
+  .stage { perspective: 1100px; perspective-origin: 60% 45%; }
+  .stage-bg { translate: var(--px, 0) var(--py, 0); transition: translate .6s cubic-bezier(.2,.7,.2,1); }
+  .hero-rig { position: absolute; inset: 0; pointer-events: none; transform-style: preserve-3d;
+    transform: rotateY(var(--ry, 0deg)) rotateX(var(--rx, 0deg)); transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+  .hero-spin { position: absolute; inset: 0; transform-style: preserve-3d; transform-origin: 62% 80%; }
+  .hero-spin.enter { animation: heroIn 1s cubic-bezier(.2,.75,.25,1) both; }
+  .hero-shadow { position: absolute; left: 50%; bottom: 3%; width: 46%; height: 9%; margin-left: -23%; border-radius: 50%;
+    background: radial-gradient(closest-side, rgba(0,0,0,.75), transparent); transform: rotateX(70deg); animation: shadowSway 7s ease-in-out infinite; }
+  #hero-vid { position: absolute; left: 0; bottom: 0; height: 100%; width: 100%; object-fit: contain; object-position: 50% 100%;
+    transition: opacity .5s; transform-origin: 50% 100%; animation: heroSway 7s ease-in-out infinite; filter: drop-shadow(0 18px 24px rgba(0,0,0,.55)); }
+  @media (min-width: 560px) {
+    #hero-vid { left: auto; right: -4%; width: 75%; }
+    .hero-shadow { left: 62%; width: 34%; margin-left: -17%; }
+  }
   #hero-vid.loading { opacity: 0; }
+  @keyframes heroSway { 0%, 100% { transform: rotateY(-9deg) translateY(0); } 50% { transform: rotateY(9deg) translateY(-8px); } }
+  @keyframes shadowSway { 0%, 100% { transform: rotateX(70deg) translateX(-4%) scale(1); } 50% { transform: rotateX(70deg) translateX(4%) scale(.9); } }
+  @keyframes heroIn {
+    from { transform: translateZ(-420px) rotateY(-75deg) scale(.85); opacity: 0; filter: blur(6px); }
+    60% { opacity: 1; filter: none; }
+    to { transform: none; opacity: 1; }
+  }
   .sparks span {
     position: absolute; bottom: -8px; left: var(--x); width: var(--s); height: var(--s); border-radius: 50%; z-index: 0; pointer-events: none;
     background: #ffb36b; box-shadow: 0 0 8px 2px rgba(255,140,60,.8); opacity: 0;
@@ -249,7 +275,8 @@
   .stage-info .chip { background: rgba(20,22,27,.75); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
   .roster { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.4rem, 1fr)); gap: .5rem; align-content: start; }
   @media (min-width: 700px) { .roster { grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr)); } }
-  .hero-btn { padding: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface); color: var(--text); font: inherit; text-align: left; cursor: pointer; transition: border-color .2s; }
+  .hero-btn { padding: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface); color: var(--text); font: inherit; text-align: left; cursor: pointer; transition: border-color .2s, transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s; }
+  .hero-btn:hover { transform: perspective(600px) rotateX(10deg) translateY(-4px); box-shadow: 0 14px 24px -12px rgba(0,0,0,.8); }
   .hero-btn img { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; transition: transform .4s; }
   .hero-btn span { display: block; padding: .35rem .5rem; font-size: .78rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .hero-btn:hover { border-color: var(--line-2); }
@@ -265,7 +292,10 @@
   @keyframes kenburns { from { transform: scale(1.04); } to { transform: scale(1.18) translate(-2%, 1%); } }
   @keyframes clash { to { opacity: .55; } }
   @keyframes sparkrise { 0% { transform: translate(0, 0); opacity: 0; } 12% { opacity: 1; } 100% { transform: translate(var(--dx), -480px); opacity: 0; } }
-  @media (prefers-reduced-motion: reduce) { .stage-bg, .stage::before, .sparks span, .stage-info h3.swap { animation: none; } }
+  @media (prefers-reduced-motion: reduce) {
+    .stage-bg, .stage::before, .sparks span, .stage-info h3.swap, #hero-vid, .hero-shadow, .hero-spin.enter { animation: none; }
+    .hero-rig { transform: none; } .hero-btn:hover { transform: none; }
+  }
 
   /* About, skills, work */
   .about { display: grid; gap: 2rem; }
@@ -299,6 +329,7 @@
 </style>
 </head>
 <body>
+<canvas id="wall" aria-hidden="true"></canvas>
 <a class="ticker ticker-wx" id="wx-ticker" href="https://www.msn.com/en-us/weather/forecast/in-Skopje,Skopje" target="_blank" rel="noopener noreferrer" aria-label="Skopje weather — full forecast on MSN Weather from Microsoft">
   <span class="ticker-tag"><img class="ico" src="media/icons/msn.com.webp" alt="" width="32" height="32"><span class="wxi" id="wx-icon" aria-hidden="true"></span>Weather</span>
   <span class="ticker-win"><span class="ticker-move" id="wx-move">
@@ -345,6 +376,12 @@
     <div class="chips">
       <a class="btn" href="#screen">Watch DinoRingovAI</a>
       <a class="sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe</a>
+    </div>
+    <div class="wall-info" aria-live="polite">
+      <span class="label">Weather wallpaper</span>
+      <span id="wall-text">Loading your weather…</span>
+      <button class="chip" type="button" id="wall-locate">Use my location</button>
+      <a class="chip" id="wall-accu" href="https://www.accuweather.com/en/search-locations?query=Skopje" target="_blank" rel="noopener noreferrer"><img class="ico" src="media/icons/accuweather.com.webp" alt="" width="32" height="32">AccuWeather forecast</a>
     </div>
   </div>
 
@@ -509,7 +546,12 @@
           srcset="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/capsule_616x353.jpg 616w, https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/library_hero.jpg 1920w"
           sizes="(min-width: 900px) 52rem, 100vw" alt="" loading="lazy" decoding="async">
         <span class="sparks" id="sparks" aria-hidden="true"></span>
-        <video id="hero-vid" class="loading" muted loop playsinline preload="none" aria-hidden="true"></video>
+        <div class="hero-rig" id="hero-rig" aria-hidden="true">
+          <div class="hero-spin" id="hero-spin">
+            <span class="hero-shadow"></span>
+            <video id="hero-vid" class="loading" muted loop playsinline preload="none"></video>
+          </div>
+        </div>
         <div class="stage-info">
           <p class="label">Dota 2 hero</p>
           <h3 id="hero-name">Juggernaut</h3>
@@ -796,6 +838,25 @@
       vid.src = cdn + "videos/dota_react/heroes/renders/" + hero[0] + (safari ? ".mov" : ".webm");
       if (visible && !reduce) vid.play().catch(() => {});
     }
+    // 3D: the hero spins in when its video is ready, tilts toward the pointer, and the background moves the other way.
+    const spin = document.getElementById("hero-spin");
+    vid.addEventListener("loadeddata", () => { spin.classList.remove("enter"); void spin.offsetWidth; spin.classList.add("enter"); });
+    if (!reduce && matchMedia("(hover: hover) and (pointer: fine)").matches) {
+      let pending = 0;
+      stage.addEventListener("pointermove", (e) => {
+        if (pending) return;
+        pending = requestAnimationFrame(() => {
+          pending = 0;
+          const r = stage.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+          stage.style.setProperty("--ry", (x * 26).toFixed(2) + "deg");
+          stage.style.setProperty("--rx", (-y * 10).toFixed(2) + "deg");
+          stage.style.setProperty("--px", (-x * 24).toFixed(1) + "px");
+          stage.style.setProperty("--py", (-y * 14).toFixed(1) + "px");
+        });
+      });
+      stage.addEventListener("pointerleave", () => { for (const p of ["--ry", "--rx", "--px", "--py"]) stage.style.removeProperty(p); });
+    }
     vid.addEventListener("loadeddata", () => vid.classList.remove("loading"));
     for (const hero of list) {
       const b = document.createElement("button");
@@ -955,8 +1016,10 @@
     }).catch(() => {});
   })();
 
-  // Skopje weather: live conditions from Open-Meteo in the Microsoft-blue banner, and matching weather on the 3D panels.
-  const wx = { live: "clear", pick: "live", listeners: [] };
+  // Weather where the visitor is: a first guess from the browser's time zone (no prompt), the exact spot if they
+  // press "Use my location", Skopje otherwise. Live conditions come from Open-Meteo and drive the Microsoft-blue
+  // banner, the full-page weather wallpaper and the effects on the 3D panels.
+  const wx = { live: "clear", day: true, pick: "live", listeners: [], place: { name: "Skopje", lat: 41.9981, lon: 21.4254, exact: false } };
   wx.kind = () => (wx.pick === "live" ? wx.live : wx.pick);
   (function weather() {
     const kinds = (c) => c <= 1 ? "clear" : c <= 3 ? "cloudy" : c <= 48 ? "fog" : (c >= 71 && c <= 77) || c === 85 || c === 86 ? "snow" : c >= 95 ? "storm" : "rain";
@@ -975,18 +1038,35 @@
     };
     const icon = document.getElementById("wx-icon");
     const move = document.getElementById("wx-move");
+    const banner = document.getElementById("wx-ticker");
+    const wallText = document.getElementById("wall-text");
+    const accu = document.getElementById("wall-accu");
+    const locate = document.getElementById("wall-locate");
     icon.innerHTML = icons.clear;
-    const url = "https://api.open-meteo.com/v1/forecast?latitude=41.9981&longitude=21.4254&timezone=Europe%2FSkopje&forecast_days=2"
-      + "&current=temperature_2m,apparent_temperature,weather_code,is_day,wind_speed_10m,relative_humidity_2m&daily=weather_code,temperature_2m_max,temperature_2m_min";
     const deg = (n) => Math.round(n) + "°";
+    let seq = 0;
+
+    function links() {
+      const p = wx.place;
+      const q = p.exact ? p.lat.toFixed(3) + "," + p.lon.toFixed(3) : p.name;
+      accu.href = "https://www.accuweather.com/en/search-locations?query=" + encodeURIComponent(q);
+      banner.href = p.exact ? "https://www.msn.com/en-us/weather/forecast" : "https://www.msn.com/en-us/weather/forecast/in-" + encodeURIComponent(p.name);
+      banner.setAttribute("aria-label", p.name + " weather — full forecast on MSN Weather from Microsoft");
+    }
     function load() {
+      const p = wx.place, mine = ++seq;
+      const url = "https://api.open-meteo.com/v1/forecast?latitude=" + p.lat.toFixed(4) + "&longitude=" + p.lon.toFixed(4) + "&timezone=auto&forecast_days=2"
+        + "&current=temperature_2m,apparent_temperature,weather_code,is_day,wind_speed_10m,relative_humidity_2m&daily=weather_code,temperature_2m_max,temperature_2m_min";
+      links();
       fetch(url).then((r) => r.json()).then((d) => {
+        if (mine !== seq) return;
         const c = d.current, day = d.daily;
         const kind = kinds(c.weather_code);
-        wx.live = kind;
+        wx.live = kind; wx.day = !!c.is_day;
         icon.innerHTML = kind === "clear" && !c.is_day ? icons.night : icons[kind];
+        const now = p.name + " now " + deg(c.temperature_2m) + "C, " + (words[c.weather_code] || "—");
         const parts = [
-          "Skopje now " + deg(c.temperature_2m) + "C, " + (words[c.weather_code] || "—"),
+          now,
           "Feels like " + deg(c.apparent_temperature) + " · Wind " + Math.round(c.wind_speed_10m) + " km/h · Humidity " + c.relative_humidity_2m + "%",
           "Today " + deg(day.temperature_2m_max[0]) + " / " + deg(day.temperature_2m_min[0]),
           "Tomorrow " + deg(day.temperature_2m_max[1]) + " / " + deg(day.temperature_2m_min[1]) + ", " + (words[day.weather_code[1]] || ""),
@@ -994,18 +1074,46 @@
           "Live data: Open-Meteo"
         ];
         move.innerHTML = "";
-        for (const copy of [0, 1]) for (const p of parts) { const s = document.createElement("span"); s.textContent = p; move.appendChild(s); }
+        for (const copy of [0, 1]) for (const t of parts) { const s = document.createElement("span"); s.textContent = t; move.appendChild(s); }
         tickerSpeed(move);
+        wallText.textContent = now;
         wx.listeners.forEach((f) => f());
       }).catch(() => {});
     }
+    function exact() {
+      if (!navigator.geolocation) return;
+      locate.textContent = "Finding you…";
+      navigator.geolocation.getCurrentPosition((pos) => {
+        wx.place = { name: "Your location", lat: pos.coords.latitude, lon: pos.coords.longitude, exact: true };
+        locate.textContent = "Using your location";
+        locate.disabled = true;
+        load();
+      }, () => { locate.textContent = "Use my location"; }, { maximumAge: 30 * 60e3, timeout: 15000 });
+    }
+    // First guess: the city in the browser's time zone, e.g. Europe/Berlin → Berlin.
+    function guess() {
+      let tz = "";
+      try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
+      const city = tz.includes("/") ? tz.split("/").pop().replace(/_/g, " ") : "";
+      if (!city || tz === "Europe/Skopje") return Promise.resolve();
+      return fetch("https://geocoding-api.open-meteo.com/v1/search?count=1&language=en&name=" + encodeURIComponent(city))
+        .then((r) => r.json()).then((g) => {
+          const hit = g.results && g.results[0];
+          if (hit && hit.timezone === tz && !wx.place.exact) wx.place = { name: hit.name, lat: hit.latitude, lon: hit.longitude, exact: false };
+        }).catch(() => {});
+    }
+    locate.addEventListener("click", exact);
     load();
+    guess().then(() => { if (wx.place.name !== "Skopje") load(); });
+    // Visitors who already allowed location get their exact spot without being asked again.
+    if (navigator.permissions && navigator.geolocation) {
+      navigator.permissions.query({ name: "geolocation" }).then((s) => { if (s.state === "granted") exact(); }).catch(() => {});
+    }
     setInterval(() => { if (!document.hidden) load(); }, 15 * 60e3);
   })();
 
-  // Weather effects drawn over the hero stage and the terrain.
+  // Weather effects: over the hero stage, over the terrain, and as a full-page wallpaper with a sky to match.
   (function weatherFx() {
-    const hosts = [document.getElementById("stage"), document.querySelector(".ue")].filter(Boolean);
     const pickBox = document.getElementById("wx-pick");
     const choices = [["live", "Live"], ["clear", "Clear"], ["cloudy", "Cloudy"], ["rain", "Rain"], ["snow", "Snow"], ["storm", "Storm"], ["fog", "Fog"]];
     const names = { clear: "Clear", cloudy: "Cloudy", rain: "Rain", snow: "Snow", storm: "Storm", fog: "Fog" };
@@ -1017,20 +1125,25 @@
       pickBox.appendChild(b);
       return b;
     });
+    const layers = [];
     function sync() {
       for (const b of buttons) b.setAttribute("aria-pressed", b.dataset.k === wx.pick ? "true" : "false");
       buttons[0].textContent = "Live: " + names[wx.live];
       layers.forEach((l) => l.reset());
     }
     wx.listeners.push(sync);
-    const layers = hosts.map((host) => {
-      const canvas = document.createElement("canvas");
-      canvas.className = "wx"; canvas.setAttribute("aria-hidden", "true");
-      host.appendChild(canvas);
+
+    // Sky colours for the wallpaper, top of the page fading into the site's background.
+    const skies = {
+      clear: ["#103a66", "#0a1d3a"], clearNight: ["#0b1030", "#0a0d1c"], cloudy: ["#26303d", "#141a22"], cloudyNight: ["#161a22", "#0f1218"],
+      rain: ["#142636", "#0e1822"], snow: ["#2a3646", "#161e29"], storm: ["#1d1838", "#0f0d1e"], fog: ["#2b3036", "#171a1e"]
+    };
+
+    function layer(canvas, host, opts) {
       const ctx = canvas.getContext("2d");
-      let w = 0, h = 0, parts = [], flash = 0, raf = 0, last = 0, visible = false, kind = "";
+      let w = 0, h = 0, parts = [], stars = [], flash = 0, raf = 0, last = 0, visible = !host, kind = "";
       function resize() {
-        const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+        const dpr = Math.min(window.devicePixelRatio || 1, opts.wall ? 1 : 1.5);
         w = canvas.clientWidth; h = canvas.clientHeight;
         canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -1045,13 +1158,33 @@
       }
       function reset() {
         kind = wx.kind();
-        const area = w * h;
-        const n = kind === "rain" ? area / 2200 : kind === "storm" ? area / 1500 : kind === "snow" ? area / 2600 : kind === "fog" ? 7 : kind === "cloudy" ? 5 : 24;
-        parts = Array.from({ length: Math.min(420, Math.round(n)) }, () => make(kind, true));
-        if (reduce) draw(0, 0);
+        const area = w * h * opts.density;
+        const n = kind === "rain" ? area / 2200 : kind === "storm" ? area / 1500 : kind === "snow" ? area / 2600 : kind === "fog" ? 7 : kind === "cloudy" ? 5 : 24 * opts.density;
+        parts = Array.from({ length: Math.min(opts.max, Math.round(n)) }, () => make(kind, true));
+        stars = opts.wall ? Array.from({ length: 90 }, () => ({ x: Math.random(), y: Math.random() * 0.6, s: Math.random() * 1.2 + 0.3, p: Math.random() * 6.28 })) : [];
+        draw(last || 0, 0);
+      }
+      function sky(t) {
+        const night = !wx.day && (kind === "clear" || kind === "cloudy");
+        const [top, mid] = skies[kind + (night ? "Night" : "")] || skies[kind];
+        const g = ctx.createLinearGradient(0, 0, 0, h);
+        g.addColorStop(0, top); g.addColorStop(0.45, mid); g.addColorStop(1, "#0d0e11");
+        ctx.globalAlpha = 1; ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+        if (kind === "clear" && wx.day) {
+          const sun = ctx.createRadialGradient(w * 0.82, h * 0.08, 0, w * 0.82, h * 0.08, Math.max(w, h) * 0.45);
+          sun.addColorStop(0, "rgba(255,210,140,.35)"); sun.addColorStop(1, "rgba(255,190,110,0)");
+          ctx.fillStyle = sun; ctx.fillRect(0, 0, w, h);
+        }
+        if (night) {
+          ctx.fillStyle = "#fff";
+          for (const s of stars) { ctx.globalAlpha = 0.35 + 0.35 * Math.sin(t / 900 + s.p); ctx.fillRect(s.x * w, s.y * h, s.s, s.s); }
+          ctx.globalAlpha = 1;
+        }
       }
       function draw(t, dt) {
         ctx.clearRect(0, 0, w, h);
+        if (opts.wall) sky(t);
+        ctx.globalAlpha = opts.alpha;
         if (kind === "rain" || kind === "storm") {
           ctx.strokeStyle = "rgba(175,205,255,.5)"; ctx.lineWidth = 1; ctx.beginPath();
           for (const q of parts) {
@@ -1061,7 +1194,7 @@
           }
           ctx.stroke();
           if (kind === "storm") {
-            if (!reduce && Math.random() < 0.006) flash = 0.55;
+            if (!reduce && dt && Math.random() < 0.006) flash = opts.wall ? 0.25 : 0.55;
             if (flash > 0.01) { ctx.fillStyle = "rgba(220,230,255," + flash.toFixed(3) + ")"; ctx.fillRect(0, 0, w, h); flash *= 0.82; }
           }
         } else if (kind === "snow") {
@@ -1076,20 +1209,21 @@
             q.x += q.v * dt;
             if (q.x - q.s > w) q.x = -q.s;
             const g = ctx.createRadialGradient(q.x, q.y, 0, q.x, q.y, q.s);
-            const a = kind === "fog" ? 0.13 : 0.22, col = kind === "fog" ? "225,232,240" : "60,66,80";
+            const a = kind === "fog" ? 0.13 : 0.22, col = kind === "fog" ? "225,232,240" : opts.wall ? "120,130,150" : "60,66,80";
             g.addColorStop(0, "rgba(" + col + "," + a + ")"); g.addColorStop(1, "rgba(" + col + ",0)");
             ctx.fillStyle = g; ctx.fillRect(q.x - q.s, q.y - q.s, q.s * 2, q.s * 2);
           }
         } else {
           ctx.fillStyle = "rgba(255,214,140,.55)";
+          const base = ctx.globalAlpha;
           for (const q of parts) {
             q.y -= q.v * dt; q.x += Math.sin(t / 1500 + q.p) * 6 * dt;
             if (q.y < -5) Object.assign(q, make(kind, false));
-            ctx.globalAlpha = 0.35 + 0.35 * Math.sin(t / 700 + q.p);
+            ctx.globalAlpha = base * (0.35 + 0.35 * Math.sin(t / 700 + q.p));
             ctx.beginPath(); ctx.arc(q.x, q.y, q.s, 0, 6.283); ctx.fill();
           }
-          ctx.globalAlpha = 1;
         }
+        ctx.globalAlpha = 1;
       }
       function tick(t) {
         raf = requestAnimationFrame(tick);
@@ -1102,11 +1236,20 @@
         if (visible && !document.hidden && !reduce) raf = requestAnimationFrame(tick);
       };
       if ("ResizeObserver" in window) new ResizeObserver(resize).observe(canvas); else { addEventListener("resize", resize); resize(); }
-      if ("IntersectionObserver" in window) new IntersectionObserver(([e]) => { visible = e.isIntersecting; run(); }).observe(host);
+      if (host && "IntersectionObserver" in window) new IntersectionObserver(([e]) => { visible = e.isIntersecting; run(); }).observe(host);
       else { visible = true; run(); }
       document.addEventListener("visibilitychange", run);
       return { reset };
-    });
+    }
+
+    for (const host of [document.getElementById("stage"), document.querySelector(".ue")].filter(Boolean)) {
+      const canvas = document.createElement("canvas");
+      canvas.className = "wx"; canvas.setAttribute("aria-hidden", "true");
+      host.appendChild(canvas);
+      layers.push(layer(canvas, host, { density: 1, alpha: 1, max: 420 }));
+    }
+    const wall = document.getElementById("wall");
+    if (wall) layers.push(layer(wall, null, { wall: true, density: 0.45, alpha: 0.55, max: 260 }));
     sync();
   })();
 

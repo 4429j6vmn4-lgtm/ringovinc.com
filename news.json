@@ -1,59 +1,71 @@
 {
- "updated": "2026-12-08T10:16:10.214Z",
+ "updated": "2026-12-08T12:27:23.307Z",
  "cnn": [
+  {
+   "title": "How cashmere went from department store luxury to a $45 big-box staple",
+   "link": "https://www.cnn.com/2026/12/08/business/cashmere-trend-target-walmart"
+  },
+  {
+   "title": "Earth protects us from planet-warming pollution. El Niño is getting in the way",
+   "link": "https://www.cnn.com/2026/12/08/climate/el-nino-climate-co2-heat-greenhouse"
+  },
+  {
+   "title": "Emerging accounts of San Antonio ICE shooting raise questions. Here’s what we know",
+   "link": "https://www.cnn.com/2026/12/08/us/san-antonio-ice-shooting-raise-questions"
+  },
+  {
+   "title": "Far-right politician elected to lead German state for first time since World War II",
+   "link": "https://www.cnn.com/2026/12/08/europe/afd-leader-wins-germany-ulrich-siegmund-intl"
+  },
+  {
+   "title": "After eating a cheesesteak, Missouri man dies of rare meat allergy triggered by tick bites",
+   "link": "https://www.cnn.com/2026/12/08/health/alpha-gal-death-missouri-man-tick-bite"
+  },
+  {
+   "title": "Trump’s watchdog nominee backed his election fraud claims in a deleted 2020 tweet",
+   "link": "https://www.cnn.com/2026/12/08/politics/eric-ueland-trump-election-fraud-kfile"
+  },
+  {
+   "title": "How Declan Rice became a modern-day Arsenal legend",
+   "link": "https://www.cnn.com/2026/12/08/sport/declan-rice-interview-arsenal-contract-career"
+  },
+  {
+   "title": "‘It’s time!’ Mariah Carey is returning to the Super Bowl stage after 25 years",
+   "link": "https://www.cnn.com/2026/12/08/entertainment/mariah-carey-super-bowl-national-anthem-hnk"
+  },
+  {
+   "title": "Mamdani unveils how he plans to ‘tax the rich’",
+   "link": "https://www.cnn.com/2026/12/08/us/nyc-mayor-mamdani-tax-rich-plan-hnk"
+  },
   {
    "title": "Supreme Court to consider legality of last-minute voter purges in case with 2028 impacts",
    "link": "https://www.cnn.com/2026/12/08/politics/supreme-court-voter-roll-purges-noncitizens-arizona"
-  },
-  {
-   "title": "AOC and the big dominoes in the 2028 presidential race",
-   "link": "https://www.cnn.com/2026/12/08/politics/2028-election-presidential-contenders"
-  },
-  {
-   "title": "Teenage boys face murder charges in death of Brooklyn chef. Just years apart in age, their fates could look very different",
-   "link": "https://www.cnn.com/2026/12/08/us/brooklyn-chef-subway-death-charges"
-  },
-  {
-   "title": "Who gets to tell the story of Jean-Michel Basquiat?",
-   "link": "https://www.cnn.com/2026/12/08/style/jean-michel-basquiat-netflix-documentary-filmmakers"
-  },
-  {
-   "title": "You’re probably making PB&J wrong, sorry",
-   "link": "https://www.cnn.com/2026/12/08/health/make-peanut-butter-jelly-sandwich-wellness"
-  },
-  {
-   "title": "Trump wants to ditch yet another common term. But there’s a problem",
-   "link": "https://www.cnn.com/2026/12/08/politics/trump-friendly-fire-pentagon-rebrand"
-  },
-  {
-   "title": "A new JonBenét Ramsey series arrives at a major milestone. Why has the case endured?",
-   "link": "https://www.cnn.com/2026/12/08/entertainment/jonbenet-ramsey-netflix"
-  },
-  {
-   "title": "Britain’s lost rainforests could be a weapon against floods",
-   "link": "https://www.cnn.com/science/britain-temperate-rainforest-flooding-c2e-spc"
-  },
-  {
-   "title": "Vietnam unveils plans for Trump Tower amid high-stakes trade negotiations with US",
-   "link": "https://www.cnn.com/2026/12/08/asia/trump-tower-vietnam-hanoi-intl-hnk"
-  },
-  {
-   "title": "He rubbed shoulders with London’s rich and famous. Now he’s accused of plotting attacks for Iran",
-   "link": "https://www.cnn.com/2026/12/08/europe/mohammed-ali-al-hassani-fairford-terror-irgc-intl"
   }
  ],
  "bbc": [
   {
-   "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+   "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Far right takes power in German state for first time since World War Two",
    "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+   "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Kenya court declares $2.5bn US health deal unconstitutional",
    "link": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
-   "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
@@ -64,66 +76,54 @@
    "link": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-   "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Retail giant Woolworths websites down after new suspected cyber-attack",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "Two years after Assad, optimism gives way to realism in Syria",
    "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "North Koreans told to use app to donate for warships",
    "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
-   "link": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o?at_medium=RSS&at_campaign=rss"
   }
  ],
  "timemk": [
   {
-   "title": "Муцунски: Свети Климент остави неизбришлива трага во европската писменост, култура и цивилизација | Press24",
-   "link": "https://time.mk/c/d1fae22ae4/mucunski-sveti-kliment-ostavi-neizbrisliva-traga-vo-evropskata-pismenost-kultura-i-civilizacija.html"
+   "title": "Батеријата на телефонот не трпи ниски температури: Една грешка може трајно да ја уништи | Кајгана",
+   "link": "https://time.mk/c/28d73acda9/baterijata-na-telefonot-ne-trpi-niski-temperaturi-edna-greska-moze-trajno-da-ja-unisti.html"
   },
   {
-   "title": "УЈП ДА ГО ИСПЛАТИ ПОВРАТОТ НА ДДВ СО КАМАТА ЗА СЕКОЈ ДЕН ДОЦНЕЊЕ, ВЕЛАТ ОД ЛДП И НАЈАВУВААТ ТУЖБА ПРЕД УПРАВЕН СУД | Сакам да кажам",
-   "link": "https://time.mk/c/9aa1f10b87/ujp-da-go-isplati-povratot-na-ddv-so-kamata-za-sekoj-den-docnenje-velat-od-ldp-i-najavuvaat-tuzba-pred-upraven-sud.html"
+   "title": "Ровињ и Загреб меѓу најдобрите божиќни базари во Европа, според Тајмс | Скопје инфо",
+   "link": "https://time.mk/c/f52e542d4c/rovinj-i-zagreb-megju-najdobrite-bozikni-bazari-vo-evropa-spored-tajms.html"
   },
   {
-   "title": "Без вода дел од улицата „Христо Татарчев“ во Кисела Вода | Независен",
-   "link": "https://time.mk/c/cf4b7a366d/bez-voda-del-od-ulicata-hristo-tatarcev-vo-kisela-voda.html"
+   "title": "Улрих Зигмунд стана првиот покраински премиер од АфД | Deutsche Welle",
+   "link": "https://time.mk/c/9727a56d2b/ulrih-zigmund-stana-prviot-pokrainski-premier-od-afd.html"
   },
   {
-   "title": "Меки и воздушести – рецепт за посни палачинки од три состојки | Слободен Печат",
-   "link": "https://time.mk/c/e00e108f10/meki-i-vozdusesti-recept-za-posni-palacinki-od-tri-sostojki.html"
+   "title": "(Видео) Плоштадот „Македонија“ добива новогодишен сјај, започна празничното украсување | Скопје1",
+   "link": "https://time.mk/c/30b74fc393/video-plostadot-makedonija-dobiva-novogodisen-sjaj-zapocna-praznicnoto-ukrasuvanje.html"
   },
   {
-   "title": "Последен тренинг пред најголемиот предизвик на ЕУРО – Норвешка (ФОТО) | SportSport",
-   "link": "https://time.mk/c/d19cc81eb0/posleden-trening-pred-najgolemiot-predizvik-na-euro-norveska-foto.html"
+   "title": "Адем Мекиќ е МВП на 9.коло во кошаркарската Суперлига! | SportSport",
+   "link": "https://time.mk/r/NONE/7857e5dc7b/adem-mekik-e-mvp-na-9-kolo-vo-kosarkarskata-superliga.html?src=rss"
   },
   {
-   "title": "Шест години ќе се градат нови ќелии во Идризово, а редот во затворот го одржува „кризна состојба“ | Трн",
-   "link": "https://time.mk/c/9ac485dad0/sest-godini-ke-se-gradat-novi-kelii-vo-idrizovo-a-redot-vo-zatvorot-go-odrzuva-krizna-sostojba.html"
+   "title": "Тајсон Фјури со маска пред дуелот со Џошуа, загрижен дека грипот може да ја откаже „битката на Британците“ | Sport M",
+   "link": "https://time.mk/c/d2796de33c/tajson-fjuri-so-maska-pred-duelot-so-dzosua-zagrizen-deka-gripot-moze-da-ja-otkaze-bitkata-na-britancite.html"
   },
   {
-   "title": "НАШИТЕ ЌЕРКИ ТРЕБА ДА РАСТАТ СЛОБОДНИ, А СИНОВИTE ДА ЈА ПОЧИТУВААТ ЖЕНАТА, РЕЧЕ ТАМАРА ТОДЕВСКА НА ВРВНИОТ КОНЦЕРТ ВО СКОПЈЕ | Сакам да кажам",
-   "link": "https://time.mk/c/7eaa36d88b/nasite-kerki-treba-da-rastat-slobodni-a-sinovite-da-ja-pocituvaat-zenata-rece-tamara-todevska-na-vrvniot-koncert-vo-skopje.html"
+   "title": "Кој го контролира „Идризово“ кога зад решетките има ножеви, бунт и пожар? | Трн",
+   "link": "https://time.mk/c/c34e28f422/koj-go-kontrolira-idrizovo-koga-zad-resetkite-ima-nozevi-bunt-i-pozar.html"
   },
   {
-   "title": "РЕС ги наградува лојалните клиенти веднаш: Ваучери, викенд патувања, Iphone 17 и нови поволности за 2027 година | Независен",
-   "link": "https://time.mk/r/NONE/1d33a69a0a/res-gi-nagraduva-lojalnite-klienti-vednas-vauceri-vikend-patuvanja-iphone-17-i-novi-povolnosti-za-2027-godina.html?src=rss"
+   "title": "Општина Прилеп: Со свечена академија одбележан патрониот празник на ООУ „Климент Охридски“ | Булевар",
+   "link": "https://time.mk/c/94b918032b/opstina-prilep-so-svecena-akademija-odbelezan-patroniot-praznik-na-oou-kliment-ohridski.html"
   },
   {
-   "title": "Марта Кос објасни што очекува Брисел сега од Србија во врска со Косово | Независен",
-   "link": "https://time.mk/c/5df3cfd6ff/marta-kos-objasni-sto-ocekuva-brisel-sega-od-srbija-vo-vrska-so-kosovo.html"
+   "title": "Зошто луѓето остануваат во несреќни бракови: Ова се најчестите причини | Попара",
+   "link": "https://time.mk/c/ddeb4e9fe7/zosto-lugjeto-ostanuvaat-vo-nesrekni-brakovi-ova-se-najcestite-pricini.html"
   },
   {
-   "title": "Кандидатот на АфД не стана покраински премиер во првиот круг гласање | Deutsche Welle",
-   "link": "https://time.mk/c/7a4ba7413b/kandidatot-na-afd-ne-stana-pokrainski-premier-vo-prviot-krug-glasanje.html"
+   "title": "Во затвор и се раѓаат и умираат луѓе, ниту еден од тие случаи не е поради употреба на сила! | Независен",
+   "link": "https://time.mk/c/ac0b6084df/vo-zatvor-i-se-ragjaat-i-umiraat-lugje-nitu-eden-od-tie-slucai-ne-e-poradi-upotreba-na-sila.html"
   }
  ]
 }
