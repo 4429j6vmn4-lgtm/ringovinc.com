@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ringov Inc — Dino Ringov</title>
 <meta name="description" content="Dino Ringov on ringovinc.com. Large DinoRingovAI TV, plus Mixcloud, SoundCloud and GitHub.">
-<meta name="theme-color" content="#0d0e11">
+<meta name="theme-color" content="#1a0d16">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -19,8 +19,9 @@
     --line-2: #343844;
     --text: #f1ede6;
     --muted: #9b978f;
-    --accent: #e8a04a;
-    --on-accent: #1c1308;
+    --accent: #ff5fa2;
+    --accent-2: #c77dff;
+    --on-accent: #2a0616;
     --live: #e5484d;
     --radius: 12px;
   }
@@ -117,7 +118,7 @@
     transition: background-color .2s, border-color .2s, color .2s;
   }
   .pay { background: var(--accent); color: var(--on-accent); }
-  .pay:hover { background: #f0b467; }
+  .pay:hover { background: #ff7fb6; }
   .sub { background: var(--live); color: #fff; }
   .sub:hover { background: #ee5b60; }
   .btn { border-color: var(--line-2); color: var(--text); }
@@ -376,10 +377,27 @@
     .float-sub, .link, .play { transition: none; }
     .link:hover, .facade:hover .play { transform: none; }
   }
+  /* Pink & jazzy: shimmering name, glowing buttons, floating hearts */
+  body { background: radial-gradient(1200px 600px at 85% -10%, rgba(255,95,162,.16), transparent 60%), radial-gradient(900px 500px at -10% 30%, rgba(199,125,255,.12), transparent 60%), var(--bg); }
+  h1 { background: linear-gradient(90deg, #ff5fa2, #ffb3d9, #c77dff, #ff8fab, #ff5fa2); background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shimmer 6s ease-in-out infinite; }
+  @keyframes shimmer { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+  .brand span { display: inline-block; animation: beat 1.6s ease-in-out infinite; }
+  @keyframes beat { 0%, 100% { transform: scale(1); } 15% { transform: scale(1.5); } 30% { transform: scale(1); } 45% { transform: scale(1.3); } }
+  .pay { background: linear-gradient(135deg, #ff5fa2, #c77dff); animation: glow 2.8s ease-in-out infinite; }
+  .pay:hover { background: linear-gradient(135deg, #ff7fb6, #d69cff); }
+  @keyframes glow { 0%, 100% { box-shadow: 0 0 0 0 rgba(255,95,162,0); } 50% { box-shadow: 0 0 18px 2px rgba(255,95,162,.45); } }
+  ::selection { background: #ff5fa2; color: #fff; }
+  #love { position: fixed; inset: 0; pointer-events: none; z-index: 5; overflow: hidden; }
+  #love i { position: absolute; bottom: -2rem; font-style: normal; opacity: 0; animation: rise linear forwards; }
+  @keyframes rise { 0% { transform: translate(0,0) rotate(0) scale(.6); opacity: 0; } 10% { opacity: .85; } 100% { transform: translate(var(--dx), -110vh) rotate(var(--r)) scale(1.1); opacity: 0; } }
+  .pop { position: fixed; pointer-events: none; z-index: 50; font-style: normal; animation: pop .9s ease-out forwards; }
+  @keyframes pop { to { transform: translate(var(--dx), var(--dy)) scale(.4); opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { h1, .brand span, .pay { animation: none; } #love, .pop { display: none; } }
 </style>
 </head>
 <body>
 <canvas id="wall" aria-hidden="true"></canvas>
+<div id="love" aria-hidden="true"></div>
 <a class="ticker ticker-wx" id="wx-ticker" href="https://www.msn.com/en-us/weather/forecast/in-Skopje,Skopje" target="_blank" rel="noopener noreferrer" aria-label="Skopje weather — full forecast on MSN Weather from Microsoft">
   <span class="ticker-tag"><img class="ico" src="media/icons/msn.com.webp" alt="" width="32" height="32"><span class="wxi" id="wx-icon" aria-hidden="true"></span>Weather</span>
   <span class="ticker-win"><span class="ticker-move" id="wx-move">
@@ -1139,7 +1157,7 @@
           for (const p of pts) ctx.lineTo(p[0], p[1]);
           for (let j = prev.length - 1; j >= 0; j--) ctx.lineTo(prev[j][0], prev[j][1]);
           ctx.fill();
-          ctx.strokeStyle = "rgba(232,160,74," + (a * 0.55).toFixed(3) + ")"; ctx.lineWidth = 1;
+          ctx.strokeStyle = "rgba(255,95,162," + (a * 0.55).toFixed(3) + ")"; ctx.lineWidth = 1;
           ctx.beginPath();
           for (let j = 0; j < pts.length; j++) { ctx.moveTo(prev[j][0], prev[j][1]); ctx.lineTo(pts[j][0], pts[j][1]); }
           ctx.stroke();
@@ -1483,6 +1501,41 @@
     img.src = "media/icons/" + icon.file + ".webp";
     target.prepend(img);
   }
+</script>
+<script>
+(() => {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const glyphs = ["\u2665", "\u2661", "\u2728", "\u273F", "\u2740", "\u2726"];
+  const colors = ["#ff5fa2", "#ffb3d9", "#c77dff", "#ff8fab", "#ffd1e8"];
+  const pick = a => a[Math.floor(Math.random() * a.length)];
+  const love = document.getElementById("love");
+  function heart() {
+    if (document.hidden || love.childElementCount > 18) return;
+    const i = document.createElement("i");
+    i.textContent = pick(glyphs);
+    i.style.left = Math.random() * 100 + "vw";
+    i.style.color = pick(colors);
+    i.style.fontSize = (0.8 + Math.random() * 1.2) + "rem";
+    i.style.setProperty("--dx", (Math.random() * 120 - 60) + "px");
+    i.style.setProperty("--r", (Math.random() * 90 - 45) + "deg");
+    i.style.animationDuration = (9 + Math.random() * 8) + "s";
+    i.addEventListener("animationend", () => i.remove());
+    love.appendChild(i);
+  }
+  for (let k = 0; k < 5; k++) setTimeout(heart, k * 500);
+  setInterval(heart, 1400);
+  document.addEventListener("click", e => {
+    for (let k = 0; k < 8; k++) {
+      const p = document.createElement("i");
+      p.className = "pop"; p.textContent = pick(glyphs); p.style.color = pick(colors);
+      p.style.left = e.clientX + "px"; p.style.top = e.clientY + "px";
+      const a = (k / 8) * Math.PI * 2, d = 40 + Math.random() * 30;
+      p.style.setProperty("--dx", Math.cos(a) * d + "px"); p.style.setProperty("--dy", Math.sin(a) * d + "px");
+      p.addEventListener("animationend", () => p.remove());
+      document.body.appendChild(p);
+    }
+  });
+})();
 </script>
 </body>
 </html>
