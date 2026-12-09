@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ringov Inc — Dino Ringov</title>
-<meta name="description" content="Dino Ringov on ringovinc.com. Large DinoRingovAI TV, plus Mixcloud, SoundCloud and GitHub.">
+<meta name="description" content="Dino Ringov, software engineer in Skopje. Buy Android apps for $50 each, or hire 19+ years of systems, Linux, cloud and AI experience from $150 USD. Plus DinoRingovAI mixes.">
 <meta name="theme-color" content="#1a0d16">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -349,6 +349,15 @@
   .card p { margin-top: .4rem; color: var(--muted); font-size: .92rem; }
   .card-link:hover { border-color: var(--line-2); }
   .cthumb { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; border-radius: 8px; margin-bottom: 1rem; border: 1px solid var(--line); }
+  .offer .price { display: block; margin-top: .5rem; }
+  .ticks { margin: 1rem 0 0; padding: 0; list-style: none; }
+  .ticks li { padding: .4rem 0 .4rem 1.4rem; position: relative; border-top: 1px solid var(--line); font-size: .92rem; }
+  .ticks li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); }
+  .faq { display: grid; gap: .6rem; max-width: 46rem; }
+  .faq details { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: .9rem 1.1rem; }
+  .faq summary { cursor: pointer; font-weight: 600; }
+  .faq details p { margin-top: .6rem; color: var(--muted); font-size: .92rem; }
+  .faq a { color: var(--accent); }
   .group + .group { margin-top: 1.75rem; }
   .group .label { margin-bottom: .75rem; }
 
@@ -426,13 +435,15 @@
       <a href="#fly">Fly</a>
       <a href="#listen">Listen</a>
       <a href="#apps">Apps</a>
+      <a href="#shop">Hire</a>
       <a href="#play">Heroes</a>
       <a href="#about">About</a>
       <a href="#work">Work</a>
+      <a href="#faq">FAQ</a>
       <a href="#connect">Contact</a>
       <a href="#sos" class="nav-sos">SOS</a>
     </nav>
-    <a class="pay" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=U64LS73HTUZG4&amp;item_name=ringovinc.com&amp;currency_code=USD&amp;no_shipping=1" target="_blank" rel="noopener noreferrer">PayPal</a>
+    <a class="pay" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=U64LS73HTUZG4&amp;item_name=ringovinc.com&amp;currency_code=USD&amp;no_shipping=1&amp;return=https%3A%2F%2Fringovinc.com%2Fthank-you.html" target="_blank" rel="noopener noreferrer">PayPal</a>
   </div>
 </header>
 
@@ -442,8 +453,11 @@
   <div class="hero">
     <p class="label">Skopje · North Macedonia</p>
     <h1>Dino Ringov</h1>
-    <p class="lede">Software engineer and DJ. Minimal, tech house and deep house on DinoRingovAI, plus code, games and AI video.</p>
+    <p class="lede">Android apps you can buy today, and 19+ years of systems, Linux, cloud and AI experience you can hire. Apps are $50 each, with the APK e-mailed to you, usually within a day. Consulting starts at $150 USD.</p>
+    <p class="lede" style="margin-top:.6rem;font-size:1rem">Also a DJ: minimal, tech house and deep house on DinoRingovAI.</p>
     <div class="chips">
+      <a class="pay" href="#apps">Buy Android apps</a>
+      <a class="btn" href="#shop">Hire me · from $150</a>
       <a class="btn" href="#screen">Watch DinoRingovAI</a>
       <a class="sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe</a>
     </div>
@@ -735,14 +749,71 @@
   <section id="shop">
     <div class="head">
       <div>
-        <p class="label">Shop</p>
-        <h2 style="margin-top:.4rem">Websites, AI apps and consultations</h2>
-        <p class="muted">Pay with PayPal.</p>
+        <p class="label">Hire me</p>
+        <h2 style="margin-top:.4rem">Consulting, websites and AI apps</h2>
+        <p class="muted">19+ years across systems, networking and software, available for your project.</p>
       </div>
     </div>
-    <div class="chips">
-      <a class="chip" href="https://ringovinc.myshopify.com" target="_blank" rel="noopener noreferrer">Open the shop</a>
-      <a class="chip" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=U64LS73HTUZG4&amp;item_name=ringovinc.com&amp;currency_code=USD&amp;no_shipping=1" target="_blank" rel="noopener noreferrer">Pay with PayPal</a>
+    <div class="grid2">
+      <div class="card offer">
+        <h3>Consulting</h3>
+        <span class="price">From $150<small>USD</small></span>
+        <ul class="ticks">
+          <li>Systems administration, Red Hat and Linux</li>
+          <li>Networking and cloud</li>
+          <li>Web development and websites</li>
+          <li>AI tools and generative video</li>
+        </ul>
+        <p>E-mail me what you need. I reply with a quote, and you pay with PayPal.</p>
+        <div class="chips" style="margin-top:1.1rem">
+          <a class="pay" href="mailto:dinoringov@gmail.com?subject=Consulting%20request%20from%20ringovinc.com">E-mail to book</a>
+          <a class="btn" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=U64LS73HTUZG4&amp;item_name=Consulting%20%E2%80%94%20ringovinc.com&amp;currency_code=USD&amp;no_shipping=1&amp;return=https%3A%2F%2Fringovinc.com%2Fthank-you.html" target="_blank" rel="noopener noreferrer">Pay with PayPal</a>
+        </div>
+      </div>
+      <div class="card offer">
+        <h3>Android apps</h3>
+        <span class="price">$50<small>USD · one-time</small></span>
+        <ul class="ticks">
+          <li>Nine apps: Beat Pad, Neon Dodge, Study Planner and more</li>
+          <li>APK e-mailed to your PayPal address, usually within a day</li>
+          <li>Android 8 or newer</li>
+        </ul>
+        <div class="chips" style="margin-top:1.1rem">
+          <a class="btn" href="#apps">See the apps</a>
+          <a class="btn" href="https://ringovinc.myshopify.com" target="_blank" rel="noopener noreferrer">Open the shop</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="head">
+      <div>
+        <p class="label">FAQ</p>
+        <h2 style="margin-top:.4rem">Questions</h2>
+      </div>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>How do I get my app after I pay?</summary>
+        <p>I e-mail the APK and install steps to your PayPal e-mail address, usually within a day.</p>
+      </details>
+      <details>
+        <summary>Which phones do the apps work on?</summary>
+        <p>Android 8 or newer. The first time, you allow "install unknown apps" for the app you open the APK with.</p>
+      </details>
+      <details>
+        <summary>How do I pay?</summary>
+        <p>With PayPal. Apps are $50 USD each, paid once. Consulting starts at $150 USD.</p>
+      </details>
+      <details>
+        <summary>How do I hire you?</summary>
+        <p>E-mail <a href="mailto:dinoringov@gmail.com?subject=Consulting%20request%20from%20ringovinc.com">dinoringov@gmail.com</a> with what you need. I reply with a quote.</p>
+      </details>
+      <details>
+        <summary>What do the apps do with my data?</summary>
+        <p>See the <a href="apps/privacy.html">apps privacy policy</a>.</p>
+      </details>
     </div>
   </section>
 
@@ -958,7 +1029,10 @@
     const phone = $("phone"), screen = $("phone-screen"), dots = $("shot-dots"), count = $("shot-count"), pick = $("app-pick"), info = $("app-info");
     const playBtn = $("shot-play");
     let app = list[0], i = 0, playing = !reduce, timer = 0, visible = false;
-    const pay = (a) => "https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=U64LS73HTUZG4&currency_code=USD&amount=50.00&no_shipping=1&item_name="
+    const pay = (a) => "https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=U64LS73HTUZG4&currency_code=USD&amount=50.00&no_shipping=1"
+      + "&return=" + encodeURIComponent("https://ringovinc.com/thank-you.html")
+      + "&cancel_return=" + encodeURIComponent("https://ringovinc.com/#apps")
+      + "&item_name="
       + encodeURIComponent(a.name + " — Android app (APK) by Dino Ringov");
 
     function show(n) {
