@@ -171,6 +171,9 @@
   /* Hire */
   .hire { display: grid; grid-template-columns: 1.1fr 1fr; gap: 1rem; }
   @media (max-width: 860px) { .hire { grid-template-columns: 1fr; } }
+  .stack { display: grid; gap: 1rem; }
+  .steps { margin: 1rem 0 0; padding-left: 1.4rem; color: #cfcbd3; }
+  .steps li { margin-top: .4rem; }
   .price { font: 700 2.2rem/1 var(--display); display: block; margin: .8rem 0 .2rem; }
   .price small { font: 500 .85rem var(--body); color: var(--muted); margin-left: .4rem; }
   .ticks { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: .45rem; }
@@ -235,6 +238,7 @@
       <a href="#mixes">Mixes</a>
       <a href="#shorts">Shorts</a>
       <a href="#listen">Listen</a>
+      <a href="#offers">Offers</a>
       <a href="#apps">Apps</a>
       <a href="#hire">Hire</a>
       <a href="#faq">FAQ</a>
@@ -274,6 +278,36 @@
       </div>
     </div>
   </div>
+
+  <section id="offers" class="wrap reveal">
+    <div class="head">
+      <div>
+        <p class="label">What I offer</p>
+        <h2>Three ways to work with me</h2>
+        <p class="muted">Music is free. Apps and consulting are paid. Pick what fits.</p>
+      </div>
+    </div>
+    <div class="grid3">
+      <div class="card">
+        <h3>Dino Ringov Music</h3>
+        <span class="price">Free</span>
+        <p class="muted">Subscribe on YouTube for hour-long mixes and a new Short every week.</p>
+        <div class="chips" style="margin-top:1.2rem"><a class="chip" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe ↗</a></div>
+      </div>
+      <div class="card">
+        <h3>Android apps</h3>
+        <span class="price">$50<small>each</small></span>
+        <p class="muted">Android apps, sold individually via PayPal. See the apps and buy.</p>
+        <div class="chips" style="margin-top:1.2rem"><a class="chip" href="#apps">See apps ↗</a></div>
+      </div>
+      <div class="card">
+        <h3>Consulting</h3>
+        <span class="price">Packages</span>
+        <p class="muted">Fixed scope, timeline and price. See the packages on the Hire page.</p>
+        <div class="chips" style="margin-top:1.2rem"><a class="chip" href="#hire">See packages ↗</a></div>
+      </div>
+    </div>
+  </section>
 
   <section id="shorts" class="wrap reveal">
     <div class="head">
@@ -330,10 +364,15 @@
       <div>
         <p class="label">Android apps · $50 each</p>
         <h2>Apps I built</h2>
-        <p class="muted">Pay once with PayPal and I e-mail you the APK with install steps, usually within a day. Android 8 or newer.</p>
+        <p class="muted">Pick an app, pay with PayPal, and I e-mail the APK with install steps. Usually within a day. Android 8 or newer.</p>
       </div>
       <a class="chip" href="https://ringovinc.myshopify.com" target="_blank" rel="noopener noreferrer">Open the shop ↗</a>
     </div>
+    <ol class="steps">
+      <li>Pick an app and tap <strong>Buy · $50</strong>.</li>
+      <li>Pay with PayPal — one payment, one app.</li>
+      <li>I e-mail the APK and install steps to your PayPal e-mail address, usually within a day.</li>
+    </ol>
     <div class="apps" id="apps-grid"></div>
     <dialog id="shots" aria-labelledby="shots-title">
       <div class="dlg-head">
@@ -353,19 +392,62 @@
       </div>
     </div>
     <div class="hire">
-      <div class="card">
-        <h3>Consulting</h3>
-        <span class="price">From $150<small>USD</small></span>
-        <ul class="ticks">
-          <li>Systems administration, Red Hat and Linux</li>
-          <li>Networking and cloud</li>
-          <li>Web development and websites</li>
-          <li>AI tools and generative video</li>
-        </ul>
-        <p class="muted">E-mail me what you need. I reply with a quote, and you pay with PayPal.</p>
-        <div class="chips" style="margin-top:1.2rem">
-          <a class="pay" href="mailto:dinoringov@gmail.com?subject=Consulting%20request%20from%20ringovinc.com">E-mail to book</a>
-          <a class="btn" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=U64LS73HTUZG4&amp;item_name=Consulting%20%E2%80%94%20ringovinc.com&amp;currency_code=USD&amp;no_shipping=1&amp;return=https%3A%2F%2Fringovinc.com%2Fthank-you.html" target="_blank" rel="noopener noreferrer">Pay with PayPal</a>
+      <div>
+        <h3>Consulting packages</h3>
+        <p class="muted">Fixed scope, timeline and price. E-mail me to order; I reply with a quote and you pay with PayPal.</p>
+        <div class="stack">
+          <div class="card pkg">
+            <h3>Linux sysadmin</h3>
+            <span class="price">$150<small>USD</small></span>
+            <ul class="ticks">
+              <li>Red Hat / Linux server hardening and patching</li>
+              <li>User accounts and access control</li>
+              <li>Backup and monitoring setup</li>
+            </ul>
+            <p class="muted">Timeline: within 1 day. Fixed scope and price.</p>
+            <div class="chips" style="margin-top:1.2rem">
+              <a class="pay" href="mailto:dinoringov@gmail.com?subject=Package%20Linux%20sysadmin%20from%20ringovinc.com">E-mail to order</a>
+            </div>
+          </div>
+          <div class="card pkg">
+            <h3>Cloud and networking</h3>
+            <span class="price">$300<small>USD</small></span>
+            <ul class="ticks">
+              <li>Cloud resources (server/VPS) setup and maintenance</li>
+              <li>VPN and remote access</li>
+              <li>DNS/DHCP basics</li>
+            </ul>
+            <p class="muted">Timeline: within 2 days. Fixed scope and price.</p>
+            <div class="chips" style="margin-top:1.2rem">
+              <a class="pay" href="mailto:dinoringov@gmail.com?subject=Package%20Cloud%20and%20networking%20from%20ringovinc.com">E-mail to order</a>
+            </div>
+          </div>
+          <div class="card pkg">
+            <h3>Web development</h3>
+            <span class="price">$250<small>USD</small></span>
+            <ul class="ticks">
+              <li>Website build or update (HTML/CSS/JS or PHP)</li>
+              <li>Hosting and domain basics</li>
+              <li>Content changes and small edits</li>
+            </ul>
+            <p class="muted">Timeline: within 2 days. Fixed scope and price.</p>
+            <div class="chips" style="margin-top:1.2rem">
+              <a class="pay" href="mailto:dinoringov@gmail.com?subject=Package%20Web%20development%20from%20ringovinc.com">E-mail to order</a>
+            </div>
+          </div>
+          <div class="card pkg">
+            <h3>AI tools and generative video</h3>
+            <span class="price">$400<small>USD</small></span>
+            <ul class="ticks">
+              <li>AI tool setup and integration</li>
+              <li>One short generative video</li>
+              <li>Usage docs</li>
+            </ul>
+            <p class="muted">Timeline: within 3 days. Fixed scope and price.</p>
+            <div class="chips" style="margin-top:1.2rem">
+              <a class="pay" href="mailto:dinoringov@gmail.com?subject=Package%20AI%20tools%20and%20generative%20video%20from%20ringovinc.com">E-mail to order</a>
+            </div>
+          </div>
         </div>
       </div>
       <div class="card">
@@ -406,11 +488,11 @@
       </details>
       <details>
         <summary>How do I pay?</summary>
-        <p>With PayPal. Apps are $50 USD each, paid once. Consulting starts at $150 USD.</p>
+        <p>With PayPal. Apps are $50 USD each, paid once. Consulting packages start at $150 USD.</p>
       </details>
       <details>
         <summary>How do I hire you?</summary>
-        <p>E-mail <a href="mailto:dinoringov@gmail.com?subject=Consulting%20request%20from%20ringovinc.com">dinoringov@gmail.com</a> with what you need. I reply with a quote.</p>
+        <p>E-mail <a href="mailto:dinoringov@gmail.com?subject=Consulting%20request%20from%20ringovinc.com">dinoringov@gmail.com</a> with which package or request. I reply with a quote and next steps.</p>
       </details>
       <details>
         <summary>What do the apps do with my data?</summary>
