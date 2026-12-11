@@ -3,759 +3,332 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ringov Inc — Dino Ringov</title>
-<meta name="description" content="Dino Ringov, software engineer in Skopje. Buy Android apps for $50 each, or hire 19+ years of systems, Linux, cloud and AI experience from $150 USD. Plus DinoRingovAI mixes.">
-<meta name="theme-color" content="#1a0d16">
+<title>Dino Ringov — DJ Mixes: Minimal, Tech House and Deep House</title>
+<meta name="description" content="Dino Ringov, DJ and producer from Skopje. Minimal, tech house and deep house DJ mixes and original tracks on YouTube (@DinoRingovAI), plus Android apps and consulting.">
+<link rel="canonical" href="https://ringovinc.com/">
+<meta name="theme-color" content="#08080b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Dino Ringov — DJ Mixes">
+<meta property="og:description" content="Minimal, tech house and deep house DJ mixes and original tracks. New Shorts and mixes on YouTube.">
+<meta property="og:url" content="https://ringovinc.com/">
+<meta property="og:image" content="https://ringovinc.com/media/thumbs/dx-_Jcbs2T8-lg.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@RingovDino">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="media/thumbs/dx-_Jcbs2T8-lg.webp" fetchpriority="high">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Dino Ringov",
+  "url": "https://ringovinc.com/",
+  "jobTitle": "DJ, producer and software engineer",
+  "homeLocation": { "@type": "Place", "name": "Skopje, North Macedonia" },
+  "sameAs": [
+    "https://www.youtube.com/@DinoRingovAI",
+    "https://www.mixcloud.com/DinoRingov/",
+    "https://soundcloud.com/dino-ringov-342532007",
+    "https://open.spotify.com/user/31ercdslye23mspes3d7tsgtlfd4",
+    "https://x.com/RingovDino",
+    "https://www.linkedin.com/in/dinoringov",
+    "https://github.com/dinoringov"
+  ]
+}
+</script>
 <style>
   :root {
-    --bg: #0d0e11;
-    --surface: #14161b;
-    --surface-2: #1b1e24;
-    --line: #262932;
-    --line-2: #343844;
-    --text: #f1ede6;
-    --muted: #9b978f;
-    --accent: #ff5fa2;
-    --accent-2: #c77dff;
-    --on-accent: #2a0616;
-    --live: #e5484d;
-    --radius: 12px;
+    --bg: #08080b; --bg-2: #0e0e13; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b; --accent-2: #9b6bff; --yt: #ff0033;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --r: 14px;
   }
   * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
-  body {
-    margin: 0; background: var(--bg); color: var(--text);
-    font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
-    font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased;
-  }
+  html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
   a { color: inherit; }
-  img { max-width: 100%; }
-  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
-  h1, h2, h3 { margin: 0; font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; text-wrap: balance; }
-  h1 { font-size: clamp(2.5rem, 7vw, 4.25rem); letter-spacing: -0.035em; line-height: 1.02; }
-  h2 { font-size: clamp(1.5rem, 3.2vw, 2rem); }
-  h3 { font-size: 1rem; }
-  p { margin: 0; }
-  .label { color: var(--muted); font-size: .75rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+  img { max-width: 100%; height: auto; display: block; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
   .muted { color: var(--muted); }
   .small { font-size: .85rem; }
-  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-
-  /* News tickers: NLB blue, Temu orange */
-  .ticker { display: flex; align-items: stretch; height: 2.1rem; color: #fff; text-decoration: none; overflow: hidden; font-size: .85rem; font-weight: 500; }
-  .ticker-nlb { background: #0a4aa0; }
-  .ticker-temu { background: #fb7701; }
-  .ticker-tag {
-    flex: none; display: flex; align-items: center; gap: .5rem; padding: 0 1rem;
-    font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; background: rgba(0,0,0,.18);
-  }
-  .ticker-tag .ico { width: 1rem; height: 1rem; margin: 0; border-radius: 3px; background: #fff; padding: 1px; }
-  .ticker-win { flex: 1; overflow: hidden; }
-  .ticker-move { display: inline-flex; align-items: center; height: 100%; white-space: nowrap; will-change: transform; animation: ticker 30s linear infinite; }
-  .ticker-move span { padding: 0 2rem; }
-  .ticker-move span + span::before { content: "·"; margin-right: 2rem; opacity: .6; }
-  .ticker:hover .ticker-move { animation-play-state: paused; }
-  @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-  /* Weather and news banners */
-  .ticker-wx { background: linear-gradient(90deg, #0067b8, #0078d4); }
-  .ticker-cnn { background: #cc0000; }
-  .ticker-bbc { background: #b80000; }
-  .ticker-timemk { background: #1f2a44; }
-  .ticker-bbc .ticker-tag, .ticker-cnn .ticker-tag { background: rgba(0,0,0,.25); }
-  a.ticker-tag { color: #fff; text-decoration: none; }
-  .ticker-move a { color: #fff; text-decoration: none; padding: 0 2rem; }
-  .ticker-move a:hover { text-decoration: underline; text-underline-offset: 3px; }
-  .ticker-move a + a::before { content: "·"; margin-right: 2rem; opacity: .6; display: inline-block; text-decoration: none; }
-  .ticker-move .src { opacity: .7; }
-  .news-tickers:empty { display: none; }
-  /* Animated weather icon */
-  .wxi { position: relative; width: 1.35rem; height: 1.1rem; flex: none; }
-  .wxi i { position: absolute; display: block; }
-  .wxi .sun { left: .1rem; top: .05rem; width: .8rem; height: .8rem; border-radius: 50%; background: #ffd34d; box-shadow: 0 0 6px #ffd34d; }
-  .wxi .sun::before { content: ""; position: absolute; inset: -.22rem; border-radius: 50%; border: 2px dotted #ffd34d; animation: spin 8s linear infinite; }
-  .wxi .moon { left: .1rem; top: .05rem; width: .8rem; height: .8rem; border-radius: 50%; box-shadow: inset -.22rem -.1rem 0 0 #f4f1c9; transform: rotate(-20deg); }
-  .wxi .cloud { left: .3rem; top: .35rem; width: 1rem; height: .5rem; border-radius: .3rem; background: #fff; animation: drift 4s ease-in-out infinite alternate; }
-  .wxi .cloud::before { content: ""; position: absolute; left: .2rem; top: -.28rem; width: .5rem; height: .5rem; border-radius: 50%; background: #fff; }
-  .wxi .drop { top: .9rem; width: 2px; height: .3rem; border-radius: 2px; background: #9fd0ff; animation: fall .8s linear infinite; }
-  .wxi .flake { top: .9rem; width: .22rem; height: .22rem; border-radius: 50%; background: #fff; animation: fall 1.8s linear infinite; }
-  .wxi .bolt { left: .65rem; top: .8rem; width: .3rem; height: .45rem; background: #ffd34d; clip-path: polygon(60% 0, 0 60%, 45% 60%, 30% 100%, 100% 35%, 55% 35%); animation: bolt 2.4s steps(1) infinite; }
-  .wxi .fog { left: .1rem; height: 2px; width: 1.1rem; border-radius: 2px; background: #e8eef5; animation: drift 3s ease-in-out infinite alternate; }
-  @keyframes spin { to { transform: rotate(360deg); } }
-  @keyframes drift { from { transform: translateX(-2px); } to { transform: translateX(2px); } }
-  @keyframes fall { from { transform: translateY(-2px); opacity: 1; } to { transform: translateY(6px); opacity: 0; } }
-  @keyframes bolt { 0%, 70%, 100% { opacity: 0; } 72%, 78% { opacity: 1; } }
-  /* Full-page weather wallpaper */
-  #wall { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
-  .wall-info { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; margin-top: 1.75rem; font-size: .9rem; color: var(--muted); }
-  .wall-info #wall-text { color: var(--text); }
-  .wall-info button { font: inherit; color: var(--text); cursor: pointer; }
-  .wall-info button:disabled { cursor: default; opacity: .7; }
-  /* Weather effects over the 3D panels */
-  .wx { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; }
-  .wx-pick { margin-top: 1rem; align-items: center; }
-  .wx-pick .label { margin-right: .4rem; }
-  .wx-pick button { font: inherit; color: var(--text); cursor: pointer; }
-  .wx-pick button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
-
-  /* Header */
-  .top { position: sticky; top: 0; z-index: 10; background: rgba(13,14,17,.82); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
-  .top .wrap { display: flex; align-items: center; gap: 1.5rem; height: 3.75rem; }
-  .brand { font-weight: 700; letter-spacing: -0.01em; text-decoration: none; font-size: 1.05rem; }
-  .brand span { color: var(--accent); }
-  .nav { display: flex; gap: 1.4rem; margin-left: auto; font-size: .9rem; }
-  .nav a { color: var(--muted); text-decoration: none; transition: color .2s; }
-  .nav a:hover { color: var(--text); }
-  @media (max-width: 799px) { .nav { display: none; } .top .pay { margin-left: auto; } }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  h2 { font-size: clamp(1.9rem, 4.5vw, 3rem); margin-top: .6rem; }
+  h3 { font-size: 1.2rem; letter-spacing: -.01em; }
+  section { padding: clamp(3.5rem, 8vw, 6rem) 0; border-top: 1px solid var(--line); }
+  .head { display: flex; justify-content: space-between; align-items: end; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 2rem; }
+  .head p.muted { margin: .6rem 0 0; max-width: 36rem; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
 
   /* Buttons */
-  .pay, .sub, .btn {
-    display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 2.6rem; padding: 0 1.1rem;
-    border-radius: 8px; font-weight: 600; font-size: .9rem; text-decoration: none; border: 1px solid transparent;
-    transition: background-color .2s, border-color .2s, color .2s;
-  }
-  .pay { background: var(--accent); color: var(--on-accent); }
-  .pay:hover { background: #ff7fb6; }
-  .sub { background: var(--live); color: #fff; }
-  .sub:hover { background: #ee5b60; }
-  .btn { border-color: var(--line-2); color: var(--text); }
-  .btn:hover { border-color: var(--muted); }
-  .chips { display: flex; flex-wrap: wrap; gap: .5rem; }
-  .chip {
-    display: inline-flex; align-items: center; min-height: 2.5rem; padding: 0 .95rem; border-radius: 8px;
-    border: 1px solid var(--line); background: var(--surface); text-decoration: none; font-size: .9rem;
-    transition: border-color .2s, background-color .2s;
-  }
-  .chip:hover { border-color: var(--line-2); background: var(--surface-2); }
-  .ico { width: 1.05rem; height: 1.05rem; border-radius: 3px; margin-right: .1rem; flex: none; object-fit: contain; }
-  svg.ico { color: var(--accent); }
+  .btn, .sub, .pay { display: inline-flex; align-items: center; gap: .55rem; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); background: transparent; cursor: pointer; transition: transform .15s, background .15s, border-color .15s, box-shadow .2s; }
+  .btn:hover { border-color: var(--text); }
+  .sub { background: var(--yt); border-color: var(--yt); color: #fff; box-shadow: 0 8px 30px -10px rgba(255,0,51,.7); }
+  .sub:hover { transform: translateY(-1px); box-shadow: 0 10px 34px -8px rgba(255,0,51,.9); }
+  .sub svg { width: 1.2rem; height: 1.2rem; }
+  .pay { background: var(--accent); border-color: var(--accent); color: #1c0010; }
+  .pay:hover { transform: translateY(-1px); }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .chip { display: inline-flex; align-items: center; min-height: 2.4rem; padding: 0 1rem; border-radius: 999px; border: 1px solid var(--line-2); text-decoration: none; font-size: .9rem; color: var(--text); }
+  .chip:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* Header */
+  .top { position: sticky; top: 0; z-index: 20; background: rgba(8,8,11,.78); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; gap: 1.5rem; min-height: 4rem; }
+  .brand { font: 700 1.1rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; white-space: nowrap; }
+  .brand span { color: var(--accent); }
+  .nav { display: flex; gap: 1.4rem; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
+  .nav::-webkit-scrollbar { display: none; }
+  .nav a { text-decoration: none; color: var(--muted); font-size: .92rem; white-space: nowrap; }
+  .nav a:hover { color: var(--text); }
+  .top .sub { min-height: 2.4rem; padding: 0 1rem; font-size: .88rem; }
+  @media (max-width: 760px) { .nav { display: none; } .top .sub { margin-left: auto; } }
 
   /* Hero */
-  .hero { padding: 4.5rem 0 3.5rem; animation: enter .8s cubic-bezier(.2,.7,.2,1) both; }
-  .hero h1 { margin-top: .9rem; }
-  .hero .lede { margin-top: 1.25rem; max-width: 40rem; font-size: 1.1rem; color: var(--muted); }
+  .hero { position: relative; overflow: hidden; padding: clamp(3rem, 7vw, 5.5rem) 0 clamp(3rem, 6vw, 4.5rem); }
+  .hero::before { content: ""; position: absolute; inset: -20% -10% auto; height: 120%; background:
+      radial-gradient(40rem 26rem at 15% 20%, rgba(255,61,139,.22), transparent 70%),
+      radial-gradient(36rem 24rem at 85% 10%, rgba(155,107,255,.18), transparent 70%); pointer-events: none; }
+  .hero .wrap { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+  @media (max-width: 900px) { .hero .wrap { grid-template-columns: 1fr; } }
+  .hero h1 { font-size: clamp(3.2rem, 9vw, 6.4rem); line-height: .9; text-transform: uppercase; margin-top: 1rem; }
+  .hero h1 em { font-style: normal; color: transparent; -webkit-text-stroke: 1.5px var(--text); }
+  .lede { font-size: clamp(1.05rem, 1.6vw, 1.2rem); color: #d6d2da; margin: 1.4rem 0 0; max-width: 32rem; }
   .hero .chips { margin-top: 2rem; }
-  @keyframes enter { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .eq { display: flex; align-items: end; gap: 4px; height: 2.2rem; margin-top: 2.2rem; }
+  .eq i { width: 5px; height: 100%; border-radius: 3px; background: linear-gradient(var(--accent), var(--accent-2)); transform-origin: bottom; animation: eq 1.1s ease-in-out infinite alternate; }
+  @keyframes eq { from { transform: scaleY(.15); } to { transform: scaleY(1); } }
+  .genres { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.4rem; }
+  .genres span { font-size: .78rem; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: .25rem .7rem; }
 
-  /* Sections */
-  section { padding: 4rem 0; border-top: 1px solid var(--line); scroll-margin-top: 3.75rem; }
-  .head { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; margin-bottom: 1.75rem; }
-  .head p { margin-top: .5rem; max-width: 38rem; }
+  /* Player */
+  .screen { position: relative; aspect-ratio: 16 / 9; border-radius: var(--r); overflow: hidden; background: #000; border: 1px solid var(--line-2); box-shadow: 0 30px 80px -30px rgba(255,61,139,.45); }
+  .screen iframe, .facade, .facade img { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .facade { padding: 0; cursor: pointer; background: #000; }
+  .facade img { object-fit: cover; transition: transform .4s, filter .4s; }
+  .facade:hover img { transform: scale(1.03); filter: brightness(.85); }
+  .play { position: absolute; left: 50%; top: 50%; width: 4.6rem; height: 4.6rem; margin: -2.3rem 0 0 -2.3rem; border-radius: 50%; background: var(--yt); box-shadow: 0 0 0 10px rgba(255,0,51,.18); }
+  .play::after { content: ""; position: absolute; left: 1.85rem; top: 1.45rem; border-style: solid; border-width: .85rem 0 .85rem 1.35rem; border-color: transparent transparent transparent #fff; }
+  .now { margin: .9rem 0 0; font-size: .92rem; color: var(--muted); }
+  .now strong { color: var(--text); }
+  .picks { display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; margin-top: .9rem; }
+  .pick { display: grid; gap: .35rem; padding: 0; background: none; border: 0; color: var(--text); text-align: left; cursor: pointer; font: inherit; }
+  .pick img { aspect-ratio: 16 / 9; width: 100%; object-fit: cover; border-radius: 8px; border: 2px solid transparent; opacity: .7; transition: opacity .2s, border-color .2s; }
+  .pick:hover img, .pick[aria-pressed="true"] img { opacity: 1; }
+  .pick[aria-pressed="true"] img { border-color: var(--accent); }
+  .pick strong { font-size: .82rem; line-height: 1.2; }
+  .pick span { font-size: .75rem; color: var(--muted); }
 
-  /* Video player */
-  .screen { position: relative; aspect-ratio: 16/9; background: #000; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); }
-  .screen iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-  .facade { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; cursor: pointer; background: #000; }
-  .facade img { width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity .3s; }
-  .facade:hover img { opacity: .85; }
-  .play {
-    position: absolute; left: 50%; top: 50%; width: 4.25rem; height: 4.25rem; margin: -2.125rem 0 0 -2.125rem;
-    border-radius: 999px; background: rgba(255,255,255,.94); box-shadow: 0 8px 30px rgba(0,0,0,.35); transition: transform .25s;
-  }
-  .play::after {
-    content: ""; position: absolute; left: 1.65rem; top: 1.3rem; border-style: solid;
-    border-width: .83rem 0 .83rem 1.25rem; border-color: transparent transparent transparent #111;
-  }
-  .facade:hover .play { transform: scale(1.06); }
-  #now { margin-top: 1rem; font-size: .9rem; }
-  #now strong { color: var(--text); font-weight: 600; }
-  .picks { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-top: 1rem; }
-  .pick {
-    display: block; padding: 0; border: 0; background: none; color: var(--text); font: inherit; text-align: left; cursor: pointer;
-  }
-  .pthumb { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); transition: border-color .2s, opacity .2s; }
-  .pick strong { display: block; margin-top: .5rem; font-size: .9rem; font-weight: 600; }
-  .pick span { font-size: .8rem; color: var(--muted); }
-  .pick:hover .pthumb { opacity: .85; }
-  .pick[aria-pressed="true"] .pthumb { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
-  .subcta {
-    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;
-    margin-top: 2rem; padding: 1.1rem 1.25rem; border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface);
-  }
-  .more { margin-top: 3rem; }
-  .tvs { display: grid; gap: 1.5rem; margin-top: 1rem; }
-  .mini { margin: 0; }
-  .mini figcaption { margin-top: .75rem; font-size: .85rem; color: var(--muted); }
-  .mini figcaption strong { display: block; color: var(--text); font-size: .95rem; font-weight: 600; }
-  .mini figcaption a { color: var(--text); text-underline-offset: 3px; }
-  .mini .play { transform: scale(.85); }
-  .mini .facade:hover .play { transform: scale(.9); }
-  @media (min-width: 700px) {
-    .picks { grid-template-columns: repeat(4, 1fr); }
-    .tvs { grid-template-columns: 1fr 1fr; }
-    .under-avp { grid-column: 2; }
-  }
+  /* Shorts */
+  .shorts { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(10.5rem, 1fr); gap: 1rem; overflow-x: auto; padding-bottom: .8rem; scroll-snap-type: x mandatory; scrollbar-color: var(--line-2) transparent; }
+  .short { position: relative; aspect-ratio: 9 / 16; border-radius: var(--r); overflow: hidden; text-decoration: none; background: #000; border: 1px solid var(--line); scroll-snap-align: start; }
+  .short img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.35); transition: transform .4s; }
+  .short:hover img { transform: scale(1.42); }
+  .short::after { content: ""; position: absolute; inset: 40% 0 0; background: linear-gradient(transparent, rgba(0,0,0,.92)); }
+  .short span { position: absolute; z-index: 1; left: .85rem; right: .85rem; bottom: .85rem; font: 600 .92rem/1.25 var(--body); }
+  .short small { display: block; margin-top: .35rem; color: #cfcbd3; font-weight: 500; font-size: .75rem; }
 
-  /* Floating subscribe */
-  .float-sub {
-    position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 20; box-shadow: 0 10px 30px -10px rgba(0,0,0,.6);
-    transform: translateY(150%); opacity: 0; pointer-events: none; transition: transform .4s cubic-bezier(.2,.7,.2,1), opacity .4s;
-  }
-  .float-sub.show { transform: none; opacity: 1; pointer-events: auto; }
-  @media (max-width: 699px) { .float-sub { left: 50%; right: auto; transform: translate(-50%, 150%); } .float-sub.show { transform: translateX(-50%); } }
+  /* Subscribe band */
+  .band { position: relative; overflow: hidden; border-radius: 22px; padding: clamp(2rem, 5vw, 3.5rem); background:
+      radial-gradient(30rem 18rem at 100% 0%, rgba(155,107,255,.35), transparent 70%),
+      radial-gradient(30rem 18rem at 0% 100%, rgba(255,61,139,.35), transparent 70%), var(--surface);
+    border: 1px solid var(--line-2); display: grid; grid-template-columns: 1fr auto; gap: 2rem; align-items: center; }
+  .band h2 { margin-top: .5rem; }
+  .band p { margin: .8rem 0 0; color: #d6d2da; max-width: 34rem; }
+  @media (max-width: 760px) { .band { grid-template-columns: 1fr; } }
+  .vinyl { width: 9rem; height: 9rem; border-radius: 50%; background: repeating-radial-gradient(circle, #111 0 2px, #1b1b22 2px 4px); position: relative; animation: spin 6s linear infinite; box-shadow: 0 20px 50px -15px #000; }
+  .vinyl::after { content: ""; position: absolute; inset: 35%; border-radius: 50%; background: radial-gradient(circle, #08080b 0 12%, var(--accent) 13% 100%); }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @media (max-width: 760px) { .vinyl { display: none; } }
 
-  /* Wizz Air departures board */
-  .board { display: block; border-radius: var(--radius); overflow: hidden; text-decoration: none; color: var(--text); background: var(--surface); border: 1px solid var(--line); transition: border-color .2s; }
-  .board:hover { border-color: #c6007e; }
-  .board-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .85rem 1.25rem; background: #c6007e; color: #fff; font-weight: 600; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; }
-  .board-clock { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 1rem; letter-spacing: .06em; font-variant-numeric: tabular-nums; }
-  .board-cols, .board-row { display: grid; grid-template-columns: 1.4fr 1fr auto; gap: .75rem; align-items: center; padding: .6rem 1.25rem; }
-  .board-cols { color: var(--muted); font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; border-bottom: 1px solid var(--line); }
-  .board-rows { display: block; }
-  .board-row { border-bottom: 1px solid var(--line); text-transform: uppercase; letter-spacing: .05em; font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: clamp(.95rem, 3.2vw, 1.25rem); color: #f5cf7a; }
-  .board-row .cty { color: var(--muted); font-size: .72em; }
-  .board-row .st { font-family: Inter, system-ui, sans-serif; font-size: .68rem; font-weight: 600; letter-spacing: .12em; padding: .25rem .6rem; border-radius: 6px; border: 1px solid rgba(198,0,126,.7); color: #ff7ac8; }
-  .board-row.flip { animation: flip .5s cubic-bezier(.2,.7,.2,1); transform-origin: 50% 0; }
-  .board-foot { display: flex; justify-content: flex-end; padding: .9rem 1.25rem; }
-  .board-cta { font-weight: 600; font-size: .9rem; color: #ff7ac8; }
-  @keyframes flip { from { transform: perspective(600px) rotateX(80deg); opacity: .3; } to { transform: none; opacity: 1; } }
+  /* Cards */
+  .grid3 { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 1rem; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 1.4rem; }
+  .listen a { display: grid; gap: .9rem; text-decoration: none; padding: 0; overflow: hidden; transition: border-color .2s, transform .2s; }
+  .listen a:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .listen img { aspect-ratio: 16 / 9; width: 100%; object-fit: cover; }
+  .listen div { padding: 0 1.2rem 1.2rem; }
+  .listen em { display: block; font-style: normal; color: var(--muted); font-size: .88rem; margin-top: .3rem; }
 
-  /* Link cards */
-  .links { display: grid; gap: 1rem; grid-template-columns: 1fr; }
-  @media (min-width: 600px) { .links { grid-template-columns: 1fr 1fr; } }
-  @media (min-width: 940px) { .links { grid-template-columns: repeat(3, 1fr); } }
-  .link {
-    display: flex; flex-direction: column; border: 1px solid var(--line); background: var(--surface); border-radius: var(--radius);
-    overflow: hidden; text-decoration: none; transition: border-color .2s, transform .2s;
-  }
-  .link:hover { border-color: var(--line-2); transform: translateY(-2px); }
-  .link .thumb { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; border-bottom: 1px solid var(--line); }
-  .link-body { display: flex; align-items: center; gap: .75rem; padding: 1rem 1.1rem; }
-  .link-body svg { width: 1.4rem; height: 1.4rem; color: var(--accent); flex: none; }
-  .link-body strong { display: block; font-weight: 600; }
-  .link-body em { display: block; font-style: normal; font-size: .85rem; color: var(--muted); }
-  .link-body .arrow { margin-left: auto; color: var(--muted); transition: transform .2s, color .2s; }
-  .link:hover .arrow { color: var(--text); transform: translate(2px, -2px); }
+  /* Apps */
+  .apps { display: grid; grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr)); gap: 1rem; }
+  .app { display: flex; flex-direction: column; gap: .8rem; }
+  .app header { display: flex; gap: .9rem; align-items: center; }
+  .app header img { width: 3.2rem; height: 3.2rem; border-radius: 12px; }
+  .app small { color: var(--muted); font-size: .75rem; display: block; margin-top: .25rem; }
+  .app p { margin: 0; color: #cfcbd3; font-size: .92rem; flex: 1; }
+  .app .chips { gap: .5rem; }
+  .app .pay, .app .btn { min-height: 2.4rem; padding: 0 1rem; font-size: .85rem; }
+  dialog { border: 1px solid var(--line-2); border-radius: 18px; background: var(--bg-2); color: var(--text); padding: 1.2rem; width: min(52rem, 94vw); }
+  dialog::backdrop { background: rgba(0,0,0,.75); }
+  .gallery { display: flex; gap: .8rem; overflow-x: auto; margin-top: 1rem; scroll-snap-type: x mandatory; }
+  .gallery img { height: min(60vh, 30rem); width: auto; border-radius: 12px; scroll-snap-align: start; }
+  .dlg-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
 
-  /* Android apps: phone player with controls, details and PayPal */
-  .shop-apps { display: grid; gap: 1.5rem; align-items: start; }
-  @media (min-width: 860px) { .shop-apps { grid-template-columns: minmax(0, 20rem) 1fr; gap: 3rem; } }
-  .player { display: flex; flex-direction: column; align-items: center; gap: .9rem; }
-  .phone {
-    position: relative; width: min(100%, 17rem); aspect-ratio: 9/20; border-radius: 2.2rem; padding: .55rem;
-    background: linear-gradient(145deg, #2a2d36, #15171c); border: 1px solid var(--line-2);
-    box-shadow: 0 30px 60px -25px rgba(0,0,0,.9), inset 0 0 0 2px rgba(255,255,255,.04); outline: none;
-  }
-  .phone:focus-visible { box-shadow: 0 0 0 2px var(--accent), 0 30px 60px -25px rgba(0,0,0,.9); }
-  .phone.tv { width: min(100%, 30rem); aspect-ratio: 16/9; border-radius: .9rem; padding: .45rem; }
-  .phone-screen { position: relative; width: 100%; height: 100%; border-radius: 1.7rem; overflow: hidden; background: #000; touch-action: pan-y; }
-  .phone.tv .phone-screen { border-radius: .5rem; }
-  .phone-screen img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; opacity: 0; transition: opacity .45s ease, transform .45s ease; transform: scale(1.02); }
-  .phone-screen img.on { opacity: 1; transform: none; }
-  .phone::after { content: ""; position: absolute; top: 1rem; left: 50%; width: .55rem; height: .55rem; margin-left: -.275rem; border-radius: 50%; background: #05060a; box-shadow: 0 0 0 2px #1d2027; }
-  .phone.tv::after { display: none; }
-  .controls { display: flex; align-items: center; gap: .5rem; }
-  .ctl { width: 2.5rem; height: 2.5rem; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; border: 1px solid var(--line-2); background: var(--surface); color: var(--text); cursor: pointer; font: inherit; font-size: .95rem; transition: border-color .2s, background-color .2s; }
-  .ctl:hover { border-color: var(--muted); background: var(--surface-2); }
-  .dots { display: flex; gap: .35rem; }
-  .dots button { width: .5rem; height: .5rem; padding: 0; border: 0; border-radius: 999px; background: var(--line-2); cursor: pointer; transition: width .3s, background-color .3s; }
-  .dots button[aria-current="true"] { width: 1.3rem; background: var(--accent); }
-  .shot-count { font-size: .8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
-  .app-info h3 { font-size: clamp(1.6rem, 3.4vw, 2.2rem); letter-spacing: -0.03em; margin-top: .3rem; }
-  .app-info .tagline { margin-top: .6rem; color: var(--muted); max-width: 34rem; }
-  .app-info ul { margin: 1rem 0 0; padding-left: 1.1rem; }
-  .app-info li { margin: .25rem 0; }
-  .buy { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; margin-top: 1.4rem; }
-  .price { font-size: 1.6rem; font-weight: 700; letter-spacing: -0.02em; }
-  .price small { font-size: .8rem; font-weight: 500; color: var(--muted); margin-left: .3rem; }
-  .app-pick { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: .5rem; margin-top: 2rem; }
-  .app-pick button { display: flex; align-items: center; gap: .55rem; padding: .45rem .6rem .45rem .45rem; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; font-size: .82rem; font-weight: 600; text-align: left; cursor: pointer; transition: border-color .2s, transform .25s; }
-  .app-pick button:hover { border-color: var(--line-2); transform: translateY(-2px); }
-  .app-pick button[aria-pressed="true"] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
-  .app-pick img, .app-pick .ph { flex: none; width: 2rem; height: 2rem; border-radius: .5rem; object-fit: cover; object-position: top; background: #1b1e24; }
-  .app-info .swap { animation: enter .45s cubic-bezier(.2,.7,.2,1); }
-  @media (prefers-reduced-motion: reduce) { .phone-screen img { transition: none; } .app-info .swap { animation: none; } .app-pick button:hover { transform: none; } }
+  /* Hire */
+  .hire { display: grid; grid-template-columns: 1.1fr 1fr; gap: 1rem; }
+  @media (max-width: 860px) { .hire { grid-template-columns: 1fr; } }
+  .price { font: 700 2.2rem/1 var(--display); display: block; margin: .8rem 0 .2rem; }
+  .price small { font: 500 .85rem var(--body); color: var(--muted); margin-left: .4rem; }
+  .ticks { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: .45rem; }
+  .ticks li::before { content: "✓"; color: var(--accent); margin-right: .6rem; font-weight: 700; }
+  .tags { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: .45rem; }
+  .tags li { font-size: .8rem; border: 1px solid var(--line-2); border-radius: 999px; padding: .3rem .75rem; color: #d6d2da; }
 
-  /* Dota 2 heroes in 3D */
-  .arena { display: grid; gap: 1rem; }
-  .stage { position: relative; aspect-ratio: 4/5; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: #07080a; isolation: isolate; }
-  @media (min-width: 560px) { .stage { aspect-ratio: 16/10; } }
-  .stage-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .3; z-index: -3; animation: kenburns 30s ease-in-out infinite alternate; }
-  .stage::before {
-    content: ""; position: absolute; inset: 0; z-index: -2; pointer-events: none;
-    background: radial-gradient(60% 70% at 12% 100%, rgba(205,45,30,.5), transparent 70%), radial-gradient(55% 60% at 92% 0%, rgba(60,180,95,.32), transparent 70%);
-    animation: clash 7s ease-in-out infinite alternate;
-  }
-  .stage::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(to top, rgba(7,8,10,.95), rgba(7,8,10,.4) 35%, transparent 60%); }
-  /* 3D hero: the rig tilts with the pointer, the spin layer plays the entrance, the video sways like a turntable */
-  .stage { perspective: 1100px; perspective-origin: 60% 45%; }
-  .stage-bg { translate: var(--px, 0) var(--py, 0); transition: translate .6s cubic-bezier(.2,.7,.2,1); }
-  .hero-rig { position: absolute; inset: 0; pointer-events: none; transform-style: preserve-3d;
-    transform: rotateY(var(--ry, 0deg)) rotateX(var(--rx, 0deg)); transition: transform .6s cubic-bezier(.2,.7,.2,1); }
-  .hero-spin { position: absolute; inset: 0; transform-style: preserve-3d; transform-origin: 62% 80%; }
-  .hero-spin.enter { animation: heroIn 1s cubic-bezier(.2,.75,.25,1) both; }
-  .hero-shadow { position: absolute; left: 50%; bottom: 3%; width: 46%; height: 9%; margin-left: -23%; border-radius: 50%;
-    background: radial-gradient(closest-side, rgba(0,0,0,.75), transparent); transform: rotateX(70deg); animation: shadowSway 7s ease-in-out infinite; }
-  #hero-vid { position: absolute; left: 0; bottom: 0; height: 100%; width: 100%; object-fit: contain; object-position: 50% 100%;
-    transition: opacity .5s; transform-origin: 50% 100%; animation: heroSway 7s ease-in-out infinite; filter: drop-shadow(0 18px 24px rgba(0,0,0,.55)); }
-  @media (min-width: 560px) {
-    #hero-vid { left: auto; right: -4%; width: 75%; }
-    .hero-shadow { left: 62%; width: 34%; margin-left: -17%; }
-  }
-  #hero-vid.loading { opacity: 0; }
-  @keyframes heroSway { 0%, 100% { transform: rotateY(-9deg) translateY(0); } 50% { transform: rotateY(9deg) translateY(-8px); } }
-  @keyframes shadowSway { 0%, 100% { transform: rotateX(70deg) translateX(-4%) scale(1); } 50% { transform: rotateX(70deg) translateX(4%) scale(.9); } }
-  @keyframes heroIn {
-    from { transform: translateZ(-420px) rotateY(-75deg) scale(.85); opacity: 0; filter: blur(6px); }
-    60% { opacity: 1; filter: none; }
-    to { transform: none; opacity: 1; }
-  }
-  .sparks span {
-    position: absolute; bottom: -8px; left: var(--x); width: var(--s); height: var(--s); border-radius: 50%; z-index: 0; pointer-events: none;
-    background: #ffb36b; box-shadow: 0 0 8px 2px rgba(255,140,60,.8); opacity: 0;
-    animation: sparkrise var(--t) linear var(--d) infinite;
-  }
-  .stage-info { position: absolute; left: 0; bottom: 0; z-index: 2; padding: 1.25rem 1.4rem; max-width: min(28rem, 100%); }
-  .stage-info h3 { margin-top: .3rem; font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -0.035em; line-height: 1.05; }
-  .stage-info h3.swap { animation: enter .5s cubic-bezier(.2,.7,.2,1); }
-  .stage-info .chips { margin-top: 1rem; }
-  .stage-info .chip { background: rgba(20,22,27,.75); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
-  .roster { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.4rem, 1fr)); gap: .5rem; align-content: start; }
-  @media (min-width: 700px) { .roster { grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr)); } }
-  .hero-btn { padding: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface); color: var(--text); font: inherit; text-align: left; cursor: pointer; transition: border-color .2s, transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s; }
-  .hero-btn:hover { transform: perspective(600px) rotateX(10deg) translateY(-4px); box-shadow: 0 14px 24px -12px rgba(0,0,0,.8); }
-  .hero-btn img { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; transition: transform .4s; }
-  .hero-btn span { display: block; padding: .35rem .5rem; font-size: .78rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .hero-btn:hover { border-color: var(--line-2); }
-  .hero-btn:hover img { transform: scale(1.07); }
-  .hero-btn[aria-pressed="true"] { border-color: #d2452f; box-shadow: 0 0 0 1px #d2452f; }
-  /* Unreal-style real-time terrain */
-  .ue { position: relative; margin-top: 1rem; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); aspect-ratio: 4/3; background: #07080a; }
-  @media (min-width: 700px) { .ue { aspect-ratio: 21/8; } }
-  .ue canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-  .ue-info { position: absolute; left: 0; bottom: 0; padding: 1.25rem 1.4rem; }
-  .ue-info h3 { margin-top: .3rem; font-size: clamp(1.5rem, 3.5vw, 2.2rem); letter-spacing: -0.03em; }
-  .ue-info .chips { margin-top: .9rem; }
-  @keyframes kenburns { from { transform: scale(1.04); } to { transform: scale(1.18) translate(-2%, 1%); } }
-  @keyframes clash { to { opacity: .55; } }
-  @keyframes sparkrise { 0% { transform: translate(0, 0); opacity: 0; } 12% { opacity: 1; } 100% { transform: translate(var(--dx), -480px); opacity: 0; } }
-  @media (prefers-reduced-motion: reduce) {
-    .stage-bg, .stage::before, .sparks span, .stage-info h3.swap, #hero-vid, .hero-shadow, .hero-spin.enter { animation: none; }
-    .hero-rig { transform: none; } .hero-btn:hover { transform: none; }
-  }
-
-  /* About, skills, work */
-  .about { display: grid; gap: 2rem; }
-  @media (min-width: 800px) { .about { grid-template-columns: 1.3fr 1fr; gap: 4rem; } }
-  .about .lede { font-size: 1.1rem; color: var(--muted); }
-  .tags { display: flex; flex-wrap: wrap; gap: .5rem; margin: .9rem 0 0; padding: 0; list-style: none; }
-  .tags li { padding: .35rem .75rem; border-radius: 999px; border: 1px solid var(--line); font-size: .85rem; color: var(--text); }
-  .grid2 { display: grid; gap: 1rem; }
-  @media (min-width: 700px) { .grid2 { grid-template-columns: 1fr 1fr; } }
-  .card { display: block; padding: 1.25rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); text-decoration: none; transition: border-color .2s; }
-  .card p { margin-top: .4rem; color: var(--muted); font-size: .92rem; }
-  .card-link:hover { border-color: var(--line-2); }
-  .cthumb { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; border-radius: 8px; margin-bottom: 1rem; border: 1px solid var(--line); }
-  .offer .price { display: block; margin-top: .5rem; }
-  .ticks { margin: 1rem 0 0; padding: 0; list-style: none; }
-  .ticks li { padding: .4rem 0 .4rem 1.4rem; position: relative; border-top: 1px solid var(--line); font-size: .92rem; }
-  .ticks li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); }
-  .faq { display: grid; gap: .6rem; max-width: 46rem; }
-  .faq details { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: .9rem 1.1rem; }
+  /* FAQ */
+  .faq { display: grid; gap: .6rem; max-width: 48rem; }
+  .faq details { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 1rem 1.2rem; }
   .faq summary { cursor: pointer; font-weight: 600; }
-  .faq details p { margin-top: .6rem; color: var(--muted); font-size: .92rem; }
+  .faq p { margin: .7rem 0 0; color: #cfcbd3; }
   .faq a { color: var(--accent); }
-  .group + .group { margin-top: 1.75rem; }
-  .group .label { margin-bottom: .75rem; }
 
-  .sos-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); gap: .6rem; }
-  .sos { display: flex; align-items: center; gap: .75rem; padding: .8rem 1rem; border: 1px solid rgba(239,68,68,.45); border-radius: 12px; background: rgba(127,29,29,.28); color: var(--text); text-decoration: none; transition: background .2s, transform .2s, border-color .2s; }
-  .sos:hover, .sos:focus-visible { background: rgba(185,28,28,.5); border-color: #ef4444; transform: translateY(-2px); }
-  .sos b { font-size: 1.6rem; line-height: 1; font-variant-numeric: tabular-nums; color: #fecaca; min-width: 2.6ch; }
-  .sos span { display: flex; flex-direction: column; font-weight: 600; font-size: .9rem; }
-  .sos small { font-weight: 400; color: var(--muted); font-size: .75rem; }
-  .sos.main { grid-column: 1 / -1; background: #b91c1c; border-color: #ef4444; }
-  .sos.main b { color: #fff; font-size: 2.2rem; }
-  .sos.main small { color: #fee2e2; }
-  .nav a.nav-sos { color: #fca5a5; }
-  @media (prefers-reduced-motion: reduce) { .sos, .sos:hover { transition: none; transform: none; } }
-  footer { border-top: 1px solid var(--line); padding: 2rem 0 3rem; color: var(--muted); font-size: .85rem; }
+  footer { border-top: 1px solid var(--line); padding: 2.5rem 0 6rem; color: var(--muted); font-size: .88rem; }
   footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
-  footer a { color: var(--muted); text-underline-offset: 3px; }
-  footer a:hover { color: var(--text); }
+  footer p { margin: 0; }
+  footer a { color: var(--text); }
 
-  /* Faster first paint: skip rendering sections until they are near the screen */
-  #listen, #about, #work, #shop, #find, #connect { content-visibility: auto; contain-intrinsic-size: auto 560px; }
+  .float-sub { position: fixed; right: 1rem; bottom: 1rem; z-index: 30; opacity: 0; transform: translateY(1rem); pointer-events: none; transition: opacity .25s, transform .25s; }
+  .float-sub.show { opacity: 1; transform: none; pointer-events: auto; }
 
+  .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in { opacity: 1; transform: none; }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .ticker-move, .hero, .board-row.flip, .wxi i, .wxi i::before { animation: none; }
-    .float-sub, .link, .play { transition: none; }
-    .link:hover, .facade:hover .play { transform: none; }
+    .eq i, .vinyl { animation: none; }
+    .reveal { opacity: 1; transform: none; transition: none; }
+    * { transition: none !important; }
   }
-  /* Pink & jazzy: shimmering name, glowing buttons, floating hearts */
-  body { background: radial-gradient(1200px 600px at 85% -10%, rgba(255,95,162,.16), transparent 60%), radial-gradient(900px 500px at -10% 30%, rgba(199,125,255,.12), transparent 60%), var(--bg); }
-  h1 { background: linear-gradient(90deg, #ff5fa2, #ffb3d9, #c77dff, #ff8fab, #ff5fa2); background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shimmer 6s ease-in-out infinite; }
-  @keyframes shimmer { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
-  .brand span { display: inline-block; animation: beat 1.6s ease-in-out infinite; }
-  @keyframes beat { 0%, 100% { transform: scale(1); } 15% { transform: scale(1.5); } 30% { transform: scale(1); } 45% { transform: scale(1.3); } }
-  .pay { background: linear-gradient(135deg, #ff5fa2, #c77dff); animation: glow 2.8s ease-in-out infinite; }
-  .pay:hover { background: linear-gradient(135deg, #ff7fb6, #d69cff); }
-  @keyframes glow { 0%, 100% { box-shadow: 0 0 0 0 rgba(255,95,162,0); } 50% { box-shadow: 0 0 18px 2px rgba(255,95,162,.45); } }
-  ::selection { background: #ff5fa2; color: #fff; }
-  #love { position: fixed; inset: 0; pointer-events: none; z-index: 5; overflow: hidden; }
-  #love i { position: absolute; bottom: -2rem; font-style: normal; opacity: 0; animation: rise linear forwards; }
-  @keyframes rise { 0% { transform: translate(0,0) rotate(0) scale(.6); opacity: 0; } 10% { opacity: .85; } 100% { transform: translate(var(--dx), -110vh) rotate(var(--r)) scale(1.1); opacity: 0; } }
-  .pop { position: fixed; pointer-events: none; z-index: 50; font-style: normal; animation: pop .9s ease-out forwards; }
-  @keyframes pop { to { transform: translate(var(--dx), var(--dy)) scale(.4); opacity: 0; } }
-  @media (prefers-reduced-motion: reduce) { h1, .brand span, .pay { animation: none; } #love, .pop { display: none; } }
 </style>
 </head>
 <body>
-<canvas id="wall" aria-hidden="true"></canvas>
-<div id="love" aria-hidden="true"></div>
-<a class="ticker ticker-wx" id="wx-ticker" href="https://www.msn.com/en-us/weather/forecast/in-Skopje,Skopje" target="_blank" rel="noopener noreferrer" aria-label="Skopje weather — full forecast on MSN Weather from Microsoft">
-  <span class="ticker-tag"><img class="ico" src="media/icons/msn.com.webp" alt="" width="32" height="32"><span class="wxi" id="wx-icon" aria-hidden="true"></span>Weather</span>
-  <span class="ticker-win"><span class="ticker-move" id="wx-move">
-    <span>Skopje weather</span><span>Full forecast on MSN Weather from Microsoft</span><span>Skopje weather</span><span>Full forecast on MSN Weather from Microsoft</span>
-  </span></span>
-</a>
-<a class="ticker ticker-nlb" href="https://www.nlb.mk/" target="_blank" rel="noopener noreferrer" aria-label="NLB Banka — nlb.mk">
-  <span class="ticker-tag">NLB</span>
-  <span class="ticker-win"><span class="ticker-move" aria-hidden="true">
-    <span>NLB Banka — accounts, cards and loans in North Macedonia</span><span>Online and mobile banking at nlb.mk</span><span>NLB Banka — accounts, cards and loans in North Macedonia</span><span>Online and mobile banking at nlb.mk</span>
-  </span></span>
-</a>
-<a class="ticker ticker-temu" href="https://www.temu.com/" target="_blank" rel="noopener noreferrer" aria-label="Shop on Temu — temu.com">
-  <span class="ticker-tag">Temu</span>
-  <span class="ticker-win"><span class="ticker-move" aria-hidden="true">
-    <span>Shop deals on everything at temu.com</span><span>Free-delivery offers and daily discounts</span><span>Shop deals on everything at temu.com</span><span>Free-delivery offers and daily discounts</span>
-  </span></span>
-</a>
-<div class="news-tickers" id="news-tickers"></div>
-
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top">Ringov<span>.</span>Inc</a>
+    <a class="brand" href="#top">Dino Ringov<span>.</span></a>
     <nav class="nav" aria-label="Sections">
-      <a href="#screen">Watch</a>
-      <a href="#fly">Fly</a>
+      <a href="#mixes">Mixes</a>
+      <a href="#shorts">Shorts</a>
       <a href="#listen">Listen</a>
       <a href="#apps">Apps</a>
-      <a href="#shop">Hire</a>
-      <a href="#play">Heroes</a>
-      <a href="#about">About</a>
-      <a href="#work">Work</a>
+      <a href="#hire">Hire</a>
       <a href="#faq">FAQ</a>
-      <a href="#connect">Contact</a>
-      <a href="#sos" class="nav-sos">SOS</a>
+      <a href="extras.html">Extras</a>
     </nav>
-    <a class="pay" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=U64LS73HTUZG4&amp;item_name=ringovinc.com&amp;currency_code=USD&amp;no_shipping=1&amp;return=https%3A%2F%2Fringovinc.com%2Fthank-you.html" target="_blank" rel="noopener noreferrer">PayPal</a>
+    <a class="sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer" data-cta="header">Subscribe</a>
   </div>
 </header>
 
-<a class="sub float-sub" id="float-sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe to DinoRingovAI</a>
-
-<main id="top" class="wrap">
-  <div class="hero">
-    <p class="label">Skopje · North Macedonia</p>
-    <h1>Dino Ringov</h1>
-    <p class="lede">Android apps you can buy today, and 19+ years of systems, Linux, cloud and AI experience you can hire. Apps are $50 each, with the APK e-mailed to you, usually within a day. Consulting starts at $150 USD.</p>
-    <p class="lede" style="margin-top:.6rem;font-size:1rem">Also a DJ: minimal, tech house and deep house on DinoRingovAI.</p>
-    <div class="chips">
-      <a class="pay" href="#apps">Buy Android apps</a>
-      <a class="btn" href="#shop">Hire me · from $150</a>
-      <a class="btn" href="#screen">Watch DinoRingovAI</a>
-      <a class="sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe</a>
-    </div>
-    <div class="wall-info" aria-live="polite">
-      <span class="label">Weather wallpaper</span>
-      <span id="wall-text">Loading your weather…</span>
-      <button class="chip" type="button" id="wall-locate">Use my location</button>
-      <a class="chip" id="wall-accu" href="https://www.accuweather.com/en/search-locations?query=Skopje" target="_blank" rel="noopener noreferrer"><img class="ico" src="media/icons/accuweather.com.webp" alt="" width="32" height="32">AccuWeather forecast</a>
+<main id="top">
+  <div class="hero" id="mixes">
+    <div class="wrap">
+      <div>
+        <p class="label">DJ · Producer · Skopje</p>
+        <h1>Dino<br><em>Ringov</em></h1>
+        <p class="lede">Minimal, tech house and deep house DJ mixes and my own tracks. Hour-long sets for the drive, the desk or the after-party, plus a new Short every week.</p>
+        <div class="genres" aria-label="Genres"><span>Minimal</span><span>Tech house</span><span>Deep house</span><span>Original tracks</span></div>
+        <div class="chips">
+          <a class="sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer" data-cta="hero">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>
+            Subscribe on YouTube
+          </a>
+          <a class="btn" href="#shorts">Watch the Shorts</a>
+        </div>
+        <div class="eq" aria-hidden="true"></div>
+      </div>
+      <div>
+        <div class="screen" id="screen-box">
+          <button class="facade" id="facade" type="button" aria-label="Play Codify, a 50-minute tech house and minimal DJ mix">
+            <img id="poster" src="media/thumbs/dx-_Jcbs2T8-lg.webp" alt="" width="960" height="540" fetchpriority="high" decoding="async">
+            <span class="play" aria-hidden="true"></span>
+          </button>
+        </div>
+        <p id="now" class="now">Now playing: <strong>Codify</strong> · 50-minute tech house and minimal</p>
+        <div class="picks" id="picks"></div>
+      </div>
     </div>
   </div>
 
-  <section id="screen" aria-label="DinoRingovAI television">
+  <section id="shorts" class="wrap reveal">
     <div class="head">
       <div>
-        <p class="label">On air</p>
-        <h2 style="margin-top:.4rem">DinoRingovAI</h2>
+        <p class="label">YouTube Shorts</p>
+        <h2>The drops, in 30 seconds</h2>
+        <p class="muted">The best moments from the mixes. Tap one to watch it on YouTube.</p>
       </div>
+      <a class="chip" href="https://www.youtube.com/@DinoRingovAI/shorts" target="_blank" rel="noopener noreferrer">All Shorts ↗</a>
     </div>
-    <div class="screen" id="screen-box">
-      <button class="facade" id="facade" type="button" aria-label="Play Codify">
-        <img id="poster" src="media/thumbs/dx-_Jcbs2T8-lg.webp" alt="" width="960" height="540" fetchpriority="high" decoding="async">
-        <span class="play" aria-hidden="true"></span>
-      </button>
-    </div>
-    <p id="now" class="muted">Now playing: <strong>Codify</strong> · 50-minute tech house and minimal</p>
-    <div class="picks" id="picks"></div>
+    <div class="shorts" id="shorts-row"></div>
+  </section>
 
-    <div class="subcta">
-      <p><strong>Like the set?</strong> <span class="muted">New mixes and Shorts every week on DinoRingovAI.</span></p>
-      <div class="chips">
-        <a class="sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe</a>
-        <a class="chip" href="https://www.youtube.com/@DinoRingovAI/shorts" target="_blank" rel="noopener noreferrer">Watch the Shorts</a>
+  <section class="wrap reveal" aria-label="Subscribe">
+    <div class="band">
+      <div>
+        <p class="label">Dino Ringov | DJ Mixes</p>
+        <h2>Never miss a set</h2>
+        <p>Subscribe and turn on the bell. New Shorts every week and a full mix every month: minimal, tech house and deep house, recorded in Skopje.</p>
+        <div class="chips" style="margin-top:1.6rem">
+          <a class="sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer" data-cta="band">Subscribe, it's free</a>
+          <a class="btn" href="https://www.youtube.com/@DinoRingovAI/videos" target="_blank" rel="noopener noreferrer">All mixes ↗</a>
+        </div>
       </div>
-    </div>
-
-    <div class="more">
-      <p class="label">More screens</p>
-      <div class="tvs">
-        <figure class="mini">
-          <div class="screen">
-            <button class="facade" type="button" data-yt="BorKVKOPeW0" aria-label="Play Mortal Kombat 11, Scorpion fatalities, by CJR Gaming">
-              <img src="https://i.ytimg.com/vi/BorKVKOPeW0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
-              <span class="play" aria-hidden="true"></span>
-            </button>
-          </div>
-          <figcaption><strong>Mortal Kombat</strong>Mortal Kombat 11 · Scorpion fatalities. Video by <a href="https://www.youtube.com/@CJRGaming95" target="_blank" rel="noopener noreferrer">CJR Gaming</a></figcaption>
-        </figure>
-        <figure class="mini">
-          <div class="screen">
-            <button class="facade" type="button" data-yt="MOra-v2wCEA" data-start="30" aria-label="Play Alien vs. Predator, Predator history on Earth, by Cyber Chaos Crew">
-              <img src="https://i.ytimg.com/vi/MOra-v2wCEA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
-              <span class="play" aria-hidden="true"></span>
-            </button>
-          </div>
-          <figcaption><strong>Alien vs. Predator</strong>Predator history on Earth. Video by <a href="https://www.youtube.com/@CyberChaosCrew" target="_blank" rel="noopener noreferrer">Cyber Chaos Crew</a></figcaption>
-        </figure>
-        <figure class="mini">
-          <div class="screen">
-            <button class="facade" type="button" data-yt="pUzN_dHUauU" data-start="2787" aria-label="Play Ida Engberg in The Lab IBZ, by Mixmag">
-              <img src="https://i.ytimg.com/vi/pUzN_dHUauU/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
-              <span class="play" aria-hidden="true"></span>
-            </button>
-          </div>
-          <figcaption><strong>Ida Engberg</strong>The Lab IBZ · starts at 46:27. Video by <a href="https://www.youtube.com/@Mixmag" target="_blank" rel="noopener noreferrer">Mixmag</a></figcaption>
-        </figure>
-        <figure class="mini under-avp">
-          <div class="screen">
-            <button class="facade" type="button" data-yt="kR84ccGSfKE" aria-label="Play Micka Lifa, Auto Škola, official music video, by Surreal">
-              <img src="https://i.ytimg.com/vi/kR84ccGSfKE/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
-              <span class="play" aria-hidden="true"></span>
-            </button>
-          </div>
-          <figcaption><strong>Auto Škola</strong>Micka Lifa · official music video. Video by <a href="https://www.youtube.com/@surrealfyd011" target="_blank" rel="noopener noreferrer">Surreal</a></figcaption>
-        </figure>
-      </div>
+      <div class="vinyl" aria-hidden="true"></div>
     </div>
   </section>
 
-  <section id="fly" aria-label="Wizz Air flights from Skopje">
+  <section id="listen" class="wrap reveal">
     <div class="head">
       <div>
-        <p class="label">Wizz Air · Skopje SKP</p>
-        <h2 style="margin-top:.4rem">Fly out of Macedonia</h2>
+        <p class="label">Listen anywhere</p>
+        <h2>Mixes off YouTube</h2>
       </div>
     </div>
-    <a class="board" href="https://wizzair.com/en-gb" target="_blank" rel="noopener noreferrer" aria-label="Book Wizz Air flights from Skopje on wizzair.com">
-      <span class="board-head"><span>✈ Departures · Skopje</span><span class="board-clock" id="board-clock" aria-hidden="true">--:--</span></span>
-      <span class="board-cols" aria-hidden="true"><span>Destination</span><span>Country</span><span>Status</span></span>
-      <span class="board-rows" id="board-rows"></span>
-      <span class="board-foot"><span class="board-cta">Book on wizzair.com →</span></span>
-    </a>
-    <div class="chips" style="margin-top:1rem">
-      <a class="chip" href="https://wizzair.com/en-gb" target="_blank" rel="noopener noreferrer">Book a flight</a>
-      <a class="chip" href="https://wizzair.com/en-gb/flights/timetable" target="_blank" rel="noopener noreferrer">Wizz Air timetable</a>
+    <div class="grid3 listen">
+      <a class="card" href="https://www.mixcloud.com/DinoRingov/" target="_blank" rel="noopener noreferrer">
+        <img src="media/thumbs/mixcloud.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
+        <div><h3>Mixcloud ↗</h3><em>Full DJ mixes</em></div>
+      </a>
+      <a class="card" href="https://soundcloud.com/dino-ringov-342532007" target="_blank" rel="noopener noreferrer">
+        <img src="media/thumbs/soundcloud.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
+        <div><h3>SoundCloud ↗</h3><em>Tracks and reposts</em></div>
+      </a>
+      <a class="card" href="https://open.spotify.com/user/31ercdslye23mspes3d7tsgtlfd4" target="_blank" rel="noopener noreferrer">
+        <img src="media/thumbs/spotify.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
+        <div><h3>Spotify ↗</h3><em>Dino Ringov</em></div>
+      </a>
     </div>
-    <p class="muted small" style="margin-top:1rem">Destinations Wizz Air and Skopje airport announced for 2026. Some are seasonal and routes change, so check dates when you book. ringovinc.com isn't affiliated with Wizz Air.</p>
   </section>
 
-  <section id="listen" aria-label="Music, code and games">
+  <section id="apps" class="wrap reveal">
     <div class="head">
       <div>
-        <p class="label">Elsewhere</p>
-        <h2 style="margin-top:.4rem">Listen, code and play</h2>
-        <p class="muted">Music, code and games. Each one opens in a new tab.</p>
+        <p class="label">Android apps · $50 each</p>
+        <h2>Apps I built</h2>
+        <p class="muted">Pay once with PayPal and I e-mail you the APK with install steps, usually within a day. Android 8 or newer.</p>
       </div>
+      <a class="chip" href="https://ringovinc.myshopify.com" target="_blank" rel="noopener noreferrer">Open the shop ↗</a>
     </div>
-    <div class="links">
-      <a class="link big" href="https://www.mixcloud.com/DinoRingov/" target="_blank" rel="noopener noreferrer">
-        <img class="thumb" src="media/thumbs/mixcloud.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
-        <span class="link-body">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.2 15.6a3.2 3.2 0 0 1-.3-6.4 4.4 4.4 0 0 1 8.5-1.2 3.5 3.5 0 0 1 1.4 6.7H6.2zm8.7-2.2a1.7 1.7 0 0 0-.7-3.2 2.6 2.6 0 0 0-5 .6 1.4 1.4 0 0 0 .2 2.6h5.5z"/></svg>
-          <span><strong>Mixcloud</strong><em>Dino Ringov mixes</em></span>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </span>
-      </a>
-      <a class="link big" href="https://soundcloud.com/dino-ringov-342532007" target="_blank" rel="noopener noreferrer">
-        <img class="thumb" src="media/thumbs/soundcloud.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
-        <span class="link-body">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8.2 16.8V9.4a.7.7 0 0 1 1.4 0v7.4a.7.7 0 0 1-1.4 0zm-2.2 0v-5a.7.7 0 0 1 1.4 0v5a.7.7 0 0 1-1.4 0zm-2.2 0v-3.2a.7.7 0 0 1 1.4 0v3.2a.7.7 0 0 1-1.4 0zM10.4 16.8V8.1a.7.7 0 0 1 1.4 0v8.7a.7.7 0 0 1-1.4 0zm8.2-1.1a2.9 2.9 0 0 1-2.6 1.1h-2.6V8.6a3.4 3.4 0 0 1 2.5-1.1 3.2 3.2 0 0 1 2.7 4.7 2.9 2.9 0 0 1 0 3.5z"/></svg>
-          <span><strong>SoundCloud</strong><em>Tracks and reposts</em></span>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </span>
-      </a>
-      <a class="link big" href="https://open.spotify.com/user/31ercdslye23mspes3d7tsgtlfd4" target="_blank" rel="noopener noreferrer">
-        <img class="thumb" src="media/thumbs/spotify.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
-        <span class="link-body">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.59 14.43a.62.62 0 0 1-.86.21c-2.35-1.44-5.3-1.76-8.79-.96a.62.62 0 1 1-.28-1.21c3.81-.87 7.08-.5 9.72 1.11.29.18.39.57.21.85zm1.22-2.72a.78.78 0 0 1-1.07.26c-2.69-1.65-6.79-2.13-9.97-1.17a.78.78 0 1 1-.45-1.49c3.63-1.1 8.15-.56 11.24 1.33.37.23.49.71.25 1.07zm.11-2.84C14.8 8.96 9.5 8.77 6.42 9.71a.93.93 0 1 1-.54-1.79c3.53-1.07 9.39-.86 13.09 1.34a.93.93 0 1 1-.95 1.6z"/></svg>
-          <span><strong>Spotify</strong><em>Dino Ringov</em></span>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </span>
-      </a>
-      <a class="link big" href="https://github.com/dinoringov" target="_blank" rel="noopener noreferrer">
-        <img class="thumb" src="media/thumbs/github.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
-        <span class="link-body">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.1-1.47-1.1-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.56 9.56 0 0 1 12 6.8c.85 0 1.7.11 2.5.34 1.9-1.3 2.74-1.03 2.74-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.86v2.76c0 .26.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
-          <span><strong>GitHub</strong><em>dinoringov</em></span>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </span>
-      </a>
-      <a class="link big" href="https://steamcommunity.com/id/ringovinc/" target="_blank" rel="noopener noreferrer">
-        <img class="thumb" src="media/thumbs/steam.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
-        <span class="link-body">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-9.96 9.2l5.37 2.22a2.8 2.8 0 0 1 1.57-.48l2.39-3.46v-.05a3.73 3.73 0 1 1 3.73 3.73h-.09l-3.4 2.43a2.8 2.8 0 0 1-5.56.54l-3.84-1.59A10 10 0 1 0 12 2zm-4.3 15.17.98.4a2.1 2.1 0 1 0 1.17-2.75l1.02.42a1.55 1.55 0 1 1-1.17 2.86l-2-.93zm8.03-6.68a2.49 2.49 0 1 0 0-4.98 2.49 2.49 0 0 0 0 4.98z"/></svg>
-          <span><strong>Steam</strong><em>ringovinc</em></span>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </span>
-      </a>
-      <a class="link big" href="https://www.unrealengine.com/" target="_blank" rel="noopener noreferrer">
-        <img class="thumb" src="media/thumbs/unreal.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
-        <span class="link-body">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 1.8a8.2 8.2 0 1 1 0 16.4 8.2 8.2 0 0 1 0-16.4zM8.4 7v5.2a3.6 3.6 0 0 0 7.2 0V7h-1.9v5.2a1.7 1.7 0 0 1-3.4 0V7z"/></svg>
-          <span><strong>Unreal Engine</strong><em>unrealengine.com</em></span>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </span>
-      </a>
-    </div>
+    <div class="apps" id="apps-grid"></div>
+    <dialog id="shots" aria-labelledby="shots-title">
+      <div class="dlg-head">
+        <h3 id="shots-title">Screens</h3>
+        <button class="btn" type="button" id="shots-close">Close</button>
+      </div>
+      <div class="gallery" id="shots-gallery"></div>
+    </dialog>
   </section>
 
-  <section id="apps" aria-label="Android apps by Dino Ringov">
-    <div class="head">
-      <div>
-        <p class="label">Android apps</p>
-        <h2 style="margin-top:.4rem">Apps I built</h2>
-        <p class="muted">Preview each app on the phone below, then buy it with PayPal. After payment I email you the APK with install steps.</p>
-      </div>
-    </div>
-    <div class="shop-apps">
-      <div class="player">
-        <div class="phone" id="phone" tabindex="0" role="group" aria-roledescription="carousel" aria-label="App screenshots. Use the arrow keys to move.">
-          <div class="phone-screen" id="phone-screen" aria-live="polite"></div>
-        </div>
-        <div class="controls">
-          <button class="ctl" type="button" id="shot-prev" aria-label="Previous screen">‹</button>
-          <button class="ctl" type="button" id="shot-play" aria-label="Pause the preview">❚❚</button>
-          <button class="ctl" type="button" id="shot-next" aria-label="Next screen">›</button>
-        </div>
-        <div class="dots" id="shot-dots"></div>
-        <span class="shot-count" id="shot-count"></span>
-      </div>
-      <div class="app-info" id="app-info">
-        <p class="label" id="app-kind">Android app</p>
-        <h3 id="app-name"></h3>
-        <p class="tagline" id="app-tagline"></p>
-        <ul id="app-features"></ul>
-        <div class="buy">
-          <span class="price">$50<small>USD · one-time</small></span>
-          <a class="pay" id="app-buy" href="#" target="_blank" rel="noopener noreferrer">Buy with PayPal</a>
-        </div>
-        <p class="muted small" style="margin-top:1rem">Pay with PayPal, then I send the APK to your PayPal email, usually within a day. Android 8 or newer; you allow "install unknown apps" once. Questions: <a href="mailto:dinoringov@gmail.com">dinoringov@gmail.com</a></p>
-      </div>
-    </div>
-    <div class="app-pick" id="app-pick" role="group" aria-label="Choose an app"></div>
-  </section>
-
-  <section id="play" aria-label="Dota 2 heroes in 3D and real-time 3D">
-    <div class="head">
-      <div>
-        <p class="label">Steam · Dota 2</p>
-        <h2 style="margin-top:.4rem">Heroes in 3D</h2>
-        <p class="muted">Dota 2's animated hero models. Pick a hero and it steps onto the stage.</p>
-      </div>
-    </div>
-    <div class="arena">
-      <div class="stage" id="stage">
-        <img class="stage-bg" src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/capsule_616x353.jpg"
-          srcset="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/capsule_616x353.jpg 616w, https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/library_hero.jpg 1920w"
-          sizes="(min-width: 900px) 52rem, 100vw" alt="" loading="lazy" decoding="async">
-        <span class="sparks" id="sparks" aria-hidden="true"></span>
-        <div class="hero-rig" id="hero-rig" aria-hidden="true">
-          <div class="hero-spin" id="hero-spin">
-            <span class="hero-shadow"></span>
-            <video id="hero-vid" class="loading" muted loop playsinline preload="none"></video>
-          </div>
-        </div>
-        <div class="stage-info">
-          <p class="label">Dota 2 hero</p>
-          <h3 id="hero-name">Juggernaut</h3>
-          <div class="chips">
-            <a class="chip" href="https://store.steampowered.com/app/570/Dota_2/" target="_blank" rel="noopener noreferrer">Play free on Steam</a>
-            <a class="chip" href="https://www.dota2.com/heroes" target="_blank" rel="noopener noreferrer">All heroes</a>
-            <a class="chip" href="https://steamcommunity.com/id/ringovinc/" target="_blank" rel="noopener noreferrer">My Steam</a>
-          </div>
-        </div>
-      </div>
-      <div class="roster" id="roster" aria-label="Choose a hero"></div>
-    </div>
-    <div class="ue">
-      <canvas id="ue" aria-hidden="true"></canvas>
-      <div class="ue-info">
-        <p class="label">Unreal Engine</p>
-        <h3>Real-time 3D</h3>
-        <div class="chips">
-          <a class="chip" href="https://www.unrealengine.com/" target="_blank" rel="noopener noreferrer">unrealengine.com</a>
-        </div>
-      </div>
-    </div>
-    <div class="chips wx-pick" id="wx-pick" role="group" aria-label="Weather on the 3D panels">
-      <span class="label">Weather</span>
-    </div>
-    <p class="muted small" style="margin-top:1rem">Dota 2 hero models and artwork © Valve Corporation, shown from Valve's own servers. The terrain animation is drawn live on this page. ringovinc.com isn't affiliated with Valve or Epic Games.</p>
-  </section>
-
-  <section id="about">
-    <div class="about">
-      <div>
-        <p class="label">About</p>
-        <h2 style="margin-top:.4rem">Systems, code and music</h2>
-        <p class="lede" style="margin-top:1rem">Software engineer in Skopje. 19+ years across systems, networking and software. The same desk runs AI tools, generative video, and the DinoRingovAI mixes.</p>
-      </div>
-      <div id="skills">
-        <p class="label">Skills</p>
-        <ul class="tags">
-          <li>Systems Admin</li><li>Networking</li><li>Red Hat / Linux</li><li>Software Eng.</li>
-          <li>AI Tools</li><li>Generative Video</li><li>Web Dev</li><li>Cloud</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section id="work">
-    <div class="head">
-      <div>
-        <p class="label">Work</p>
-        <h2 style="margin-top:.4rem">Projects</h2>
-      </div>
-    </div>
-    <div class="grid2">
-      <a class="card card-link" href="dinoringovtv/">
-        <img class="cthumb" src="media/thumbs/dinoringovtv.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
-        <h3>DinoRingovTV</h3>
-        <p>Android TV app for the channel. Privacy policy lives with it.</p>
-      </a>
-      <a class="card card-link" href="games/snake.html">
-        <img class="cthumb" src="media/thumbs/games.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
-        <h3>Games</h3>
-        <p>A small snake game on this domain, plus store search links below.</p>
-      </a>
-      <div class="card">
-        <h3>ringovinc.com</h3>
-        <p>Personal brand, the DinoRingovAI screen, and this page.</p>
-      </div>
-      <div class="card">
-        <h3>AI filmmaking</h3>
-        <p>Runway, Pika, Midjourney and Sora, used for cinematic tests.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="shop">
+  <section id="hire" class="wrap reveal">
     <div class="head">
       <div>
         <p class="label">Hire me</p>
-        <h2 style="margin-top:.4rem">Consulting, websites and AI apps</h2>
-        <p class="muted">19+ years across systems, networking and software, available for your project.</p>
+        <h2>Systems, code and AI</h2>
+        <p class="muted">Away from the decks I'm a software engineer with 19+ years across systems, networking and software.</p>
       </div>
     </div>
-    <div class="grid2">
-      <div class="card offer">
+    <div class="hire">
+      <div class="card">
         <h3>Consulting</h3>
         <span class="price">From $150<small>USD</small></span>
         <ul class="ticks">
@@ -764,36 +337,40 @@
           <li>Web development and websites</li>
           <li>AI tools and generative video</li>
         </ul>
-        <p>E-mail me what you need. I reply with a quote, and you pay with PayPal.</p>
-        <div class="chips" style="margin-top:1.1rem">
+        <p class="muted">E-mail me what you need. I reply with a quote, and you pay with PayPal.</p>
+        <div class="chips" style="margin-top:1.2rem">
           <a class="pay" href="mailto:dinoringov@gmail.com?subject=Consulting%20request%20from%20ringovinc.com">E-mail to book</a>
           <a class="btn" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=U64LS73HTUZG4&amp;item_name=Consulting%20%E2%80%94%20ringovinc.com&amp;currency_code=USD&amp;no_shipping=1&amp;return=https%3A%2F%2Fringovinc.com%2Fthank-you.html" target="_blank" rel="noopener noreferrer">Pay with PayPal</a>
         </div>
       </div>
-      <div class="card offer">
-        <h3>Android apps</h3>
-        <span class="price">$50<small>USD · one-time</small></span>
-        <ul class="ticks">
-          <li>Nine apps: Beat Pad, Neon Dodge, Study Planner and more</li>
-          <li>APK e-mailed to your PayPal address, usually within a day</li>
-          <li>Android 8 or newer</li>
+      <div class="card">
+        <h3>About</h3>
+        <p class="muted" style="margin:.8rem 0 0">Software engineer and DJ in Skopje. The same desk runs AI tools, generative video, Android apps and the DinoRingovAI mixes.</p>
+        <ul class="tags">
+          <li>Systems Admin</li><li>Networking</li><li>Red Hat / Linux</li><li>Software Eng.</li>
+          <li>AI Tools</li><li>Generative Video</li><li>Web Dev</li><li>Cloud</li>
         </ul>
-        <div class="chips" style="margin-top:1.1rem">
-          <a class="btn" href="#apps">See the apps</a>
-          <a class="btn" href="https://ringovinc.myshopify.com" target="_blank" rel="noopener noreferrer">Open the shop</a>
+        <div class="chips" style="margin-top:1.4rem">
+          <a class="chip" href="dinoringovtv/">DinoRingovTV app</a>
+          <a class="chip" href="games/snake.html">Snake game</a>
+          <a class="chip" href="https://github.com/dinoringov" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="faq">
+  <section id="faq" class="wrap reveal">
     <div class="head">
       <div>
         <p class="label">FAQ</p>
-        <h2 style="margin-top:.4rem">Questions</h2>
+        <h2>Questions</h2>
       </div>
     </div>
     <div class="faq">
+      <details>
+        <summary>Where can I hear the full mixes?</summary>
+        <p>On YouTube at <a href="https://www.youtube.com/@DinoRingovAI" target="_blank" rel="noopener noreferrer">@DinoRingovAI</a>, and on Mixcloud, SoundCloud and Spotify.</p>
+      </details>
       <details>
         <summary>How do I get my app after I pay?</summary>
         <p>I e-mail the APK and install steps to your PayPal e-mail address, usually within a day.</p>
@@ -817,59 +394,18 @@
     </div>
   </section>
 
-  <section id="sos" aria-labelledby="sos-title">
-    <div class="head">
-      <div>
-        <p class="label">Emergency</p>
-        <h2 id="sos-title" style="margin-top:.4rem">Emergency numbers · North Macedonia</h2>
-        <p class="muted">Tap a number to call it from your phone. Calls are free.</p>
-      </div>
-    </div>
-    <div class="sos-grid">
-      <a class="sos main" href="tel:112" aria-label="Call 112, general emergency"><b>112</b><span>Emergency<small>Any emergency · Итен повик</small></span></a>
-      <a class="sos" href="tel:192" aria-label="Call 192, police"><b>192</b><span>Police<small>Полиција</small></span></a>
-      <a class="sos" href="tel:193" aria-label="Call 193, fire brigade"><b>193</b><span>Fire<small>Пожарна</small></span></a>
-      <a class="sos" href="tel:194" aria-label="Call 194, ambulance"><b>194</b><span>Ambulance<small>Брза помош</small></span></a>
-      <a class="sos" href="tel:196" aria-label="Call 196, AMSM road help"><b>196</b><span>Road help<small>AMSM · Помош на пат</small></span></a>
-    </div>
-  </section>
-
-  <section id="find">
-    <div class="head">
-      <div>
-        <p class="label">Find us</p>
-        <h2 style="margin-top:.4rem">Skopje, North Macedonia</h2>
-        <p class="muted">Open it in your maps app, or call a taxi.</p>
-      </div>
-    </div>
-    <div class="group">
-      <div class="chips">
-        <a class="chip" href="https://www.google.com/maps/search/?api=1&amp;query=Skopje%2C%20North%20Macedonia" target="_blank" rel="noopener noreferrer">Google Maps</a>
-        <a class="chip" href="https://maps.apple.com/?q=Skopje%2C%20North%20Macedonia" target="_blank" rel="noopener noreferrer">Apple Maps</a>
-        <a class="chip" href="https://apps.apple.com/app/id1078895979" target="_blank" rel="noopener noreferrer">Wizi taxi (iPhone)</a>
-        <a class="chip" href="https://play.google.com/store/search?q=Wizi%20taxi&amp;c=apps" target="_blank" rel="noopener noreferrer">Wizi taxi (Android)</a>
-        <a class="chip" href="https://www.google.com/maps/search/?api=1&amp;query=Global%20Taxi%20Skopje" target="_blank" rel="noopener noreferrer">Global Taxi Skopje</a>
-      </div>
-    </div>
-    <div class="group">
-      <p class="muted" style="margin-bottom:.75rem">Feeling dizzy or unwell? Directions to the Psychiatric Hospital in Skopje:</p>
-      <div class="chips">
-        <a class="chip" href="https://www.google.com/maps/dir/?api=1&amp;destination=Psihijatriska%20bolnica%20Skopje" target="_blank" rel="noopener noreferrer">JZU Psihijatrija directions</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="connect">
+  <section id="connect" class="wrap reveal">
     <div class="head">
       <div>
         <p class="label">Contact</p>
-        <h2 style="margin-top:.4rem">Connect</h2>
+        <h2>Connect</h2>
       </div>
     </div>
     <div class="chips">
-      <a class="chip" href="https://x.com/RingovDino">X</a>
-      <a class="chip" href="https://www.linkedin.com/in/dinoringov">LinkedIn</a>
-      <a class="chip" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1">YouTube</a>
+      <a class="chip" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <a class="chip" href="https://x.com/RingovDino" target="_blank" rel="noopener noreferrer">X</a>
+      <a class="chip" href="https://www.linkedin.com/in/dinoringov" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a class="chip" href="https://steamcommunity.com/id/ringovinc/" target="_blank" rel="noopener noreferrer">Steam</a>
       <a class="chip" href="https://m.me/dinoringov">Messenger</a>
       <a class="chip" href="sms:+38970235878">SMS</a>
       <a class="chip" href="https://play.google.com/store/search?q=ringovinc">Google Play</a>
@@ -878,737 +414,139 @@
   </section>
 </main>
 
+<a class="sub float-sub" id="float-sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer" data-cta="float">Subscribe</a>
+
 <footer>
   <div class="wrap">
     <p>© Ringov Inc · Dino Ringov · Skopje</p>
-    <p><a href="apps/privacy.html">Apps privacy</a> · <a href="dinoringovtv/privacy.html">DinoRingovTV privacy</a></p>
+    <p><a href="extras.html">Extras</a> · <a href="extras.html#sos">Emergency numbers</a> · <a href="apps/privacy.html">Apps privacy</a> · <a href="dinoringovtv/privacy.html">DinoRingovTV privacy</a></p>
   </div>
 </footer>
+
 <script>
+(() => {
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const $ = (id) => document.getElementById(id);
+
+  // Mixes: the YouTube player only loads when someone presses play.
   const videos = [
     { id: "dx-_Jcbs2T8", title: "Codify", detail: "50-minute tech house and minimal", length: "49:20" },
     { id: "9ndvdxiYTFc", title: "My Love", detail: "One-hour tech house and minimal", length: "58:56" },
     { id: "c84hbjYj3yc", title: "X", detail: "Original mix", length: "2:50" },
     { id: "6H07c0g_Qc8", title: "Vinyl session", detail: "Minimal deep house groove", length: "2:12" }
   ];
-  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const screenBox = document.getElementById("screen-box");
-  const facade = document.getElementById("facade");
-  const now = document.getElementById("now");
-  const picks = document.getElementById("picks");
   const allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
-  let current = videos[0];
-  let frame = null;
-
-  // The YouTube player only loads when someone presses play.
-  function play(video) {
+  const box = $("screen-box"), facade = $("facade"), now = $("now"), picks = $("picks");
+  let current = videos[0], frame = null;
+  function play(v) {
     if (!frame) {
       frame = document.createElement("iframe");
-      frame.allow = allow;
-      frame.allowFullscreen = true;
-      screenBox.appendChild(frame);
-      facade.remove();
+      frame.allow = allow; frame.allowFullscreen = true;
+      box.appendChild(frame); facade.remove();
     }
-    frame.title = video.title + " — Dino Ringov on DinoRingovAI";
-    frame.src = "https://www.youtube-nocookie.com/embed/" + video.id + "?rel=0&modestbranding=1&playsinline=1&autoplay=1";
-  }
-  function show(video) {
-    current = video;
-    now.innerHTML = "Now playing: <strong>" + video.title + "</strong> · " + video.detail;
-    for (const button of picks.querySelectorAll("button")) {
-      button.setAttribute("aria-pressed", button.dataset.id === video.id ? "true" : "false");
-    }
-    play(video);
+    frame.title = v.title + " — Dino Ringov DJ mix";
+    frame.src = "https://www.youtube-nocookie.com/embed/" + v.id + "?rel=0&modestbranding=1&playsinline=1&autoplay=1";
   }
   facade.addEventListener("click", () => play(current));
-  for (const video of videos) {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = "pick";
-    button.dataset.id = video.id;
-    button.setAttribute("aria-pressed", video.id === videos[0].id ? "true" : "false");
-    button.innerHTML = '<img class="pthumb" src="media/thumbs/' + video.id + '.webp" alt="" width="320" height="180" loading="lazy" decoding="async">'
-      + "<strong>" + video.title + "</strong><span>" + video.length + "</span>";
-    button.addEventListener("click", () => show(video));
-    picks.appendChild(button);
-  }
-
-  // The smaller screens: swap the thumbnail for the player on click.
-  for (const button of document.querySelectorAll(".mini .facade")) {
-    button.addEventListener("click", () => {
-      const player = document.createElement("iframe");
-      player.allow = allow;
-      player.allowFullscreen = true;
-      player.title = button.getAttribute("aria-label").replace(/^Play /, "");
-      player.src = "https://www.youtube-nocookie.com/embed/" + button.dataset.yt + "?rel=0&modestbranding=1&playsinline=1&autoplay=1"
-        + (button.dataset.start ? "&start=" + button.dataset.start : "");
-      button.replaceWith(player);
+  for (const v of videos) {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "pick"; b.dataset.id = v.id;
+    b.setAttribute("aria-pressed", v === current ? "true" : "false");
+    b.innerHTML = '<img src="media/thumbs/' + v.id + '.webp" alt="" width="320" height="180" loading="lazy" decoding="async"><strong></strong><span></span>';
+    b.querySelector("strong").textContent = v.title;
+    b.querySelector("span").textContent = v.length;
+    b.addEventListener("click", () => {
+      current = v;
+      now.innerHTML = "Now playing: <strong></strong> · ";
+      now.querySelector("strong").textContent = v.title;
+      now.append(v.detail);
+      for (const p of picks.children) p.setAttribute("aria-pressed", p === b ? "true" : "false");
+      play(v);
     });
+    picks.appendChild(b);
   }
 
-  // Floating Subscribe button: shows once the main player has scrolled off the top of the screen.
-  const floatSub = document.getElementById("float-sub");
-  if ("IntersectionObserver" in window) {
-    new IntersectionObserver(([entry]) => {
-      floatSub.classList.toggle("show", !entry.isIntersecting && entry.boundingClientRect.top < 0);
-    }).observe(screenBox);
+  // Shorts: the most-watched ones first. Each opens on YouTube, where the view and the subscribe count.
+  const shorts = [
+    ["qYc27plyBJo", "Late night, record spinning", "Wait for the groove"],
+    ["n8BCkSQuiHo", "Made this in 2016", "Wait for the drop"],
+    ["RU8zD5fODNw", "Tech house for the drive home", "Here we go"],
+    ["46-qhXHra9M", "Wait for the silence", "Then this"],
+    ["K9050PTgmUM", "Headphones on", "Turn it up"],
+    ["B00-RomsOnA", "Late-night minimal", "Volume up"]
+  ];
+  const row = $("shorts-row");
+  for (const [id, title, sub] of shorts) {
+    const a = document.createElement("a");
+    a.className = "short"; a.href = "https://www.youtube.com/shorts/" + id; a.target = "_blank"; a.rel = "noopener noreferrer";
+    a.innerHTML = '<img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span></span>';
+    a.querySelector("span").textContent = title;
+    const s = document.createElement("small"); s.textContent = sub; a.querySelector("span").appendChild(s);
+    row.appendChild(a);
   }
 
-  // Wizz Air departures board: Skopje clock, and destinations that flip in like a split-flap display.
-  (function board() {
-    const rowsBox = document.getElementById("board-rows");
-    const clock = document.getElementById("board-clock");
-    if (!rowsBox) return;
-    // Wizz Air routes from Skopje named in 2026 announcements (Wizz Air, TAV Macedonia, the Civil Aviation Agency).
-    const places = [["Budapest", "Hungary"], ["Naples", "Italy"], ["Milan", "Italy"], ["Wrocław", "Poland"],
-      ["Katowice", "Poland"], ["Barcelona", "Spain"], ["Lyon", "France"], ["Stuttgart", "Germany"],
-      ["Dortmund", "Germany"], ["Brussels", "Belgium"], ["Paris", "France"], ["Berlin", "Germany"],
-      ["Malta", "Malta"], ["Larnaca", "Cyprus"], ["Stockholm", "Sweden"], ["Zurich", "Switzerland"]];
-    const shown = 6;
-    const rows = [];
-    for (let i = 0; i < shown; i++) {
-      const row = document.createElement("span");
-      row.className = "board-row";
-      row.innerHTML = '<span class="city"></span><span class="cty"></span><span class="st">Book</span>';
-      rowsBox.appendChild(row);
-      rows.push(row);
-    }
-    const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-    function scramble(el, text) {
-      if (reduce) { el.textContent = text; return; }
-      let step = 0;
-      const timer = setInterval(() => {
-        step++;
-        el.textContent = [...text].map((ch, i) => (ch === " " || step > i + 3) ? ch : letters[Math.floor(Math.random() * 26)]).join("");
-        if (step > text.length + 3) clearInterval(timer);
-      }, 45);
-    }
-    function setRow(row, place) {
-      row.classList.remove("flip"); void row.offsetWidth; row.classList.add("flip");
-      scramble(row.querySelector(".city"), place[0]);
-      row.querySelector(".cty").textContent = place[1];
-    }
-    let next = 0;
-    rows.forEach((row) => setRow(row, places[next++ % places.length]));
-    let slot = 0;
-    if (!reduce) setInterval(() => {
-      if (document.hidden) return;
-      setRow(rows[slot], places[next++ % places.length]);
-      slot = (slot + 1) % shown;
-    }, 3000);
-    const time = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Skopje", hour: "2-digit", minute: "2-digit" });
-    const tickClock = () => { clock.textContent = time.format(new Date()); };
-    tickClock();
-    setInterval(tickClock, 15000);
-  })();
-
-  // Android apps: a phone that plays each app's real screenshots, with controls, and a PayPal Buy button per app.
-  (function apps() {
-    const list = [
-      { id: "beatpad", name: "Beat Pad", tag: "A 16-step drum machine: kick, snare, clap and hi-hat, synthesised on the phone.",
-        features: ["House, Techno, Breakbeat and Hip-hop patterns", "Tempo, swing and volume for each drum", "No samples or internet needed"], shots: ["beatpad-1", "beatpad-2"], icon: "icon-beatpad" },
-      { id: "dodge", name: "Neon Dodge", kind: "Android game", tag: "Drag to steer, dodge the pink blocks, catch the gold stars for +5.",
-        features: ["One-finger controls", "Your best score is kept"], shots: ["dodge-1", "dodge-2", "dodge-3"], icon: "icon-dodge" },
-      { id: "music", name: "Dino Ringov Music", tag: "Your own library of mixes and tracks from YouTube, SoundCloud and Mixcloud links.",
-        features: ["Add any link", "Filter by YouTube, SoundCloud or Mixcloud"], shots: ["music-1", "music-2"], icon: "icon-music" },
-      { id: "search", name: "Quick Search", tag: "One box to search the web, images, YouTube, maps, translations and news.",
-        features: ["Six places to search from one box", "Recent searches stay on your phone"], shots: ["search-1", "search-2"], icon: "icon-search" },
-      { id: "security", name: "Dino Ringov Security", tag: "A step-by-step security checklist for your accounts, phone and home Wi-Fi, plus a password check.",
-        features: ["Checklist: 2-step sign-in, passkeys, screen lock, updates, Wi-Fi, backups", "Password check tab", "Blocks screenshots so nothing private leaks"], shots: ["security-1", "security-2"], icon: "icon-security" },
-      { id: "study", name: "Study Planner", tag: "Track study hours per course against a weekly goal.",
-        features: ["Weekly hours goal and streak", "Log +25 min or +1 h with one tap, with undo", "A shortcut to your course website"], shots: ["study-1", "study-2"], icon: "icon-study" },
-      { id: "tourclock", name: "Tour Clock", tag: "The local time in every city on your tour. Slide to plan a set time everywhere at once.",
-        features: ["Add any city", "Slide to see a future time in all cities"], shots: ["tourclock-1", "tourclock-2"], icon: "icon-tourclock" },
-      { id: "setlist", name: "Setlist Builder", tag: "Four DJ tools in one app: setlist builder, BPM tools, gig checklist and gig fee calculator.",
-        features: ["Setlists with BPM and Camelot key matching", "Tap tempo, delay and reverb times, pitch matching", "Gig packing checklist and booking quotes with travel and VAT"],
-        shots: ["setlist-1", "setlist-2", "setlist-3", "setlist-4", "setlist-5"], icon: "icon-setlist" },
-      { id: "tv", name: "Dino Ringov TV", kind: "Android TV app", tag: "The DinoRingovAI channel on Android TV and Google TV: tech house, deep house and minimal sets on the big screen.",
-        features: ["Built for Android TV and Google TV", "One tap to the DinoRingovAI channel", "No sign-in needed to watch"], shots: ["tv-1", "tv-2"], tv: true, icon: "tv-icon" }
-    ];
-    const $ = (id) => document.getElementById(id);
-    const phone = $("phone"), screen = $("phone-screen"), dots = $("shot-dots"), count = $("shot-count"), pick = $("app-pick"), info = $("app-info");
-    const playBtn = $("shot-play");
-    let app = list[0], i = 0, playing = !reduce, timer = 0, visible = false;
-    const pay = (a) => "https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=U64LS73HTUZG4&currency_code=USD&amount=50.00&no_shipping=1"
-      + "&return=" + encodeURIComponent("https://ringovinc.com/thank-you.html")
-      + "&cancel_return=" + encodeURIComponent("https://ringovinc.com/#apps")
-      + "&item_name="
-      + encodeURIComponent(a.name + " — Android app (APK) by Dino Ringov");
-
-    function show(n) {
-      const total = app.shots.length;
-      i = (n + total) % total;
-      [...screen.children].forEach((el, k) => el.classList.toggle("on", k === i));
-      [...dots.children].forEach((d, k) => d.setAttribute("aria-current", k === i ? "true" : "false"));
-      count.textContent = (i + 1) + " / " + total;
-    }
-    function load(a) {
-      app = a;
-      phone.classList.toggle("tv", !!a.tv);
-      screen.innerHTML = ""; dots.innerHTML = "";
+  // Android apps: a card each, a PayPal Buy link, and the real screenshots in a dialog.
+  const apps = [
+    { id: "setlist", name: "Setlist Builder", kind: "For DJs", tag: "Setlists with BPM and Camelot key matching, tap tempo, a gig checklist and a fee calculator.", shots: ["setlist-1", "setlist-2", "setlist-3", "setlist-4", "setlist-5"], icon: "icon-setlist" },
+    { id: "beatpad", name: "Beat Pad", kind: "Music", tag: "A 16-step drum machine with house, techno, breakbeat and hip-hop patterns. No internet needed.", shots: ["beatpad-1", "beatpad-2"], icon: "icon-beatpad" },
+    { id: "tourclock", name: "Tour Clock", kind: "For DJs", tag: "The local time in every city on your tour. Slide to plan a set time everywhere at once.", shots: ["tourclock-1", "tourclock-2"], icon: "icon-tourclock" },
+    { id: "music", name: "Dino Ringov Music", kind: "Music", tag: "Your own library of mixes and tracks from YouTube, SoundCloud and Mixcloud links.", shots: ["music-1", "music-2"], icon: "icon-music" },
+    { id: "tv", name: "Dino Ringov TV", kind: "Android TV", tag: "The DinoRingovAI channel on Android TV and Google TV. No sign-in needed to watch.", shots: ["tv-1", "tv-2"], icon: "tv-icon" },
+    { id: "dodge", name: "Neon Dodge", kind: "Game", tag: "Drag to steer, dodge the pink blocks, catch the gold stars for +5.", shots: ["dodge-1", "dodge-2", "dodge-3"], icon: "icon-dodge" },
+    { id: "security", name: "Dino Ringov Security", kind: "Tools", tag: "A step-by-step security checklist for your accounts, phone and home Wi-Fi, plus a password check.", shots: ["security-1", "security-2"], icon: "icon-security" },
+    { id: "study", name: "Study Planner", kind: "Tools", tag: "Track study hours per course against a weekly goal, with streaks and one-tap logging.", shots: ["study-1", "study-2"], icon: "icon-study" },
+    { id: "search", name: "Quick Search", kind: "Tools", tag: "One box to search the web, images, YouTube, maps, translations and news.", shots: ["search-1", "search-2"], icon: "icon-search" }
+  ];
+  const pay = (a) => "https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=U64LS73HTUZG4&currency_code=USD&amount=50.00&no_shipping=1"
+    + "&return=" + encodeURIComponent("https://ringovinc.com/thank-you.html")
+    + "&cancel_return=" + encodeURIComponent("https://ringovinc.com/#apps")
+    + "&item_name=" + encodeURIComponent(a.name + " — Android app (APK) by Dino Ringov");
+  const grid = $("apps-grid"), dlg = $("shots"), gallery = $("shots-gallery");
+  for (const a of apps) {
+    const c = document.createElement("article");
+    c.className = "card app";
+    c.innerHTML = '<header><img src="media/apps/' + a.icon + '.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><div><h3></h3><small></small></div></header><p></p>'
+      + '<div class="chips"><a class="pay" target="_blank" rel="noopener noreferrer">Buy · $50</a><button class="btn" type="button">See screens</button></div>';
+    c.querySelector("h3").textContent = a.name;
+    c.querySelector("small").textContent = a.kind;
+    c.querySelector("p").textContent = a.tag;
+    const buy = c.querySelector(".pay");
+    buy.href = pay(a); buy.setAttribute("aria-label", "Buy " + a.name + " with PayPal for 50 US dollars");
+    c.querySelector("button").addEventListener("click", () => {
+      $("shots-title").textContent = a.name;
+      gallery.innerHTML = "";
       a.shots.forEach((s, k) => {
         const img = new Image();
         img.src = "media/apps/" + s + ".webp"; img.alt = a.name + " screen " + (k + 1); img.decoding = "async";
-        if (k > 0) img.loading = "lazy";
-        screen.appendChild(img);
-        const d = document.createElement("button");
-        d.type = "button"; d.setAttribute("aria-label", "Screen " + (k + 1));
-        d.addEventListener("click", () => { show(k); restart(); });
-        dots.appendChild(d);
+        gallery.appendChild(img);
       });
-      $("app-kind").textContent = a.kind || "Android app";
-      $("app-name").textContent = a.name;
-      $("app-tagline").textContent = a.tag;
-      $("app-features").innerHTML = "";
-      for (const f of a.features) { const li = document.createElement("li"); li.textContent = f; $("app-features").appendChild(li); }
-      $("app-buy").href = pay(a);
-      $("app-buy").setAttribute("aria-label", "Buy " + a.name + " with PayPal for 50 US dollars");
-      info.classList.remove("swap"); void info.offsetWidth; info.classList.add("swap");
-      for (const b of pick.children) b.setAttribute("aria-pressed", b.dataset.id === a.id ? "true" : "false");
-      show(0); restart();
-    }
-    function restart() {
-      clearInterval(timer);
-      if (playing && visible && !document.hidden) timer = setInterval(() => show(i + 1), 3200);
-      playBtn.textContent = playing ? "❚❚" : "▶";
-      playBtn.setAttribute("aria-label", playing ? "Pause the preview" : "Play the preview");
-    }
-    $("shot-prev").addEventListener("click", () => { show(i - 1); restart(); });
-    $("shot-next").addEventListener("click", () => { show(i + 1); restart(); });
-    playBtn.addEventListener("click", () => { playing = !playing; restart(); });
-    phone.addEventListener("keydown", (e) => {
-      if (e.key === "ArrowLeft") { show(i - 1); restart(); e.preventDefault(); }
-      if (e.key === "ArrowRight") { show(i + 1); restart(); e.preventDefault(); }
-      if (e.key === " ") { playing = !playing; restart(); e.preventDefault(); }
+      if (dlg.showModal) dlg.showModal();
     });
-    let sx = null;
-    screen.addEventListener("pointerdown", (e) => { sx = e.clientX; });
-    screen.addEventListener("pointerup", (e) => { if (sx !== null && Math.abs(e.clientX - sx) > 30) { show(i + (e.clientX < sx ? 1 : -1)); restart(); } sx = null; });
-    phone.addEventListener("mouseenter", () => clearInterval(timer));
-    phone.addEventListener("mouseleave", restart);
-    for (const a of list) {
-      const b = document.createElement("button");
-      b.type = "button"; b.dataset.id = a.id;
-      const thumb = a.icon || (a.shots ? a.shots[0] : "");
-      b.innerHTML = thumb ? '<img src="media/apps/' + thumb + '.webp" alt="" width="64" height="64" loading="lazy" decoding="async">' : '<span class="ph" style="background:#1a2a3a"></span>';
-      b.append(a.name);
-      b.addEventListener("click", () => load(a));
-      pick.appendChild(b);
-    }
-    if ("IntersectionObserver" in window) new IntersectionObserver(([e]) => { visible = e.isIntersecting; restart(); }).observe(phone);
-    else visible = true;
-    document.addEventListener("visibilitychange", restart);
-    load(list[0]);
-  })();
-
-  // Dota 2 heroes: the official animated 3D renders, one at a time, only while the stage is on screen.
-  (function heroes() {
-    const stage = document.getElementById("stage");
-    if (!stage) return;
-    const cdn = "https://cdn.cloudflare.steamstatic.com/apps/dota2/";
-    const list = [["juggernaut", "Juggernaut"], ["invoker", "Invoker"], ["pudge", "Pudge"],
-      ["antimage", "Anti-Mage"], ["axe", "Axe"], ["phantom_assassin", "Phantom Assassin"],
-      ["crystal_maiden", "Crystal Maiden"], ["lina", "Lina"], ["sniper", "Sniper"], ["drow_ranger", "Drow Ranger"],
-      ["sven", "Sven"], ["earthshaker", "Earthshaker"], ["lion", "Lion"], ["zuus", "Zeus"],
-      ["windrunner", "Windranger"], ["queenofpain", "Queen of Pain"], ["nevermore", "Shadow Fiend"], ["slark", "Slark"],
-      ["tiny", "Tiny"], ["mirana", "Mirana"], ["legion_commander", "Legion Commander"], ["void_spirit", "Void Spirit"],
-      ["bristleback", "Bristleback"], ["faceless_void", "Faceless Void"], ["templar_assassin", "Templar Assassin"],
-      ["storm_spirit", "Storm Spirit"], ["ember_spirit", "Ember Spirit"], ["kunkka", "Kunkka"]];
-    // Safari needs the HEVC file for see-through video; other browsers use WebM.
-    const safari = /^((?!chrome|chromium|crios|fxios|edg|android).)*safari/i.test(navigator.userAgent);
-    const vid = document.getElementById("hero-vid");
-    const name = document.getElementById("hero-name");
-    const roster = document.getElementById("roster");
-    let active = null, visible = false;
-    function pick(hero) {
-      if (active === hero) return;
-      active = hero;
-      name.textContent = hero[1];
-      name.classList.remove("swap"); void name.offsetWidth; name.classList.add("swap");
-      for (const b of roster.children) b.setAttribute("aria-pressed", b.dataset.id === hero[0] ? "true" : "false");
-      vid.classList.add("loading");
-      vid.preload = "auto";
-      vid.src = cdn + "videos/dota_react/heroes/renders/" + hero[0] + (safari ? ".mov" : ".webm");
-      if (visible && !reduce) vid.play().catch(() => {});
-    }
-    // 3D: the hero spins in when its video is ready, tilts toward the pointer, and the background moves the other way.
-    const spin = document.getElementById("hero-spin");
-    vid.addEventListener("loadeddata", () => { spin.classList.remove("enter"); void spin.offsetWidth; spin.classList.add("enter"); });
-    if (!reduce && matchMedia("(hover: hover) and (pointer: fine)").matches) {
-      let pending = 0;
-      stage.addEventListener("pointermove", (e) => {
-        if (pending) return;
-        pending = requestAnimationFrame(() => {
-          pending = 0;
-          const r = stage.getBoundingClientRect();
-          const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
-          stage.style.setProperty("--ry", (x * 26).toFixed(2) + "deg");
-          stage.style.setProperty("--rx", (-y * 10).toFixed(2) + "deg");
-          stage.style.setProperty("--px", (-x * 24).toFixed(1) + "px");
-          stage.style.setProperty("--py", (-y * 14).toFixed(1) + "px");
-        });
-      });
-      stage.addEventListener("pointerleave", () => { for (const p of ["--ry", "--rx", "--px", "--py"]) stage.style.removeProperty(p); });
-    }
-    vid.addEventListener("loadeddata", () => vid.classList.remove("loading"));
-    for (const hero of list) {
-      const b = document.createElement("button");
-      b.type = "button"; b.className = "hero-btn"; b.dataset.id = hero[0];
-      b.setAttribute("aria-pressed", "false");
-      b.innerHTML = '<img src="' + cdn + "images/dota_react/heroes/" + hero[0] + '.png" alt="" width="256" height="144" loading="lazy" decoding="async"><span>' + hero[1] + "</span>";
-      b.addEventListener("click", () => pick(hero));
-      roster.appendChild(b);
-    }
-    if (!reduce) {
-      const sparks = document.getElementById("sparks");
-      for (let i = 0; i < 18; i++) {
-        const s = document.createElement("span");
-        s.style.cssText = "--x:" + (Math.random() * 100).toFixed(1) + "%;--s:" + (2 + Math.random() * 3).toFixed(1) + "px;--t:" + (4 + Math.random() * 5).toFixed(1)
-          + "s;--d:" + (-Math.random() * 8).toFixed(1) + "s;--dx:" + ((Math.random() - 0.5) * 120).toFixed(0) + "px";
-        sparks.appendChild(s);
-      }
-    }
-    const watch = () => {
-      if (visible && !document.hidden) { if (!active) pick(list[0]); else if (!reduce) vid.play().catch(() => {}); }
-      else if (!vid.paused) vid.pause();
-    };
-    if ("IntersectionObserver" in window) new IntersectionObserver(([e]) => { visible = e.isIntersecting; watch(); }, { rootMargin: "200px" }).observe(stage);
-    else { visible = true; watch(); }
-    document.addEventListener("visibilitychange", watch);
-  })();
-
-  // Unreal-style terrain: a wireframe landscape flying toward a low sun, drawn live at about 30 frames a second.
-  (function terrain() {
-    const canvas = document.getElementById("ue");
-    if (!canvas) return;
-    const ctx = canvas.getContext("2d");
-    let w = 0, h = 0, raf = 0, last = 0, visible = false;
-    const cols = 44, rows = 34;
-    const height = (x, z) => {
-      const valley = Math.pow(Math.min(1, Math.abs(x) / 14), 1.6);
-      return (Math.sin(x * 0.33 + z * 0.21) * 0.8 + Math.sin(x * 0.12 - z * 0.37) * 1.3 + Math.cos(z * 0.1 + x * 0.05) * 1.1 + 1.6) * (0.15 + valley * 1.9);
-    };
-    function resize() {
-      const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-      w = canvas.clientWidth; h = canvas.clientHeight;
-      canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      draw(last || 0);
-    }
-    function draw(t) {
-      const horizon = h * 0.42, f = Math.max(w, h * 1.4) * 0.55, camH = 3.4;
-      const sky = ctx.createLinearGradient(0, 0, 0, horizon);
-      sky.addColorStop(0, "#07080a"); sky.addColorStop(1, "#2a1608");
-      ctx.fillStyle = sky; ctx.fillRect(0, 0, w, horizon + 1);
-      ctx.fillStyle = "#07080a"; ctx.fillRect(0, horizon, w, h - horizon);
-      // Sun with a soft bloom and slowly turning light shafts
-      const sx = w * 0.62, sr = Math.min(w, h) * 0.12;
-      const bloom = ctx.createRadialGradient(sx, horizon, 0, sx, horizon, sr * 5);
-      bloom.addColorStop(0, "rgba(255,190,110,.55)"); bloom.addColorStop(1, "rgba(255,150,60,0)");
-      ctx.fillStyle = bloom; ctx.fillRect(0, 0, w, h);
-      ctx.save(); ctx.translate(sx, horizon); ctx.rotate(t / 26000);
-      ctx.fillStyle = "rgba(255,200,130,.05)";
-      for (let i = 0; i < 9; i++) { ctx.rotate(Math.PI * 2 / 9); ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(w, -w * 0.06); ctx.lineTo(w, w * 0.06); ctx.fill(); }
-      ctx.restore();
-      ctx.fillStyle = "#ffcf8a"; ctx.beginPath(); ctx.arc(sx, horizon, sr, Math.PI, 0); ctx.fill();
-      // Terrain rows, far to near
-      const travel = t * 0.0016, base = Math.floor(travel), frac = travel - base;
-      let prev = null;
-      for (let i = rows; i >= 1; i--) {
-        const zc = i - frac;
-        if (zc < 0.7) continue;
-        const pts = [];
-        for (let j = 0; j <= cols; j++) {
-          const x = j - cols / 2;
-          const y = height(x, base + i);
-          pts.push([w / 2 + x * f / zc, horizon + (camH - y) * f / zc]);
-        }
-        const a = Math.max(0, 1 - zc / rows);
-        // Fill the strip so near hills hide far ones
-        if (prev) {
-          ctx.fillStyle = "#07080a"; ctx.beginPath();
-          ctx.moveTo(pts[0][0], pts[0][1]);
-          for (const p of pts) ctx.lineTo(p[0], p[1]);
-          for (let j = prev.length - 1; j >= 0; j--) ctx.lineTo(prev[j][0], prev[j][1]);
-          ctx.fill();
-          ctx.strokeStyle = "rgba(255,95,162," + (a * 0.55).toFixed(3) + ")"; ctx.lineWidth = 1;
-          ctx.beginPath();
-          for (let j = 0; j < pts.length; j++) { ctx.moveTo(prev[j][0], prev[j][1]); ctx.lineTo(pts[j][0], pts[j][1]); }
-          ctx.stroke();
-        }
-        ctx.strokeStyle = "rgba(255,200,130," + (a * 0.9).toFixed(3) + ")"; ctx.lineWidth = 1.2;
-        ctx.beginPath(); ctx.moveTo(pts[0][0], pts[0][1]);
-        for (const p of pts) ctx.lineTo(p[0], p[1]);
-        ctx.stroke();
-        prev = pts;
-      }
-      // Haze over the horizon
-      const haze = ctx.createLinearGradient(0, horizon - h * 0.05, 0, horizon + h * 0.2);
-      haze.addColorStop(0, "rgba(255,170,90,0)"); haze.addColorStop(0.4, "rgba(255,170,90,.12)"); haze.addColorStop(1, "rgba(255,170,90,0)");
-      ctx.fillStyle = haze; ctx.fillRect(0, horizon - h * 0.05, w, h * 0.25);
-      const fade = ctx.createLinearGradient(0, h * 0.55, 0, h);
-      fade.addColorStop(0, "rgba(7,8,10,0)"); fade.addColorStop(1, "rgba(7,8,10,.85)");
-      ctx.fillStyle = fade; ctx.fillRect(0, h * 0.55, w, h * 0.45);
-    }
-    function tick(t) {
-      raf = requestAnimationFrame(tick);
-      if (t - last < 33) return;
-      last = t; draw(t);
-    }
-    const run = () => {
-      cancelAnimationFrame(raf);
-      if (visible && !document.hidden && !reduce) raf = requestAnimationFrame(tick);
-    };
-    resize();
-    if ("ResizeObserver" in window) new ResizeObserver(resize).observe(canvas); else addEventListener("resize", resize);
-    if ("IntersectionObserver" in window) new IntersectionObserver(([e]) => { visible = e.isIntersecting; run(); }).observe(canvas);
-    else { visible = true; run(); }
-    document.addEventListener("visibilitychange", run);
-  })();
-
-  // Banners scroll at the same reading speed whatever their length.
-  function tickerSpeed(move) {
-    requestAnimationFrame(() => { move.style.animationDuration = Math.max(20, move.scrollWidth / 2 / 55) + "s"; });
+    grid.appendChild(c);
   }
+  $("shots-close").addEventListener("click", () => dlg.close());
+  dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
 
-  // News banners: CNN, BBC News and TIME.mk headlines, refreshed every 30 minutes by a GitHub Action.
-  (function news() {
-    const box = document.getElementById("news-tickers");
-    const sources = [
-      { key: "cnn", name: "CNN", home: "https://edition.cnn.com/", icon: "cnn.com" },
-      { key: "bbc", name: "BBC News", home: "https://www.bbc.com/news", icon: "bbc.co.uk" },
-      { key: "timemk", name: "TIME.mk", home: "https://time.mk/", icon: "time.mk" }
-    ];
-    const live = "https://raw.githubusercontent.com/4429j6vmn4-lgtm/ringovinc.com/news/news.json?t=" + Math.floor(Date.now() / 3e5);
-    const get = (url) => fetch(url).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
-    get(live).catch(() => get("news.json")).then((data) => {
-      for (const s of sources) {
-        const items = (data[s.key] || []).filter((i) => /^https?:\/\//.test(i.link));
-        if (!items.length) continue;
-        const bar = document.createElement("div");
-        bar.className = "ticker ticker-" + s.key;
-        bar.setAttribute("role", "region");
-        bar.setAttribute("aria-label", s.name + " headlines");
-        const tag = document.createElement("a");
-        tag.className = "ticker-tag"; tag.href = s.home; tag.target = "_blank"; tag.rel = "noopener noreferrer";
-        tag.innerHTML = '<img class="ico" src="media/icons/' + s.icon + '.webp" alt="" width="32" height="32">';
-        tag.append(s.name);
-        const win = document.createElement("span"); win.className = "ticker-win";
-        const move = document.createElement("span"); move.className = "ticker-move";
-        for (const copy of [0, 1]) {
-          for (const item of items) {
-            const a = document.createElement("a");
-            a.href = item.link; a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = item.title;
-            if (copy) { a.tabIndex = -1; a.setAttribute("aria-hidden", "true"); }
-            move.appendChild(a);
-          }
-        }
-        win.appendChild(move); bar.append(tag, win); box.appendChild(bar);
-        tickerSpeed(move);
-      }
-    }).catch(() => {});
-  })();
-
-  // Weather where the visitor is: a first guess from the browser's time zone (no prompt), the exact spot if they
-  // press "Use my location", Skopje otherwise. Live conditions come from Open-Meteo and drive the Microsoft-blue
-  // banner, the full-page weather wallpaper and the effects on the 3D panels.
-  const wx = { live: "clear", day: true, pick: "live", listeners: [], place: { name: "Skopje", lat: 41.9981, lon: 21.4254, exact: false } };
-  wx.kind = () => (wx.pick === "live" ? wx.live : wx.pick);
-  (function weather() {
-    const kinds = (c) => c <= 1 ? "clear" : c <= 3 ? "cloudy" : c <= 48 ? "fog" : (c >= 71 && c <= 77) || c === 85 || c === 86 ? "snow" : c >= 95 ? "storm" : "rain";
-    const words = { 0: "clear sky", 1: "mainly clear", 2: "partly cloudy", 3: "overcast", 45: "fog", 48: "freezing fog",
-      51: "light drizzle", 53: "drizzle", 55: "heavy drizzle", 56: "freezing drizzle", 57: "freezing drizzle",
-      61: "light rain", 63: "rain", 65: "heavy rain", 66: "freezing rain", 67: "freezing rain",
-      71: "light snow", 73: "snow", 75: "heavy snow", 77: "snow grains", 80: "rain showers", 81: "rain showers", 82: "heavy showers",
-      85: "snow showers", 86: "heavy snow showers", 95: "thunderstorm", 96: "thunderstorm with hail", 99: "thunderstorm with hail" };
-    const icons = {
-      clear: '<i class="sun"></i>', night: '<i class="moon"></i>',
-      cloudy: '<i class="sun" style="transform:scale(.8)"></i><i class="cloud"></i>',
-      fog: '<i class="fog" style="top:.25rem"></i><i class="fog" style="top:.55rem;animation-delay:-1s"></i><i class="fog" style="top:.85rem;animation-delay:-2s"></i>',
-      rain: '<i class="cloud" style="top:.1rem;left:.15rem"></i><i class="drop" style="left:.4rem;top:.7rem"></i><i class="drop" style="left:.75rem;top:.7rem;animation-delay:-.3s"></i><i class="drop" style="left:1.1rem;top:.7rem;animation-delay:-.55s"></i>',
-      snow: '<i class="cloud" style="top:.1rem;left:.15rem"></i><i class="flake" style="left:.4rem;top:.7rem"></i><i class="flake" style="left:.8rem;top:.7rem;animation-delay:-.7s"></i><i class="flake" style="left:1.15rem;top:.7rem;animation-delay:-1.3s"></i>',
-      storm: '<i class="cloud" style="top:.1rem;left:.15rem"></i><i class="bolt" style="top:.6rem"></i><i class="drop" style="left:.35rem;top:.7rem"></i><i class="drop" style="left:1.1rem;top:.7rem;animation-delay:-.4s"></i>'
-    };
-    const icon = document.getElementById("wx-icon");
-    const move = document.getElementById("wx-move");
-    const banner = document.getElementById("wx-ticker");
-    const wallText = document.getElementById("wall-text");
-    const accu = document.getElementById("wall-accu");
-    const locate = document.getElementById("wall-locate");
-    icon.innerHTML = icons.clear;
-    const deg = (n) => Math.round(n) + "°";
-    let seq = 0;
-
-    function links() {
-      const p = wx.place;
-      const q = p.exact ? p.lat.toFixed(3) + "," + p.lon.toFixed(3) : p.name;
-      accu.href = "https://www.accuweather.com/en/search-locations?query=" + encodeURIComponent(q);
-      banner.href = p.exact ? "https://www.msn.com/en-us/weather/forecast" : "https://www.msn.com/en-us/weather/forecast/in-" + encodeURIComponent(p.name);
-      banner.setAttribute("aria-label", p.name + " weather — full forecast on MSN Weather from Microsoft");
-    }
-    function load() {
-      const p = wx.place, mine = ++seq;
-      const url = "https://api.open-meteo.com/v1/forecast?latitude=" + p.lat.toFixed(4) + "&longitude=" + p.lon.toFixed(4) + "&timezone=auto&forecast_days=2"
-        + "&current=temperature_2m,apparent_temperature,weather_code,is_day,wind_speed_10m,relative_humidity_2m&daily=weather_code,temperature_2m_max,temperature_2m_min";
-      links();
-      fetch(url).then((r) => r.json()).then((d) => {
-        if (mine !== seq) return;
-        const c = d.current, day = d.daily;
-        const kind = kinds(c.weather_code);
-        wx.live = kind; wx.day = !!c.is_day;
-        icon.innerHTML = kind === "clear" && !c.is_day ? icons.night : icons[kind];
-        const now = p.name + " now " + deg(c.temperature_2m) + "C, " + (words[c.weather_code] || "—");
-        const parts = [
-          now,
-          "Feels like " + deg(c.apparent_temperature) + " · Wind " + Math.round(c.wind_speed_10m) + " km/h · Humidity " + c.relative_humidity_2m + "%",
-          "Today " + deg(day.temperature_2m_max[0]) + " / " + deg(day.temperature_2m_min[0]),
-          "Tomorrow " + deg(day.temperature_2m_max[1]) + " / " + deg(day.temperature_2m_min[1]) + ", " + (words[day.weather_code[1]] || ""),
-          "Full forecast on MSN Weather from Microsoft",
-          "Live data: Open-Meteo"
-        ];
-        move.innerHTML = "";
-        for (const copy of [0, 1]) for (const t of parts) { const s = document.createElement("span"); s.textContent = t; move.appendChild(s); }
-        tickerSpeed(move);
-        wallText.textContent = now;
-        wx.listeners.forEach((f) => f());
-      }).catch(() => {});
-    }
-    function exact() {
-      if (!navigator.geolocation) return;
-      locate.textContent = "Finding you…";
-      navigator.geolocation.getCurrentPosition((pos) => {
-        wx.place = { name: "Your location", lat: pos.coords.latitude, lon: pos.coords.longitude, exact: true };
-        locate.textContent = "Using your location";
-        locate.disabled = true;
-        load();
-      }, () => { locate.textContent = "Use my location"; }, { maximumAge: 30 * 60e3, timeout: 15000 });
-    }
-    // First guess: the city in the browser's time zone, e.g. Europe/Berlin → Berlin.
-    function guess() {
-      let tz = "";
-      try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
-      const city = tz.includes("/") ? tz.split("/").pop().replace(/_/g, " ") : "";
-      if (!city || tz === "Europe/Skopje") return Promise.resolve();
-      return fetch("https://geocoding-api.open-meteo.com/v1/search?count=1&language=en&name=" + encodeURIComponent(city))
-        .then((r) => r.json()).then((g) => {
-          const hit = g.results && g.results[0];
-          if (hit && hit.timezone === tz && !wx.place.exact) wx.place = { name: hit.name, lat: hit.latitude, lon: hit.longitude, exact: false };
-        }).catch(() => {});
-    }
-    locate.addEventListener("click", exact);
-    load();
-    guess().then(() => { if (wx.place.name !== "Skopje") load(); });
-    // Visitors who already allowed location get their exact spot without being asked again.
-    if (navigator.permissions && navigator.geolocation) {
-      navigator.permissions.query({ name: "geolocation" }).then((s) => { if (s.state === "granted") exact(); }).catch(() => {});
-    }
-    setInterval(() => { if (!document.hidden) load(); }, 15 * 60e3);
-  })();
-
-  // Weather effects: over the hero stage, over the terrain, and as a full-page wallpaper with a sky to match.
-  (function weatherFx() {
-    const pickBox = document.getElementById("wx-pick");
-    const choices = [["live", "Live"], ["clear", "Clear"], ["cloudy", "Cloudy"], ["rain", "Rain"], ["snow", "Snow"], ["storm", "Storm"], ["fog", "Fog"]];
-    const names = { clear: "Clear", cloudy: "Cloudy", rain: "Rain", snow: "Snow", storm: "Storm", fog: "Fog" };
-    const buttons = choices.map(([k, label]) => {
-      const b = document.createElement("button");
-      b.type = "button"; b.className = "chip"; b.dataset.k = k; b.textContent = label;
-      b.setAttribute("aria-pressed", k === "live" ? "true" : "false");
-      b.addEventListener("click", () => { wx.pick = k; sync(); });
-      pickBox.appendChild(b);
-      return b;
-    });
-    const layers = [];
-    function sync() {
-      for (const b of buttons) b.setAttribute("aria-pressed", b.dataset.k === wx.pick ? "true" : "false");
-      buttons[0].textContent = "Live: " + names[wx.live];
-      layers.forEach((l) => l.reset());
-    }
-    wx.listeners.push(sync);
-
-    // Sky colours for the wallpaper, top of the page fading into the site's background.
-    const skies = {
-      clear: ["#103a66", "#0a1d3a"], clearNight: ["#0b1030", "#0a0d1c"], cloudy: ["#26303d", "#141a22"], cloudyNight: ["#161a22", "#0f1218"],
-      rain: ["#142636", "#0e1822"], snow: ["#2a3646", "#161e29"], storm: ["#1d1838", "#0f0d1e"], fog: ["#2b3036", "#171a1e"]
-    };
-
-    function layer(canvas, host, opts) {
-      const ctx = canvas.getContext("2d");
-      let w = 0, h = 0, parts = [], stars = [], flash = 0, raf = 0, last = 0, visible = !host, kind = "";
-      function resize() {
-        const dpr = Math.min(window.devicePixelRatio || 1, opts.wall ? 1 : 1.5);
-        w = canvas.clientWidth; h = canvas.clientHeight;
-        canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        reset();
-      }
-      function make(k, anywhere) {
-        const r = Math.random;
-        if (k === "rain" || k === "storm") return { x: r() * w * 1.2, y: anywhere ? r() * h : -30, len: 10 + r() * 14, v: 520 + r() * 320 };
-        if (k === "snow") return { x: r() * w, y: anywhere ? r() * h : -6, s: 1 + r() * 2.4, v: 22 + r() * 40, p: r() * 6.28 };
-        if (k === "fog" || k === "cloudy") return { x: r() * w, y: k === "fog" ? h * (0.3 + r() * 0.7) : h * r() * 0.35, s: w * (0.2 + r() * 0.25), v: 6 + r() * 14 };
-        return { x: r() * w, y: anywhere ? r() * h : h + 5, s: 0.8 + r() * 1.6, v: 6 + r() * 12, p: r() * 6.28 };
-      }
-      function reset() {
-        kind = wx.kind();
-        const area = w * h * opts.density;
-        const n = kind === "rain" ? area / 2200 : kind === "storm" ? area / 1500 : kind === "snow" ? area / 2600 : kind === "fog" ? 7 : kind === "cloudy" ? 5 : 24 * opts.density;
-        parts = Array.from({ length: Math.min(opts.max, Math.round(n)) }, () => make(kind, true));
-        stars = opts.wall ? Array.from({ length: 90 }, () => ({ x: Math.random(), y: Math.random() * 0.6, s: Math.random() * 1.2 + 0.3, p: Math.random() * 6.28 })) : [];
-        draw(last || 0, 0);
-      }
-      function sky(t) {
-        const night = !wx.day && (kind === "clear" || kind === "cloudy");
-        const [top, mid] = skies[kind + (night ? "Night" : "")] || skies[kind];
-        const g = ctx.createLinearGradient(0, 0, 0, h);
-        g.addColorStop(0, top); g.addColorStop(0.45, mid); g.addColorStop(1, "#0d0e11");
-        ctx.globalAlpha = 1; ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
-        if (kind === "clear" && wx.day) {
-          const sun = ctx.createRadialGradient(w * 0.82, h * 0.08, 0, w * 0.82, h * 0.08, Math.max(w, h) * 0.45);
-          sun.addColorStop(0, "rgba(255,210,140,.35)"); sun.addColorStop(1, "rgba(255,190,110,0)");
-          ctx.fillStyle = sun; ctx.fillRect(0, 0, w, h);
-        }
-        if (night) {
-          ctx.fillStyle = "#fff";
-          for (const s of stars) { ctx.globalAlpha = 0.35 + 0.35 * Math.sin(t / 900 + s.p); ctx.fillRect(s.x * w, s.y * h, s.s, s.s); }
-          ctx.globalAlpha = 1;
-        }
-      }
-      function draw(t, dt) {
-        ctx.clearRect(0, 0, w, h);
-        if (opts.wall) sky(t);
-        ctx.globalAlpha = opts.alpha;
-        if (kind === "rain" || kind === "storm") {
-          ctx.strokeStyle = "rgba(175,205,255,.5)"; ctx.lineWidth = 1; ctx.beginPath();
-          for (const q of parts) {
-            q.y += q.v * dt; q.x -= q.v * 0.18 * dt;
-            if (q.y > h) Object.assign(q, make(kind, false));
-            ctx.moveTo(q.x, q.y); ctx.lineTo(q.x + q.len * 0.18, q.y - q.len);
-          }
-          ctx.stroke();
-          if (kind === "storm") {
-            if (!reduce && dt && Math.random() < 0.006) flash = opts.wall ? 0.25 : 0.55;
-            if (flash > 0.01) { ctx.fillStyle = "rgba(220,230,255," + flash.toFixed(3) + ")"; ctx.fillRect(0, 0, w, h); flash *= 0.82; }
-          }
-        } else if (kind === "snow") {
-          ctx.fillStyle = "rgba(255,255,255,.85)";
-          for (const q of parts) {
-            q.y += q.v * dt; q.x += Math.sin(t / 900 + q.p) * 18 * dt;
-            if (q.y > h + 6) Object.assign(q, make(kind, false));
-            ctx.beginPath(); ctx.arc(q.x, q.y, q.s, 0, 6.283); ctx.fill();
-          }
-        } else if (kind === "fog" || kind === "cloudy") {
-          for (const q of parts) {
-            q.x += q.v * dt;
-            if (q.x - q.s > w) q.x = -q.s;
-            const g = ctx.createRadialGradient(q.x, q.y, 0, q.x, q.y, q.s);
-            const a = kind === "fog" ? 0.13 : 0.22, col = kind === "fog" ? "225,232,240" : opts.wall ? "120,130,150" : "60,66,80";
-            g.addColorStop(0, "rgba(" + col + "," + a + ")"); g.addColorStop(1, "rgba(" + col + ",0)");
-            ctx.fillStyle = g; ctx.fillRect(q.x - q.s, q.y - q.s, q.s * 2, q.s * 2);
-          }
-        } else {
-          ctx.fillStyle = "rgba(255,214,140,.55)";
-          const base = ctx.globalAlpha;
-          for (const q of parts) {
-            q.y -= q.v * dt; q.x += Math.sin(t / 1500 + q.p) * 6 * dt;
-            if (q.y < -5) Object.assign(q, make(kind, false));
-            ctx.globalAlpha = base * (0.35 + 0.35 * Math.sin(t / 700 + q.p));
-            ctx.beginPath(); ctx.arc(q.x, q.y, q.s, 0, 6.283); ctx.fill();
-          }
-        }
-        ctx.globalAlpha = 1;
-      }
-      function tick(t) {
-        raf = requestAnimationFrame(tick);
-        if (t - last < 33) return;
-        const dt = last ? Math.min(0.1, (t - last) / 1000) : 0.033;
-        last = t; draw(t, dt);
-      }
-      const run = () => {
-        cancelAnimationFrame(raf); last = 0;
-        if (visible && !document.hidden && !reduce) raf = requestAnimationFrame(tick);
-      };
-      if ("ResizeObserver" in window) new ResizeObserver(resize).observe(canvas); else { addEventListener("resize", resize); resize(); }
-      if (host && "IntersectionObserver" in window) new IntersectionObserver(([e]) => { visible = e.isIntersecting; run(); }).observe(host);
-      else { visible = true; run(); }
-      document.addEventListener("visibilitychange", run);
-      return { reset };
-    }
-
-    for (const host of [document.getElementById("stage"), document.querySelector(".ue")].filter(Boolean)) {
-      const canvas = document.createElement("canvas");
-      canvas.className = "wx"; canvas.setAttribute("aria-hidden", "true");
-      host.appendChild(canvas);
-      layers.push(layer(canvas, host, { density: 1, alpha: 1, max: 420 }));
-    }
-    const wall = document.getElementById("wall");
-    if (wall) layers.push(layer(wall, null, { wall: true, density: 0.45, alpha: 0.55, max: 260 }));
-    sync();
-  })();
-
-  // A site icon on every small button.
-  const iconFiles = ["paypal.com", "maps.google.com", "maps.apple.com", "apps.apple.com", "play.google.com",
-    "x.com", "linkedin.com", "youtube.com", "messenger.com", "mail.google.com", "nlb.mk", "temu.com", "wizzair.com"];
-  const svgIcons = {
-    sms: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>',
-    shop: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 10.2h10.2L20 7H6.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="9" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg>'
-  };
-  function iconFor(link) {
-    const href = link.getAttribute("href");
-    if (!href || href.startsWith("#")) return null;
-    if (href.startsWith("sms:")) return { svg: svgIcons.sms };
-    if (href.startsWith("mailto:")) return { file: "mail.google.com" };
-    const url = new URL(link.href);
-    const host = url.hostname.replace(/^www\./, "");
-    if (host.endsWith("myshopify.com")) return { svg: svgIcons.shop };
-    if (host === "google.com" && url.pathname.startsWith("/maps")) return { file: "maps.google.com" };
-    if (host === "m.me") return { file: "messenger.com" };
-    return iconFiles.includes(host) ? { file: host } : null;
-  }
-  for (const link of document.querySelectorAll(".chip, .ticker")) {
-    const icon = iconFor(link);
-    if (!icon) continue;
-    const target = link.classList.contains("ticker") ? link.querySelector(".ticker-tag") : link;
-    if (icon.svg) { target.insertAdjacentHTML("afterbegin", icon.svg); continue; }
-    const img = new Image(32, 32);
-    img.className = "ico"; img.alt = ""; img.decoding = "async";
-    img.src = "media/icons/" + icon.file + ".webp";
-    target.prepend(img);
-  }
-</script>
-<script>
-(() => {
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const glyphs = ["\u2665", "\u2661", "\u2728", "\u273F", "\u2740", "\u2726"];
-  const colors = ["#ff5fa2", "#ffb3d9", "#c77dff", "#ff8fab", "#ffd1e8"];
-  const pick = a => a[Math.floor(Math.random() * a.length)];
-  const love = document.getElementById("love");
-  function heart() {
-    if (document.hidden || love.childElementCount > 18) return;
+  // Equalizer bars in the hero.
+  const eq = document.querySelector(".eq");
+  for (let k = 0; k < 28; k++) {
     const i = document.createElement("i");
-    i.textContent = pick(glyphs);
-    i.style.left = Math.random() * 100 + "vw";
-    i.style.color = pick(colors);
-    i.style.fontSize = (0.8 + Math.random() * 1.2) + "rem";
-    i.style.setProperty("--dx", (Math.random() * 120 - 60) + "px");
-    i.style.setProperty("--r", (Math.random() * 90 - 45) + "deg");
-    i.style.animationDuration = (9 + Math.random() * 8) + "s";
-    i.addEventListener("animationend", () => i.remove());
-    love.appendChild(i);
+    i.style.animationDelay = (-Math.random() * 1.1).toFixed(2) + "s";
+    i.style.animationDuration = (0.6 + Math.random() * 0.8).toFixed(2) + "s";
+    eq.appendChild(i);
   }
-  for (let k = 0; k < 5; k++) setTimeout(heart, k * 500);
-  setInterval(heart, 1400);
-  document.addEventListener("click", e => {
-    for (let k = 0; k < 8; k++) {
-      const p = document.createElement("i");
-      p.className = "pop"; p.textContent = pick(glyphs); p.style.color = pick(colors);
-      p.style.left = e.clientX + "px"; p.style.top = e.clientY + "px";
-      const a = (k / 8) * Math.PI * 2, d = 40 + Math.random() * 30;
-      p.style.setProperty("--dx", Math.cos(a) * d + "px"); p.style.setProperty("--dy", Math.sin(a) * d + "px");
-      p.addEventListener("animationend", () => p.remove());
-      document.body.appendChild(p);
-    }
-  });
+
+  // Floating Subscribe button once the hero has scrolled away; sections fade in as they arrive.
+  const floatSub = $("float-sub");
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(([e]) => {
+      floatSub.classList.toggle("show", !e.isIntersecting && e.boundingClientRect.top < 0);
+    }).observe($("mixes"));
+    if (!reduce) {
+      const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
+      document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+    } else document.querySelectorAll(".reveal").forEach((el) => el.classList.add("in"));
+  } else document.querySelectorAll(".reveal").forEach((el) => el.classList.add("in"));
 })();
 </script>
 </body>
