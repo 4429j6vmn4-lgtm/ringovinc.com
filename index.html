@@ -195,6 +195,21 @@
 
   .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
   .reveal.in { opacity: 1; transform: none; }
+  /* Car slideshow */
+  .car-show { position: relative; aspect-ratio: 16 / 10; border-radius: var(--r); overflow: hidden; background: #000; border: 1px solid var(--line-2); box-shadow: 0 30px 80px -30px rgba(155,107,255,.45); }
+  .car-show figure { position: absolute; inset: 0; margin: 0; opacity: 0; transition: opacity .8s ease; }
+  .car-show figure.on { opacity: 1; }
+  .car-show img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .car-show figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 2.5rem 1.25rem 1rem; font-size: .95rem; background: linear-gradient(transparent, rgba(0,0,0,.75)); }
+  .car-nav { position: absolute; top: 50%; width: 3rem; height: 3rem; margin-top: -1.5rem; border-radius: 50%; border: 1px solid rgba(255,255,255,.35); background: rgba(8,8,11,.55); color: #fff; font-size: 1.4rem; line-height: 1; cursor: pointer; display: grid; place-items: center; }
+  .car-nav:hover { background: var(--accent); border-color: var(--accent); }
+  .car-prev { left: 1rem; } .car-next { right: 1rem; }
+  .car-dots { display: flex; justify-content: center; gap: .55rem; margin-top: 1rem; }
+  .car-dots button { width: .7rem; height: .7rem; border-radius: 50%; border: 0; padding: 0; background: var(--line-2); cursor: pointer; }
+  .car-dots button[aria-current="true"] { background: var(--accent); }
+  .car-credit { margin: .8rem 0 0; font-size: .8rem; color: var(--muted); text-align: center; }
+  @media (max-width: 600px) { .car-show { aspect-ratio: 4 / 3; } .car-nav { width: 2.5rem; height: 2.5rem; margin-top: -1.25rem; } }
+
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     .eq i, .vinyl { animation: none; }
@@ -214,6 +229,7 @@
       <a href="#apps">Apps</a>
       <a href="#hire">Hire</a>
       <a href="#faq">FAQ</a>
+      <a href="#car">Car</a>
       <a href="extras.html">Extras</a>
     </nav>
     <a class="sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer" data-cta="header">Subscribe</a>
@@ -394,6 +410,26 @@
     </div>
   </section>
 
+  <section id="car" class="wrap reveal">
+    <div class="head">
+      <div>
+        <p class="label">What I drive</p>
+        <h2>Peugeot 206 XS</h2>
+        <p class="muted">The 3-door hatchback I get around Skopje in: small, quick and easy to park.</p>
+      </div>
+    </div>
+    <div class="car-show" id="car-show" role="region" aria-roledescription="carousel" aria-label="Peugeot 206 XS photos" tabindex="0">
+      <figure class="on"><img src="media/car/206-xs-front-1600.jpg" srcset="media/car/206-xs-front-800.jpg 800w, media/car/206-xs-front-1600.jpg 1600w" sizes="(max-width: 1100px) 100vw, 1100px" width="1600" height="1175" alt="Blue Peugeot 206 XS, front three-quarter view" loading="lazy"><figcaption>Peugeot 206 XS · front</figcaption></figure>
+      <figure><img src="media/car/206-xs-rear-1600.jpg" srcset="media/car/206-xs-rear-800.jpg 800w, media/car/206-xs-rear-1600.jpg 1600w" sizes="(max-width: 1100px) 100vw, 1100px" width="1600" height="1141" alt="Blue Peugeot 206 XS, rear three-quarter view" loading="lazy"><figcaption>Peugeot 206 XS · rear</figcaption></figure>
+      <figure><img src="media/car/206-3door-front-1600.jpg" srcset="media/car/206-3door-front-800.jpg 800w, media/car/206-3door-front-1600.jpg 1600w" sizes="(max-width: 1100px) 100vw, 1100px" width="1600" height="1179" alt="Silver Peugeot 206 3-door, front three-quarter view" loading="lazy"><figcaption>Peugeot 206 3-door · front</figcaption></figure>
+      <figure><img src="media/car/206-3door-rear-1600.jpg" srcset="media/car/206-3door-rear-800.jpg 800w, media/car/206-3door-rear-1600.jpg 1600w" sizes="(max-width: 1100px) 100vw, 1100px" width="1600" height="1158" alt="Silver Peugeot 206 3-door, rear view" loading="lazy"><figcaption>Peugeot 206 3-door · rear</figcaption></figure>
+      <button class="car-nav car-prev" type="button" aria-label="Previous photo">‹</button>
+      <button class="car-nav car-next" type="button" aria-label="Next photo">›</button>
+    </div>
+    <div class="car-dots" id="car-dots" aria-label="Choose a photo"></div>
+    <p class="car-credit">Photos of the same model by Tokumeigakarinoaoshima on Wikimedia Commons (CC0), not of my own car.</p>
+  </section>
+
   <section id="connect" class="wrap reveal">
     <div class="head">
       <div>
@@ -548,6 +584,52 @@
       document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
     } else document.querySelectorAll(".reveal").forEach((el) => el.classList.add("in"));
   } else document.querySelectorAll(".reveal").forEach((el) => el.classList.add("in"));
+})();
+// Peugeot slideshow: arrows, dots, swipe, keys; changes by itself every 5 s unless paused or reduced motion.
+(() => {
+  const show = document.getElementById("car-show");
+  if (!show) return;
+  const slides = [...show.querySelectorAll("figure")];
+  const dots = document.getElementById("car-dots");
+  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let i = 0, timer = null, paused = false;
+  slides.forEach((s, n) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.setAttribute("aria-label", "Photo " + (n + 1) + " of " + slides.length);
+    b.addEventListener("click", () => { go(n); restart(); });
+    dots.appendChild(b);
+  });
+  function go(n) {
+    i = (n + slides.length) % slides.length;
+    slides.forEach((s, k) => { s.classList.toggle("on", k === i); s.setAttribute("aria-hidden", k === i ? "false" : "true"); });
+    [...dots.children].forEach((d, k) => d.setAttribute("aria-current", k === i ? "true" : "false"));
+    const next = slides[(i + 1) % slides.length].querySelector("img");
+    if (next.loading === "lazy") next.loading = "eager";
+  }
+  function restart() {
+    clearInterval(timer);
+    if (!still && !paused) timer = setInterval(() => go(i + 1), 5000);
+  }
+  show.querySelector(".car-prev").addEventListener("click", () => { go(i - 1); restart(); });
+  show.querySelector(".car-next").addEventListener("click", () => { go(i + 1); restart(); });
+  show.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowLeft") { go(i - 1); restart(); }
+    if (e.key === "ArrowRight") { go(i + 1); restart(); }
+  });
+  ["mouseenter", "focusin"].forEach((ev) => show.addEventListener(ev, () => { paused = true; restart(); }));
+  ["mouseleave", "focusout"].forEach((ev) => show.addEventListener(ev, () => { paused = false; restart(); }));
+  let x0 = null;
+  show.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+  show.addEventListener("touchend", (e) => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 40) { go(dx < 0 ? i + 1 : i - 1); restart(); }
+    x0 = null;
+  });
+  slides[0].querySelector("img").loading = "eager";
+  go(0);
+  restart();
 })();
 </script>
 </body>
