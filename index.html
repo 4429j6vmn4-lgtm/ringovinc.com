@@ -210,6 +210,15 @@
   .car-credit { margin: .8rem 0 0; font-size: .8rem; color: var(--muted); text-align: center; }
   @media (max-width: 600px) { .car-show { aspect-ratio: 4 / 3; } .car-nav { width: 2.5rem; height: 2.5rem; margin-top: -1.25rem; } }
 
+  /* Around Skopje links */
+  .spots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+  @media (max-width: 760px) { .spots { grid-template-columns: 1fr; } }
+  .spot { display: grid; gap: .35rem; padding: 1.4rem 1.5rem; border: 1px solid var(--line-2); border-radius: var(--r); background: var(--surface); text-decoration: none; color: var(--text); transition: border-color .2s, transform .2s; }
+  .spot:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .spot strong { font: 700 1.25rem/1.2 var(--display); }
+  .spot span { color: var(--muted); font-size: .92rem; }
+  .spot em { font-style: normal; color: var(--accent); font-size: .85rem; margin-top: .3rem; }
+
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     .eq i, .vinyl { animation: none; }
@@ -428,6 +437,20 @@
     </div>
     <div class="car-dots" id="car-dots" aria-label="Choose a photo"></div>
     <p class="car-credit">Photos of the same model by Tokumeigakarinoaoshima on Wikimedia Commons (CC0), not of my own car.</p>
+  </section>
+
+  <section id="skopje" class="wrap reveal">
+    <div class="head">
+      <div>
+        <p class="label">Around Skopje</p>
+        <h2>Where I train and who I support</h2>
+      </div>
+    </div>
+    <div class="spots">
+      <a class="spot" href="https://synergyfitness.com.mk/" target="_blank" rel="noopener noreferrer"><strong>Synergy Fitness</strong><span>Fitness and spa in Skopje</span><em>synergyfitness.com.mk ↗</em></a>
+      <a class="spot" href="https://rkvardar.com.mk/" target="_blank" rel="noopener noreferrer"><strong>RK Vardar</strong><span>Handball club, Skopje</span><em>rkvardar.com.mk ↗</em></a>
+      <a class="spot" href="https://fcvardar.com/" target="_blank" rel="noopener noreferrer"><strong>FK Vardar</strong><span>Football club, Skopje</span><em>fcvardar.com ↗</em></a>
+    </div>
   </section>
 
   <section id="connect" class="wrap reveal">
