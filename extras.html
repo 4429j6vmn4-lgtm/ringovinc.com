@@ -178,6 +178,10 @@
   .more { margin-top: 3rem; }
   .tvs { display: grid; gap: 1.5rem; margin-top: 1rem; }
   .mini { margin: 0; }
+  .mini.big { grid-column: 1 / -1; }
+  .mini.big figcaption { font-size: .95rem; }
+  .mini.big figcaption strong { font-size: 1.15rem; }
+  .mini.big .play { transform: none; }
   .mini figcaption { margin-top: .75rem; font-size: .85rem; color: var(--muted); }
   .mini figcaption strong { display: block; color: var(--text); font-size: .95rem; font-weight: 600; }
   .mini figcaption a { color: var(--text); text-underline-offset: 3px; }
@@ -459,6 +463,15 @@
     <div class="more">
       <p class="label">More screens</p>
       <div class="tvs">
+        <figure class="mini big">
+          <div class="screen">
+            <button class="facade" type="button" data-yt="zAGVQLHvwOY" aria-label="Play Joker, final trailer, by Warner Bros.">
+              <img src="https://i.ytimg.com/vi/zAGVQLHvwOY/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+              <span class="play" aria-hidden="true"></span>
+            </button>
+          </div>
+          <figcaption><strong>Joker</strong>Final trailer. Video by <a href="https://www.youtube.com/@WarnerBros" target="_blank" rel="noopener noreferrer">Warner Bros.</a></figcaption>
+        </figure>
         <figure class="mini">
           <div class="screen">
             <button class="facade" type="button" data-yt="BorKVKOPeW0" aria-label="Play Mortal Kombat 11, Scorpion fatalities, by CJR Gaming">
