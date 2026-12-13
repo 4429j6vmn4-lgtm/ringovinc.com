@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marija Misha Marjanovich — Ringov Inc</title>
+<meta name="description" content="A tribute to Marija Misha Marjanovich, graphic designer: lovely like a tulip, with a beautiful smile.">
+<meta name="theme-color" content="#1a0d16">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f; --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b; --accent-2: #9b6bff; --leaf: #5fd38d; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background:
+      radial-gradient(40rem 26rem at 85% 0%, rgba(155,107,255,.22), transparent 70%),
+      radial-gradient(40rem 26rem at 10% 100%, rgba(255,61,139,.22), transparent 70%), var(--bg);
+    color: var(--text); font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.7; }
+  main { width: min(46rem, 100% - 2.5rem); margin: 0 auto; padding: clamp(2.5rem, 7vw, 5rem) 0 4rem; text-align: center; }
+  .tulip { width: clamp(9rem, 28vw, 13rem); height: auto; margin: 0 auto; display: block; animation: sway 6s ease-in-out infinite alternate; transform-origin: 50% 100%; }
+  @keyframes sway { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
+  @media (prefers-reduced-motion: reduce) { .tulip { animation: none; } }
+  .label { margin: 2rem 0 0; color: var(--accent); font-size: .75rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; }
+  h1 { margin: .6rem 0 0; font-family: "Space Grotesk", Inter, sans-serif; font-size: clamp(2.2rem, 7vw, 3.6rem); line-height: 1.05; letter-spacing: -.02em; }
+  h1 em { font-style: normal; background: linear-gradient(90deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .lede { margin: 1.5rem auto 0; max-width: 34rem; font-size: clamp(1.05rem, 2vw, 1.25rem); color: #d6d2da; }
+  .traits { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin: 2rem 0 0; padding: 0; list-style: none; }
+  .traits li { padding: .4rem .9rem; border: 1px solid var(--line-2); border-radius: 999px; background: var(--surface); font-size: .9rem; font-weight: 600; }
+  blockquote { margin: 2.5rem auto 0; max-width: 34rem; padding: 1.5rem 1.75rem; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); color: #d6d2da; font-size: 1.05rem; }
+  .back { display: inline-flex; align-items: center; min-height: 2.6rem; margin-top: 2.5rem; padding: 0 1.1rem; border-radius: 8px; font-weight: 600; font-size: .9rem; text-decoration: none; background: var(--accent); color: #1c0010; }
+</style>
+</head>
+<body>
+<main>
+  <svg class="tulip" viewBox="0 0 120 200" role="img" aria-label="A pink tulip">
+    <defs>
+      <linearGradient id="petal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7ab3"/><stop offset="1" stop-color="#ff3d8b"/></linearGradient>
+      <linearGradient id="petal2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c79bff"/><stop offset="1" stop-color="#ff3d8b"/></linearGradient>
+    </defs>
+    <path d="M60 92 C60 130 58 160 60 198" stroke="#5fd38d" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M60 170 C40 160 26 140 24 118 C42 126 56 142 60 170 Z" fill="#5fd38d"/>
+    <path d="M61 150 C78 142 92 124 96 104 C78 110 64 126 61 150 Z" fill="#43b874"/>
+    <path d="M60 96 C34 94 22 70 26 30 C38 44 48 52 60 56 Z" fill="url(#petal2)"/>
+    <path d="M60 96 C86 94 98 70 94 30 C82 44 72 52 60 56 Z" fill="url(#petal2)"/>
+    <path d="M60 98 C40 90 38 50 60 14 C82 50 80 90 60 98 Z" fill="url(#petal)"/>
+  </svg>
+
+  <p class="label">With love · Ringov Inc</p>
+  <h1>Marija Misha <em>Marjanovich</em></h1>
+  <p class="lede">A lovely graphic designer, young and beautiful like a tulip in spring, with a smile that lights up every room.</p>
+
+  <ul class="traits" aria-label="Marija in a few words">
+    <li>Graphic designer</li>
+    <li>Beautiful smile</li>
+    <li>Funny</li>
+    <li>Kind and lovely</li>
+  </ul>
+
+  <blockquote>Some people make the world look better with their designs. Marija does it with her laugh too: funny, warm and genuine, with a smile you remember long after she has left the room. Like a tulip, simple, graceful and full of colour.</blockquote>
+
+  <a class="back" href="/">Back to ringovinc.com</a>
+</main>
+</body>
+</html>

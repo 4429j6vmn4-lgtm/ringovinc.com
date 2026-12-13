@@ -131,6 +131,19 @@
   .short span { position: absolute; z-index: 1; left: .85rem; right: .85rem; bottom: .85rem; font: 600 .92rem/1.25 var(--body); }
   .short small { display: block; margin-top: .35rem; color: #cfcbd3; font-weight: 500; font-size: .75rem; }
 
+  /* Big-screen tribute banner */
+  .bigscreen { display: grid; grid-template-columns: auto 1fr; gap: clamp(1.5rem, 4vw, 3rem); align-items: center; margin-top: clamp(2rem, 5vw, 3rem); padding: clamp(1.75rem, 5vw, 3.25rem); border-radius: 22px; border: 1px solid var(--line-2); text-decoration: none; color: var(--text); aspect-ratio: 21 / 8; background:
+      radial-gradient(28rem 18rem at 100% 0%, rgba(155,107,255,.4), transparent 70%),
+      radial-gradient(28rem 18rem at 0% 100%, rgba(255,61,139,.4), transparent 70%), var(--surface);
+    transition: border-color .2s ease, transform .2s ease; }
+  .bigscreen:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .bigscreen svg { width: clamp(5rem, 13vw, 9rem); height: auto; }
+  .bigscreen h2 { margin: .5rem 0 0; font: 700 clamp(1.7rem, 4.5vw, 3rem)/1.05 var(--display); letter-spacing: -.02em; }
+  .bigscreen h2 em { font-style: normal; color: var(--accent); }
+  .bigscreen p { margin: .7rem 0 0; color: #d6d2da; max-width: 34rem; }
+  .bigscreen .go { display: inline-block; margin-top: 1rem; color: var(--accent); font-weight: 600; }
+  @media (max-width: 760px) { .bigscreen { grid-template-columns: 1fr; aspect-ratio: auto; text-align: center; } .bigscreen svg { margin: 0 auto; } }
+
   /* Subscribe band */
   .band { position: relative; overflow: hidden; border-radius: 22px; padding: clamp(2rem, 5vw, 3.5rem); background:
       radial-gradient(30rem 18rem at 100% 0%, rgba(155,107,255,.35), transparent 70%),
@@ -278,6 +291,24 @@
       </div>
     </div>
   </div>
+
+  <section class="wrap" aria-label="Tribute">
+    <a class="bigscreen" href="marija-misha-marjanovich.html">
+      <svg viewBox="0 0 120 200" aria-hidden="true">
+        <path d="M60 92 C60 130 58 160 60 198" stroke="#5fd38d" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <path d="M60 170 C40 160 26 140 24 118 C42 126 56 142 60 170 Z" fill="#5fd38d"/>
+        <path d="M60 96 C34 94 22 70 26 30 C38 44 48 52 60 56 Z" fill="#c79bff"/>
+        <path d="M60 96 C86 94 98 70 94 30 C82 44 72 52 60 56 Z" fill="#c79bff"/>
+        <path d="M60 98 C40 90 38 50 60 14 C82 50 80 90 60 98 Z" fill="#ff3d8b"/>
+      </svg>
+      <div>
+        <p class="label">With love</p>
+        <h2>Marija Misha <em>Marjanovich</em></h2>
+        <p>Graphic designer, lovely like a tulip, with a beautiful smile. Funny, kind and lovely.</p>
+        <span class="go">Read her page →</span>
+      </div>
+    </a>
+  </section>
 
   <section id="offers" class="wrap reveal">
     <div class="head">
