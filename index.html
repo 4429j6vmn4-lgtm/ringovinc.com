@@ -131,6 +131,15 @@
   .short span { position: absolute; z-index: 1; left: .85rem; right: .85rem; bottom: .85rem; font: 600 .92rem/1.25 var(--body); }
   .short small { display: block; margin-top: .35rem; color: #cfcbd3; font-weight: 500; font-size: .75rem; }
 
+  /* Featured film under the header */
+  .feature-film { padding-top: clamp(1.25rem, 3vw, 2rem); }
+  .feature-film .head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .4rem 1rem; margin-bottom: .9rem; }
+  .feature-film h2 { font-size: clamp(1.4rem, 3.2vw, 2.1rem); }
+  .feature-film .src { color: var(--muted); font-size: .85rem; }
+  .feature-film .src a { color: inherit; }
+  .film-frame { position: relative; aspect-ratio: 16 / 9; border-radius: 22px; overflow: hidden; border: 1px solid var(--line-2); background: #000; }
+  .film-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
   /* Big-screen tribute banner */
   .bigscreen { display: grid; grid-template-columns: auto 1fr; gap: clamp(1.5rem, 4vw, 3rem); align-items: center; margin-top: clamp(2rem, 5vw, 3rem); padding: clamp(1.75rem, 5vw, 3.25rem); border-radius: 22px; border: 1px solid var(--line-2); text-decoration: none; color: var(--text); aspect-ratio: 21 / 8; background:
       radial-gradient(28rem 18rem at 100% 0%, rgba(155,107,255,.4), transparent 70%),
@@ -278,6 +287,19 @@
 </header>
 
 <main id="top">
+  <section class="wrap feature-film" aria-label="Bure baruta, full film">
+    <div class="head">
+      <div>
+        <p class="label">Full film</p>
+        <h2>Bure baruta</h2>
+      </div>
+      <span class="src">On YouTube from <a href="https://www.youtube.com/@domaci_filmovi" target="_blank" rel="noopener noreferrer">Oktobar Film</a></span>
+    </div>
+    <div class="film-frame">
+      <iframe src="https://www.youtube-nocookie.com/embed/HwT9uhUH_7Q?rel=0&amp;modestbranding=1&amp;playsinline=1" title="Bure baruta - full film (Oktobar Film)" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </section>
+
   <div class="hero" id="mixes">
     <div class="wrap">
       <div>
