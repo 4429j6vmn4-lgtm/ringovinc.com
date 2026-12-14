@@ -144,6 +144,21 @@
   .bigscreen .go { display: inline-block; margin-top: 1rem; color: var(--accent); font-weight: 600; }
   @media (max-width: 760px) { .bigscreen { grid-template-columns: 1fr; aspect-ratio: auto; text-align: center; } .bigscreen svg { margin: 0 auto; } }
 
+  /* Mega-screen banner: wider and taller than .bigscreen, for one featured link */
+  .megascreen { position: relative; overflow: hidden; display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(1.5rem, 5vw, 4rem); align-items: center; margin-top: clamp(2rem, 5vw, 3rem); padding: clamp(2rem, 6vw, 5rem); min-height: min(78vh, 46rem); border-radius: 28px; border: 1px solid var(--line-2); text-decoration: none; color: var(--text); background:
+      radial-gradient(40rem 26rem at 0% 0%, rgba(95,211,141,.32), transparent 70%),
+      radial-gradient(36rem 24rem at 100% 100%, rgba(155,107,255,.38), transparent 70%),
+      linear-gradient(180deg, #0f1712, var(--surface));
+    transition: border-color .2s ease, transform .2s ease; }
+  .megascreen:hover { border-color: #5fd38d; transform: translateY(-3px); }
+  .megascreen svg { width: 100%; max-width: 30rem; height: auto; justify-self: center; }
+  .megascreen h2 { margin: .6rem 0 0; font: 700 clamp(2.6rem, 8vw, 6rem)/.95 var(--display); letter-spacing: -.03em; }
+  .megascreen h2 em { font-style: normal; color: #5fd38d; }
+  .megascreen .by { margin: 1rem 0 0; font: 600 clamp(1.1rem, 2.4vw, 1.6rem)/1.2 var(--display); color: #e8e4ec; }
+  .megascreen p { margin: .9rem 0 0; color: #d6d2da; max-width: 36rem; font-size: clamp(1rem, 1.6vw, 1.15rem); }
+  .megascreen .go { display: inline-block; margin-top: 1.4rem; padding: .8rem 1.3rem; border-radius: 999px; background: #5fd38d; color: #08080b; font-weight: 700; }
+  @media (max-width: 860px) { .megascreen { grid-template-columns: 1fr; min-height: auto; text-align: center; } .megascreen svg { max-width: 18rem; } .megascreen p { margin-left: auto; margin-right: auto; } }
+
   /* Subscribe band */
   .band { position: relative; overflow: hidden; border-radius: 22px; padding: clamp(2rem, 5vw, 3.5rem); background:
       radial-gradient(30rem 18rem at 100% 0%, rgba(155,107,255,.35), transparent 70%),
@@ -329,6 +344,31 @@
         <p>The latest draws of the Macedonian state lottery (Државна лотарија), on their own site. Opens loto.mk in a new tab; ringovinc.com is not affiliated with them.</p>
         <span class="go">Open loto.mk ↗</span>
       </div>
+    </a>
+  </section>
+
+  <section class="wrap" aria-label="Фудбал под сенка, a book on literatura.mk (external site)">
+    <a class="megascreen" href="https://www.literatura.mk/biografii-i-memoari-publicistika/136998-fudbal-pod-senka" target="_blank" rel="noopener noreferrer">
+      <div>
+        <p class="label">Book · external site · literatura.mk</p>
+        <h2>Фудбал <em>под сенка</em></h2>
+        <p class="by">Срѓан Ивановиќ</p>
+        <p>A football memoir: his own story, in his own words. From the Biographies and memoirs shelf at literatura.mk.</p>
+        <span class="go">Open on literatura.mk ↗</span>
+      </div>
+      <svg viewBox="0 0 320 300" aria-hidden="true">
+        <defs>
+          <radialGradient id="mega-ball" cx="38%" cy="34%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset=".7" stop-color="#e9e6ee"/><stop offset="1" stop-color="#b9b4c2"/></radialGradient>
+          <radialGradient id="mega-shadow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#000" stop-opacity=".75"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+        </defs>
+        <ellipse cx="190" cy="262" rx="130" ry="26" fill="url(#mega-shadow)"/>
+        <path d="M40 286 L300 286" stroke="#5fd38d" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+        <circle cx="160" cy="140" r="108" fill="url(#mega-ball)"/>
+        <polygon points="160,98 196,124 182,166 138,166 124,124" fill="#14111a"/>
+        <path d="M160 98 L160 40 M196 124 L248 104 M182 166 L214 214 M138 166 L106 214 M124 124 L72 104" stroke="#14111a" stroke-width="6" stroke-linecap="round"/>
+        <path d="M160 40 C190 36 226 52 248 104 M248 104 C262 140 250 186 214 214 M214 214 C186 238 134 238 106 214 M106 214 C70 186 58 140 72 104 M72 104 C94 52 130 36 160 40" stroke="#14111a" stroke-width="4" fill="none" opacity=".35"/>
+        <path d="M160 32 C232 32 268 92 268 140 C268 200 222 248 160 248 C210 222 236 186 236 140 C236 92 206 50 160 32 Z" fill="#000" opacity=".28"/>
+      </svg>
     </a>
   </section>
 
