@@ -414,7 +414,7 @@
       </div>
       <div class="card">
         <h3>Android apps</h3>
-        <span class="price">$50<small>each</small></span>
+        <span class="price">$10<small>each</small></span>
         <p class="muted">Android apps, sold individually via PayPal. See the apps and buy.</p>
         <div class="chips" style="margin-top:1.2rem"><a class="chip" href="#apps">See apps ↗</a></div>
       </div>
@@ -480,14 +480,14 @@
   <section id="apps" class="wrap reveal">
     <div class="head">
       <div>
-        <p class="label">Android apps · $50 each</p>
+        <p class="label">Android apps · $10 each</p>
         <h2>Apps I built</h2>
         <p class="muted">Pick an app, pay with PayPal, and I e-mail the APK with install steps. Usually within a day. Apps need Android 8 or newer, games Android 11 or newer. All games work offline, with no ads and no data collected.</p>
       </div>
       <a class="chip" href="https://ringovinc.myshopify.com" target="_blank" rel="noopener noreferrer">Open the shop ↗</a>
     </div>
     <ol class="steps">
-      <li>Pick an app and tap <strong>Buy · $50</strong>.</li>
+      <li>Pick an app and tap <strong>Buy · $10</strong>.</li>
       <li>Pay with PayPal — one payment, one app.</li>
       <li>I e-mail the APK and install steps to your PayPal e-mail address, usually within a day.</li>
     </ol>
@@ -516,7 +516,7 @@
         <div class="stack">
           <div class="card pkg">
             <h3>Linux sysadmin</h3>
-            <span class="price">$150<small>USD</small></span>
+            <span class="price">$10<small>USD</small></span>
             <ul class="ticks">
               <li>Red Hat / Linux server hardening and patching</li>
               <li>User accounts and access control</li>
@@ -529,7 +529,7 @@
           </div>
           <div class="card pkg">
             <h3>Cloud and networking</h3>
-            <span class="price">$300<small>USD</small></span>
+            <span class="price">$10<small>USD</small></span>
             <ul class="ticks">
               <li>Cloud resources (server/VPS) setup and maintenance</li>
               <li>VPN and remote access</li>
@@ -542,7 +542,7 @@
           </div>
           <div class="card pkg">
             <h3>Web development</h3>
-            <span class="price">$250<small>USD</small></span>
+            <span class="price">$10<small>USD</small></span>
             <ul class="ticks">
               <li>Website build or update (HTML/CSS/JS or PHP)</li>
               <li>Hosting and domain basics</li>
@@ -555,7 +555,7 @@
           </div>
           <div class="card pkg">
             <h3>AI tools and generative video</h3>
-            <span class="price">$400<small>USD</small></span>
+            <span class="price">$10<small>USD</small></span>
             <ul class="ticks">
               <li>AI tool setup and integration</li>
               <li>One short generative video</li>
@@ -606,7 +606,7 @@
       </details>
       <details>
         <summary>How do I pay?</summary>
-        <p>With PayPal. Apps are $50 USD each, paid once. Consulting packages start at $150 USD.</p>
+        <p>With PayPal. Apps are $10 USD each, paid once. Consulting packages are $10 USD.</p>
       </details>
       <details>
         <summary>How do I hire you?</summary>
@@ -752,7 +752,7 @@
     { id: "slotmachines", name: "Slot Machines", kind: "Game · 18+ · Android 11+", tag: "A classic three-reel slot game: spin the reels, line up matching symbols and chase the jackpot. Play for fun.", shots: ["slotmachines-1", "slotmachines-2"], icon: "icon-slotmachines" },
     { id: "piball", name: "Piball", kind: "Game · Android 11+", tag: "A pinball-style arcade game: launch the ball, hit the bumpers and flippers, and chase a high score.", shots: ["piball-1", "piball-2"], icon: "icon-piball" }
   ];
-  const pay = (a) => "https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=U64LS73HTUZG4&currency_code=USD&amount=50.00&no_shipping=1"
+  const pay = (a) => "https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=U64LS73HTUZG4&currency_code=USD&amount=10.00&no_shipping=1"
     + "&return=" + encodeURIComponent("https://ringovinc.com/thank-you.html")
     + "&cancel_return=" + encodeURIComponent("https://ringovinc.com/#apps")
     + "&item_name=" + encodeURIComponent(a.name + " — Android app (APK) by Dino Ringov");
@@ -761,12 +761,12 @@
     const c = document.createElement("article");
     c.className = "card app";
     c.innerHTML = '<header><img src="media/apps/' + a.icon + '.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><div><h3></h3><small></small></div></header><p></p>'
-      + '<div class="chips"><a class="pay" target="_blank" rel="noopener noreferrer">Buy · $50</a><button class="btn" type="button">See screens</button></div>';
+      + '<div class="chips"><a class="pay" target="_blank" rel="noopener noreferrer">Buy · $10</a><button class="btn" type="button">See screens</button></div>';
     c.querySelector("h3").textContent = a.name;
     c.querySelector("small").textContent = a.kind;
     c.querySelector("p").textContent = a.tag;
     const buy = c.querySelector(".pay");
-    buy.href = pay(a); buy.setAttribute("aria-label", "Buy " + a.name + " with PayPal for 50 US dollars");
+    buy.href = pay(a); buy.setAttribute("aria-label", "Buy " + a.name + " with PayPal for 10 US dollars");
     c.querySelector("button").addEventListener("click", () => {
       $("shots-title").textContent = a.name;
       gallery.innerHTML = "";

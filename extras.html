@@ -776,7 +776,7 @@
     const phone = $("phone"), screen = $("phone-screen"), dots = $("shot-dots"), count = $("shot-count"), pick = $("app-pick"), info = $("app-info");
     const playBtn = $("shot-play");
     let app = list[0], i = 0, playing = !reduce, timer = 0, visible = false;
-    const pay = (a) => "https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=U64LS73HTUZG4&currency_code=USD&amount=50.00&no_shipping=1"
+    const pay = (a) => "https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=U64LS73HTUZG4&currency_code=USD&amount=10.00&no_shipping=1"
       + "&return=" + encodeURIComponent("https://ringovinc.com/thank-you.html")
       + "&cancel_return=" + encodeURIComponent("https://ringovinc.com/#apps")
       + "&item_name="
@@ -809,7 +809,7 @@
       $("app-features").innerHTML = "";
       for (const f of a.features) { const li = document.createElement("li"); li.textContent = f; $("app-features").appendChild(li); }
       $("app-buy").href = pay(a);
-      $("app-buy").setAttribute("aria-label", "Buy " + a.name + " with PayPal for 50 US dollars");
+      $("app-buy").setAttribute("aria-label", "Buy " + a.name + " with PayPal for 10 US dollars");
       info.classList.remove("swap"); void info.offsetWidth; info.classList.add("swap");
       for (const b of pick.children) b.setAttribute("aria-pressed", b.dataset.id === a.id ? "true" : "false");
       show(0); restart();
