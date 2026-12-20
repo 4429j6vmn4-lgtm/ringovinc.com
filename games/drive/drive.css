@@ -1,0 +1,59 @@
+/* Shared page styles for the Ringov Inc driving games. Each game sets --accent and --ink. */
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #050507; color: #f3f0ea; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+body { display: grid; place-items: center; overflow: hidden; touch-action: none; }
+#game { position: relative; width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; background: #000; overflow: hidden; user-select: none; -webkit-user-select: none; }
+#game canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.flash { position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 40%, var(--hurt, #ff2d55) 100%); opacity: 0; pointer-events: none; }
+.msg { position: absolute; top: 20%; left: 0; right: 0; text-align: center; font: 700 clamp(16px, 3vw, 34px)/1.2 "Space Grotesk", Inter, sans-serif; letter-spacing: .02em; color: #fff; text-shadow: 0 2px 0 #000, 0 0 18px var(--accent); transition: opacity .4s; pointer-events: none; padding: 0 1rem; }
+.note { position: absolute; top: 12%; left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: .45em; padding: .3em .8em; border-radius: 999px; background: rgba(0,0,0,.55); border: 1px solid var(--accent); font: 700 clamp(13px, 2vw, 22px)/1 "Space Grotesk", Inter, sans-serif; color: #fff; pointer-events: none; opacity: 0; transition: opacity .2s; white-space: nowrap; }
+.note .arr { color: var(--accent); font-size: 1.3em; }
+.note small { color: rgba(255,255,255,.65); font-weight: 600; font-size: .7em; }
+.bar { position: absolute; top: 0; left: 0; right: 0; height: 4px; background: rgba(255,255,255,.12); pointer-events: none; }
+.bar i { display: block; height: 100%; width: 0; background: var(--accent); }
+.hud { position: absolute; left: 0; right: 0; bottom: 0; top: 0; pointer-events: none; font: 600 clamp(11px, 1.55vw, 18px)/1.1 "Space Grotesk", Inter, sans-serif; text-shadow: 0 2px 0 rgba(0,0,0,.8); }
+.hud-l { position: absolute; left: clamp(10px, 2vw, 22px); bottom: clamp(8px, 1.6vw, 18px); display: flex; align-items: baseline; gap: .5em; flex-wrap: wrap; max-width: 40%; }
+.hud-c { position: absolute; top: clamp(10px, 1.6vw, 18px); left: 0; right: 0; text-align: center; display: flex; flex-direction: column; align-items: center; gap: .25em; }
+.hud-r { position: absolute; right: clamp(10px, 2vw, 22px); bottom: clamp(8px, 1.6vw, 18px); text-align: right; }
+.hud .spd { color: #fff; font-size: 2.2em; letter-spacing: -.02em; }
+.hud .unit { color: rgba(255,255,255,.6); font-size: .8em; }
+.hud .main { font-size: 1.7em; color: #fff; }
+.hud .main.warn { color: #ff4d5e; }
+.hud .sub { color: rgba(255,255,255,.75); font-size: .85em; }
+.hud .side { color: var(--accent); font-size: 1.1em; }
+.meter { display: inline-block; width: 7em; height: .65em; border: 1px solid rgba(255,255,255,.5); border-radius: 999px; overflow: hidden; background: rgba(0,0,0,.4); align-self: center; }
+.meter i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .15s; }
+.meterlbl { font-size: .75em; color: rgba(255,255,255,.75); }
+.screen { position: absolute; inset: 0; display: grid; place-items: center; background: radial-gradient(ellipse at center, rgba(0,0,0,.55), rgba(0,0,0,.88)); padding: 1rem; overflow: auto; z-index: 3; }
+.panel { max-width: 42rem; text-align: center; }
+.panel h1 { margin: .2em 0 0; font: 700 clamp(30px, 6.5vw, 72px)/1 "Space Grotesk", Inter, sans-serif; letter-spacing: -.03em; color: var(--accent); text-shadow: 0 0 32px var(--glow, transparent); }
+.panel h2 { margin: .2em 0 0; font: 700 clamp(24px, 4.5vw, 46px)/1.05 "Space Grotesk", Inter, sans-serif; }
+.panel p { margin: .8em auto 0; color: rgba(243,240,234,.8); font-size: clamp(12px, 1.5vw, 16px); line-height: 1.55; max-width: 36rem; }
+.panel .kicker { color: var(--accent); font-weight: 700; letter-spacing: .16em; text-transform: uppercase; font-size: clamp(10px, 1.2vw, 13px); margin: 0; }
+.panel .tag { font-size: clamp(14px, 1.9vw, 20px); color: #fff; }
+.panel .controls { font-size: clamp(11px, 1.3vw, 14px); color: rgba(243,240,234,.65); }
+.panel .controls b { color: #fff; }
+.panel .demo { color: #fff; border: 1px solid var(--accent); border-radius: 10px; padding: .6em .9em; display: inline-block; }
+.panel .demo a, .panel .story a { color: var(--accent); }
+.panel .stats { color: #fff; }
+.btns { display: flex; gap: .6rem; justify-content: center; flex-wrap: wrap; margin-top: 1.4rem; }
+.b { font: 600 clamp(13px, 1.5vw, 16px)/1 Inter, system-ui, sans-serif; min-height: 2.6em; padding: 0 1.2em; border-radius: 999px; border: 1px solid rgba(255,255,255,.35); background: rgba(255,255,255,.04); color: #fff; cursor: pointer; display: inline-flex; align-items: center; text-decoration: none; }
+.b:hover { border-color: #fff; }
+.b.primary { background: var(--accent); border-color: var(--accent); color: var(--ink, #000); }
+.b:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.back { position: fixed; top: 8px; left: 10px; z-index: 5; font: 600 12px/1 Inter, sans-serif; color: rgba(255,255,255,.55); text-decoration: none; }
+.back:hover { color: #fff; }
+/* touch controls: shown only on touch screens while driving */
+.touch { position: absolute; inset: 0; display: none; pointer-events: none; z-index: 2; }
+.touch.on { display: block; }
+.touch button { pointer-events: auto; position: absolute; bottom: 4%; width: 14%; aspect-ratio: 1; border-radius: 50%; border: 2px solid rgba(255,255,255,.45); background: rgba(0,0,0,.28); color: #fff; font: 700 clamp(12px, 2.4vw, 22px)/1 "Space Grotesk", Inter, sans-serif; touch-action: none; -webkit-tap-highlight-color: transparent; }
+.touch button.down { background: rgba(255,255,255,.28); border-color: var(--accent); }
+.touch [data-k="L"] { left: 2%; } .touch [data-k="R"] { left: 18%; }
+.touch [data-k="G"] { right: 2%; border-color: var(--accent); }
+.touch [data-k="B"] { right: 17%; }
+.touch [data-k="X"] { right: 4%; bottom: 32%; width: 10%; font-size: clamp(9px, 1.6vw, 15px); }
+.touch [data-k="P"] { top: 2%; bottom: auto; right: 2%; width: 7%; font-size: clamp(10px, 1.8vw, 16px); }
+.is-touch .hud-l { bottom: auto; top: clamp(10px, 2vw, 22px); left: clamp(70px, 9vw, 110px); }
+.is-touch .hud-r { bottom: auto; top: 22%; }
+.rotate { display: none; }
+@media (orientation: portrait) and (hover: none) and (pointer: coarse) { .rotate { display: block; position: fixed; top: 12px; left: 0; right: 0; text-align: center; font: 600 13px Inter, sans-serif; color: rgba(255,255,255,.75); } }

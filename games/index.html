@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Games — Three original first-person shooters by Ringov Inc</title>
-<meta name="description" content="Rimewatch Station, Bassline Breach and Gearbloom: three original first-person browser games by Ringov Inc. Play level 1 free, get the full game for $20 USD.">
+<title>Games — Original shooters and driving games by Ringov Inc</title>
+<meta name="description" content="Six original browser games by Ringov Inc: three first-person shooters and three driving games (Night Parcel, Dustline Rally, Saltwind GP). Play the first level free, get the full game for $20 USD.">
 <link rel="canonical" href="https://ringovinc.com/games/">
 <meta name="theme-color" content="#08080b">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ringov Inc">
-<meta property="og:title" content="Ringov Inc Games: three original FPS games">
-<meta property="og:description" content="Play level 1 free in your browser. Full game $20 USD, runs offline.">
+<meta property="og:title" content="Ringov Inc Games: original shooters and driving games">
+<meta property="og:description" content="Play the first level free in your browser. Full game $20 USD, runs offline.">
 <meta property="og:url" content="https://ringovinc.com/games/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -60,6 +60,9 @@
   section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
   section.info p, section.info li { color: var(--muted); font-size: .95rem; }
   section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
   footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
 </style>
 </head>
@@ -67,17 +70,18 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="../">Ringov Inc</a>
-    <nav aria-label="Site"><a href="../">Home</a><a href="../#apps">Apps</a><a href="#how">How buying works</a></nav>
+    <nav aria-label="Site"><a href="../">Home</a><a href="#shooters">Shooters</a><a href="#driving">Driving</a><a href="#how">How buying works</a></nav>
   </div>
 </header>
 
 <main class="wrap">
   <div class="hero">
     <p class="label">Ringov Inc Games</p>
-    <h1>Three original first-person shooters</h1>
-    <p>Made from scratch for the browser: new worlds, new art, new rules. Play level 1 of each free right here. The full game has three levels, runs offline and costs $20 USD.</p>
+    <h1>Six original browser games</h1>
+    <p>Made from scratch for the browser: new worlds, new art, new rules. Three first-person shooters and three driving games. Play the first level of each free right here. Every full game has three levels, runs offline and costs $20 USD.</p>
   </div>
 
+  <div class="section-head" id="shooters"><h2>First-person shooters</h2><p>Keyboard and mouse</p></div>
   <div class="grid">
     <article class="game" id="rimewatch" style="--c:#ffb03d;--ink:#2a1200">
       <svg class="art" viewBox="0 0 320 180" role="img" aria-label="Rimewatch Station: an ice-crystal frost sentry floating in a snowy station corridor">
@@ -156,6 +160,98 @@
     </article>
   </div>
 
+  <div class="section-head" id="driving"><h2>Driving games</h2><p>Keyboard, or the on-screen buttons on a touch screen</p></div>
+  <div class="grid">
+    <article class="game" id="parcel" style="--c:#34e0ff;--ink:#002a33">
+      <svg class="art" viewBox="0 0 320 180" role="img" aria-label="Night Parcel: a cyan parcel van on a lamp-lit city street at night">
+        <defs><linearGradient id="np-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0f24"/><stop offset=".6" stop-color="#2a2350"/><stop offset="1" stop-color="#7a3d5c"/></linearGradient></defs>
+        <rect width="320" height="180" fill="url(#np-sky)"/>
+        <g fill="#141320"><rect x="0" y="40" width="40" height="60"/><rect x="44" y="20" width="34" height="80"/><rect x="84" y="50" width="30" height="50"/><rect x="200" y="30" width="36" height="70"/><rect x="240" y="55" width="30" height="45"/><rect x="274" y="25" width="46" height="75"/></g>
+        <g fill="#ffd88a"><rect x="8" y="50" width="5" height="6"/><rect x="22" y="64" width="5" height="6"/><rect x="52" y="30" width="5" height="6"/><rect x="64" y="46" width="5" height="6"/><rect x="208" y="42" width="5" height="6"/><rect x="222" y="60" width="5" height="6"/><rect x="284" y="36" width="5" height="6"/><rect x="300" y="52" width="5" height="6"/></g>
+        <g fill="#ff3d8b"><rect x="92" y="60" width="5" height="6"/><rect x="250" y="66" width="5" height="6"/></g>
+        <rect y="100" width="320" height="80" fill="#1b1d24"/>
+        <polygon points="150,100 170,100 290,180 30,180" fill="#2d3038"/>
+        <polygon points="150,100 154,100 52,180 30,180" fill="#c4162a"/><polygon points="166,100 170,100 290,180 268,180" fill="#c4162a"/>
+        <g fill="#e9e5dc"><polygon points="158,104 160,104 150,128 145,128"/><polygon points="162,104 164,104 175,128 170,128"/><polygon points="141,140 147,140 136,166 126,166"/><polygon points="173,140 179,140 194,166 184,166"/></g>
+        <g fill="#2c3038"><rect x="118" y="70" width="3" height="32"/><rect x="200" y="70" width="3" height="32"/></g><circle cx="125" cy="71" r="4" fill="#fff1c8"/><circle cx="196" cy="71" r="4" fill="#fff1c8"/>
+        <rect x="156" y="98" width="10" height="6" fill="#f2b705"/>
+        <g transform="translate(160 150)"><rect x="-32" y="-30" width="64" height="40" rx="6" fill="#34e0ff"/><rect x="-25" y="-26" width="50" height="14" rx="3" fill="#1b2733"/><rect x="-13" y="-6" width="26" height="7" fill="#0e1116"/><rect x="-28" y="-6" width="7" height="10" fill="#9a1420"/><rect x="21" y="-6" width="7" height="10" fill="#9a1420"/><rect x="-28" y="10" width="14" height="8" rx="2" fill="#0c0c10"/><rect x="14" y="10" width="14" height="8" rx="2" fill="#0c0c10"/></g>
+      </svg>
+      <div class="body">
+        <h2>Night Parcel</h2>
+        <p class="kind">Driving · 3 routes · beat the clock</p>
+        <p>You are the last courier on shift. Get an electric parcel van across a night city before the clock runs out.</p>
+        <ul>
+          <li>Thread through city traffic, buses and cabs</li>
+          <li>Checkpoints and close passes add time</li>
+          <li>Docklands, Uptown Hills and the Skyline Bridge in the rain</li>
+        </ul>
+        <div class="price"><b>$20</b><span>USD · full game, paid once</span></div>
+        <div class="chips"><a class="pay" data-game="parcel" data-title="Night Parcel">Buy · $20</a><a class="btn" href="drive/parcel/">Play free demo</a></div>
+      </div>
+    </article>
+
+    <article class="game" id="dustline" style="--c:#ff8a2a;--ink:#2a1200">
+      <svg class="art" viewBox="0 0 320 180" role="img" aria-label="Dustline Rally: an orange rally hatchback kicking up dust on a gravel road through red mesas">
+        <defs><linearGradient id="dl-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d7cc9"/><stop offset=".7" stop-color="#8cc2e8"/><stop offset="1" stop-color="#f3d9a4"/></linearGradient></defs>
+        <rect width="320" height="180" fill="url(#dl-sky)"/>
+        <circle cx="80" cy="34" r="12" fill="#fff3c4"/>
+        <g fill="#b0573a"><polygon points="0,96 14,62 90,62 104,96"/><polygon points="190,96 206,52 268,52 284,96"/></g>
+        <g fill="#d48a5a"><rect x="14" y="62" width="76" height="4"/><rect x="206" y="52" width="62" height="4"/></g>
+        <rect y="96" width="320" height="84" fill="#c77a45"/>
+        <path d="M168 96 C 176 120, 120 140, 60 180 L 270 180 C 220 140, 186 120, 172 96 Z" fill="#c49a6a"/>
+        <path d="M170 98 C 168 122, 140 146, 110 180 L 122 180 C 150 146, 172 122, 171 98 Z M171 98 C 180 122, 200 146, 214 180 L 226 180 C 210 146, 186 122, 172 98 Z" fill="#9c7149"/>
+        <g fill="#3f7a3a"><rect x="40" y="92" width="6" height="22" rx="3"/><rect x="33" y="98" width="5" height="10" rx="2"/><rect x="262" y="90" width="7" height="26" rx="3"/><rect x="270" y="96" width="5" height="10" rx="2"/></g>
+        <g fill="#ffd34d"><rect x="228" y="104" width="22" height="10"/></g><g fill="#111"><polygon points="232,106 238,109 232,112"/><polygon points="240,106 246,109 240,112"/></g>
+        <g fill="#d9b48a" opacity=".7"><circle cx="128" cy="160" r="14"/><circle cx="110" cy="150" r="10"/><circle cx="196" cy="160" r="14"/><circle cx="214" cy="150" r="10"/></g>
+        <g transform="translate(162 154)"><rect x="-32" y="-14" width="64" height="26" rx="6" fill="#ff8a2a"/><rect x="-22" y="-30" width="44" height="20" rx="6" fill="#ff8a2a"/><rect x="-18" y="-27" width="36" height="11" rx="3" fill="#1d232b"/><rect x="-5" y="-12" width="3" height="18" fill="#f3f0ea"/><rect x="2" y="-12" width="3" height="18" fill="#f3f0ea"/><rect x="-28" y="-9" width="9" height="6" fill="#8e1520"/><rect x="19" y="-9" width="9" height="6" fill="#8e1520"/><rect x="-30" y="10" width="14" height="10" rx="2" fill="#0c0c10"/><rect x="16" y="10" width="14" height="10" rx="2" fill="#0c0c10"/><rect x="-30" y="16" width="12" height="5" fill="#c23a1a"/><rect x="18" y="16" width="12" height="5" fill="#c23a1a"/></g>
+      </svg>
+      <div class="body">
+        <h2>Dustline Rally</h2>
+        <p class="kind">Rally · 3 stages · against the clock</p>
+        <p>Point-to-point stages on loose ground. Gravel slides, mud drags and snow barely grips. Read the pace notes and keep the car in one piece.</p>
+        <ul>
+          <li>Pace notes call every corner before you reach it</li>
+          <li>Hand brake for hairpins, damage if you hit trees</li>
+          <li>Red Mesa, Pinewater and Frostback Pass, with gold, silver and bronze times</li>
+        </ul>
+        <div class="price"><b>$20</b><span>USD · full game, paid once</span></div>
+        <div class="chips"><a class="pay" data-game="dustline" data-title="Dustline Rally">Buy · $20</a><a class="btn" href="drive/dustline/">Play free demo</a></div>
+      </div>
+    </article>
+
+    <article class="game" id="saltwind" style="--c:#9dff3d;--ink:#102a00">
+      <svg class="art" viewBox="0 0 320 180" role="img" aria-label="Saltwind GP: a lime race car chasing two rivals on a seaside circuit lined with palms">
+        <defs><linearGradient id="sw-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d8fd6"/><stop offset=".7" stop-color="#7cc4ef"/><stop offset="1" stop-color="#d7f0fb"/></linearGradient></defs>
+        <rect width="320" height="180" fill="url(#sw-sky)"/>
+        <g fill="#fff" opacity=".85"><circle cx="60" cy="30" r="10"/><circle cx="72" cy="27" r="12"/><circle cx="86" cy="31" r="9"/><circle cx="240" cy="22" r="8"/><circle cx="251" cy="20" r="10"/></g>
+        <rect y="78" width="320" height="18" fill="#1f7fb8"/><path d="M200 96 Q 230 72 270 80 Q 300 84 320 96 Z" fill="#6aa0a8"/>
+        <rect y="96" width="320" height="84" fill="#e8d9a8"/>
+        <polygon points="150,96 172,96 300,180 20,180" fill="#5d6168"/>
+        <polygon points="150,96 155,96 44,180 20,180" fill="#d6283a"/><polygon points="167,96 172,96 300,180 276,180" fill="#f3f0ea"/>
+        <g fill="#f3f0ea"><polygon points="160,100 162,100 162,116 158,116"/><polygon points="158,128 163,128 165,156 156,156"/></g>
+        <g stroke="#7a5a3a" stroke-width="3" fill="none"><path d="M40 120 Q 46 96 42 76"/><path d="M286 118 Q 278 94 284 74"/></g>
+        <g fill="#2f8a4a"><ellipse cx="34" cy="76" rx="12" ry="4"/><ellipse cx="50" cy="74" rx="12" ry="4"/><ellipse cx="276" cy="74" rx="12" ry="4"/><ellipse cx="292" cy="72" rx="12" ry="4"/></g>
+        <rect x="196" y="98" width="30" height="8" fill="#16a3b8"/>
+        <g transform="translate(176 112)"><rect x="-8" y="-4" width="16" height="7" rx="2" fill="#ff3d8b"/><rect x="-10" y="-7" width="20" height="3" fill="#ff3d8b"/><rect x="-10" y="1" width="5" height="5" fill="#0c0c10"/><rect x="5" y="1" width="5" height="5" fill="#0c0c10"/></g>
+        <g transform="translate(146 120)"><rect x="-10" y="-5" width="20" height="9" rx="2" fill="#34e0ff"/><rect x="-12" y="-9" width="24" height="3" fill="#34e0ff"/><rect x="-13" y="1" width="6" height="6" fill="#0c0c10"/><rect x="7" y="1" width="6" height="6" fill="#0c0c10"/></g>
+        <g transform="translate(162 156)"><rect x="-38" y="-6" width="14" height="22" rx="4" fill="#0c0c10"/><rect x="24" y="-6" width="14" height="22" rx="4" fill="#0c0c10"/><rect x="-24" y="-8" width="48" height="20" rx="8" fill="#9dff3d"/><rect x="-30" y="-30" width="60" height="7" rx="2" fill="#9dff3d"/><rect x="-2" y="-24" width="4" height="16" fill="#1a1a1e"/><rect x="-10" y="-12" width="20" height="8" rx="4" fill="#1d232b"/><rect x="-4" y="2" width="8" height="4" fill="#7a1018"/></g>
+      </svg>
+      <div class="body">
+        <h2>Saltwind GP</h2>
+        <p class="kind">Racing · 3 circuits · 5 rival cars</p>
+        <p>Three laps on seaside circuits, starting from the back of the grid. Finish in the top three to unlock the next circuit.</p>
+        <ul>
+          <li>Follow a rival to fill boost, then pull out and pass</li>
+          <li>Rivals brake for corners and fight for the line</li>
+          <li>Cape Ribbon, Vineyard Ring and Cliffside at dusk</li>
+        </ul>
+        <div class="price"><b>$20</b><span>USD · full game, paid once</span></div>
+        <div class="chips"><a class="pay" data-game="saltwind" data-title="Saltwind GP">Buy · $20</a><a class="btn" href="drive/saltwind/">Play free demo</a></div>
+      </div>
+    </article>
+  </div>
+
   <section class="info" id="how">
     <div>
       <h3>How buying works</h3>
@@ -168,7 +264,8 @@
     <div>
       <h3>What you need</h3>
       <ul>
-        <li>A computer with a keyboard and mouse</li>
+        <li>Shooters: a computer with a keyboard and mouse</li>
+        <li>Driving games: a keyboard, or a tablet or phone held sideways</li>
         <li>Windows, macOS or Linux, any modern browser</li>
         <li>No install, no account, works offline</li>
       </ul>
@@ -176,8 +273,8 @@
     <div>
       <h3>Good to know</h3>
       <ul>
-        <li>All three are original games by Ringov Inc</li>
-        <li>Cartoon violence against machines, no blood</li>
+        <li>All six are original games by Ringov Inc</li>
+        <li>Shooters: cartoon violence against machines, no blood</li>
         <li>No ads and no data collected</li>
         <li>Questions: <a href="mailto:dinoringov@gmail.com">dinoringov@gmail.com</a></li>
       </ul>
@@ -197,7 +294,7 @@
       + "&cancel_return=" + encodeURIComponent("https://ringovinc.com/games/#" + id)
       + "&item_name=" + encodeURIComponent(title + " — full game (ZIP) by Ringov Inc"),
     // For Stripe Payment Links, Gumroad or Lemon Squeezy: paste each product's checkout URL here and set provider: "links".
-    links: { rimewatch: "", bassline: "", gearbloom: "" }
+    links: { rimewatch: "", bassline: "", gearbloom: "", parcel: "", dustline: "", saltwind: "" }
   };
   const providerName = { paypal: "PayPal", links: "" };
   for (const a of document.querySelectorAll("a.pay[data-game]")) {
