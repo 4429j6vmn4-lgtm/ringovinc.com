@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Games — Three original first-person shooters by Ringov Inc</title>
+<meta name="description" content="Rimewatch Station, Bassline Breach and Gearbloom: three original first-person browser games by Ringov Inc. Play level 1 free, get the full game for $20 USD.">
+<link rel="canonical" href="https://ringovinc.com/games/">
+<meta name="theme-color" content="#08080b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Ringov Inc Games: three original FPS games">
+<meta property="og:description" content="Play level 1 free in your browser. Full game $20 USD, runs offline.">
+<meta property="og:url" content="https://ringovinc.com/games/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../">Ringov Inc</a>
+    <nav aria-label="Site"><a href="../">Home</a><a href="../#apps">Apps</a><a href="#how">How buying works</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <p class="label">Ringov Inc Games</p>
+    <h1>Three original first-person shooters</h1>
+    <p>Made from scratch for the browser: new worlds, new art, new rules. Play level 1 of each free right here. The full game has three levels, runs offline and costs $20 USD.</p>
+  </div>
+
+  <div class="grid">
+    <article class="game" id="rimewatch" style="--c:#ffb03d;--ink:#2a1200">
+      <svg class="art" viewBox="0 0 320 180" role="img" aria-label="Rimewatch Station: an ice-crystal frost sentry floating in a snowy station corridor">
+        <defs><linearGradient id="rw-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1524"/><stop offset=".5" stop-color="#30465e"/><stop offset=".5" stop-color="#7a8ea3"/><stop offset="1" stop-color="#dfeaf2"/></linearGradient></defs>
+        <rect width="320" height="180" fill="url(#rw-sky)"/>
+        <polygon points="0,0 90,40 90,140 0,180" fill="#3c4a5e"/><polygon points="320,0 230,40 230,140 320,180" fill="#2b3442"/>
+        <rect x="90" y="40" width="140" height="100" fill="#9fe3f5" opacity=".55"/>
+        <g transform="translate(160 78)"><polygon points="0,-30 22,0 0,30 -22,0" fill="#bfefff"/><polygon points="0,-30 22,0 0,0" fill="#7fd4ef"/><polygon points="-22,0 -40,-12 -28,6" fill="#e8fbff"/><polygon points="22,0 40,-12 28,6" fill="#e8fbff"/><circle r="8" fill="#0b2a3a"/><circle r="3.5" fill="#39d2ff"/></g>
+        <rect x="248" y="96" width="22" height="48" fill="#5b6370"/><g fill="#ff7a3d"><rect x="251" y="102" width="16" height="3"/><rect x="251" y="112" width="16" height="3"/><rect x="251" y="122" width="16" height="3"/></g>
+        <path d="M190 180 L205 120 L228 118 L250 180 Z" fill="#2a2f37"/><rect x="208" y="110" width="8" height="8" fill="#ffb03d"/>
+      </svg>
+      <div class="body">
+        <h2>Rimewatch Station</h2>
+        <p class="kind">FPS · 3 levels · cartoon violence, no blood</p>
+        <p>A storm buried a polar research station and its frost machines woke up wrong. Thaw them with a heat lance before the cold gets you.</p>
+        <ul>
+          <li>Warmth meter: stay near heaters or you freeze</li>
+          <li>Hold-to-fire heat beam, keycards and airlocks</li>
+          <li>Outer Dome, Cryo Labs and a boss in the Core Spire</li>
+        </ul>
+        <div class="price"><b>$20</b><span>USD · full game, paid once</span></div>
+        <div class="chips"><a class="pay" data-game="rimewatch" data-title="Rimewatch Station">Buy · $20</a><a class="btn" href="fps/rimewatch/">Play free demo</a></div>
+      </div>
+    </article>
+
+    <article class="game" id="bassline" style="--c:#ff3d8b;--ink:#1c0010">
+      <svg class="art" viewBox="0 0 320 180" role="img" aria-label="Bassline Breach: a speaker-stack totem and neon rings in a dark club">
+        <defs><linearGradient id="bb-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05020a"/><stop offset=".5" stop-color="#1a0a2e"/><stop offset=".5" stop-color="#2a0f3d"/><stop offset="1" stop-color="#0c0614"/></linearGradient></defs>
+        <rect width="320" height="180" fill="url(#bb-sky)"/>
+        <polygon points="0,0 80,45 80,135 0,180" fill="#120a1c"/><polygon points="320,0 240,45 240,135 320,180" fill="#120a1c"/>
+        <line x1="0" y1="70" x2="80" y2="88" stroke="#ff3d8b" stroke-width="3"/><line x1="320" y1="70" x2="240" y2="88" stroke="#ff3d8b" stroke-width="3"/>
+        <g fill="#26202e"><rect x="140" y="52" width="40" height="22"/><rect x="140" y="76" width="40" height="22"/><rect x="140" y="100" width="40" height="22"/></g>
+        <g fill="#0d0b10"><circle cx="160" cy="63" r="8"/><circle cx="160" cy="87" r="9"/><circle cx="160" cy="111" r="8"/></g>
+        <rect x="172" y="55" width="4" height="4" fill="#ff2d55"/>
+        <g fill="none" stroke="#3dffb0" stroke-width="2" opacity=".9"><circle cx="160" cy="90" r="24"/><circle cx="160" cy="90" r="40" opacity=".5"/></g>
+        <g fill="#ff3d8b"><rect x="100" y="140" width="6" height="6"/><rect x="214" y="140" width="6" height="6"/></g>
+        <path d="M188 180 L200 128 L250 128 L262 180 Z" fill="#2c2634"/><ellipse cx="225" cy="134" rx="18" ry="7" fill="#0d0b10"/>
+      </svg>
+      <div class="body">
+        <h2>Bassline Breach</h2>
+        <p class="kind">Rhythm FPS · 3 levels · cartoon violence, no blood</p>
+        <p>Feedback took over the club sound system. Your pulse cannon hits twice as hard on the beat, and on-beat shots are free.</p>
+        <ul>
+          <li>A live beat: fire when the ring closes</li>
+          <li>Build combos for score, silence every totem</li>
+          <li>112, 120 and 128 BPM: Warehouse, Rooftop, Main Stage</li>
+        </ul>
+        <div class="price"><b>$20</b><span>USD · full game, paid once</span></div>
+        <div class="chips"><a class="pay" data-game="bassline" data-title="Bassline Breach">Buy · $20</a><a class="btn" href="fps/bassline/">Play free demo</a></div>
+      </div>
+    </article>
+
+    <article class="game" id="gearbloom" style="--c:#e0bd62;--ink:#2a1d10">
+      <svg class="art" viewBox="0 0 320 180" role="img" aria-label="Gearbloom: a brass clockwork beetle in an ivy-covered greenhouse">
+        <defs><linearGradient id="gb-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8d8c0"/><stop offset=".5" stop-color="#e8f2d8"/><stop offset=".5" stop-color="#5a6b3a"/><stop offset="1" stop-color="#3a2c1c"/></linearGradient></defs>
+        <rect width="320" height="180" fill="url(#gb-sky)"/>
+        <polygon points="0,0 85,42 85,138 0,180" fill="#8a5a3c"/><polygon points="320,0 235,42 235,138 320,180" fill="#a7d7a0"/>
+        <g stroke="#b08d3c" stroke-width="3"><line x1="277" y1="20" x2="277" y2="160"/><line x1="235" y1="90" x2="320" y2="90"/></g>
+        <g stroke="#2f6b2a" stroke-width="2" fill="#4f9a3a"><path d="M20 10 q8 30 -2 60" fill="none"/><ellipse cx="22" cy="30" rx="5" ry="3"/><ellipse cx="16" cy="50" rx="5" ry="3"/><path d="M60 22 q-6 24 4 48" fill="none"/><ellipse cx="62" cy="44" rx="5" ry="3"/></g>
+        <g transform="translate(160 118)"><g stroke="#2a1d10" stroke-width="3"><line x1="-12" y1="4" x2="-30" y2="18"/><line x1="12" y1="4" x2="30" y2="18"/><line x1="-10" y1="6" x2="-24" y2="22"/><line x1="10" y1="6" x2="24" y2="22"/></g><path d="M-26 6 A26 20 0 0 1 26 6 Z" fill="#a0521f"/><rect x="-26" y="4" width="52" height="7" fill="#a0521f"/><line x1="0" y1="-14" x2="0" y2="10" stroke="#3a2c1c" stroke-width="2"/><rect x="-12" y="0" width="5" height="4" fill="#ffd34d"/><rect x="7" y="0" width="5" height="4" fill="#ffd34d"/></g>
+        <g transform="translate(160 60)"><circle r="16" fill="#e0bd62"/><circle r="5" fill="#3a2c1c"/><g fill="#e0bd62"><rect x="-3" y="-21" width="6" height="8"/><rect x="-3" y="13" width="6" height="8"/><rect x="-21" y="-3" width="8" height="6"/><rect x="13" y="-3" width="8" height="6"/></g></g>
+        <path d="M200 180 L210 132 L246 132 L258 180 Z" fill="#6b4423"/><path d="M205 128 L198 110 L238 110 L232 128 Z" fill="#e0bd62"/>
+      </svg>
+      <div class="body">
+        <h2>Gearbloom</h2>
+        <p class="kind">FPS · 3 levels · cartoon violence, no blood</p>
+        <p>The great clock in a clockwork greenhouse stopped, and the garden machines went rogue. Collect every brass gear to start it again.</p>
+        <ul>
+          <li>Seed scatter: a spread shot whose ammo regrows</li>
+          <li>Find all the gears to open the clock door</li>
+          <li>Potting Wing, Glasshouse Maze and the Clock Tower</li>
+        </ul>
+        <div class="price"><b>$20</b><span>USD · full game, paid once</span></div>
+        <div class="chips"><a class="pay" data-game="gearbloom" data-title="Gearbloom">Buy · $20</a><a class="btn" href="fps/gearbloom/">Play free demo</a></div>
+      </div>
+    </article>
+  </div>
+
+  <section class="info" id="how">
+    <div>
+      <h3>How buying works</h3>
+      <ol id="how-steps">
+        <li>Pay $20 USD for the game you want.</li>
+        <li>You get the full game as a ZIP file.</li>
+        <li>Unzip it and open index.html in Chrome, Edge or Firefox.</li>
+      </ol>
+    </div>
+    <div>
+      <h3>What you need</h3>
+      <ul>
+        <li>A computer with a keyboard and mouse</li>
+        <li>Windows, macOS or Linux, any modern browser</li>
+        <li>No install, no account, works offline</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Good to know</h3>
+      <ul>
+        <li>All three are original games by Ringov Inc</li>
+        <li>Cartoon violence against machines, no blood</li>
+        <li>No ads and no data collected</li>
+        <li>Questions: <a href="mailto:dinoringov@gmail.com">dinoringov@gmail.com</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© Ringov Inc · <a href="../">ringovinc.com</a></div></footer>
+
+<script>
+  /* Buy links. One place to set the payment provider. The $20 product and price live in the
+     provider's own account; this page only links to it. */
+  const BUY = {
+    provider: "paypal",
+    paypal: (id, title) => "https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=U64LS73HTUZG4&currency_code=USD&amount=20.00&no_shipping=1"
+      + "&return=" + encodeURIComponent("https://ringovinc.com/thank-you.html")
+      + "&cancel_return=" + encodeURIComponent("https://ringovinc.com/games/#" + id)
+      + "&item_name=" + encodeURIComponent(title + " — full game (ZIP) by Ringov Inc"),
+    // For Stripe Payment Links, Gumroad or Lemon Squeezy: paste each product's checkout URL here and set provider: "links".
+    links: { rimewatch: "", bassline: "", gearbloom: "" }
+  };
+  const providerName = { paypal: "PayPal", links: "" };
+  for (const a of document.querySelectorAll("a.pay[data-game]")) {
+    const id = a.dataset.game, title = a.dataset.title;
+    const url = BUY.provider === "paypal" ? BUY.paypal(id, title) : BUY.links[id];
+    if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer"; }
+    else a.setAttribute("aria-disabled", "true");
+    a.setAttribute("aria-label", "Buy " + title + " for 20 US dollars" + (providerName[BUY.provider] ? " with " + providerName[BUY.provider] : ""));
+  }
+  if (BUY.provider === "paypal") {
+    document.querySelector("#how-steps").innerHTML =
+      "<li>Pay $20 USD with PayPal for the game you want.</li>" +
+      "<li>I e-mail the full game ZIP to your PayPal e-mail address, usually within a day.</li>" +
+      "<li>Unzip it and open index.html in Chrome, Edge or Firefox.</li>";
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+/* Shared page styles for the Ringov Inc FPS games. Each game sets --accent and --ink. */
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #050507; color: #f3f0ea; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+body { display: grid; place-items: center; overflow: hidden; }
+#game { position: relative; width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; background: #000; overflow: hidden; user-select: none; }
+#game canvas { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; image-rendering: crisp-edges; cursor: crosshair; }
+.flash { position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 35%, var(--hurt, #ff2d55) 100%); opacity: 0; pointer-events: none; }
+.vignette { position: absolute; inset: 0; pointer-events: none; opacity: 0; }
+.cross { position: absolute; left: 50%; top: 50%; width: 22px; height: 22px; margin: -11px 0 0 -11px; pointer-events: none; }
+.cross::before, .cross::after { content: ""; position: absolute; background: var(--accent); opacity: .85; }
+.cross::before { left: 10px; top: 2px; width: 2px; height: 18px; }
+.cross::after { top: 10px; left: 2px; height: 2px; width: 18px; }
+.msg { position: absolute; top: 9%; left: 0; right: 0; text-align: center; font: 700 clamp(14px, 2.2vw, 24px)/1.2 "Space Grotesk", Inter, sans-serif; letter-spacing: .02em; color: #fff; text-shadow: 0 2px 0 #000, 0 0 18px var(--accent); transition: opacity .4s; pointer-events: none; padding: 0 1rem; }
+.hud { position: absolute; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; align-items: end; gap: 1rem; padding: clamp(6px, 1.4vw, 16px) clamp(10px, 2vw, 22px); font: 600 clamp(11px, 1.55vw, 18px)/1.1 "Space Grotesk", Inter, sans-serif; pointer-events: none; text-shadow: 0 2px 0 rgba(0,0,0,.8); }
+.hud-l, .hud-r { display: flex; align-items: center; gap: .9em; }
+.hud-c { position: absolute; top: clamp(6px, 1.2vw, 14px); left: 0; right: 0; text-align: center; color: rgba(255,255,255,.75); font-size: .8em; }
+.hud .hp { color: #fff; font-size: 1.35em; }
+.hud .ammo { font-size: 1.35em; color: var(--accent); }
+.hud .keys { color: #ffd34d; }
+.meter { display: inline-block; width: 8em; height: .7em; border: 1px solid rgba(255,255,255,.5); border-radius: 999px; overflow: hidden; background: rgba(0,0,0,.4); }
+.meter i { display: block; height: 100%; width: 100%; transition: width .15s; }
+.meterlbl { font-size: .75em; color: rgba(255,255,255,.75); }
+.screen { position: absolute; inset: 0; display: grid; place-items: center; background: radial-gradient(ellipse at center, rgba(0,0,0,.55), rgba(0,0,0,.88)); padding: 1rem; overflow: auto; }
+.panel { max-width: 40rem; text-align: center; }
+.panel h1 { margin: .2em 0 0; font: 700 clamp(30px, 6.5vw, 72px)/1 "Space Grotesk", Inter, sans-serif; letter-spacing: -.03em; color: var(--accent); text-shadow: 0 0 32px var(--glow, transparent); }
+.panel h2 { margin: .2em 0 0; font: 700 clamp(24px, 4.5vw, 46px)/1.05 "Space Grotesk", Inter, sans-serif; }
+.panel p { margin: .8em auto 0; color: rgba(243,240,234,.8); font-size: clamp(12px, 1.5vw, 16px); line-height: 1.55; max-width: 36rem; }
+.panel .kicker { color: var(--accent); font-weight: 700; letter-spacing: .16em; text-transform: uppercase; font-size: clamp(10px, 1.2vw, 13px); margin: 0; }
+.panel .tag { font-size: clamp(14px, 1.9vw, 20px); color: #fff; }
+.panel .controls { font-size: clamp(11px, 1.3vw, 14px); color: rgba(243,240,234,.65); }
+.panel .controls b { color: #fff; }
+.panel .demo { color: #fff; border: 1px solid var(--accent); border-radius: 10px; padding: .6em .9em; display: inline-block; }
+.panel .demo a, .panel .story a { color: var(--accent); }
+.panel .stats { color: #fff; }
+.btns { display: flex; gap: .6rem; justify-content: center; flex-wrap: wrap; margin-top: 1.4rem; }
+.b { font: 600 clamp(13px, 1.5vw, 16px)/1 Inter, system-ui, sans-serif; min-height: 2.6em; padding: 0 1.2em; border-radius: 999px; border: 1px solid rgba(255,255,255,.35); background: rgba(255,255,255,.04); color: #fff; cursor: pointer; display: inline-flex; align-items: center; text-decoration: none; }
+.b:hover { border-color: #fff; }
+.b.primary { background: var(--accent); border-color: var(--accent); color: var(--ink, #000); }
+.b:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.back { position: fixed; top: 8px; left: 10px; z-index: 5; font: 600 12px/1 Inter, sans-serif; color: rgba(255,255,255,.55); text-decoration: none; }
+.back:hover { color: #fff; }
+.touchnote { display: none; }
+@media (hover: none) and (pointer: coarse) { .touchnote { display: block; position: fixed; bottom: 8px; left: 0; right: 0; text-align: center; font: 12px Inter, sans-serif; color: rgba(255,255,255,.6); } }
