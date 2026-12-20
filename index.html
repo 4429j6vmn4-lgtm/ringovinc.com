@@ -279,7 +279,6 @@
     <nav class="nav" aria-label="Sections">
       <a href="anniversary.html">Anniversary</a>
       <a href="#mixes">Mixes</a>
-      <a href="#shorts">Shorts</a>
       <a href="#listen">Listen</a>
       <a href="#offers">Offers</a>
       <a href="#apps">Apps</a>
@@ -337,7 +336,7 @@
             <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>
             Subscribe on YouTube
           </a>
-          <a class="btn" href="#shorts">Watch the Shorts</a>
+          <a class="btn" href="https://www.youtube.com/@DinoRingovAI/shorts" target="_blank" rel="noopener noreferrer">Watch the Shorts ↗</a>
         </div>
         <div class="eq" aria-hidden="true"></div>
       </div>
@@ -424,33 +423,6 @@
         <p class="muted">Fixed scope, timeline and price. See the packages on the Hire page.</p>
         <div class="chips" style="margin-top:1.2rem"><a class="chip" href="#hire">See packages ↗</a></div>
       </div>
-    </div>
-  </section>
-
-  <section id="shorts" class="wrap reveal">
-    <div class="head">
-      <div>
-        <p class="label">YouTube Shorts</p>
-        <h2>The drops, in 30 seconds</h2>
-        <p class="muted">The best moments from the mixes. Tap one to watch it on YouTube.</p>
-      </div>
-      <a class="chip" href="https://www.youtube.com/@DinoRingovAI/shorts" target="_blank" rel="noopener noreferrer">All Shorts ↗</a>
-    </div>
-    <div class="shorts" id="shorts-row"></div>
-  </section>
-
-  <section class="wrap reveal" aria-label="Subscribe">
-    <div class="band">
-      <div>
-        <p class="label">Dino Ringov | DJ Mixes</p>
-        <h2>Never miss a set</h2>
-        <p>Subscribe and turn on the bell. New Shorts every week and a full mix every month: minimal, tech house and deep house, recorded in Skopje.</p>
-        <div class="chips" style="margin-top:1.6rem">
-          <a class="sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer" data-cta="band">Subscribe, it's free</a>
-          <a class="btn" href="https://www.youtube.com/@DinoRingovAI/videos" target="_blank" rel="noopener noreferrer">All mixes ↗</a>
-        </div>
-      </div>
-      <div class="vinyl" aria-hidden="true"></div>
     </div>
   </section>
 
@@ -706,25 +678,6 @@
       play(v);
     });
     picks.appendChild(b);
-  }
-
-  // Shorts: the most-watched ones first. Each opens on YouTube, where the view and the subscribe count.
-  const shorts = [
-    ["qYc27plyBJo", "Late night, record spinning", "Wait for the groove"],
-    ["n8BCkSQuiHo", "Made this in 2016", "Wait for the drop"],
-    ["RU8zD5fODNw", "Tech house for the drive home", "Here we go"],
-    ["46-qhXHra9M", "Wait for the silence", "Then this"],
-    ["K9050PTgmUM", "Headphones on", "Turn it up"],
-    ["B00-RomsOnA", "Late-night minimal", "Volume up"]
-  ];
-  const row = $("shorts-row");
-  for (const [id, title, sub] of shorts) {
-    const a = document.createElement("a");
-    a.className = "short"; a.href = "https://www.youtube.com/shorts/" + id; a.target = "_blank"; a.rel = "noopener noreferrer";
-    a.innerHTML = '<img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span></span>';
-    a.querySelector("span").textContent = title;
-    const s = document.createElement("small"); s.textContent = sub; a.querySelector("span").appendChild(s);
-    row.appendChild(a);
   }
 
   // Android apps: a card each, a PayPal Buy link, and the real screenshots in a dialog.
