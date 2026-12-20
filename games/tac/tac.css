@@ -1,0 +1,71 @@
+/* Shared page styles for the Ringov Inc tactical shooters. Each game sets --accent, --ink, --ally and --enemy. */
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #050507; color: #f3f0ea; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+body { display: grid; place-items: center; overflow: hidden; }
+#game { position: relative; width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; background: #000; overflow: hidden; user-select: none; -webkit-user-select: none; font: 600 clamp(11px, 1.45vw, 17px)/1.15 "Space Grotesk", Inter, sans-serif; }
+#game canvas.view { position: absolute; inset: 0; width: 100%; height: 100%; cursor: crosshair; }
+.hud { position: absolute; inset: 0; pointer-events: none; text-shadow: 0 2px 0 rgba(0,0,0,.75); }
+.cross { position: absolute; left: 50%; top: 50%; width: 0; height: 0; }
+.cross i { position: absolute; background: var(--accent); box-shadow: 0 0 0 1px rgba(0,0,0,.6); }
+.cross .t, .cross .b { width: 2px; height: 9px; left: -1px; }
+.cross .l, .cross .r { height: 2px; width: 9px; top: -1px; }
+.hitmark { position: absolute; left: 50%; top: 50%; width: 26px; height: 26px; margin: -13px; opacity: 0; transition: opacity .15s;
+  background: linear-gradient(45deg, transparent 46%, #fff 46%, #fff 54%, transparent 54%), linear-gradient(-45deg, transparent 46%, #fff 46%, #fff 54%, transparent 54%);
+  -webkit-mask: radial-gradient(circle, transparent 38%, #000 40%); mask: radial-gradient(circle, transparent 38%, #000 40%); }
+.hitmark.head { background: linear-gradient(45deg, transparent 44%, #ff3d3d 44%, #ff3d3d 56%, transparent 56%), linear-gradient(-45deg, transparent 44%, #ff3d3d 44%, #ff3d3d 56%, transparent 56%); }
+.scope { position: absolute; inset: 0; display: none; background: radial-gradient(circle at center, transparent 0, transparent 33vh, rgba(0,0,0,.94) 33.3vh); }
+.scope::before, .scope::after { content: ""; position: absolute; background: rgba(0,0,0,.8); }
+.scope::before { left: 0; right: 0; top: 50%; height: 1px; } .scope::after { top: 0; bottom: 0; left: 50%; width: 1px; }
+.hurt { position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 45%, rgba(255,40,60,.75) 100%); opacity: 0; }
+.top { position: absolute; top: 1.2%; left: 50%; transform: translateX(-50%); display: flex; align-items: stretch; gap: .35em; }
+.top > span { padding: .3em .7em; border-radius: 8px; background: rgba(10,10,20,.55); min-width: 2.6em; text-align: center; font-size: 1.15em; }
+.top .sa { color: var(--ally); } .top .sb { color: var(--enemy); }
+.top .clock { min-width: 4.4em; color: #fff; } .top .clock.bomb { color: #ff4d5e; }
+.tl { position: absolute; top: 2%; left: 1.2%; }
+.radar { width: clamp(90px, 14vw, 170px); height: clamp(90px, 14vw, 170px); border-radius: 12px; background: rgba(10,10,20,.5); display: block; }
+.feed { position: absolute; top: 2%; right: 1.2%; display: flex; flex-direction: column; align-items: flex-end; gap: .3em; font-size: .85em; }
+.feed div { background: rgba(10,10,20,.6); padding: .25em .6em; border-radius: 6px; }
+.feed .a { color: var(--ally); } .feed .e { color: var(--enemy); } .feed .me { outline: 1px solid var(--accent); }
+.bl { position: absolute; left: 1.4%; bottom: 2.2%; display: flex; gap: 1.1em; align-items: flex-end; }
+.bl b { font-size: 2em; color: #fff; } .bl small { color: rgba(255,255,255,.6); font-size: .75em; margin-left: .2em; }
+.money { position: absolute; left: 1.4%; bottom: 11%; color: #7dff8a; font-size: 1.1em; }
+.br { position: absolute; right: 1.6%; bottom: 2.2%; text-align: right; }
+.br b { font-size: 2em; color: #fff; } .br small { color: rgba(255,255,255,.6); }
+.br .wname { display: block; color: var(--accent); font-size: .85em; }
+.center { position: absolute; left: 0; right: 0; top: 24%; text-align: center; font-size: clamp(16px, 2.8vw, 34px); color: #fff; text-shadow: 0 2px 0 #000, 0 0 20px var(--accent); transition: opacity .35s; }
+.sub { position: absolute; left: 0; right: 0; top: 33%; text-align: center; color: rgba(255,255,255,.85); font-size: .95em; transition: opacity .35s; }
+.prog { position: absolute; left: 50%; top: 60%; width: 26%; transform: translateX(-50%); display: none; text-align: center; }
+.prog i { display: block; height: 8px; border-radius: 99px; background: rgba(0,0,0,.5); border: 1px solid rgba(255,255,255,.5); margin-top: .3em; overflow: hidden; }
+.prog i b { display: block; height: 100%; width: 0; background: var(--accent); }
+.hint { position: absolute; left: 0; right: 0; bottom: 14%; text-align: center; color: #fff; font-size: .9em; }
+.spec { position: absolute; left: 0; right: 0; bottom: 6%; text-align: center; color: rgba(255,255,255,.85); font-size: .9em; }
+.buy, .board { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); background: rgba(12,12,24,.9); border: 1px solid var(--accent); border-radius: 14px; padding: 1em 1.2em; min-width: 46%; display: none; pointer-events: auto; }
+.buy h3, .board h3 { margin: 0 0 .6em; color: var(--accent); font-size: 1.1em; letter-spacing: .08em; text-transform: uppercase; }
+.buy button { display: flex; width: 100%; justify-content: space-between; gap: 1em; margin: .25em 0; padding: .55em .8em; border-radius: 8px; border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.04); color: #fff; font: inherit; cursor: pointer; }
+.buy button:hover { border-color: var(--accent); } .buy button[disabled] { opacity: .4; cursor: default; }
+.buy button.own { border-color: #7dff8a; }
+.buy .k { color: var(--accent); margin-right: .6em; } .buy p { margin: .6em 0 0; color: rgba(255,255,255,.6); font-size: .8em; }
+.board table { border-collapse: collapse; width: 100%; font-size: .9em; } .board td, .board th { padding: .25em .6em; text-align: left; } .board th { color: rgba(255,255,255,.55); font-weight: 600; }
+.board tr.a td:first-child { color: var(--ally); } .board tr.e td:first-child { color: var(--enemy); } .board tr.dead { opacity: .5; } .board tr.me td { color: #fff; font-weight: 700; }
+.screen { position: absolute; inset: 0; display: grid; place-items: center; background: radial-gradient(ellipse at center, rgba(0,0,0,.5), rgba(0,0,0,.86)); padding: 1rem; overflow: auto; z-index: 3; }
+.panel { max-width: 44rem; text-align: center; font-family: Inter, system-ui, sans-serif; font-weight: 400; }
+.panel h1 { margin: .2em 0 0; font: 700 clamp(30px, 6.5vw, 72px)/1 "Space Grotesk", Inter, sans-serif; letter-spacing: -.03em; color: var(--accent); text-shadow: 0 0 32px var(--glow, transparent); }
+.panel h2 { margin: .2em 0 0; font: 700 clamp(24px, 4.5vw, 46px)/1.05 "Space Grotesk", Inter, sans-serif; }
+.panel p { margin: .8em auto 0; color: rgba(243,240,234,.82); font-size: clamp(12px, 1.5vw, 16px); line-height: 1.55; max-width: 38rem; }
+.panel .kicker { color: var(--accent); font-weight: 700; letter-spacing: .16em; text-transform: uppercase; font-size: clamp(10px, 1.2vw, 13px); margin: 0; }
+.panel .tag { font-size: clamp(14px, 1.9vw, 20px); color: #fff; }
+.panel .controls { font-size: clamp(11px, 1.3vw, 14px); color: rgba(243,240,234,.65); }
+.panel .controls b { color: #fff; }
+.panel .demo { color: #fff; border: 1px solid var(--accent); border-radius: 10px; padding: .6em .9em; display: inline-block; }
+.panel .demo a, .panel .story a { color: var(--accent); }
+.panel .stats { color: #fff; }
+.btns { display: flex; gap: .6rem; justify-content: center; flex-wrap: wrap; margin-top: 1.4rem; }
+.b { font: 600 clamp(13px, 1.5vw, 16px)/1 Inter, system-ui, sans-serif; min-height: 2.6em; padding: 0 1.2em; border-radius: 999px; border: 1px solid rgba(255,255,255,.35); background: rgba(255,255,255,.04); color: #fff; cursor: pointer; display: inline-flex; align-items: center; text-decoration: none; }
+.b:hover { border-color: #fff; }
+.b.primary { background: var(--accent); border-color: var(--accent); color: var(--ink, #000); }
+.b:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.back { position: fixed; top: 8px; left: 10px; z-index: 5; font: 600 12px/1 Inter, sans-serif; color: rgba(255,255,255,.55); text-decoration: none; }
+.back:hover { color: #fff; }
+.nogl { padding: 2rem; text-align: center; }
+.touchnote { display: none; }
+@media (hover: none) and (pointer: coarse) { .touchnote { display: block; position: fixed; bottom: 8px; left: 0; right: 0; text-align: center; font: 12px Inter, sans-serif; color: rgba(255,255,255,.6); } }
