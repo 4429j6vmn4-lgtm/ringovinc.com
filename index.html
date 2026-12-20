@@ -291,26 +291,6 @@
 </header>
 
 <main id="top">
-  <section class="wrap anniv" aria-label="Wedding anniversary and Gëzuar 2027">
-    <a class="anniv-card" href="anniversary.html">
-      <svg viewBox="0 0 220 160" aria-hidden="true">
-        <defs>
-          <linearGradient id="anniv-g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1c4"/><stop offset=".45" stop-color="#f2c46d"/><stop offset="1" stop-color="#a86f22"/></linearGradient>
-          <linearGradient id="anniv-g2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe6b0"/><stop offset=".5" stop-color="#e5a94a"/><stop offset="1" stop-color="#8a5414"/></linearGradient>
-        </defs>
-        <circle cx="82" cy="92" r="50" fill="none" stroke="url(#anniv-g1)" stroke-width="13"/>
-        <circle cx="138" cy="92" r="50" fill="none" stroke="url(#anniv-g2)" stroke-width="13"/>
-        <path d="M82 42a50 50 0 0 1 48.4 37.5" fill="none" stroke="url(#anniv-g1)" stroke-width="13"/>
-        <path d="M82 18l9 9-9 12-9-12z" fill="#fdf7ff" stroke="#e8d6ff" stroke-width="1.5"/>
-      </svg>
-      <div>
-        <p class="date">12 · 12 · 2026</p>
-        <h2>Happy wedding anniversary · <em>Gëzuar 2027</em></h2>
-        <span class="go">Open the celebration →</span>
-      </div>
-    </a>
-  </section>
-
   <section class="wrap feature-film" aria-label="Vasil Ringov, Mojih TOP 11">
     <div class="head">
       <div>
@@ -348,7 +328,6 @@
           </button>
         </div>
         <p id="now" class="now">Now playing: <strong>Codify</strong> · 50-minute tech house and minimal</p>
-        <div class="picks" id="picks"></div>
       </div>
     </div>
   </div>
@@ -650,7 +629,7 @@
     { id: "6H07c0g_Qc8", title: "Vinyl session", detail: "Minimal deep house groove", length: "2:12" }
   ];
   const allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
-  const box = $("screen-box"), facade = $("facade"), now = $("now"), picks = $("picks");
+  const box = $("screen-box"), facade = $("facade");
   let current = videos[0], frame = null;
   function play(v) {
     if (!frame) {
@@ -662,23 +641,6 @@
     frame.src = "https://www.youtube-nocookie.com/embed/" + v.id + "?rel=0&modestbranding=1&playsinline=1&autoplay=1";
   }
   facade.addEventListener("click", () => play(current));
-  for (const v of videos) {
-    const b = document.createElement("button");
-    b.type = "button"; b.className = "pick"; b.dataset.id = v.id;
-    b.setAttribute("aria-pressed", v === current ? "true" : "false");
-    b.innerHTML = '<img src="media/thumbs/' + v.id + '.webp" alt="" width="320" height="180" loading="lazy" decoding="async"><strong></strong><span></span>';
-    b.querySelector("strong").textContent = v.title;
-    b.querySelector("span").textContent = v.length;
-    b.addEventListener("click", () => {
-      current = v;
-      now.innerHTML = "Now playing: <strong></strong> · ";
-      now.querySelector("strong").textContent = v.title;
-      now.append(v.detail);
-      for (const p of picks.children) p.setAttribute("aria-pressed", p === b ? "true" : "false");
-      play(v);
-    });
-    picks.appendChild(b);
-  }
 
   // Android apps: a card each, a PayPal Buy link, and the real screenshots in a dialog.
   const apps = [
