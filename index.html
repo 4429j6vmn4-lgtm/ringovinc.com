@@ -229,6 +229,9 @@
   .stack { display: grid; gap: 1rem; }
   .steps { margin: 1rem 0 0; padding-left: 1.4rem; color: #cfcbd3; }
   .steps li { margin-top: .4rem; }
+  .xmr { margin-top: 1.4rem; }
+  .xmr-addr { display: block; margin-top: .9rem; padding: .8rem 1rem; border: 1px solid var(--line-2); border-radius: 12px; font: 500 .82rem/1.5 ui-monospace, Consolas, monospace; word-break: break-all; user-select: all; }
+  .xmr-note { margin-top: .9rem; font-size: .85rem; }
   .price { font: 700 2.2rem/1 var(--display); display: block; margin: .8rem 0 .2rem; }
   .price small { font: 500 .85rem var(--body); color: var(--muted); margin-left: .4rem; }
   .ticks { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: .45rem; }
@@ -462,7 +465,7 @@
     <div class="hire">
       <div>
         <h3>Consulting packages</h3>
-        <p class="muted">Fixed scope, timeline and price. E-mail me to order; I reply with a quote and you pay with PayPal.</p>
+        <p class="muted">Fixed scope, timeline and price. E-mail me to order; I reply with a quote and you pay with PayPal or <a href="#monero">Monero (XMR)</a>.</p>
         <div class="stack">
           <div class="card pkg">
             <h3>Linux sysadmin</h3>
@@ -517,6 +520,17 @@
             </div>
           </div>
         </div>
+        <div class="card xmr" id="monero">
+          <h3>Pay with Monero (XMR)</h3>
+          <p class="muted">Prefer crypto? Send the agreed amount in Monero to this address. Then e-mail me what you bought and the transaction ID, so I can match your payment.</p>
+          <code class="xmr-addr">47Ax9LSppZTCsJZdCXqFDRBWtQvn1ymkvHJYhZXAdvfGFK3ibXxFj7BCGDB5HTwVRxhpEdJh7iDSeEisNQde9y5LJsvVzqT</code>
+          <div class="chips" style="margin-top:1.2rem">
+            <a class="pay" href="monero:47Ax9LSppZTCsJZdCXqFDRBWtQvn1ymkvHJYhZXAdvfGFK3ibXxFj7BCGDB5HTwVRxhpEdJh7iDSeEisNQde9y5LJsvVzqT?tx_description=ringovinc.com%20order" aria-label="Pay with Monero: opens your Monero wallet">Pay with Monero</a>
+            <button class="btn" type="button" id="xmr-copy">Copy address</button>
+            <a class="btn" href="mailto:dinoringov@gmail.com?subject=Monero%20payment%20from%20ringovinc.com">E-mail payment details</a>
+          </div>
+          <p class="muted xmr-note">Check that the address in your wallet starts with <b>47Ax9L</b> and ends with <b>LJsvVzqT</b>. Monero payments can't be refunded automatically.</p>
+        </div>
       </div>
       <div class="card">
         <h3>About</h3>
@@ -557,7 +571,7 @@
       </details>
       <details>
         <summary>How do I pay?</summary>
-        <p>With PayPal. Apps are $10 USD each, paid once. Consulting packages are $10 USD.</p>
+        <p>With PayPal, or with <a href="#monero">Monero (XMR)</a> for consulting packages. Apps are $10 USD each, paid once. Consulting packages are $10 USD.</p>
       </details>
       <details>
         <summary>How do I hire you?</summary>
@@ -616,6 +630,16 @@
 </footer>
 
 <script>
+  // Monero: copy the address
+  (function () {
+    const b = document.getElementById("xmr-copy"); if (!b) return;
+    const addr = document.querySelector(".xmr-addr").textContent.trim();
+    b.addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(addr); }
+      catch (e) { const r = document.createRange(); r.selectNodeContents(document.querySelector(".xmr-addr")); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); document.execCommand("copy"); }
+      b.textContent = "Copied"; setTimeout(() => { b.textContent = "Copy address"; }, 2000);
+    });
+  })();
 (() => {
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const $ = (id) => document.getElementById(id);
