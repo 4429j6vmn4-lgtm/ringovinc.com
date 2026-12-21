@@ -6,7 +6,7 @@
 <title>Dino Ringov — DJ Mixes: Minimal, Tech House and Deep House</title>
 <meta name="description" content="Dino Ringov, DJ and producer from Skopje. Minimal, tech house and deep house DJ mixes and original tracks on YouTube (@DinoRingovAI), plus Android apps and consulting.">
 <link rel="canonical" href="https://ringovinc.com/">
-<meta name="theme-color" content="#08080b">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ringov Inc">
 <meta property="og:title" content="Dino Ringov — DJ Mixes">
@@ -17,7 +17,7 @@
 <meta name="twitter:site" content="@RingovDino">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="media/thumbs/dx-_Jcbs2T8-lg.webp" fetchpriority="high">
 <script type="application/ld+json">
 {
@@ -39,266 +39,254 @@
 }
 </script>
 <style>
+  /* Light retail look: white page, navy type, soft grey cards, pastel bands */
   :root {
-    --bg: #08080b; --bg-2: #0e0e13; --surface: #121218; --line: #22222b; --line-2: #33333f;
-    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b; --accent-2: #9b6bff; --yt: #ff0033;
-    --display: "Space Grotesk", Inter, system-ui, sans-serif;
-    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    --r: 14px;
+    --navy: #192f50; --ink: #1f2f47; --muted: #5d6b80; --line: #e2e6ed;
+    --soft: #f2f4f7; --soft-2: #e9edf3; --field: #eef1f6;
+    --sky: #d7e9f8; --sky-2: #9fc6ea; --mint: #d6f3e2; --mint-2: #a8e3c2; --peach: #ffe4d6; --lilac: #e8e2fb;
+    --yt: #e5002b; --font: "Fira Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    --r: 14px; --r-lg: 20px;
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
-  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  html { scroll-behavior: smooth; scroll-padding-top: 8.5rem; }
+  body { margin: 0; background: #fff; color: var(--ink); font-family: var(--font); line-height: 1.55; -webkit-font-smoothing: antialiased; }
   a { color: inherit; }
   img { max-width: 100%; height: auto; display: block; }
-  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
-  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  .wrap { width: min(74rem, 100% - 2.5rem); margin-inline: auto; }
+  .label { margin: 0; color: var(--muted); font: 500 .8rem/1.2 var(--font); letter-spacing: .02em; }
   .muted { color: var(--muted); }
   .small { font-size: .85rem; }
-  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
-  h2 { font-size: clamp(1.9rem, 4.5vw, 3rem); margin-top: .6rem; }
-  h3 { font-size: 1.2rem; letter-spacing: -.01em; }
-  section { padding: clamp(3.5rem, 8vw, 6rem) 0; border-top: 1px solid var(--line); }
-  .head { display: flex; justify-content: space-between; align-items: end; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 2rem; }
-  .head p.muted { margin: .6rem 0 0; max-width: 36rem; }
-  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  h1, h2, h3 { color: var(--navy); font-family: var(--font); font-weight: 500; line-height: 1.15; margin: 0; }
+  h1 { font-size: clamp(2rem, 4.4vw, 2.6rem); }
+  h2 { font-size: clamp(1.45rem, 2.6vw, 1.75rem); margin-top: .3rem; }
+  h3 { font-size: 1.15rem; }
+  section { padding: clamp(2rem, 5vw, 3.2rem) 0; }
+  .head { display: flex; justify-content: space-between; align-items: end; gap: 1rem 1.5rem; flex-wrap: wrap; margin-bottom: 1.2rem; }
+  .head p.muted { margin: .45rem 0 0; max-width: 40rem; }
+  .go { display: inline-flex; align-items: center; gap: .35rem; font-weight: 600; color: var(--navy); text-decoration: none; }
+  .go::before { content: "→"; }
+  :focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; border-radius: 6px; }
 
-  /* Buttons */
-  .btn, .sub, .pay { display: inline-flex; align-items: center; gap: .55rem; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); background: transparent; cursor: pointer; transition: transform .15s, background .15s, border-color .15s, box-shadow .2s; }
-  .btn:hover { border-color: var(--text); }
-  .sub { background: var(--yt); border-color: var(--yt); color: #fff; box-shadow: 0 8px 30px -10px rgba(255,0,51,.7); }
-  .sub:hover { transform: translateY(-1px); box-shadow: 0 10px 34px -8px rgba(255,0,51,.9); }
-  .sub svg { width: 1.2rem; height: 1.2rem; }
-  .pay { background: var(--accent); border-color: var(--accent); color: #1c0010; }
-  .pay:hover { transform: translateY(-1px); }
-  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
-  .chip { display: inline-flex; align-items: center; min-height: 2.4rem; padding: 0 1rem; border-radius: 999px; border: 1px solid var(--line-2); text-decoration: none; font-size: .9rem; color: var(--text); }
-  .chip:hover { border-color: var(--accent); color: var(--accent); }
+  /* Buttons: navy pills, the way the reference shop does it */
+  .btn, .sub, .pay { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 2.75rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .92rem/1 var(--font); text-decoration: none; border: 1.5px solid var(--navy); color: var(--navy); background: #fff; cursor: pointer; transition: background .15s, color .15s, transform .15s; }
+  .btn:hover { background: var(--soft); }
+  .pay { background: var(--navy); color: #fff; }
+  .pay:hover { background: #24406b; }
+  .sub { background: var(--yt); border-color: var(--yt); color: #fff; }
+  .sub:hover { background: #c40025; border-color: #c40025; }
+  .sub svg { width: 1.15rem; height: 1.15rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .55rem; }
+  .chip { display: inline-flex; align-items: center; min-height: 2.4rem; padding: 0 1rem; border-radius: 999px; background: var(--soft); text-decoration: none; font-size: .9rem; font-weight: 500; color: var(--navy); border: 0; }
+  .chip:hover { background: var(--soft-2); }
 
-  /* Header */
-  .top { position: sticky; top: 0; z-index: 20; background: rgba(8,8,11,.78); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
-  .top .wrap { display: flex; align-items: center; gap: 1.5rem; min-height: 4rem; }
-  .brand { font: 700 1.1rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; white-space: nowrap; }
-  .brand span { color: var(--accent); }
-  .nav { display: flex; gap: 1.4rem; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
+  /* Header: logo, pill search, actions; a scrolling section row under it */
+  .top { position: sticky; top: 0; z-index: 20; background: #fff; box-shadow: 0 1px 0 var(--line); }
+  .top-row { display: flex; align-items: center; gap: clamp(.8rem, 3vw, 2rem); min-height: 4.6rem; }
+  .brand { display: inline-flex; flex-direction: column; text-decoration: none; color: var(--navy); line-height: 1; white-space: nowrap; }
+  .brand b { font: 700 1.45rem/1 var(--font); letter-spacing: -.02em; }
+  .brand i { display: block; height: 5px; margin-top: 4px; border-radius: 3px; background: linear-gradient(90deg, var(--sky-2), var(--mint-2)); }
+  .brand small { font: 500 .68rem/1 var(--font); color: var(--muted); margin-top: 4px; letter-spacing: .04em; }
+  .search { flex: 1; display: flex; align-items: center; max-width: 38rem; height: 2.9rem; border-radius: 999px; background: var(--field); padding: 0 .4rem 0 1.25rem; }
+  .search input { flex: 1; min-width: 0; border: 0; background: transparent; font: 400 1rem var(--font); color: var(--ink); outline: none; }
+  .search input::placeholder { color: #5f6b7d; }
+  .search button { width: 2.3rem; height: 2.3rem; border: 0; border-radius: 50%; background: transparent; color: var(--navy); cursor: pointer; display: grid; place-items: center; }
+  .search button:hover { background: #fff; }
+  .search svg { width: 1.3rem; height: 1.3rem; }
+  .search:focus-within { box-shadow: 0 0 0 2px var(--navy); }
+  .top .sub { min-height: 2.5rem; padding: 0 1rem; font-size: .88rem; margin-left: auto; }
+  .nav { display: flex; gap: .4rem; overflow-x: auto; scrollbar-width: none; padding: 0 0 .7rem; }
   .nav::-webkit-scrollbar { display: none; }
-  .nav a { text-decoration: none; color: var(--muted); font-size: .92rem; white-space: nowrap; }
-  .nav a:hover { color: var(--text); }
-  .top .sub { min-height: 2.4rem; padding: 0 1rem; font-size: .88rem; }
-  @media (max-width: 760px) { .nav { display: none; } .top .sub { margin-left: auto; } }
+  .nav a { text-decoration: none; color: var(--navy); font-size: .9rem; font-weight: 500; white-space: nowrap; padding: .4rem .85rem; border-radius: 999px; }
+  .nav a:hover { background: var(--soft); }
+  @media (max-width: 700px) {
+    .top-row { flex-wrap: wrap; gap: .6rem; padding-top: .6rem; min-height: 0; }
+    .search { order: 3; flex-basis: 100%; max-width: none; height: 2.7rem; }
+    .brand b { font-size: 1.25rem; }
+    .nav { padding-top: .6rem; }
+    html { scroll-padding-top: 10rem; }
+  }
+  .hit { animation: hit 2.2s ease; }
+  @keyframes hit { 0%, 60% { box-shadow: 0 0 0 4px var(--sky-2); } 100% { box-shadow: 0 0 0 4px transparent; } }
 
-  /* Hero */
-  .hero { position: relative; overflow: hidden; padding: clamp(3rem, 7vw, 5.5rem) 0 clamp(3rem, 6vw, 4.5rem); }
-  .hero::before { content: ""; position: absolute; inset: -20% -10% auto; height: 120%; background:
-      radial-gradient(40rem 26rem at 15% 20%, rgba(255,61,139,.22), transparent 70%),
-      radial-gradient(36rem 24rem at 85% 10%, rgba(155,107,255,.18), transparent 70%); pointer-events: none; }
-  .hero .wrap { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(2rem, 5vw, 4rem); align-items: center; }
-  @media (max-width: 900px) { .hero .wrap { grid-template-columns: 1fr; } }
-  .hero h1 { font-size: clamp(3.2rem, 9vw, 6.4rem); line-height: .9; text-transform: uppercase; margin-top: 1rem; }
-  .hero h1 em { font-style: normal; color: transparent; -webkit-text-stroke: 1.5px var(--text); }
-  .lede { font-size: clamp(1.05rem, 1.6vw, 1.2rem); color: #d6d2da; margin: 1.4rem 0 0; max-width: 32rem; }
-  .hero .chips { margin-top: 2rem; }
-  .eq { display: flex; align-items: end; gap: 4px; height: 2.2rem; margin-top: 2.2rem; }
-  .eq i { width: 5px; height: 100%; border-radius: 3px; background: linear-gradient(var(--accent), var(--accent-2)); transform-origin: bottom; animation: eq 1.1s ease-in-out infinite alternate; }
-  @keyframes eq { from { transform: scaleY(.15); } to { transform: scaleY(1); } }
-  .genres { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.4rem; }
-  .genres span { font-size: .78rem; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: .25rem .7rem; }
+  /* Hero: full-width banner, light headline, white card, round arrow, dots */
+  .hero { position: relative; overflow: hidden; background: #2a5b8f; color: #fff; }
+  .hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity .5s; }
+  .hero::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(24,58,99,.92) 0%, rgba(42,91,143,.72) 45%, rgba(42,91,143,.25) 100%); }
+  .hero-in { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 2rem; align-items: center; min-height: clamp(22rem, 42vw, 28rem); padding: 2.5rem 0; }
+  .hero-text { font: 300 clamp(2.2rem, 5.4vw, 3.6rem)/1.08 var(--font); margin: 0; color: #fff; letter-spacing: -.01em; }
+  .hero-text em { display: block; font-style: normal; padding-left: 1.6em; }
+  .hero-tag { display: inline-block; margin-top: 1.4rem; font: 400 clamp(1.4rem, 3vw, 2rem)/1 var(--font); transform: rotate(-8deg); opacity: .9; }
+  .hero-card { justify-self: end; width: min(100%, 22rem); background: #fff; color: var(--navy); border-radius: var(--r-lg); padding: 1.6rem 1.7rem; box-shadow: 0 18px 40px -18px rgba(9,25,48,.5); }
+  .hero-card .label { color: var(--muted); }
+  .hero-card h2 { font-size: clamp(1.8rem, 3.6vw, 2.4rem); font-weight: 400; margin: .35rem 0 .2rem; }
+  .hero-card p { margin: 0 0 1rem; color: var(--muted); font-size: .95rem; }
+  .hero-card .links { display: grid; gap: .5rem; }
+  .hero-card button.go { border: 0; background: none; padding: 0; font: 600 1rem var(--font); cursor: pointer; text-align: left; }
+  .arrow { position: absolute; z-index: 3; top: 50%; right: 1rem; width: 2.6rem; height: 2.6rem; margin-top: -1.3rem; border-radius: 50%; border: 2px solid var(--navy); background: #fff; color: var(--navy); display: grid; place-items: center; cursor: pointer; }
+  .arrow.prev { right: auto; left: 1rem; }
+  .arrow svg { width: 1rem; height: 1rem; }
+  .arrow:hover { background: var(--soft); }
+  .hero.playing .hero-in, .hero.playing .arrow, .hero.playing .hero-bg { visibility: hidden; }
+  .hero-frame { position: absolute; z-index: 4; inset: 0; width: 100%; height: 100%; border: 0; background: #000; }
+  .close-video { position: absolute; z-index: 5; top: .8rem; right: .8rem; }
+  .dots { display: flex; justify-content: center; gap: .8rem; padding: 1rem 0 0; }
+  .dots button { width: 1.1rem; height: 1.1rem; border-radius: 50%; border: 2px solid var(--navy); background: #fff; padding: 0; cursor: pointer; }
+  .dots button[aria-current="true"] { background: var(--navy); }
+  @media (max-width: 760px) {
+    .hero-in { grid-template-columns: 1fr; padding: 2rem 0 4.6rem; }
+    .hero-card { justify-self: start; }
+    .arrow { top: auto; bottom: 1rem; margin-top: 0; }
+    .arrow.prev { left: auto; right: 4rem; }
+  }
 
-  /* Player */
-  .screen { position: relative; aspect-ratio: 16 / 9; border-radius: var(--r); overflow: hidden; background: #000; border: 1px solid var(--line-2); box-shadow: 0 30px 80px -30px rgba(255,61,139,.45); }
-  .screen iframe, .facade, .facade img { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-  .facade { padding: 0; cursor: pointer; background: #000; }
-  .facade img { object-fit: cover; transition: transform .4s, filter .4s; }
-  .facade:hover img { transform: scale(1.03); filter: brightness(.85); }
-  .play { position: absolute; left: 50%; top: 50%; width: 4.6rem; height: 4.6rem; margin: -2.3rem 0 0 -2.3rem; border-radius: 50%; background: var(--yt); box-shadow: 0 0 0 10px rgba(255,0,51,.18); }
-  .play::after { content: ""; position: absolute; left: 1.85rem; top: 1.45rem; border-style: solid; border-width: .85rem 0 .85rem 1.35rem; border-color: transparent transparent transparent #fff; }
-  .now { margin: .9rem 0 0; font-size: .92rem; color: var(--muted); }
-  .now strong { color: var(--text); }
-  .picks { display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; margin-top: .9rem; }
-  .pick { display: grid; gap: .35rem; padding: 0; background: none; border: 0; color: var(--text); text-align: left; cursor: pointer; font: inherit; }
-  .pick img { aspect-ratio: 16 / 9; width: 100%; object-fit: cover; border-radius: 8px; border: 2px solid transparent; opacity: .7; transition: opacity .2s, border-color .2s; }
-  .pick:hover img, .pick[aria-pressed="true"] img { opacity: 1; }
-  .pick[aria-pressed="true"] img { border-color: var(--accent); }
-  .pick strong { font-size: .82rem; line-height: 1.2; }
-  .pick span { font-size: .75rem; color: var(--muted); }
+  /* Welcome + circle shortcuts */
+  .welcome p.lede { margin: .7rem 0 0; color: var(--muted); max-width: 44rem; font-size: 1.05rem; }
+  .genres { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: 1rem; }
+  .genres span { font-size: .8rem; font-weight: 500; color: var(--navy); background: var(--soft); border-radius: 999px; padding: .3rem .8rem; }
+  .circles { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(7.4rem, 1fr); gap: 1rem; overflow-x: auto; padding: .3rem .1rem .8rem; scrollbar-width: thin; }
+  .circle { display: grid; justify-items: center; gap: .6rem; text-decoration: none; color: var(--ink); text-align: center; font-size: .92rem; }
+  .circle span.ball { width: 100%; max-width: 8.6rem; aspect-ratio: 1; border-radius: 50%; overflow: hidden; display: grid; place-items: center; background: radial-gradient(circle at 50% 40%, #fff 0 30%, var(--sky) 75%); transition: transform .2s; }
+  .circle:nth-child(3n+2) span.ball { background: radial-gradient(circle at 50% 40%, #fff 0 30%, var(--mint) 75%); }
+  .circle:nth-child(3n) span.ball { background: radial-gradient(circle at 50% 40%, #fff 0 30%, var(--peach) 75%); }
+  .circle:hover span.ball { transform: translateY(-3px); }
+  .circle img { width: 62%; height: 62%; object-fit: cover; border-radius: 22%; box-shadow: 0 8px 18px -10px rgba(9,25,48,.5); }
+  .circle img.wide { width: 78%; height: 50%; border-radius: 10px; }
+  .circle svg { width: 46%; height: 46%; color: var(--navy); }
 
-  /* Shorts */
-  .shorts { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(10.5rem, 1fr); gap: 1rem; overflow-x: auto; padding-bottom: .8rem; scroll-snap-type: x mandatory; scrollbar-color: var(--line-2) transparent; }
-  .short { position: relative; aspect-ratio: 9 / 16; border-radius: var(--r); overflow: hidden; text-decoration: none; background: #000; border: 1px solid var(--line); scroll-snap-align: start; }
-  .short img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.35); transition: transform .4s; }
-  .short:hover img { transform: scale(1.42); }
-  .short::after { content: ""; position: absolute; inset: 40% 0 0; background: linear-gradient(transparent, rgba(0,0,0,.92)); }
-  .short span { position: absolute; z-index: 1; left: .85rem; right: .85rem; bottom: .85rem; font: 600 .92rem/1.25 var(--body); }
-  .short small { display: block; margin-top: .35rem; color: #cfcbd3; font-weight: 500; font-size: .75rem; }
+  /* Pastel strip */
+  .strip { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 1.4rem clamp(1.2rem, 4vw, 2.4rem); border-radius: var(--r-lg); text-decoration: none; background: linear-gradient(100deg, #f3fbf6 0%, var(--mint) 55%, var(--mint-2) 100%); color: var(--navy); }
+  .strip h2 { margin: 0; font-size: clamp(1.3rem, 2.4vw, 1.6rem); }
+  .strip .go { margin-top: .35rem; font-size: .95rem; }
+  .strip svg { width: 5.2rem; height: 5.2rem; flex: none; }
+  .strip.sky { background: linear-gradient(100deg, #f4f9fe 0%, var(--sky) 55%, var(--sky-2) 100%); }
+  @media (max-width: 560px) { .strip svg { width: 3.6rem; height: 3.6rem; } }
 
-  /* Featured film under the header */
-  .feature-film { padding-top: clamp(1.25rem, 3vw, 2rem); }
-  .feature-film .head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .4rem 1rem; margin-bottom: .9rem; }
-  .feature-film h2 { font-size: clamp(1.4rem, 3.2vw, 2.1rem); }
-  .feature-film .src { color: var(--muted); font-size: .85rem; }
-  .feature-film .src a { color: inherit; }
-  .film-frame { position: relative; aspect-ratio: 16 / 9; border-radius: 22px; overflow: hidden; border: 1px solid var(--line-2); background: #000; }
+  /* Featured film */
+  .film-frame { position: relative; aspect-ratio: 16 / 9; border-radius: var(--r-lg); overflow: hidden; background: #000; }
   .film-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .src { color: var(--muted); font-size: .88rem; }
 
-  /* Anniversary window: links to anniversary.html, in that page's wine and gold */
-  .anniv { padding-top: clamp(1.25rem, 3vw, 2rem); padding-bottom: 0; border-top: 0; }
-  .anniv-card { display: grid; grid-template-columns: auto 1fr; gap: clamp(1.25rem, 4vw, 3rem); align-items: center; padding: clamp(1.5rem, 4.5vw, 3rem); border-radius: 22px; border: 1px solid #6b2440; text-decoration: none; color: #fbeee6; background:
-      radial-gradient(30rem 20rem at 15% 40%, #5c1230, transparent 70%),
-      linear-gradient(135deg, #3a0b1c, #22050f);
-    transition: border-color .2s ease, transform .2s ease; }
-  .anniv + .feature-film { border-top: 0; }
-  .anniv-card:hover { border-color: #f2c46d; transform: translateY(-2px); }
-  .anniv-card:focus-visible { outline-color: #f2c46d; }
-  .anniv-card svg { width: clamp(5rem, 12vw, 8.5rem); height: auto; }
-  .anniv-card .date { margin: 0; color: #f2c46d; font: 400 clamp(1rem, 2.2vw, 1.4rem)/1 "DM Serif Display", Georgia, serif; letter-spacing: .04em; }
-  .anniv-card h2 { margin: .5rem 0 0; font: 400 clamp(1.9rem, 5vw, 3.4rem)/1.02 "DM Serif Display", Georgia, serif; letter-spacing: 0; }
-  .anniv-card h2 em { font-style: normal; color: #f2c46d; }
-  .anniv-card .go { display: inline-flex; align-items: center; min-height: 2.9rem; margin-top: 1.1rem; padding: 0 1.25rem; border-radius: 999px; border: 1.5px solid #f2c46d; color: #fbeee6; font-weight: 600; transition: background .15s, color .15s; }
-  .anniv-card:hover .go { background: #f2c46d; color: #22050f; }
-  @media (max-width: 760px) { .anniv-card { grid-template-columns: 1fr; text-align: center; } .anniv-card svg { margin: 0 auto; } }
-
-  /* Big-screen tribute banner */
-  .bigscreen { display: grid; grid-template-columns: auto 1fr; gap: clamp(1.5rem, 4vw, 3rem); align-items: center; margin-top: clamp(2rem, 5vw, 3rem); padding: clamp(1.75rem, 5vw, 3.25rem); border-radius: 22px; border: 1px solid var(--line-2); text-decoration: none; color: var(--text); aspect-ratio: 21 / 8; background:
-      radial-gradient(28rem 18rem at 100% 0%, rgba(155,107,255,.4), transparent 70%),
-      radial-gradient(28rem 18rem at 0% 100%, rgba(255,61,139,.4), transparent 70%), var(--surface);
-    transition: border-color .2s ease, transform .2s ease; }
-  .bigscreen:hover { border-color: var(--accent); transform: translateY(-2px); }
-  .bigscreen svg { width: clamp(5rem, 13vw, 9rem); height: auto; }
-  .bigscreen h2 { margin: .5rem 0 0; font: 700 clamp(1.7rem, 4.5vw, 3rem)/1.05 var(--display); letter-spacing: -.02em; }
-  .bigscreen h2 em { font-style: normal; color: var(--accent); }
-  .bigscreen p { margin: .7rem 0 0; color: #d6d2da; max-width: 34rem; }
-  .bigscreen .go { display: inline-block; margin-top: 1rem; color: var(--accent); font-weight: 600; }
-  @media (max-width: 760px) { .bigscreen { grid-template-columns: 1fr; aspect-ratio: auto; text-align: center; } .bigscreen svg { margin: 0 auto; } }
-
-  /* Mega-screen banner: wider and taller than .bigscreen, for one featured link */
-  .megascreen { position: relative; overflow: hidden; display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(1.5rem, 5vw, 4rem); align-items: center; margin-top: clamp(2rem, 5vw, 3rem); padding: clamp(2rem, 6vw, 5rem); min-height: min(78vh, 46rem); border-radius: 28px; border: 1px solid var(--line-2); text-decoration: none; color: var(--text); background:
-      radial-gradient(40rem 26rem at 0% 0%, rgba(95,211,141,.32), transparent 70%),
-      radial-gradient(36rem 24rem at 100% 100%, rgba(155,107,255,.38), transparent 70%),
-      linear-gradient(180deg, #0f1712, var(--surface));
-    transition: border-color .2s ease, transform .2s ease; }
-  .megascreen:hover { border-color: #5fd38d; transform: translateY(-3px); }
-  .megascreen svg { width: 100%; max-width: 30rem; height: auto; justify-self: center; }
-  .megascreen h2 { margin: .6rem 0 0; font: 700 clamp(2.6rem, 8vw, 6rem)/.95 var(--display); letter-spacing: -.03em; }
-  .megascreen h2 em { font-style: normal; color: #5fd38d; }
-  .megascreen .by { margin: 1rem 0 0; font: 600 clamp(1.1rem, 2.4vw, 1.6rem)/1.2 var(--display); color: #e8e4ec; }
-  .megascreen .by em { font-style: normal; color: #ff3b3b; }
-  .megascreen p { margin: .9rem 0 0; color: #d6d2da; max-width: 36rem; font-size: clamp(1rem, 1.6vw, 1.15rem); }
-  .megascreen .go { display: inline-block; margin-top: 1.4rem; padding: .8rem 1.3rem; border-radius: 999px; background: #5fd38d; color: #08080b; font-weight: 700; }
-  @media (max-width: 860px) { .megascreen { grid-template-columns: 1fr; min-height: auto; text-align: center; } .megascreen svg { max-width: 18rem; } .megascreen p { margin-left: auto; margin-right: auto; } }
-
-  /* Subscribe band */
-  .band { position: relative; overflow: hidden; border-radius: 22px; padding: clamp(2rem, 5vw, 3.5rem); background:
-      radial-gradient(30rem 18rem at 100% 0%, rgba(155,107,255,.35), transparent 70%),
-      radial-gradient(30rem 18rem at 0% 100%, rgba(255,61,139,.35), transparent 70%), var(--surface);
-    border: 1px solid var(--line-2); display: grid; grid-template-columns: 1fr auto; gap: 2rem; align-items: center; }
-  .band h2 { margin-top: .5rem; }
-  .band p { margin: .8rem 0 0; color: #d6d2da; max-width: 34rem; }
-  @media (max-width: 760px) { .band { grid-template-columns: 1fr; } }
-  .vinyl { width: 9rem; height: 9rem; border-radius: 50%; background: repeating-radial-gradient(circle, #111 0 2px, #1b1b22 2px 4px); position: relative; animation: spin 6s linear infinite; box-shadow: 0 20px 50px -15px #000; }
-  .vinyl::after { content: ""; position: absolute; inset: 35%; border-radius: 50%; background: radial-gradient(circle, #08080b 0 12%, var(--accent) 13% 100%); }
-  @keyframes spin { to { transform: rotate(360deg); } }
-  @media (max-width: 760px) { .vinyl { display: none; } }
+  /* Two big tiles with a caption under each (catalogue style) */
+  .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  @media (max-width: 760px) { .tiles { grid-template-columns: 1fr; } }
+  .tile { display: grid; gap: .7rem; text-decoration: none; color: var(--ink); }
+  .tile .art { position: relative; aspect-ratio: 16 / 11; border-radius: var(--r-lg); overflow: hidden; display: grid; place-items: center; background: linear-gradient(160deg, #eef6fd 0%, var(--sky) 60%, var(--sky-2) 100%); }
+  .tile:nth-child(2) .art { background: linear-gradient(160deg, #f4fbf7 0%, var(--mint) 60%, var(--mint-2) 100%); }
+  .tile .art svg { height: 78%; width: auto; transition: transform .3s; }
+  .tile:hover .art svg { transform: scale(1.04); }
+  .tile .art strong { position: absolute; left: 1.2rem; top: 1rem; font: 500 clamp(1.4rem, 3vw, 2rem)/1.1 var(--font); color: var(--navy); max-width: 60%; }
+  .tile .art strong em { font-style: normal; display: block; }
+  .tile p { margin: 0; }
+  .tile b { color: var(--navy); font-weight: 600; }
 
   /* Cards */
   .grid3 { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 1rem; }
-  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 1.4rem; }
-  .listen a { display: grid; gap: .9rem; text-decoration: none; padding: 0; overflow: hidden; transition: border-color .2s, transform .2s; }
-  .listen a:hover { border-color: var(--accent); transform: translateY(-2px); }
-  .listen img { aspect-ratio: 16 / 9; width: 100%; object-fit: cover; }
-  .listen div { padding: 0 1.2rem 1.2rem; }
-  .listen em { display: block; font-style: normal; color: var(--muted); font-size: .88rem; margin-top: .3rem; }
+  .card { background: var(--soft); border-radius: var(--r); padding: 1.4rem; }
+  .card .muted { color: #56657a; }
+  .listen a { display: grid; gap: .6rem; text-decoration: none; background: none; padding: 0; }
+  .listen img { aspect-ratio: 16 / 9; width: 100%; object-fit: cover; border-radius: var(--r); transition: transform .25s; }
+  .listen a:hover img { transform: scale(1.02); }
+  .listen h3 { font-size: 1rem; font-weight: 500; }
+  .listen em { display: block; font-style: normal; color: var(--muted); font-size: .88rem; }
+  .price { font: 600 2rem/1 var(--font); color: var(--navy); display: block; margin: .7rem 0 .3rem; }
+  .price small { font: 500 .85rem var(--font); color: var(--muted); margin-left: .4rem; }
 
   /* Apps */
-  .apps { display: grid; grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr)); gap: 1rem; }
+  .apps { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 1rem; margin-top: 1.2rem; }
   .app { display: flex; flex-direction: column; gap: .8rem; }
   .app header { display: flex; gap: .9rem; align-items: center; }
-  .app header img { width: 3.2rem; height: 3.2rem; border-radius: 12px; }
-  .app small { color: var(--muted); font-size: .75rem; display: block; margin-top: .25rem; }
-  .app p { margin: 0; color: #cfcbd3; font-size: .92rem; flex: 1; }
-  .app .chips { gap: .5rem; }
-  .app .pay, .app .btn { min-height: 2.4rem; padding: 0 1rem; font-size: .85rem; }
-  dialog { border: 1px solid var(--line-2); border-radius: 18px; background: var(--bg-2); color: var(--text); padding: 1.2rem; width: min(52rem, 94vw); }
-  dialog::backdrop { background: rgba(0,0,0,.75); }
+  .app header img { width: 3.4rem; height: 3.4rem; border-radius: 14px; background: #fff; }
+  .app small { color: var(--muted); font-size: .78rem; display: block; margin-top: .2rem; }
+  .app p { margin: 0; color: #46546a; font-size: .93rem; flex: 1; }
+  .app .chips { gap: .45rem; }
+  .app .pay, .app .btn { min-height: 2.35rem; padding: 0 .95rem; font-size: .84rem; }
+  .steps { margin: 0; padding-left: 1.3rem; color: #46546a; }
+  .steps li { margin-top: .35rem; }
+  dialog { border: 0; border-radius: var(--r-lg); background: #fff; color: var(--ink); padding: 1.2rem; width: min(52rem, 94vw); box-shadow: 0 30px 70px -20px rgba(9,25,48,.45); }
+  dialog::backdrop { background: rgba(25,47,80,.55); }
   .gallery { display: flex; gap: .8rem; overflow-x: auto; margin-top: 1rem; scroll-snap-type: x mandatory; }
   .gallery img { height: min(60vh, 30rem); width: auto; border-radius: 12px; scroll-snap-align: start; }
   .dlg-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
 
   /* Hire */
-  .hire { display: grid; grid-template-columns: 1.1fr 1fr; gap: 1rem; }
+  .hire { display: grid; grid-template-columns: 1.1fr 1fr; gap: 1rem; align-items: start; }
   @media (max-width: 860px) { .hire { grid-template-columns: 1fr; } }
-  .stack { display: grid; gap: 1rem; }
-  .steps { margin: 1rem 0 0; padding-left: 1.4rem; color: #cfcbd3; }
-  .steps li { margin-top: .4rem; }
-  .xmr { margin-top: 1.4rem; }
-  .xmr-addr { display: block; margin-top: .9rem; padding: .8rem 1rem; border: 1px solid var(--line-2); border-radius: 12px; font: 500 .82rem/1.5 ui-monospace, Consolas, monospace; word-break: break-all; user-select: all; }
-  .xmr-note { margin-top: .9rem; font-size: .85rem; }
-  .xmr-app { border-color: #ff6600; }
-  .nav a.nav-xmr { color: #ff8a3d; }
-  .xmr-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; margin-top: 1.4rem; border-color: #ff6600; }
-  .xmr-strip p { margin: .4rem 0 0; }
-  .price { font: 700 2.2rem/1 var(--display); display: block; margin: .8rem 0 .2rem; }
-  .price small { font: 500 .85rem var(--body); color: var(--muted); margin-left: .4rem; }
+  .stack { display: grid; gap: 1rem; margin-top: 1rem; }
   .ticks { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: .45rem; }
-  .ticks li::before { content: "✓"; color: var(--accent); margin-right: .6rem; font-weight: 700; }
+  .ticks li::before { content: "✓"; color: #1f8a52; margin-right: .6rem; font-weight: 700; }
   .tags { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: .45rem; }
-  .tags li { font-size: .8rem; border: 1px solid var(--line-2); border-radius: 999px; padding: .3rem .75rem; color: #d6d2da; }
+  .tags li { font-size: .8rem; font-weight: 500; background: #fff; border-radius: 999px; padding: .3rem .75rem; color: var(--navy); }
+  .xmr { margin-top: 1rem; background: #fff4ec; }
+  .xmr-addr { display: block; margin-top: .9rem; padding: .8rem 1rem; background: #fff; border: 1px solid #f3cfb4; border-radius: 12px; font: 500 .82rem/1.5 ui-monospace, Consolas, monospace; word-break: break-all; user-select: all; }
+  .xmr-note { margin-top: .9rem; font-size: .85rem; }
+  .btn.xmr-app { border-color: #e86a17; color: #b44c07; }
+  .btn.xmr-app:hover { background: #fff4ec; }
+  .xmr-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; margin-top: 1rem; background: linear-gradient(100deg, #fff8f3 0%, var(--peach) 100%); }
+  .xmr-strip p { margin: .4rem 0 0; }
 
   /* FAQ */
-  .faq { display: grid; gap: .6rem; max-width: 48rem; }
-  .faq details { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 1rem 1.2rem; }
-  .faq summary { cursor: pointer; font-weight: 600; }
-  .faq p { margin: .7rem 0 0; color: #cfcbd3; }
-  .faq a { color: var(--accent); }
+  .faq { display: grid; gap: .6rem; max-width: 50rem; }
+  .faq details { background: var(--soft); border-radius: 12px; padding: 1rem 1.2rem; }
+  .faq summary { cursor: pointer; font-weight: 500; color: var(--navy); }
+  .faq p { margin: .7rem 0 0; color: #46546a; }
+  .faq a { color: var(--navy); font-weight: 600; }
 
-  footer { border-top: 1px solid var(--line); padding: 2.5rem 0 6rem; color: var(--muted); font-size: .88rem; }
-  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
-  footer p { margin: 0; }
-  footer a { color: var(--text); }
-  footer .bills { flex-basis: 100%; }
-
-  .float-sub { position: fixed; right: 1rem; bottom: 1rem; z-index: 30; opacity: 0; transform: translateY(1rem); pointer-events: none; transition: opacity .25s, transform .25s; }
-  .float-sub.show { opacity: 1; transform: none; pointer-events: auto; }
-
-  .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
-  .reveal.in { opacity: 1; transform: none; }
-
-  /* Around Skopje links */
+  /* Around Skopje */
   .spots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
   @media (max-width: 760px) { .spots { grid-template-columns: 1fr; } }
-  .spot { display: grid; gap: .35rem; padding: 1.4rem 1.5rem; border: 1px solid var(--line-2); border-radius: var(--r); background: var(--surface); text-decoration: none; color: var(--text); transition: border-color .2s, transform .2s; }
-  .spot:hover { border-color: var(--accent); transform: translateY(-2px); }
-  .spot strong { font: 700 1.25rem/1.2 var(--display); }
+  .spot { display: grid; gap: .3rem; padding: 1.4rem 1.5rem; border-radius: var(--r); background: var(--soft); text-decoration: none; color: var(--ink); transition: background .2s; }
+  .spot:hover { background: var(--soft-2); }
+  .spot strong { font: 500 1.2rem/1.2 var(--font); color: var(--navy); }
   .spot span { color: var(--muted); font-size: .92rem; }
-  .spot em { font-style: normal; color: var(--accent); font-size: .85rem; margin-top: .3rem; }
+  .spot em { font-style: normal; color: var(--navy); font-weight: 600; font-size: .88rem; margin-top: .3rem; }
+
+  footer { background: var(--soft); margin-top: 2rem; padding: 2.5rem 0 6rem; color: var(--muted); font-size: .9rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+  footer p { margin: 0; }
+  footer a { color: var(--navy); font-weight: 500; }
+  footer .bills { flex-basis: 100%; }
+
+  .float-sub { position: fixed; right: 1rem; bottom: 1rem; z-index: 30; opacity: 0; transform: translateY(1rem); pointer-events: none; transition: opacity .25s, transform .25s; box-shadow: 0 10px 24px -10px rgba(229,0,43,.6); }
+  .float-sub.show { opacity: 1; transform: none; pointer-events: auto; }
+
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.in { opacity: 1; transform: none; }
 
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .eq i, .vinyl { animation: none; }
     .reveal { opacity: 1; transform: none; transition: none; }
+    .hit { animation: none; outline: 3px solid var(--sky-2); }
     * { transition: none !important; }
   }
 </style>
 </head>
 <body>
 <header class="top">
-  <div class="wrap">
-    <a class="brand" href="#top">Dino Ringov<span>.</span></a>
-    <nav class="nav" aria-label="Sections">
-      <a href="#mixes">Mixes</a>
-      <a href="#listen">Listen</a>
-      <a href="#offers">Offers</a>
-      <a href="#apps">Apps</a>
-      <a href="#hire">Hire</a>
-      <a href="#faq">FAQ</a>
-      <a href="#pay" class="nav-xmr">Pay</a>
-      <a href="extras.html">Extras</a>
-    </nav>
+  <div class="wrap top-row">
+    <a class="brand" href="#top" aria-label="Dino Ringov, home"><b>Dino Ringov</b><i></i><small>RINGOV INC · SKOPJE</small></a>
+    <form class="search" id="site-search" role="search">
+      <label for="q" class="visually-hidden" style="position:absolute;left:-9999px">Search this site</label>
+      <input id="q" type="search" placeholder="Search mixes, apps and packages" autocomplete="off">
+      <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+    </form>
     <a class="sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer" data-cta="header">Subscribe</a>
   </div>
+  <nav class="wrap nav" aria-label="Sections">
+    <a href="#mixes">Mixes</a>
+    <a href="#listen">Listen</a>
+    <a href="#offers">Offers</a>
+    <a href="#apps">Apps</a>
+    <a href="games/">Games</a>
+    <a href="#hire">Hire</a>
+    <a href="#faq">FAQ</a>
+    <a href="#pay">Pay</a>
+    <a href="extras.html">Extras</a>
+    <a href="#connect">Contact</a>
+  </nav>
 </header>
 
 <main id="top">
-  <section class="wrap feature-film" aria-label="Vasil Ringov, Mojih TOP 11">
+  <section class="wrap" aria-label="Vasil Ringov, Mojih TOP 11">
     <div class="head">
       <div>
         <p class="label">Mojih TOP 11</p>
@@ -311,75 +299,96 @@
     </div>
   </section>
 
-  <div class="hero" id="mixes">
-    <div class="wrap">
-      <div>
-        <p class="label">DJ · Producer · Skopje</p>
-        <h1>Dino<br><em>Ringov</em></h1>
-        <p class="lede">Minimal, tech house and deep house DJ mixes and my own tracks. Hour-long sets for the drive, the desk or the after-party, plus a new Short every week.</p>
-        <div class="genres" aria-label="Genres"><span>Minimal</span><span>Tech house</span><span>Deep house</span><span>Original tracks</span></div>
-        <div class="chips">
-          <a class="sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer" data-cta="hero">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>
-            Subscribe on YouTube
-          </a>
-          <a class="btn" href="https://www.youtube.com/@DinoRingovAI/shorts" target="_blank" rel="noopener noreferrer">Watch the Shorts ↗</a>
+  <div id="mixes">
+    <div class="hero" id="hero" aria-roledescription="carousel" aria-label="DJ mixes">
+      <img class="hero-bg" id="hero-bg" src="media/thumbs/dx-_Jcbs2T8-lg.webp" alt="" width="960" height="540" fetchpriority="high" decoding="async">
+      <div class="wrap hero-in">
+        <div>
+          <p class="hero-text">Minimal and tech house <em>for every moment</em></p>
+          <span class="hero-tag" aria-hidden="true">#DinoRingovAI</span>
         </div>
-        <div class="eq" aria-hidden="true"></div>
-      </div>
-      <div>
-        <div class="screen" id="screen-box">
-          <button class="facade" id="facade" type="button" aria-label="Play Codify, a 50-minute tech house and minimal DJ mix">
-            <img id="poster" src="media/thumbs/dx-_Jcbs2T8-lg.webp" alt="" width="960" height="540" fetchpriority="high" decoding="async">
-            <span class="play" aria-hidden="true"></span>
-          </button>
+        <div class="hero-card" aria-live="polite">
+          <p class="label" id="slide-count">Mix 1 of 4</p>
+          <h2 id="slide-title">Codify</h2>
+          <p id="slide-detail">50-minute tech house and minimal · 49:20</p>
+          <div class="links">
+            <button class="go" type="button" id="play-btn">Play it here</button>
+            <a class="go" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer" data-cta="hero">Subscribe on YouTube</a>
+            <a class="go" href="https://www.youtube.com/@DinoRingovAI/shorts" target="_blank" rel="noopener noreferrer">Watch the Shorts ↗</a>
+          </div>
         </div>
-        <p id="now" class="now">Now playing: <strong>Codify</strong> · 50-minute tech house and minimal</p>
       </div>
+      <button class="arrow prev" type="button" id="prev" aria-label="Previous mix"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 2 4 8l6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button class="arrow" type="button" id="next" aria-label="Next mix"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     </div>
+    <div class="dots" id="dots" role="group" aria-label="Choose a mix"></div>
   </div>
 
-  <section class="wrap" aria-label="Tribute">
-    <a class="bigscreen" href="marija-misha-marjanovich.html">
-      <svg viewBox="0 0 120 200" aria-hidden="true">
-        <path d="M60 92 C60 130 58 160 60 198" stroke="#5fd38d" stroke-width="5" fill="none" stroke-linecap="round"/>
-        <path d="M60 170 C40 160 26 140 24 118 C42 126 56 142 60 170 Z" fill="#5fd38d"/>
-        <path d="M60 96 C34 94 22 70 26 30 C38 44 48 52 60 56 Z" fill="#c79bff"/>
-        <path d="M60 96 C86 94 98 70 94 30 C82 44 72 52 60 56 Z" fill="#c79bff"/>
-        <path d="M60 98 C40 90 38 50 60 14 C82 50 80 90 60 98 Z" fill="#ff3d8b"/>
-      </svg>
+  <section class="wrap welcome">
+    <h1>Welcome to Dino Ringov</h1>
+    <p class="lede">DJ and producer from Skopje. Minimal, tech house and deep house DJ mixes and my own tracks. Hour-long sets for the drive, the desk or the after-party, plus a new Short every week.</p>
+    <div class="genres" aria-label="Genres"><span>Minimal</span><span>Tech house</span><span>Deep house</span><span>Original tracks</span></div>
+  </section>
+
+  <section class="wrap" aria-labelledby="picks-title" style="padding-top:0">
+    <h2 id="picks-title" style="margin-bottom:1rem">Our picks</h2>
+    <div class="circles">
+      <a class="circle" href="#mixes"><span class="ball"><img class="wide" src="media/thumbs/dx-_Jcbs2T8.webp" alt="" loading="lazy" decoding="async"></span>DJ mixes</a>
+      <a class="circle" href="https://www.youtube.com/@DinoRingovAI/shorts" target="_blank" rel="noopener noreferrer"><span class="ball"><img class="wide" src="media/thumbs/6H07c0g_Qc8.webp" alt="" loading="lazy" decoding="async"></span>Shorts ↗</a>
+      <a class="circle" href="#apps"><span class="ball"><img src="media/apps/icon-dj.webp" alt="" loading="lazy" decoding="async"></span>Android apps</a>
+      <a class="circle" href="games/"><span class="ball"><img class="wide" src="media/thumbs/games.webp" alt="" loading="lazy" decoding="async"></span>Browser games</a>
+      <a class="circle" href="dinoringovtv/"><span class="ball"><img src="media/apps/tv-icon.webp" alt="" loading="lazy" decoding="async"></span>DinoRingovTV</a>
+      <a class="circle" href="#hire"><span class="ball"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3 12.5h18" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>Hire me</a>
+      <a class="circle" href="#pay"><span class="ball"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.5 10h19M6 15h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>Pay</a>
+      <a class="circle" href="extras.html"><span class="ball"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 14.6 9l5.9.6-4.4 4 1.3 5.9L12 16.5l-5.4 3 1.3-5.9-4.4-4 5.9-.6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>Extras</a>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top:0" aria-label="Prices">
+    <a class="strip" href="#offers">
       <div>
-        <p class="label">With love</p>
-        <h2>Marija Misha <em>Marjanovich</em></h2>
-        <p>Graphic designer, lovely like a tulip, with a beautiful smile. Funny, kind and lovely.</p>
-        <span class="go">Read her page →</span>
+        <h2>All prices in one place</h2>
+        <span class="go">See the offers</span>
       </div>
+      <svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="38" fill="#fff" opacity=".7"/><rect x="22" y="14" width="36" height="50" rx="4" fill="#fff" stroke="#192f50" stroke-width="2.5"/><path d="m28 28 3 3 5-6M28 40l3 3 5-6M28 52l3 3 5-6" fill="none" stroke="#192f50" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="40" y="26" width="12" height="5" rx="2.5" fill="#e8607a"/><rect x="40" y="38" width="12" height="5" rx="2.5" fill="#e8607a"/><rect x="40" y="50" width="12" height="5" rx="2.5" fill="#e8607a"/></svg>
     </a>
   </section>
 
-  <section class="wrap" aria-label="Фудбал под сенка, a book on literatura.mk (external site)">
-    <a class="megascreen" href="https://www.literatura.mk/biografii-i-memoari-publicistika/136998-fudbal-pod-senka" target="_blank" rel="noopener noreferrer">
-      <div>
-        <p class="label">Book · external site · literatura.mk</p>
-        <h2>Фудбал <em>под сенка</em></h2>
-        <p class="by"><em>Васе Рингов</em></p>
-        <p>A football memoir co-written by Васе Рингов. From the Biographies and memoirs shelf at literatura.mk.</p>
+  <section class="wrap" aria-label="Featured">
+    <div class="tiles">
+      <a class="tile" href="marija-misha-marjanovich.html">
+        <span class="art">
+          <strong>Marija Misha <em>Marjanovich</em></strong>
+          <svg viewBox="0 0 120 200" aria-hidden="true">
+            <path d="M60 92 C60 130 58 160 60 198" stroke="#2e9a5e" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <path d="M60 170 C40 160 26 140 24 118 C42 126 56 142 60 170 Z" fill="#2e9a5e"/>
+            <path d="M60 96 C34 94 22 70 26 30 C38 44 48 52 60 56 Z" fill="#9b7bea"/>
+            <path d="M60 96 C86 94 98 70 94 30 C82 44 72 52 60 56 Z" fill="#9b7bea"/>
+            <path d="M60 98 C40 90 38 50 60 14 C82 50 80 90 60 98 Z" fill="#e8467f"/>
+          </svg>
+        </span>
+        <p>With love. Graphic designer, lovely like a tulip, with a beautiful smile. Funny, kind and lovely.</p>
+        <span class="go">Read her page</span>
+      </a>
+      <a class="tile" href="https://www.literatura.mk/biografii-i-memoari-publicistika/136998-fudbal-pod-senka" target="_blank" rel="noopener noreferrer" aria-label="Фудбал под сенка by Васе Рингов, a book on literatura.mk (external site)">
+        <span class="art">
+          <strong>Фудбал <em>под сенка</em></strong>
+          <svg viewBox="0 0 320 300" aria-hidden="true">
+            <defs>
+              <radialGradient id="mega-ball" cx="38%" cy="34%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset=".7" stop-color="#eef1f6"/><stop offset="1" stop-color="#c2cad6"/></radialGradient>
+              <radialGradient id="mega-shadow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#192f50" stop-opacity=".35"/><stop offset="1" stop-color="#192f50" stop-opacity="0"/></radialGradient>
+            </defs>
+            <ellipse cx="190" cy="262" rx="130" ry="26" fill="url(#mega-shadow)"/>
+            <circle cx="160" cy="140" r="108" fill="url(#mega-ball)"/>
+            <polygon points="160,98 196,124 182,166 138,166 124,124" fill="#192f50"/>
+            <path d="M160 98 L160 40 M196 124 L248 104 M182 166 L214 214 M138 166 L106 214 M124 124 L72 104" stroke="#192f50" stroke-width="6" stroke-linecap="round"/>
+            <path d="M160 40 C190 36 226 52 248 104 M248 104 C262 140 250 186 214 214 M214 214 C186 238 134 238 106 214 M106 214 C70 186 58 140 72 104 M72 104 C94 52 130 36 160 40" stroke="#192f50" stroke-width="4" fill="none" opacity=".3"/>
+          </svg>
+        </span>
+        <p>Book · external site · literatura.mk. A football memoir co-written by <b>Васе Рингов</b>. From the Biographies and memoirs shelf at literatura.mk.</p>
         <span class="go">Open on literatura.mk ↗</span>
-      </div>
-      <svg viewBox="0 0 320 300" aria-hidden="true">
-        <defs>
-          <radialGradient id="mega-ball" cx="38%" cy="34%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset=".7" stop-color="#e9e6ee"/><stop offset="1" stop-color="#b9b4c2"/></radialGradient>
-          <radialGradient id="mega-shadow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#000" stop-opacity=".75"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
-        </defs>
-        <ellipse cx="190" cy="262" rx="130" ry="26" fill="url(#mega-shadow)"/>
-        <path d="M40 286 L300 286" stroke="#5fd38d" stroke-width="3" stroke-linecap="round" opacity=".55"/>
-        <circle cx="160" cy="140" r="108" fill="url(#mega-ball)"/>
-        <polygon points="160,98 196,124 182,166 138,166 124,124" fill="#14111a"/>
-        <path d="M160 98 L160 40 M196 124 L248 104 M182 166 L214 214 M138 166 L106 214 M124 124 L72 104" stroke="#14111a" stroke-width="6" stroke-linecap="round"/>
-        <path d="M160 40 C190 36 226 52 248 104 M248 104 C262 140 250 186 214 214 M214 214 C186 238 134 238 106 214 M106 214 C70 186 58 140 72 104 M72 104 C94 52 130 36 160 40" stroke="#14111a" stroke-width="4" fill="none" opacity=".35"/>
-        <path d="M160 32 C232 32 268 92 268 140 C268 200 222 248 160 248 C210 222 236 186 236 140 C236 92 206 50 160 32 Z" fill="#000" opacity=".28"/>
-      </svg>
-    </a>
+      </a>
+    </div>
   </section>
 
   <section id="offers" class="wrap reveal">
@@ -395,19 +404,19 @@
         <h3>Dino Ringov Music</h3>
         <span class="price">Free</span>
         <p class="muted">Subscribe on YouTube for hour-long mixes and a new Short every week.</p>
-        <div class="chips" style="margin-top:1.2rem"><a class="chip" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe ↗</a></div>
+        <div class="chips" style="margin-top:1.2rem"><a class="btn" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe ↗</a></div>
       </div>
       <div class="card">
         <h3>Android apps</h3>
         <span class="price">$10<small>each</small></span>
         <p class="muted">Android apps, sold individually via PayPal or Monero. See the apps and buy.</p>
-        <div class="chips" style="margin-top:1.2rem"><a class="chip" href="#apps">See apps ↗</a></div>
+        <div class="chips" style="margin-top:1.2rem"><a class="btn" href="#apps">See apps</a></div>
       </div>
       <div class="card">
         <h3>Consulting</h3>
         <span class="price">Packages</span>
         <p class="muted">Fixed scope, timeline and price. See the packages on the Hire page.</p>
-        <div class="chips" style="margin-top:1.2rem"><a class="chip" href="#hire">See packages ↗</a></div>
+        <div class="chips" style="margin-top:1.2rem"><a class="btn" href="#hire">See packages</a></div>
       </div>
     </div>
     <div class="card xmr-strip" id="pay">
@@ -415,7 +424,7 @@
         <h3>Pay with PayPal or Monero (XMR)</h3>
         <p class="muted">Apps, consulting and games: pick an item and pay with PayPal, or send Monero.</p>
       </div>
-      <div class="chips"><a class="pay" href="#apps">PayPal: apps</a><a class="pay" href="#hire">PayPal: consulting</a><a class="btn xmr-app" href="#monero">Pay with Monero</a><a class="chip" href="games/">Games ↗</a></div>
+      <div class="chips"><a class="pay" href="#apps">PayPal: apps</a><a class="pay" href="#hire">PayPal: consulting</a><a class="btn xmr-app" href="#monero">Pay with Monero</a><a class="btn" href="games/">Games ↗</a></div>
     </div>
   </section>
 
@@ -427,15 +436,15 @@
       </div>
     </div>
     <div class="grid3 listen">
-      <a class="card" href="https://www.mixcloud.com/DinoRingov/" target="_blank" rel="noopener noreferrer">
+      <a href="https://www.mixcloud.com/DinoRingov/" target="_blank" rel="noopener noreferrer">
         <img src="media/thumbs/mixcloud.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
         <div><h3>Mixcloud ↗</h3><em>Full DJ mixes</em></div>
       </a>
-      <a class="card" href="https://soundcloud.com/dino-ringov-342532007" target="_blank" rel="noopener noreferrer">
+      <a href="https://soundcloud.com/dino-ringov-342532007" target="_blank" rel="noopener noreferrer">
         <img src="media/thumbs/soundcloud.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
         <div><h3>SoundCloud ↗</h3><em>Tracks and reposts</em></div>
       </a>
-      <a class="card" href="https://open.spotify.com/user/31ercdslye23mspes3d7tsgtlfd4" target="_blank" rel="noopener noreferrer">
+      <a href="https://open.spotify.com/user/31ercdslye23mspes3d7tsgtlfd4" target="_blank" rel="noopener noreferrer">
         <img src="media/thumbs/spotify.webp" alt="" width="320" height="180" loading="lazy" decoding="async">
         <div><h3>Spotify ↗</h3><em>Dino Ringov</em></div>
       </a>
@@ -451,11 +460,16 @@
       </div>
       <a class="chip" href="https://ringovinc.myshopify.com" target="_blank" rel="noopener noreferrer">Open the shop ↗</a>
     </div>
-    <ol class="steps">
-      <li>Pick an app and tap <strong>Buy · $10</strong>, or <strong>Pay with Monero</strong>.</li>
-      <li>Pay with PayPal, or $10 worth of Monero — one payment, one app.</li>
-      <li>I e-mail the APK and install steps to your PayPal e-mail address (or the one you send me with a Monero payment), usually within a day.</li>
-    </ol>
+    <div class="strip sky" style="margin-bottom:1rem">
+      <div>
+        <h2 style="font-size:1.15rem">How buying works</h2>
+        <ol class="steps">
+          <li>Pick an app and tap <strong>Buy · $10</strong>, or <strong>Pay with Monero</strong>.</li>
+          <li>Pay with PayPal, or $10 worth of Monero — one payment, one app.</li>
+          <li>I e-mail the APK and install steps to your PayPal e-mail address (or the one you send me with a Monero payment), usually within a day.</li>
+        </ol>
+      </div>
+    </div>
     <div class="apps" id="apps-grid"></div>
     <dialog id="shots" aria-labelledby="shots-title">
       <div class="dlg-head">
@@ -477,7 +491,7 @@
     <div class="hire">
       <div>
         <h3>Consulting packages</h3>
-        <p class="muted">Fixed scope, timeline and price. Pay $10 with PayPal or <a href="#monero">Monero (XMR)</a>, or e-mail me first with questions. After paying, I e-mail you to arrange the work.</p>
+        <p class="muted" style="margin:.4rem 0 0">Fixed scope, timeline and price. Pay $10 with PayPal or <a href="#monero">Monero (XMR)</a>, or e-mail me first with questions. After paying, I e-mail you to arrange the work.</p>
         <div class="stack">
           <div class="card pkg">
             <h3>Linux sysadmin</h3>
@@ -561,10 +575,10 @@
           <li>AI Tools</li><li>Generative Video</li><li>Web Dev</li><li>Cloud</li>
         </ul>
         <div class="chips" style="margin-top:1.4rem">
-          <a class="chip" href="dinoringovtv/">DinoRingovTV app</a>
-          <a class="chip" href="games/">3 FPS games</a>
-          <a class="chip" href="games/snake.html">Snake game</a>
-          <a class="chip" href="https://github.com/dinoringov" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a class="btn" href="dinoringovtv/">DinoRingovTV app</a>
+          <a class="btn" href="games/">Browser games</a>
+          <a class="btn" href="games/snake.html">Snake game</a>
+          <a class="btn" href="https://github.com/dinoringov" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         </div>
       </div>
     </div>
@@ -665,7 +679,7 @@
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const $ = (id) => document.getElementById(id);
 
-  // Mixes: the YouTube player only loads when someone presses play.
+  // Mixes carousel: arrows and dots switch the mix; the YouTube player only loads on "Play it here".
   const videos = [
     { id: "dx-_Jcbs2T8", title: "Codify", detail: "50-minute tech house and minimal", length: "49:20" },
     { id: "9ndvdxiYTFc", title: "My Love", detail: "One-hour tech house and minimal", length: "58:56" },
@@ -673,18 +687,62 @@
     { id: "6H07c0g_Qc8", title: "Vinyl session", detail: "Minimal deep house groove", length: "2:12" }
   ];
   const allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
-  const box = $("screen-box"), facade = $("facade");
-  let current = videos[0], frame = null;
-  function play(v) {
-    if (!frame) {
-      frame = document.createElement("iframe");
-      frame.allow = allow; frame.allowFullscreen = true;
-      box.appendChild(frame); facade.remove();
-    }
+  const hero = $("hero"), dots = $("dots");
+  let cur = 0, frame = null, closer = null;
+  videos.forEach((v, k) => {
+    const d = document.createElement("button");
+    d.type = "button"; d.setAttribute("aria-label", "Mix " + (k + 1) + ": " + v.title);
+    d.addEventListener("click", () => show(k));
+    dots.appendChild(d);
+  });
+  function stop() {
+    if (frame) { frame.remove(); frame = null; }
+    if (closer) { closer.remove(); closer = null; }
+    hero.classList.remove("playing");
+  }
+  function show(k) {
+    stop();
+    cur = (k + videos.length) % videos.length;
+    const v = videos[cur];
+    $("hero-bg").src = "media/thumbs/" + v.id + "-lg.webp";
+    $("slide-count").textContent = "Mix " + (cur + 1) + " of " + videos.length;
+    $("slide-title").textContent = v.title;
+    $("slide-detail").textContent = v.detail + " · " + v.length;
+    $("play-btn").setAttribute("aria-label", "Play " + v.title + ", " + v.detail);
+    [...dots.children].forEach((d, i) => d.setAttribute("aria-current", i === cur ? "true" : "false"));
+  }
+  $("prev").addEventListener("click", () => show(cur - 1));
+  $("next").addEventListener("click", () => show(cur + 1));
+  $("play-btn").addEventListener("click", () => {
+    const v = videos[cur];
+    frame = document.createElement("iframe");
+    frame.className = "hero-frame"; frame.allow = allow; frame.allowFullscreen = true;
     frame.title = v.title + " — Dino Ringov DJ mix";
     frame.src = "https://www.youtube-nocookie.com/embed/" + v.id + "?rel=0&modestbranding=1&playsinline=1&autoplay=1";
-  }
-  facade.addEventListener("click", () => play(current));
+    closer = document.createElement("button");
+    closer.type = "button"; closer.className = "btn close-video"; closer.textContent = "Close video";
+    closer.addEventListener("click", () => { stop(); $("play-btn").focus(); });
+    hero.append(frame, closer);
+    hero.classList.add("playing");
+  });
+  show(0);
+
+  // Site search: jump to the first heading, card or answer that matches.
+  const form = $("site-search"), q = $("q");
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const term = q.value.trim().toLowerCase(); if (!term) return;
+    const pool = document.querySelectorAll("main h1, main h2, main h3, main .card, main .tile, main .spot, main details, main .circle, main .listen a");
+    let hit = null;
+    for (const el of pool) if (el.textContent.toLowerCase().includes(term)) { hit = el; break; }
+    if (!hit) { q.value = ""; q.placeholder = "No match for \"" + term + "\""; return; }
+    const box = hit.closest(".card, .tile, .spot, details, .circle, .listen a") || hit;
+    if (box.tagName === "DETAILS") box.open = true;
+    box.closest(".reveal")?.classList.add("in");
+    box.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" });
+    box.classList.remove("hit"); void box.offsetWidth; box.classList.add("hit");
+    q.placeholder = "Search mixes, apps and packages";
+  });
 
   // Android apps: a card each, a PayPal Buy link, and the real screenshots in a dialog.
   const apps = [
@@ -754,15 +812,6 @@
   }
   $("shots-close").addEventListener("click", () => dlg.close());
   dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
-
-  // Equalizer bars in the hero.
-  const eq = document.querySelector(".eq");
-  for (let k = 0; k < 28; k++) {
-    const i = document.createElement("i");
-    i.style.animationDelay = (-Math.random() * 1.1).toFixed(2) + "s";
-    i.style.animationDuration = (0.6 + Math.random() * 0.8).toFixed(2) + "s";
-    eq.appendChild(i);
-  }
 
   // Floating Subscribe button once the hero has scrolled away; sections fade in as they arrive.
   const floatSub = $("float-sub");
