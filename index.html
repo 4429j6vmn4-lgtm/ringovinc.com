@@ -233,6 +233,9 @@
   .xmr-addr { display: block; margin-top: .9rem; padding: .8rem 1rem; border: 1px solid var(--line-2); border-radius: 12px; font: 500 .82rem/1.5 ui-monospace, Consolas, monospace; word-break: break-all; user-select: all; }
   .xmr-note { margin-top: .9rem; font-size: .85rem; }
   .xmr-app { border-color: #ff6600; }
+  .nav a.nav-xmr { color: #ff8a3d; }
+  .xmr-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; margin-top: 1.4rem; border-color: #ff6600; }
+  .xmr-strip p { margin: .4rem 0 0; }
   .price { font: 700 2.2rem/1 var(--display); display: block; margin: .8rem 0 .2rem; }
   .price small { font: 500 .85rem var(--body); color: var(--muted); margin-left: .4rem; }
   .ticks { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: .45rem; }
@@ -287,6 +290,7 @@
       <a href="#apps">Apps</a>
       <a href="#hire">Hire</a>
       <a href="#faq">FAQ</a>
+      <a href="#monero" class="nav-xmr">Pay with Monero</a>
       <a href="extras.html">Extras</a>
     </nav>
     <a class="sub" href="https://www.youtube.com/@DinoRingovAI?sub_confirmation=1" target="_blank" rel="noopener noreferrer" data-cta="header">Subscribe</a>
@@ -396,7 +400,7 @@
       <div class="card">
         <h3>Android apps</h3>
         <span class="price">$10<small>each</small></span>
-        <p class="muted">Android apps, sold individually via PayPal. See the apps and buy.</p>
+        <p class="muted">Android apps, sold individually via PayPal or Monero. See the apps and buy.</p>
         <div class="chips" style="margin-top:1.2rem"><a class="chip" href="#apps">See apps ↗</a></div>
       </div>
       <div class="card">
@@ -405,6 +409,13 @@
         <p class="muted">Fixed scope, timeline and price. See the packages on the Hire page.</p>
         <div class="chips" style="margin-top:1.2rem"><a class="chip" href="#hire">See packages ↗</a></div>
       </div>
+    </div>
+    <div class="card xmr-strip">
+      <div>
+        <h3>Pay with Monero (XMR)</h3>
+        <p class="muted">Apps, consulting and games can be paid in Monero as well as PayPal.</p>
+      </div>
+      <div class="chips"><a class="pay" href="#monero">Pay with Monero</a><a class="chip" href="games/#monero">Games ↗</a></div>
     </div>
   </section>
 
