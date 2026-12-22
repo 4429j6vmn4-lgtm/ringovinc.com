@@ -1,2 +1,8 @@
-# ringovinc
-https://ringovinc.com
+# ringovinc.com
+
+Website of **Dino Ringov**, DJ and producer from Skopje: minimal, tech house and deep house.
+
+- ▶ YouTube: [@DinoRingovAI](https://www.youtube.com/@DinoRingovAI?sub_confirmation=1) (full mixes and weekly Shorts)
+- 🎧 Mixcloud: [DinoRingov](https://www.mixcloud.com/DinoRingov/)
+- 🟢 Spotify: [Dino Ringov](https://open.spotify.com/user/31ercdslye23mspes3d7tsgtlfd4)
+- 🌐 Live site: https://ringovinc.com/
