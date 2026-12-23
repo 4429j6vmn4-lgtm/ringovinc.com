@@ -216,13 +216,8 @@
   .ticks li::before { content: "✓"; color: #1f8a52; margin-right: .6rem; font-weight: 700; }
   .tags { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: .45rem; }
   .tags li { font-size: .8rem; font-weight: 500; background: #fff; border-radius: 999px; padding: .3rem .75rem; color: var(--navy); }
-  .xmr { margin-top: 1rem; background: #fff4ec; }
-  .xmr-addr { display: block; margin-top: .9rem; padding: .8rem 1rem; background: #fff; border: 1px solid #f3cfb4; border-radius: 12px; font: 500 .82rem/1.5 ui-monospace, Consolas, monospace; word-break: break-all; user-select: all; }
-  .xmr-note { margin-top: .9rem; font-size: .85rem; }
-  .btn.xmr-app { border-color: #e86a17; color: #b44c07; }
-  .btn.xmr-app:hover { background: #fff4ec; }
-  .xmr-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; margin-top: 1rem; background: linear-gradient(100deg, #fff8f3 0%, var(--peach) 100%); }
-  .xmr-strip p { margin: .4rem 0 0; }
+  .pay-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; margin-top: 1rem; background: linear-gradient(100deg, #fff8f3 0%, var(--peach) 100%); }
+  .pay-strip p { margin: .4rem 0 0; }
 
   /* FAQ */
   .faq { display: grid; gap: .6rem; max-width: 50rem; }
@@ -410,7 +405,7 @@
       <div class="card">
         <h3>Android apps</h3>
         <span class="price">$10<small>each</small></span>
-        <p class="muted">Android apps, sold individually via PayPal or Monero. See the apps and buy.</p>
+        <p class="muted">Android apps, sold individually via PayPal. See the apps and buy.</p>
         <div class="chips" style="margin-top:1.2rem"><a class="btn" href="#apps">See apps</a></div>
       </div>
       <div class="card">
@@ -420,12 +415,12 @@
         <div class="chips" style="margin-top:1.2rem"><a class="btn" href="#hire">See packages</a></div>
       </div>
     </div>
-    <div class="card xmr-strip" id="pay">
+    <div class="card pay-strip" id="pay">
       <div>
-        <h3>Pay with PayPal or Monero (XMR)</h3>
-        <p class="muted">Apps, consulting and games: pick an item and pay with PayPal, or send Monero.</p>
+        <h3>Pay with PayPal</h3>
+        <p class="muted">Apps, consulting and games: pick an item and pay with PayPal.</p>
       </div>
-      <div class="chips"><a class="pay" href="#apps">PayPal: apps</a><a class="pay" href="#hire">PayPal: consulting</a><a class="btn xmr-app" href="#monero">Pay with Monero</a><a class="btn" href="games/">Games ↗</a></div>
+      <div class="chips"><a class="pay" href="#apps">PayPal: apps</a><a class="pay" href="#hire">PayPal: consulting</a><a class="btn" href="games/">Games ↗</a></div>
     </div>
   </section>
 
@@ -462,7 +457,7 @@
       <div>
         <p class="label">Android apps · $10 each</p>
         <h2>Apps I built</h2>
-        <p class="muted">Pick an app, pay with PayPal or <a href="#monero">Monero (XMR)</a>, and I e-mail the APK with install steps. Usually within a day. Apps need Android 8 or newer, games Android 11 or newer. All games work offline, with no ads and no data collected.</p>
+        <p class="muted">Pick an app, pay with PayPal, and I e-mail the APK with install steps. Usually within a day. Apps need Android 8 or newer, games Android 11 or newer. All games work offline, with no ads and no data collected.</p>
       </div>
       <a class="chip" href="https://ringovinc.myshopify.com" target="_blank" rel="noopener noreferrer">Open the shop ↗</a>
     </div>
@@ -470,9 +465,9 @@
       <div>
         <h2 style="font-size:1.15rem">How buying works</h2>
         <ol class="steps">
-          <li>Pick an app and tap <strong>Buy · $10</strong>, or <strong>Pay with Monero</strong>.</li>
-          <li>Pay with PayPal, or $10 worth of Monero — one payment, one app.</li>
-          <li>I e-mail the APK and install steps to your PayPal e-mail address (or the one you send me with a Monero payment), usually within a day.</li>
+          <li>Pick an app and tap <strong>Buy · $10</strong>.</li>
+          <li>Pay with PayPal — one payment, one app.</li>
+          <li>I e-mail the APK and install steps to your PayPal e-mail address, usually within a day.</li>
         </ol>
       </div>
     </div>
@@ -497,7 +492,7 @@
     <div class="hire">
       <div>
         <h3>Consulting packages</h3>
-        <p class="muted" style="margin:.4rem 0 0">Fixed scope, timeline and price. Pay $10 with PayPal or <a href="#monero">Monero (XMR)</a>, or e-mail me first with questions. After paying, I e-mail you to arrange the work.</p>
+        <p class="muted" style="margin:.4rem 0 0">Fixed scope, timeline and price. Pay $10 with PayPal, or e-mail me first with questions. After paying, I e-mail you to arrange the work.</p>
         <div class="stack">
           <div class="card pkg">
             <h3>Linux sysadmin</h3>
@@ -511,7 +506,6 @@
             <div class="chips" style="margin-top:1.2rem">
               <a class="btn" href="mailto:dinoringov@gmail.com?subject=Package%20Linux%20sysadmin%20from%20ringovinc.com">E-mail to order</a>
               <a class="pay" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=U64LS73HTUZG4&amp;currency_code=USD&amp;amount=10.00&amp;no_shipping=1&amp;return=https%3A%2F%2Fringovinc.com%2Fthank-you.html&amp;cancel_return=https%3A%2F%2Fringovinc.com%2F%23hire&amp;item_name=Linux%20sysadmin%20%E2%80%94%20consulting%20package%20by%20Dino%20Ringov" target="_blank" rel="noopener noreferrer" aria-label="Pay for the Linux sysadmin package with PayPal, 10 US dollars">PayPal · $10</a>
-              <a class="btn xmr-app" href="#monero" data-xmr="Linux sysadmin (consulting package)">Monero</a>
             </div>
           </div>
           <div class="card pkg">
@@ -526,7 +520,6 @@
             <div class="chips" style="margin-top:1.2rem">
               <a class="btn" href="mailto:dinoringov@gmail.com?subject=Package%20Cloud%20and%20networking%20from%20ringovinc.com">E-mail to order</a>
               <a class="pay" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=U64LS73HTUZG4&amp;currency_code=USD&amp;amount=10.00&amp;no_shipping=1&amp;return=https%3A%2F%2Fringovinc.com%2Fthank-you.html&amp;cancel_return=https%3A%2F%2Fringovinc.com%2F%23hire&amp;item_name=Cloud%20and%20networking%20%E2%80%94%20consulting%20package%20by%20Dino%20Ringov" target="_blank" rel="noopener noreferrer" aria-label="Pay for the Cloud and networking package with PayPal, 10 US dollars">PayPal · $10</a>
-              <a class="btn xmr-app" href="#monero" data-xmr="Cloud and networking (consulting package)">Monero</a>
             </div>
           </div>
           <div class="card pkg">
@@ -541,7 +534,6 @@
             <div class="chips" style="margin-top:1.2rem">
               <a class="btn" href="mailto:dinoringov@gmail.com?subject=Package%20Web%20development%20from%20ringovinc.com">E-mail to order</a>
               <a class="pay" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=U64LS73HTUZG4&amp;currency_code=USD&amp;amount=10.00&amp;no_shipping=1&amp;return=https%3A%2F%2Fringovinc.com%2Fthank-you.html&amp;cancel_return=https%3A%2F%2Fringovinc.com%2F%23hire&amp;item_name=Web%20development%20%E2%80%94%20consulting%20package%20by%20Dino%20Ringov" target="_blank" rel="noopener noreferrer" aria-label="Pay for the Web development package with PayPal, 10 US dollars">PayPal · $10</a>
-              <a class="btn xmr-app" href="#monero" data-xmr="Web development (consulting package)">Monero</a>
             </div>
           </div>
           <div class="card pkg">
@@ -556,21 +548,8 @@
             <div class="chips" style="margin-top:1.2rem">
               <a class="btn" href="mailto:dinoringov@gmail.com?subject=Package%20AI%20tools%20and%20generative%20video%20from%20ringovinc.com">E-mail to order</a>
               <a class="pay" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=U64LS73HTUZG4&amp;currency_code=USD&amp;amount=10.00&amp;no_shipping=1&amp;return=https%3A%2F%2Fringovinc.com%2Fthank-you.html&amp;cancel_return=https%3A%2F%2Fringovinc.com%2F%23hire&amp;item_name=AI%20tools%20and%20generative%20video%20%E2%80%94%20consulting%20package%20by%20Dino%20Ringov" target="_blank" rel="noopener noreferrer" aria-label="Pay for the AI tools and generative video package with PayPal, 10 US dollars">PayPal · $10</a>
-              <a class="btn xmr-app" href="#monero" data-xmr="AI tools and generative video (consulting package)">Monero</a>
             </div>
           </div>
-        </div>
-        <div class="card xmr" id="monero">
-          <h3>Pay with Monero (XMR)</h3>
-          <p class="muted">Prefer crypto? Send Monero to this address: $10 worth for an Android app, or the agreed amount for a package. Then e-mail me what you bought, the transaction ID and where to send it, so I can match your payment.</p>
-          <p class="muted" id="xmr-for" hidden></p>
-          <code class="xmr-addr">47Ax9LSppZTCsJZdCXqFDRBWtQvn1ymkvHJYhZXAdvfGFK3ibXxFj7BCGDB5HTwVRxhpEdJh7iDSeEisNQde9y5LJsvVzqT</code>
-          <div class="chips" style="margin-top:1.2rem">
-            <a class="pay" id="xmr-pay" href="monero:47Ax9LSppZTCsJZdCXqFDRBWtQvn1ymkvHJYhZXAdvfGFK3ibXxFj7BCGDB5HTwVRxhpEdJh7iDSeEisNQde9y5LJsvVzqT?tx_description=ringovinc.com%20order" aria-label="Pay with Monero: opens your Monero wallet">Pay with Monero</a>
-            <button class="btn" type="button" id="xmr-copy">Copy address</button>
-            <a class="btn" id="xmr-mail" href="mailto:dinoringov@gmail.com?subject=Monero%20payment%20from%20ringovinc.com">E-mail payment details</a>
-          </div>
-          <p class="muted xmr-note">Check that the address in your wallet starts with <b>47Ax9L</b> and ends with <b>LJsvVzqT</b>. Monero payments can't be refunded automatically.</p>
         </div>
       </div>
       <div class="card">
@@ -612,7 +591,7 @@
       </details>
       <details>
         <summary>How do I pay?</summary>
-        <p>With PayPal or <a href="#monero">Monero (XMR)</a>. Apps are $10 USD each, paid once. Consulting packages are $10 USD.</p>
+        <p>With PayPal. Apps are $10 USD each, paid once. Consulting packages are $10 USD.</p>
       </details>
       <details>
         <summary>How do I hire you?</summary>
@@ -673,16 +652,6 @@
 </footer>
 
 <script>
-  // Monero: copy the address
-  (function () {
-    const b = document.getElementById("xmr-copy"); if (!b) return;
-    const addr = document.querySelector(".xmr-addr").textContent.trim();
-    b.addEventListener("click", async () => {
-      try { await navigator.clipboard.writeText(addr); }
-      catch (e) { const r = document.createRange(); r.selectNodeContents(document.querySelector(".xmr-addr")); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); document.execCommand("copy"); }
-      b.textContent = "Copied"; setTimeout(() => { b.textContent = "Copy address"; }, 2000);
-    });
-  })();
 (() => {
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const $ = (id) => document.getElementById(id);
@@ -782,30 +751,17 @@
     + "&return=" + encodeURIComponent("https://ringovinc.com/thank-you.html")
     + "&cancel_return=" + encodeURIComponent("https://ringovinc.com/#apps")
     + "&item_name=" + encodeURIComponent(a.name + " — Android app (APK) by Dino Ringov");
-  // Monero: point the shared Monero card (in Hire) at the app being bought
-  function xmrFor(item, price) {
-    const addr = document.querySelector(".xmr-addr").textContent.trim();
-    const f = $("xmr-for"); f.hidden = false; f.innerHTML = "Paying for <b></b>: send " + price + " worth of Monero.";
-    f.querySelector("b").textContent = item;
-    $("xmr-pay").href = "monero:" + addr + "?tx_description=" + encodeURIComponent(item + " - ringovinc.com");
-    $("xmr-mail").href = "mailto:dinoringov@gmail.com?subject=" + encodeURIComponent("Monero payment for " + item)
-      + "&body=" + encodeURIComponent("Item: " + item + "\nTransaction ID: \nSend it to (e-mail): \n");
-  }
-  for (const b of document.querySelectorAll("a[data-xmr]")) b.addEventListener("click", () => xmrFor(b.dataset.xmr, "$10"));
   const grid = $("apps-grid"), dlg = $("shots"), gallery = $("shots-gallery");
   for (const a of apps) {
     const c = document.createElement("article");
     c.className = "card app";
     c.innerHTML = '<header><img src="media/apps/' + a.icon + '.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><div><h3></h3><small></small></div></header><p></p>'
-      + '<div class="chips"><a class="pay" target="_blank" rel="noopener noreferrer">Buy · $10</a><button class="btn" type="button">See screens</button><a class="btn xmr-app" href="#monero">Pay with Monero</a></div>';
+      + '<div class="chips"><a class="pay" target="_blank" rel="noopener noreferrer">Buy · $10</a><button class="btn" type="button">See screens</button></div>';
     c.querySelector("h3").textContent = a.name;
     c.querySelector("small").textContent = a.kind;
     c.querySelector("p").textContent = a.tag;
     const buy = c.querySelector(".pay");
     buy.href = pay(a); buy.setAttribute("aria-label", "Buy " + a.name + " with PayPal for 10 US dollars");
-    const xmr = c.querySelector(".xmr-app");
-    xmr.setAttribute("aria-label", "Pay for " + a.name + " with Monero");
-    xmr.addEventListener("click", () => xmrFor(a.name + " (Android app)", "$10"));
     c.querySelector("button").addEventListener("click", () => {
       $("shots-title").textContent = a.name;
       gallery.innerHTML = "";

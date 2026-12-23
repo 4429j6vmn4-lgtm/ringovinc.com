@@ -60,14 +60,6 @@
   section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
   section.info p, section.info li { color: var(--muted); font-size: .95rem; }
   section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
-  .xmr { margin-top: 2.2rem; padding: 1.6rem; border: 1px solid var(--line-2); border-radius: 18px; background: var(--surface); --c: #ff6600; --ink: #1a0a00; }
-  .xmr h2 { font-size: clamp(1.4rem, 2.6vw, 1.9rem); }
-  .xmr p { color: var(--muted); max-width: 70ch; }
-  .xmr-addr { display: block; margin: 1rem 0 1.2rem; padding: .8rem 1rem; border: 1px solid var(--line-2); border-radius: 12px; font: 500 .85rem/1.5 ui-monospace, Consolas, monospace; word-break: break-all; user-select: all; color: var(--text); }
-  .xmr label { display: block; margin-bottom: 1rem; color: var(--muted); font-size: .95rem; }
-  .xmr select { margin-left: .4rem; padding: .45rem .7rem; border-radius: 10px; border: 1px solid var(--line-2); background: var(--bg); color: var(--text); font: inherit; }
-  .xmr .note { margin-top: 1rem; font-size: .88rem; }
-  .btn.xmr-pick { border-color: #ff6600; }
   button.btn { background: transparent; cursor: pointer; }
   .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
   .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
@@ -79,7 +71,7 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="../">Ringov Inc</a>
-    <nav aria-label="Site"><a href="../">Home</a><a href="#team">3D team shooters</a><a href="#shooters">Shooters</a><a href="#driving">Driving</a><a href="#monero">Pay with Monero</a><a href="#how">How buying works</a></nav>
+    <nav aria-label="Site"><a href="../">Home</a><a href="#team">3D team shooters</a><a href="#shooters">Shooters</a><a href="#driving">Driving</a><a href="#how">How buying works</a></nav>
   </div>
 </header>
 
@@ -342,19 +334,6 @@
     </article>
   </div>
 
-  <section class="xmr" id="monero" aria-labelledby="xmr-h">
-    <h2 id="xmr-h">Pay with Monero (XMR)</h2>
-    <p>Prefer crypto? Send $20 USD worth of Monero for the game you want to this address. Then e-mail me the game, the transaction ID and the e-mail address to send the ZIP to. I check the payment and e-mail the full game, usually within a day.</p>
-    <code class="xmr-addr">47Ax9LSppZTCsJZdCXqFDRBWtQvn1ymkvHJYhZXAdvfGFK3ibXxFj7BCGDB5HTwVRxhpEdJh7iDSeEisNQde9y5LJsvVzqT</code>
-    <label>Game <select id="xmr-game"></select></label>
-    <div class="chips">
-      <a class="pay" id="xmr-pay" href="monero:47Ax9LSppZTCsJZdCXqFDRBWtQvn1ymkvHJYhZXAdvfGFK3ibXxFj7BCGDB5HTwVRxhpEdJh7iDSeEisNQde9y5LJsvVzqT?tx_description=Ringov%20Inc%20game" aria-label="Pay with Monero: opens your Monero wallet">Open in Monero wallet</a>
-      <button class="btn" type="button" id="xmr-copy">Copy address</button>
-      <a class="btn" id="xmr-mail" href="mailto:dinoringov@gmail.com?subject=Monero%20payment%20for%20a%20Ringov%20Inc%20game">E-mail payment details</a>
-    </div>
-    <p class="note">Check that the address in your wallet starts with <b>47Ax9L</b> and ends with <b>LJsvVzqT</b>. Monero payments can't be refunded automatically, so write to me first if you're unsure.</p>
-  </section>
-
   <section class="info" id="how">
     <div>
       <h3>How buying works</h3>
@@ -409,38 +388,10 @@
   }
   if (BUY.provider === "paypal") {
     document.querySelector("#how-steps").innerHTML =
-      "<li>Pay $20 USD with PayPal, or $20 worth of <a href=\"#monero\">Monero (XMR)</a>, for the game you want.</li>" +
-      "<li>I e-mail the full game ZIP to your PayPal e-mail address (or the one you send me with a Monero payment), usually within a day.</li>" +
+      "<li>Pay $20 USD with PayPal for the game you want.</li>" +
+      "<li>I e-mail the full game ZIP to your PayPal e-mail address, usually within a day.</li>" +
       "<li>Unzip it and open index.html in Chrome, Edge or Firefox.</li>";
   }
-
-  /* Monero: a "Pay with Monero" button on every card, one shared address below */
-  (function () {
-    const ADDR = document.querySelector(".xmr-addr").textContent.trim();
-    const sel = document.getElementById("xmr-game"), pay = document.getElementById("xmr-pay"), mail = document.getElementById("xmr-mail");
-    const games = [...document.querySelectorAll("a.pay[data-game]")].map((a) => ({ id: a.dataset.game, title: a.dataset.title, chips: a.parentNode }));
-    for (const g of games) {
-      sel.add(new Option(g.title, g.id));
-      const b = document.createElement("a");
-      b.className = "btn xmr-pick"; b.href = "#monero"; b.textContent = "Pay with Monero";
-      b.setAttribute("aria-label", "Pay for " + g.title + " with Monero");
-      b.addEventListener("click", () => { sel.value = g.id; update(); });
-      g.chips.appendChild(b);
-    }
-    function update() {
-      const g = games.find((x) => x.id === sel.value) || games[0];
-      pay.href = "monero:" + ADDR + "?tx_description=" + encodeURIComponent(g.title + " - Ringov Inc");
-      mail.href = "mailto:dinoringov@gmail.com?subject=" + encodeURIComponent("Monero payment for " + g.title)
-        + "&body=" + encodeURIComponent("Game: " + g.title + "\nTransaction ID: \nSend the ZIP to: \n");
-    }
-    sel.addEventListener("change", update); update();
-    document.getElementById("xmr-copy").addEventListener("click", async (e) => {
-      const b = e.currentTarget;
-      try { await navigator.clipboard.writeText(ADDR); }
-      catch (err) { const r = document.createRange(); r.selectNodeContents(document.querySelector(".xmr-addr")); getSelection().removeAllRanges(); getSelection().addRange(r); document.execCommand("copy"); }
-      b.textContent = "Copied"; setTimeout(() => { b.textContent = "Copy address"; }, 2000);
-    });
-  })();
 </script>
 </body>
 </html>
