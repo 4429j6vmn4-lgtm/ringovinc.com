@@ -574,7 +574,7 @@
       const bests = levels.map((L, i) => b.best && b.best[i] != null ? L.name + ' ' + (cfg.mode === 'courier' ? fmt(b.best[i]) + ' left' : fmt(b.best[i])) : '').filter(Boolean).join(' · ');
       screen('<p class="kicker">Ringov Inc · ' + (demo ? 'Free demo' : 'Full game') + '</p><h1>' + cfg.title + '</h1><p class="tag">' + cfg.tagline + '</p>' +
         '<p class="story">' + cfg.story + '</p>' + controls() +
-        (demo ? '<p class="demo">This demo has ' + (cfg.unit || 'track').toLowerCase() + ' 1 of ' + cfg.fullLevels + '. The full game is $20 USD on <a href="../../#' + cfg.id + '">ringovinc.com/games</a>.</p>' : '') +
+        (demo ? '<p class="demo">This demo has ' + (cfg.unit || 'track').toLowerCase() + ' 1 of ' + cfg.fullLevels + '. The full game is $10 USD on <a href="../../#' + cfg.id + '">ringovinc.com/games</a>.</p>' : '') +
         (bests ? '<p class="best">Best: ' + bests + '</p>' : ''), btns);
     }
     function begin(li) {
@@ -614,8 +614,8 @@
         screen('<p class="kicker">' + (cfg.unit || 'Track') + ' ' + next + ' complete</p><h2>' + L.name + '</h2>' + s + (L.outro ? '<p class="story">' + L.outro + '</p>' : ''),
           [{ label: 'Next: ' + levels[next].name, primary: true, fn: () => begin(next) }, { label: 'Again', fn: () => begin(li) }, { label: 'Main menu', fn: menu }]);
       } else if (demo) {
-        screen('<p class="kicker">Demo complete</p><h2>' + cfg.title + '</h2>' + s + '<p class="story">' + (cfg.demoEnd || '') + ' The full game has ' + cfg.fullLevels + ' ' + (cfg.unit || 'track').toLowerCase() + 's and runs offline. $20 USD.</p>',
-          [{ label: 'Get the full game · $20', primary: true, href: '../../#' + cfg.id }, { label: 'Play again', fn: () => begin(0) }]);
+        screen('<p class="kicker">Demo complete</p><h2>' + cfg.title + '</h2>' + s + '<p class="story">' + (cfg.demoEnd || '') + ' The full game has ' + cfg.fullLevels + ' ' + (cfg.unit || 'track').toLowerCase() + 's and runs offline. $10 USD.</p>',
+          [{ label: 'Get the full game · $10', primary: true, href: '../../#' + cfg.id }, { label: 'Play again', fn: () => begin(0) }]);
       } else {
         screen('<p class="kicker">You win</p><h2>' + cfg.title + '</h2>' + s + '<p class="story">' + cfg.ending + '</p>', [{ label: 'Play again', primary: true, fn: () => begin(0) }, { label: 'Main menu', fn: menu }]);
       }

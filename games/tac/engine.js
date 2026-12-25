@@ -947,7 +947,7 @@
       for (let i = 1; i < levels.length && i <= b.level; i++) btns.push({ label: 'Map ' + (i + 1) + ': ' + levels[i].name, fn: () => begin(i) });
       btns.push({ label: audio.muted ? 'Sound: off' : 'Sound: on', fn: () => { audio.setMuted(!audio.muted); menu(); } });
       screen('<p class="kicker">Ringov Inc · ' + (demo ? 'Free demo' : 'Full game') + '</p><h1>' + cfg.title + '</h1><p class="tag">' + cfg.tagline + '</p><p class="story">' + cfg.story + '</p>' + controls() +
-        (demo ? '<p class="demo">This demo has map 1 of ' + cfg.fullLevels + '. The full game is $20 USD on <a href="../../#' + cfg.id + '">ringovinc.com/games</a>.</p>' : ''), btns);
+        (demo ? '<p class="demo">This demo has map 1 of ' + cfg.fullLevels + '. The full game is $10 USD on <a href="../../#' + cfg.id + '">ringovinc.com/games</a>.</p>' : ''), btns);
     }
     function begin(li) { audio.init(); newMatch(li); hideScreen(); state = 'play'; lock(); }
     function lock() { if (cv.requestPointerLock) { try { const r = cv.requestPointerLock(); if (r && r.catch) r.catch(() => {}); } catch (e) { /* not allowed */ } } }
@@ -968,7 +968,7 @@
       if (!won) return screen('<p class="kicker">' + G.L.name + '</p><h2>' + (mode === 'ladder' ? G.ffWin.name + ' took the ladder' : 'Match lost') + '</h2>' + stats + '<p class="story">' + (cfg.loseTip || 'Buy armor, stick with your team and aim for the head.') + '</p>', [{ label: 'Play the map again', primary: true, fn: () => begin(li) }, { label: 'Main menu', fn: menu }]);
       saveLevel(next);
       if (next < levels.length) screen('<p class="kicker">Map ' + next + ' won</p><h2>' + G.L.name + '</h2>' + stats + (G.L.outro ? '<p class="story">' + G.L.outro + '</p>' : ''), [{ label: 'Next: ' + levels[next].name, primary: true, fn: () => begin(next) }, { label: 'Main menu', fn: menu }]);
-      else if (demo) screen('<p class="kicker">Demo complete</p><h2>' + cfg.title + '</h2>' + stats + '<p class="story">' + cfg.demoEnd + ' The full game has ' + cfg.fullLevels + ' maps and runs offline. $20 USD.</p>', [{ label: 'Get the full game · $20', primary: true, href: '../../#' + cfg.id }, { label: 'Play again', fn: () => begin(0) }]);
+      else if (demo) screen('<p class="kicker">Demo complete</p><h2>' + cfg.title + '</h2>' + stats + '<p class="story">' + cfg.demoEnd + ' The full game has ' + cfg.fullLevels + ' maps and runs offline. $10 USD.</p>', [{ label: 'Get the full game · $10', primary: true, href: '../../#' + cfg.id }, { label: 'Play again', fn: () => begin(0) }]);
       else screen('<p class="kicker">You win</p><h2>' + cfg.title + '</h2>' + stats + '<p class="story">' + cfg.ending + '</p>', [{ label: 'Play again', primary: true, fn: () => begin(0) }, { label: 'Main menu', fn: menu }]);
       audio.play(SND.win);
     }

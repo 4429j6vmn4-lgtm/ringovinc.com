@@ -431,7 +431,7 @@
       screen('<p class="kicker">Ringov Inc · ' + (demo ? 'Free demo' : 'Full game') + '</p><h1>' + cfg.title + '</h1><p class="tag">' + cfg.tagline + '</p>' +
         '<p class="story">' + cfg.story + '</p>' +
         '<p class="controls"><b>W A S D</b> move · <b>Mouse</b> aim · <b>Click</b> ' + cfg.weapon.verb + ' · <b>E</b> open / use · <b>Shift</b> run · <b>M</b> map · <b>Esc</b> pause' + (cfg.extraControls || '') + '</p>' +
-        (demo ? '<p class="demo">This demo has level 1 of ' + cfg.fullLevels + '. The full game is $20 USD on <a href="../../">ringovinc.com/games</a>.</p>' : '') +
+        (demo ? '<p class="demo">This demo has level 1 of ' + cfg.fullLevels + '. The full game is $10 USD on <a href="../../">ringovinc.com/games</a>.</p>' : '') +
         (b.score ? '<p class="best">Best score ' + b.score + '</p>' : ''), btns);
     }
     function begin(li) { audio.init(); load(li, false); play(); if (cfg.hooks && cfg.hooks.music) cfg.hooks.music(api, true); }
@@ -462,8 +462,8 @@
           [{ label: 'Next: ' + levels[next].name, primary: true, fn: () => { load(next, true); play(); } }, { label: 'Main menu', fn: menu }]);
       } else if (demo) {
         if (cfg.hooks && cfg.hooks.music) cfg.hooks.music(api, false);
-        screen('<p class="kicker">Demo complete</p><h2>' + cfg.title + '</h2>' + stats + '<p class="story">' + (cfg.demoEnd || '') + ' The full game has ' + cfg.fullLevels + ' levels and runs offline. $20 USD.</p>',
-          [{ label: 'Get the full game · $20', primary: true, href: '../../#' + cfg.id }, { label: 'Play again', fn: () => begin(0) }]);
+        screen('<p class="kicker">Demo complete</p><h2>' + cfg.title + '</h2>' + stats + '<p class="story">' + (cfg.demoEnd || '') + ' The full game has ' + cfg.fullLevels + ' levels and runs offline. $10 USD.</p>',
+          [{ label: 'Get the full game · $10', primary: true, href: '../../#' + cfg.id }, { label: 'Play again', fn: () => begin(0) }]);
       } else {
         if (cfg.hooks && cfg.hooks.music) cfg.hooks.music(api, false);
         screen('<p class="kicker">You win</p><h2>' + cfg.title + '</h2>' + stats + '<p class="story">' + cfg.ending + '</p>', [{ label: 'Play again', primary: true, fn: () => begin(0) }, { label: 'Main menu', fn: menu }]);
