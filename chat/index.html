@@ -86,7 +86,7 @@
     </form>
   </section>
 
-  <p class="muted small">The first start downloads the model from Hugging Face, from a few hundred MB to several GB, so use Wi-Fi. Your browser usually keeps it for next time. Speed depends on your graphics chip: on an ordinary laptop an answer can take 10 seconds or more. Small models make mistakes: check anything important. Each model has its own licence from its maker (Meta, Alibaba, Google, Microsoft, Mistral and others).</p>
+  <p class="muted small">The first start downloads the model from Hugging Face, from a few hundred MB to several GB, so use Wi-Fi. Your browser usually keeps it for next time. Speed depends on your graphics chip, and larger models are slower. Small models make mistakes: check anything important. Each model has its own licence from its maker (Meta, Alibaba, Google, Microsoft, Mistral and others).</p>
   <p><button id="wipe" class="quiet" type="button">Delete downloaded models</button></p>
 </main>
 <footer><div class="wrap muted small">Ringov Inc · <a href="mailto:dinoringov@gmail.com">dinoringov@gmail.com</a> · Chat engine: <a href="https://github.com/mlc-ai/web-llm">WebLLM</a> (<a href="LICENSE-web-llm.txt">Apache 2.0</a>)</div></footer>
@@ -148,14 +148,20 @@ async function load() {
     if (!engine) engine = new lib.WebWorkerMLCEngine(new Worker("worker.js", { type: "module" }), {
       initProgressCallback: (p) => { $("bar").value = p.progress; status(p.text); },
     });
-    await engine.reload(id);
+    // Storing big files can fail once; a second try goes on from what is already saved.
+    await engine.reload(id).catch((e) => { console.warn(e); return engine.reload(id); });
+    // The first answer makes the graphics chip prepare the model, so do that before saying "ready".
+    status("Preparing the model on your graphics chip. This can take a minute the first time…");
+    $("bar").removeAttribute("value");
+    await engine.chat.completions.create({ messages: [{ role: "user", content: "Hi" }], max_tokens: 3 });
+    await engine.resetChat();
     loaded = id;
     status(base(id) + " is ready.");
     $("chat").hidden = false; $("send").disabled = false; $("text").focus();
   } catch (e) {
     console.error(e);
     loaded = "";
-    status("This model could not start: " + (e && e.message || e) + " Try a smaller one, or check your connection.");
+    status("This model could not start: " + (e && e.message || e) + " Try a smaller model, or check your connection and free storage space.");
   }
   $("bar").hidden = true;
   $("load").disabled = $("model").disabled = $("wipe").disabled = false;
