@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Chat — free open models in your browser | Ringov Inc</title>
+<meta name="description" content="Free AI (artificial intelligence) chatbot by Ringov Inc. Choose an open model such as Llama, Qwen, Gemma, Phi or Mistral. It runs on your own device, no account needed.">
+<link rel="canonical" href="https://ringovinc.com/chat/">
+<meta name="theme-color" content="#08080b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Ringov Inc AI Chat: open models in your browser">
+<meta property="og:description" content="Free AI chatbot. The model runs on your own device, no account needed.">
+<meta property="og:url" content="https://ringovinc.com/chat/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(52rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  h1 { font: 700 clamp(2rem, 5vw, 3.2rem)/1.05 var(--display); letter-spacing: -.02em; margin: 2.5rem 0 .8rem; }
+  .muted { color: var(--muted); }
+  .lead { margin: 0 0 1.6rem; max-width: 40rem; }
+  .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 1.2rem; margin-bottom: 1rem; }
+  label { display: block; font-weight: 600; margin-bottom: .4rem; }
+  .row { display: flex; gap: .7rem; flex-wrap: wrap; }
+  select, textarea { flex: 1 1 16rem; min-width: 0; background: var(--bg); color: var(--text); border: 1px solid var(--line-2); border-radius: 10px; padding: .7rem .8rem; font: inherit; }
+  textarea { resize: vertical; min-height: 3.2rem; }
+  button { background: var(--accent); color: #14040b; border: 0; border-radius: 10px; padding: .7rem 1.2rem; font: 600 1rem/1.2 var(--body); cursor: pointer; }
+  button.quiet { background: transparent; color: var(--text); border: 1px solid var(--line-2); }
+  button:disabled { opacity: .45; cursor: default; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  progress { width: 100%; height: .6rem; margin-top: .9rem; accent-color: var(--accent); }
+  #status { margin: .7rem 0 0; font-size: .93rem; overflow-wrap: anywhere; }
+  #log { display: flex; flex-direction: column; gap: .9rem; min-height: 8rem; max-height: 60vh; overflow-y: auto; margin-bottom: 1rem; }
+  .msg { max-width: 88%; padding: .75rem 1rem; border-radius: 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .user { align-self: flex-end; background: #3a1226; }
+  .bot { align-self: flex-start; background: #1b1b24; }
+  .small { font-size: .87rem; }
+  footer { border-top: 1px solid var(--line); margin-top: 2rem; padding: 1.5rem 0 3rem; }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../">Ringov Inc</a>
+  <nav aria-label="Site"><a href="../">Home</a><a href="../games/">Games</a></nav>
+</div></header>
+<main class="wrap">
+  <h1>AI Chat</h1>
+  <p class="lead muted">Pick an open AI (artificial intelligence) model and chat with it for free. The model runs on your own device: your messages are not sent to us, and you need no account.</p>
+
+  <section class="panel" aria-label="Model">
+    <label for="model">Model</label>
+    <div class="row">
+      <select id="model" disabled><option>Loading the list…</option></select>
+      <button id="load" disabled>Start</button>
+    </div>
+    <progress id="bar" max="1" value="0" hidden aria-label="Download progress"></progress>
+    <p id="status" class="muted" role="status">Checking your browser…</p>
+  </section>
+
+  <section class="panel" id="chat" aria-label="Chat" hidden>
+    <div id="log" role="log" tabindex="0" aria-label="Messages"></div>
+    <form id="form">
+      <label for="text">Your message</label>
+      <div class="row">
+        <textarea id="text" rows="2" maxlength="4000"></textarea>
+        <button id="send">Send</button>
+        <button id="stop" type="button" class="quiet" hidden>Stop</button>
+        <button id="clear" type="button" class="quiet">New chat</button>
+      </div>
+    </form>
+  </section>
+
+  <p class="muted small">The first start downloads the model from Hugging Face, from a few hundred MB to several GB, so use Wi-Fi. Your browser usually keeps it for next time. Speed depends on your graphics chip: on an ordinary laptop an answer can take 10 seconds or more. Small models make mistakes: check anything important. Each model has its own licence from its maker (Meta, Alibaba, Google, Microsoft, Mistral and others).</p>
+  <p><button id="wipe" class="quiet" type="button">Delete downloaded models</button></p>
+</main>
+<footer><div class="wrap muted small">Ringov Inc · <a href="mailto:dinoringov@gmail.com">dinoringov@gmail.com</a> · Chat engine: <a href="https://github.com/mlc-ai/web-llm">WebLLM</a> (<a href="LICENSE-web-llm.txt">Apache 2.0</a>)</div></footer>
+
+<script type="module">
+const $ = (id) => document.getElementById(id);
+const status = (t) => { $("status").textContent = t; };
+const SYSTEM = "You are a friendly, helpful assistant on ringovinc.com, the website of Dino Ringov, a DJ, producer and software developer from Skopje. Answer briefly and clearly, in the user's language. If you do not know something, say so. For orders or questions about the site, tell people to e-mail dinoringov@gmail.com.";
+const PICKS = [
+  ["LFM2.5-350M", "smallest, for phones"],
+  ["Qwen2.5-0.5B-Instruct", "small and quick"],
+  ["gemma3-1b-it", "small, good all-round"],
+  ["Llama-3.2-1B-Instruct", "small, good all-round"],
+  ["Qwen3.5-2B", "better answers"],
+  ["Llama-3.2-3B-Instruct", "better answers"],
+  ["Qwen2.5-Coder-3B-Instruct", "for code"],
+  ["Phi-4-mini-instruct", "strong, needs a good graphics card"],
+  ["Mistral-7B-Instruct-v0.3", "large, needs a strong graphics card"],
+];
+let lib, engine, loaded = "", busy = false, history = [];
+
+const base = (id) => id.replace(/-q4f(16|32)_1.*$/, "").replace(/-q0f(16|32).*$/, "");
+const gb = (mb) => mb < 1000 ? Math.round(mb / 50) * 50 + " MB" : (mb / 1000).toFixed(1) + " GB";
+
+async function init() {
+  const adapter = navigator.gpu && await navigator.gpu.requestAdapter().catch(() => null);
+  if (!adapter) {
+    $("model").replaceChildren(new Option("Not available on this browser"));
+    status("This chat needs WebGPU, which this browser or device does not offer. Try the latest Chrome or Edge on a computer.");
+    return;
+  }
+  lib = await import("./web-llm-0.2.89.js");
+  const f16 = adapter.features.has("shader-f16");
+  const tag = f16 ? "-q4f16_1" : "-q4f32_1";
+  // One entry per model: the build that suits this device, chat models only.
+  const all = new Map();
+  for (const m of lib.prebuiltAppConfig.model_list) {
+    if (!m.model_id.includes(tag) || m.model_type || /-Base-/.test(m.model_id) || /-1k$/.test(m.model_id)) continue;
+    if (!all.has(base(m.model_id))) all.set(base(m.model_id), m);
+  }
+  const option = (m, note) => new Option(base(m.model_id) + (note ? " – " + note : "") + " (" + gb(m.vram_required_MB) + " memory)", m.model_id);
+  const top = document.createElement("optgroup"); top.label = "Recommended";
+  for (const [name, note] of PICKS) if (all.has(name)) top.append(option(all.get(name), note));
+  const rest = document.createElement("optgroup"); rest.label = "All " + all.size + " models";
+  [...all.values()].sort((a, b) => a.vram_required_MB - b.vram_required_MB).forEach((m) => rest.append(option(m)));
+  $("model").replaceChildren(top, rest);
+  const start = all.get("Llama-3.2-1B-Instruct");
+  if (start && !/Mobi|Android/i.test(navigator.userAgent)) $("model").value = start.model_id;
+  $("model").disabled = $("load").disabled = false;
+  status("Choose a model and press Start.");
+}
+
+async function load() {
+  const id = $("model").value;
+  $("load").disabled = $("model").disabled = $("send").disabled = $("wipe").disabled = true;
+  $("bar").hidden = false; $("bar").value = 0;
+  try {
+    status("Starting…");
+    if (!engine) engine = new lib.WebWorkerMLCEngine(new Worker("worker.js", { type: "module" }), {
+      initProgressCallback: (p) => { $("bar").value = p.progress; status(p.text); },
+    });
+    await engine.reload(id);
+    loaded = id;
+    status(base(id) + " is ready.");
+    $("chat").hidden = false; $("send").disabled = false; $("text").focus();
+  } catch (e) {
+    console.error(e);
+    loaded = "";
+    status("This model could not start: " + (e && e.message || e) + " Try a smaller one, or check your connection.");
+  }
+  $("bar").hidden = true;
+  $("load").disabled = $("model").disabled = $("wipe").disabled = false;
+}
+
+function bubble(who, text) {
+  const d = document.createElement("div");
+  d.className = "msg " + who; d.textContent = text;
+  $("log").append(d); $("log").scrollTop = $("log").scrollHeight;
+  return d;
+}
+// Some models write their reasoning first; show only the answer.
+const answer = (t) => t.replace(/<think>[\s\S]*?(<\/think>|$)/g, "").trimStart();
+
+async function send() {
+  const text = $("text").value.trim();
+  if (!text || busy || !loaded) return;
+  busy = true; $("text").value = "";
+  $("send").disabled = $("load").disabled = $("clear").disabled = $("wipe").disabled = true; $("stop").hidden = false;
+  bubble("user", text); history.push({ role: "user", content: text });
+  const out = bubble("bot", "…"); let full = "";
+  try {
+    const stream = await engine.chat.completions.create({
+      messages: [{ role: "system", content: SYSTEM }, ...history.slice(-9)],
+      stream: true, temperature: 0.6, max_tokens: 900,
+      ...(/^Qwen3/.test(loaded) ? { extra_body: { enable_thinking: false } } : {}),
+    });
+    for await (const part of stream) {
+      full += part.choices[0]?.delta?.content || "";
+      const log = $("log"), low = log.scrollHeight - log.scrollTop - log.clientHeight < 60;
+      out.textContent = answer(full) || (full ? "Thinking…" : "…");
+      if (low) log.scrollTop = log.scrollHeight;
+    }
+    out.textContent = answer(full) || "No answer came back. Try asking in another way.";
+    history.push({ role: "assistant", content: answer(full) || "(no answer)" });
+  } catch (e) {
+    console.error(e); history.pop();
+    out.textContent = "Something went wrong: " + (e && e.message || e) + " Press New chat, or start the model again.";
+  }
+  busy = false; $("stop").hidden = true;
+  $("send").disabled = $("load").disabled = $("clear").disabled = $("wipe").disabled = false; $("text").focus();
+}
+
+$("load").onclick = load;
+$("form").onsubmit = (e) => { e.preventDefault(); send(); };
+$("text").onkeydown = (e) => { if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); send(); } };
+$("stop").onclick = () => engine.interruptGenerate();
+$("clear").onclick = () => { history = []; $("log").replaceChildren(); $("text").focus(); };
+$("wipe").onclick = async () => {
+  let n = 0;
+  for (const k of await caches.keys()) if (k.startsWith("webllm/")) { await caches.delete(k); n++; }
+  status(n ? "Downloaded models were deleted from this browser." : "No downloaded models were found in this browser.");
+};
+init().catch((e) => { console.error(e); status("The chat could not start: " + (e && e.message || e)); });
+</script>
+</body>
+</html>
