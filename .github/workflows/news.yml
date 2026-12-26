@@ -1,0 +1,33 @@
+name: Refresh headlines
+
+# Fetches the headlines for extras.html and keeps them in the "news" branch,
+# so the site itself is not redeployed every half hour.
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news
+  cancel-in-progress: true
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: node scripts/news.mjs "$RUNNER_TEMP/news.json"
+      - name: Publish to the news branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan news-tmp
+          git rm -rfq .
+          cp "$RUNNER_TEMP/news.json" news.json
+          git add news.json
+          git commit -qm "Headlines"
+          git push -f origin HEAD:refs/heads/news
