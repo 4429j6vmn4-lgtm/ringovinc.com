@@ -31,7 +31,7 @@ async function headlines(feed) {
     const title = tag(block, feed.title);
     const link = tag(block, feed.link);
     const date = Date.parse(tag(block, feed.date)) || 0;
-    if (title && /^https?:\/\//.test(link) && !/\/video\//.test(link) && !items.some((i) => i.title === title)) items.push({ title, link, date });
+    if (title && /^https?:\/\//.test(link) && !/\/(video|cnn-underscored)\//.test(link) && !items.some((i) => i.title === title)) items.push({ title, link, date });
   }
   items.sort((a, b) => b.date - a.date);
   return items.slice(0, max).map(({ title, link }) => ({ title, link }));
