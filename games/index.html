@@ -368,30 +368,18 @@
 <footer><div class="wrap">© Ringov Inc · <a href="../">ringovinc.com</a></div></footer>
 
 <script>
-  /* Buy links. One place to set the payment provider. The $10 product and price live in the
+  /* Buy links. The $10 product and price live in the
      provider's own account; this page only links to it. */
   const BUY = {
-    provider: "links",
-    paypal: (id, title) => "https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=U64LS73HTUZG4&currency_code=USD&amount=10.00&no_shipping=1"
-      + "&return=" + encodeURIComponent("https://ringovinc.com/thank-you.html")
-      + "&cancel_return=" + encodeURIComponent("https://ringovinc.com/games/#" + id)
-      + "&item_name=" + encodeURIComponent(title + " — full game (ZIP) by Ringov Inc"),
-    // For Stripe Payment Links, Gumroad or Lemon Squeezy: paste each product's checkout URL here and set provider: "links".
+    // One Gumroad product page per game.
     links: { rimewatch: "https://dinoquest560.gumroad.com/l/rimewatch-station", bassline: "https://dinoquest560.gumroad.com/l/bassline-breach", gearbloom: "https://dinoquest560.gumroad.com/l/gearbloom", parcel: "https://dinoquest560.gumroad.com/l/night-parcel", dustline: "https://dinoquest560.gumroad.com/l/dustline-rally", saltwind: "https://dinoquest560.gumroad.com/l/saltwind-gp", sunspire: "https://dinoquest560.gumroad.com/l/sunspire-siege", coralhold: "https://dinoquest560.gumroad.com/l/coralhold-rescue", arcfall: "https://dinoquest560.gumroad.com/l/arcfall-arena" }
   };
-  const providerName = { paypal: "PayPal", links: "card on Gumroad" };
   for (const a of document.querySelectorAll("a.pay[data-game]")) {
     const id = a.dataset.game, title = a.dataset.title;
-    const url = BUY.provider === "paypal" ? BUY.paypal(id, title) : BUY.links[id];
+    const url = BUY.links[id];
     if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer"; }
     else a.setAttribute("aria-disabled", "true");
-    a.setAttribute("aria-label", "Buy " + title + " for 10 US dollars" + (providerName[BUY.provider] ? " with " + providerName[BUY.provider] : ""));
-  }
-  if (BUY.provider === "paypal") {
-    document.querySelector("#how-steps").innerHTML =
-      "<li>Pay $10 USD with PayPal for the game you want.</li>" +
-      "<li>I e-mail the full game ZIP to your PayPal e-mail address, usually within a day.</li>" +
-      "<li>Unzip it and open index.html in Chrome, Edge or Firefox.</li>";
+    a.setAttribute("aria-label", "Buy " + title + " for 10 US dollars with card on Gumroad");
   }
 </script>
 </body>

@@ -255,7 +255,6 @@
     .hit { animation: none; outline: 3px solid var(--sky-2); }
     * { transition: none !important; }
   }
-a.pay{display:none!important}
 </style>
 </head>
 <body>
@@ -530,7 +529,6 @@ a.pay{display:none!important}
             <p class="muted">Timeline: within 1 day. Fixed scope and price.</p>
             <div class="chips" style="margin-top:1.2rem">
               <a class="btn" href="mailto:dinoringov@gmail.com?subject=Package%20Linux%20sysadmin%20from%20ringovinc.com">E-mail to order</a>
-              <a class="pay" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=U64LS73HTUZG4&amp;currency_code=USD&amp;amount=10.00&amp;no_shipping=1&amp;return=https%3A%2F%2Fringovinc.com%2Fthank-you.html&amp;cancel_return=https%3A%2F%2Fringovinc.com%2F%23hire&amp;item_name=Linux%20sysadmin%20%E2%80%94%20consulting%20package%20by%20Dino%20Ringov" target="_blank" rel="noopener noreferrer" aria-label="Pay for the Linux sysadmin package with PayPal, 10 US dollars">PayPal · $10</a>
             </div>
           </div>
           <div class="card pkg">
@@ -544,7 +542,6 @@ a.pay{display:none!important}
             <p class="muted">Timeline: within 2 days. Fixed scope and price.</p>
             <div class="chips" style="margin-top:1.2rem">
               <a class="btn" href="mailto:dinoringov@gmail.com?subject=Package%20Cloud%20and%20networking%20from%20ringovinc.com">E-mail to order</a>
-              <a class="pay" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=U64LS73HTUZG4&amp;currency_code=USD&amp;amount=10.00&amp;no_shipping=1&amp;return=https%3A%2F%2Fringovinc.com%2Fthank-you.html&amp;cancel_return=https%3A%2F%2Fringovinc.com%2F%23hire&amp;item_name=Cloud%20and%20networking%20%E2%80%94%20consulting%20package%20by%20Dino%20Ringov" target="_blank" rel="noopener noreferrer" aria-label="Pay for the Cloud and networking package with PayPal, 10 US dollars">PayPal · $10</a>
             </div>
           </div>
           <div class="card pkg">
@@ -558,7 +555,6 @@ a.pay{display:none!important}
             <p class="muted">Timeline: within 2 days. Fixed scope and price.</p>
             <div class="chips" style="margin-top:1.2rem">
               <a class="btn" href="mailto:dinoringov@gmail.com?subject=Package%20Web%20development%20from%20ringovinc.com">E-mail to order</a>
-              <a class="pay" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=U64LS73HTUZG4&amp;currency_code=USD&amp;amount=10.00&amp;no_shipping=1&amp;return=https%3A%2F%2Fringovinc.com%2Fthank-you.html&amp;cancel_return=https%3A%2F%2Fringovinc.com%2F%23hire&amp;item_name=Web%20development%20%E2%80%94%20consulting%20package%20by%20Dino%20Ringov" target="_blank" rel="noopener noreferrer" aria-label="Pay for the Web development package with PayPal, 10 US dollars">PayPal · $10</a>
             </div>
           </div>
           <div class="card pkg">
@@ -572,7 +568,6 @@ a.pay{display:none!important}
             <p class="muted">Timeline: within 3 days. Fixed scope and price.</p>
             <div class="chips" style="margin-top:1.2rem">
               <a class="btn" href="mailto:dinoringov@gmail.com?subject=Package%20AI%20tools%20and%20generative%20video%20from%20ringovinc.com">E-mail to order</a>
-              <a class="pay" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=U64LS73HTUZG4&amp;currency_code=USD&amp;amount=10.00&amp;no_shipping=1&amp;return=https%3A%2F%2Fringovinc.com%2Fthank-you.html&amp;cancel_return=https%3A%2F%2Fringovinc.com%2F%23hire&amp;item_name=AI%20tools%20and%20generative%20video%20%E2%80%94%20consulting%20package%20by%20Dino%20Ringov" target="_blank" rel="noopener noreferrer" aria-label="Pay for the AI tools and generative video package with PayPal, 10 US dollars">PayPal · $10</a>
             </div>
           </div>
         </div>
@@ -754,7 +749,7 @@ a.pay{display:none!important}
     q.placeholder = "Search mixes, apps and packages";
   });
 
-  // Android apps: a card each, a PayPal Buy link, and the real screenshots in a dialog.
+  // Android apps: a card each and the real screenshots in a dialog.
   const apps = [
     { id: "setlist", name: "Setlist Builder", kind: "For DJs", tag: "Setlists with BPM and Camelot key matching, tap tempo, a gig checklist and a fee calculator.", shots: ["setlist-1", "setlist-2", "setlist-3", "setlist-4", "setlist-5"], icon: "icon-setlist" },
     { id: "beatpad", name: "Beat Pad", kind: "Music", tag: "A 16-step drum machine with house, techno, breakbeat and hip-hop patterns. No internet needed.", shots: ["beatpad-1", "beatpad-2"], icon: "icon-beatpad" },
@@ -766,21 +761,15 @@ a.pay{display:none!important}
     { id: "study", name: "Study Planner", kind: "Tools", tag: "Track study hours per course against a weekly goal, with streaks and one-tap logging.", shots: ["study-1", "study-2"], icon: "icon-study" },
     { id: "search", name: "Quick Search", kind: "Tools", tag: "One box to search the web, images, YouTube, maps, translations and news.", shots: ["search-1", "search-2"], icon: "icon-search" }
   ];
-  const pay = (a) => "https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=U64LS73HTUZG4&currency_code=USD&amount=10.00&no_shipping=1"
-    + "&return=" + encodeURIComponent("https://ringovinc.com/thank-you.html")
-    + "&cancel_return=" + encodeURIComponent("https://ringovinc.com/#apps")
-    + "&item_name=" + encodeURIComponent(a.name + " — Android app (APK) by Dino Ringov");
   const grid = $("apps-grid"), dlg = $("shots"), gallery = $("shots-gallery");
   for (const a of apps) {
     const c = document.createElement("article");
     c.className = "card app";
     c.innerHTML = '<header><img src="media/apps/' + a.icon + '.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><div><h3></h3><small></small></div></header><p></p>'
-      + '<div class="chips"><a class="pay" target="_blank" rel="noopener noreferrer">Buy · $10</a><button class="btn" type="button">See screens</button></div>';
+      + '<div class="chips"><button class="btn" type="button">See screens</button></div>';
     c.querySelector("h3").textContent = a.name;
     c.querySelector("small").textContent = a.kind;
     c.querySelector("p").textContent = a.tag;
-    const buy = c.querySelector(".pay");
-    buy.href = pay(a); buy.setAttribute("aria-label", "Buy " + a.name + " with PayPal for 10 US dollars");
     c.querySelector("button").addEventListener("click", () => {
       $("shots-title").textContent = a.name;
       gallery.innerHTML = "";
