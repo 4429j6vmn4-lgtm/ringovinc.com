@@ -229,6 +229,9 @@
   .faq p { margin: .7rem 0 0; color: #46546a; }
   .faq a { color: var(--navy); font-weight: 600; }
 
+  .map-frame { position: relative; height: clamp(18rem, 42vw, 26rem); border-radius: var(--r-lg); overflow: hidden; background: var(--soft); }
+  .map-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
   /* Around Skopje */
   .spots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
   @media (max-width: 760px) { .spots { grid-template-columns: 1fr; } }
@@ -674,6 +677,11 @@
       <a class="chip" href="sms:+38970235878">SMS</a>
     </div>
     <p style="margin:.8rem 0 0">Google Chat: start a chat with <strong>dinoringov@gmail.com</strong>. Viber opens only if the app is installed.</p>
+    <h3 id="map" style="margin:1.6rem 0 .7rem">Find me</h3>
+    <div class="map-frame">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3317.766071638663!2d21.4405958!3d41.97255219999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1354156426c711fd%3A0x90ba58375c968196!2sringovinc!5e0!3m2!1sen!2smk!4v1798547356212!5m2!1sen!2smk" title="Map: ringovinc in Skopje" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <p style="margin:.8rem 0 0"><a class="go" href="https://www.google.com/maps?cid=10428744881929617814" target="_blank" rel="noopener noreferrer">Open in Google Maps</a></p>
   </section>
 </main>
 
