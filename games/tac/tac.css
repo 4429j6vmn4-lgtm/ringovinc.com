@@ -68,4 +68,5 @@ body { display: grid; place-items: center; overflow: hidden; }
 .back:hover { color: #fff; }
 .nogl { padding: 2rem; text-align: center; }
 .touchnote { display: none; }
-@media (hover: none) and (pointer: coarse) { .touchnote { display: block; position: fixed; bottom: 8px; left: 0; right: 0; text-align: center; font: 12px Inter, sans-serif; color: rgba(255,255,255,.6); } }
+.touchnote a { color: var(--accent); }
+@media (hover: none) and (pointer: coarse) { .touchnote { display: block; position: fixed; bottom: 8px; left: 0; right: 0; text-align: center; font: 14px Inter, sans-serif; color: rgba(255,255,255,.85); z-index: 60; } }

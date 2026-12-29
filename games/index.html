@@ -352,7 +352,8 @@
       <h3>What you need</h3>
       <ul>
         <li>Shooters: a computer with a keyboard and mouse (3D team shooters need WebGL, which any recent computer has)</li>
-        <li>Driving games: a keyboard, or a tablet or phone held sideways</li>
+        <li>Driving games: a keyboard. The free demos also work on a phone or tablet held sideways</li>
+        <li>The full games are ZIP downloads: open them on a computer</li>
         <li>Windows, macOS or Linux, any modern browser</li>
         <li>No install, no account, works offline</li>
       </ul>
@@ -372,6 +373,15 @@
 <footer><div class="wrap">© Ringov Inc · <a href="../">ringovinc.com</a> · <a href="https://open.spotify.com/user/31ercdslye23mspes3d7tsgtlfd4" target="_blank" rel="noopener noreferrer">Spotify</a></div></footer>
 
 <script>
+  /* On a phone the shooters cannot be played, so show the driving games first. */
+  if (matchMedia("(hover: none) and (pointer: coarse)").matches) {
+    const team = document.getElementById("team"), drive = document.getElementById("driving");
+    if (team && drive && team.parentNode === drive.parentNode) {
+      const move = [drive]; let n = drive.nextElementSibling;
+      while (n && n.id !== "how" && !n.classList.contains("info")) { move.push(n); n = n.nextElementSibling; }
+      for (const el of move) team.parentNode.insertBefore(el, team);
+    }
+  }
   /* Buy links. The $10 product and price live in the
      provider's own account; this page only links to it. */
   const BUY = {

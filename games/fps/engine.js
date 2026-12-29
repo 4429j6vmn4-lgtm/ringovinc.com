@@ -423,6 +423,9 @@
       const f = bx.querySelector('.primary'); if (f) f.focus();
     }
     function hideScreen() { ui.screen.style.display = 'none'; ui.screen.innerHTML = ''; ui.cross.style.display = ''; }
+    // Demo only: straight to this game's checkout, plus the shop page for PayPal.
+    const offer = () => demo ? [{ label: 'Get the full game · $10', href: 'https://dinoquest560.gumroad.com/l/' + { rimewatch: 'rimewatch-station', bassline: 'bassline-breach', gearbloom: 'gearbloom' }[cfg.id] + '?wanted=true' }] : [];
+    const shop = '../../#' + cfg.id;
     function menu() {
       state = 'menu'; mouseDown = false;
       const b = best(), btns = [{ label: 'Play', primary: true, fn: () => begin(0) }];
@@ -431,7 +434,7 @@
       screen('<p class="kicker">Ringov Inc · ' + (demo ? 'Free demo' : 'Full game') + '</p><h1>' + cfg.title + '</h1><p class="tag">' + cfg.tagline + '</p>' +
         '<p class="story">' + cfg.story + '</p>' +
         '<p class="controls"><b>W A S D</b> move · <b>Mouse</b> aim · <b>Click</b> ' + cfg.weapon.verb + ' · <b>E</b> open / use · <b>Shift</b> run · <b>M</b> map · <b>Esc</b> pause' + (cfg.extraControls || '') + '</p>' +
-        (demo ? '<p class="demo">This demo has level 1 of ' + cfg.fullLevels + '. The full game is $10 USD on <a href="../../">ringovinc.com/games</a>.</p>' : '') +
+        (demo ? '<p class="demo">This demo has level 1 of ' + cfg.fullLevels + '. The full game is $10 USD on <a href="' + shop + '">ringovinc.com/games</a>.</p>' : '') +
         (b.score ? '<p class="best">Best score ' + b.score + '</p>' : ''), btns);
     }
     function begin(li) { audio.init(); load(li, false); play(); if (cfg.hooks && cfg.hooks.music) cfg.hooks.music(api, true); }
@@ -463,7 +466,7 @@
       } else if (demo) {
         if (cfg.hooks && cfg.hooks.music) cfg.hooks.music(api, false);
         screen('<p class="kicker">Demo complete</p><h2>' + cfg.title + '</h2>' + stats + '<p class="story">' + (cfg.demoEnd || '') + ' The full game has ' + cfg.fullLevels + ' levels and runs offline. $10 USD.</p>',
-          [{ label: 'Get the full game · $10', primary: true, href: '../../#' + cfg.id }, { label: 'Play again', fn: () => begin(0) }]);
+          [Object.assign(offer()[0], { primary: true }), { label: 'Pay with PayPal', href: shop }, { label: 'Play again', fn: () => begin(0) }]);
       } else {
         if (cfg.hooks && cfg.hooks.music) cfg.hooks.music(api, false);
         screen('<p class="kicker">You win</p><h2>' + cfg.title + '</h2>' + stats + '<p class="story">' + cfg.ending + '</p>', [{ label: 'Play again', primary: true, fn: () => begin(0) }, { label: 'Main menu', fn: menu }]);
@@ -473,7 +476,7 @@
       state = 'dead'; mouseDown = false; if (document.pointerLockElement) document.exitPointerLock();
       audio.play(cfg.sounds.die);
       screen('<p class="kicker">' + (cfg.deathKicker || 'Down') + '</p><h2>' + (cfg.deathTitle || 'Try again') + '</h2><p class="stats">Score ' + g.p.score + '</p>',
-        [{ label: 'Retry level', primary: true, fn: () => { const s = g.p.score; load(g.li, false); g.p.score = Math.floor(s / 2); play(); } }, { label: 'Main menu', fn: () => { if (cfg.hooks && cfg.hooks.music) cfg.hooks.music(api, false); menu(); } }]);
+        [{ label: 'Retry level', primary: true, fn: () => { const s = g.p.score; load(g.li, false); g.p.score = Math.floor(s / 2); play(); } }, ...offer(), { label: 'Main menu', fn: () => { if (cfg.hooks && cfg.hooks.music) cfg.hooks.music(api, false); menu(); } }]);
     }
     const fmt = (s) => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
 

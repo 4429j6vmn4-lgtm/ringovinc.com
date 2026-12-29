@@ -566,6 +566,9 @@
     const controls = () => '<p class="controls"><b>&uarr; / W</b> gas · <b>&darr; / S</b> brake · <b>&larr; &rarr; / A D</b> steer' +
       (cfg.mode === 'rally' ? ' · <b>Space</b> hand brake' : cfg.mode === 'race' ? ' · <b>Space</b> boost' : '') + ' · <b>Esc</b> pause · <b>M</b> sound' +
       (isTouch ? '<br>On a touch screen use the buttons on screen.' : '') + '</p>';
+    // Demo only: straight to this game's checkout, plus the shop page for PayPal.
+    const offer = () => demo ? [{ label: 'Get the full game · $10', href: 'https://dinoquest560.gumroad.com/l/' + { parcel: 'night-parcel', dustline: 'dustline-rally', saltwind: 'saltwind-gp' }[cfg.id] + '?wanted=true' }] : [];
+    const shop = '../../#' + cfg.id;
     function menu() {
       state = 'menu'; audio.engine(0, false);
       const b = best(), btns = [{ label: 'Play', primary: true, fn: () => begin(0) }];
@@ -574,7 +577,7 @@
       const bests = levels.map((L, i) => b.best && b.best[i] != null ? L.name + ' ' + (cfg.mode === 'courier' ? fmt(b.best[i]) + ' left' : fmt(b.best[i])) : '').filter(Boolean).join(' · ');
       screen('<p class="kicker">Ringov Inc · ' + (demo ? 'Free demo' : 'Full game') + '</p><h1>' + cfg.title + '</h1><p class="tag">' + cfg.tagline + '</p>' +
         '<p class="story">' + cfg.story + '</p>' + controls() +
-        (demo ? '<p class="demo">This demo has ' + (cfg.unit || 'track').toLowerCase() + ' 1 of ' + cfg.fullLevels + '. The full game is $10 USD on <a href="../../#' + cfg.id + '">ringovinc.com/games</a>.</p>' : '') +
+        (demo ? '<p class="demo">This demo has ' + (cfg.unit || 'track').toLowerCase() + ' 1 of ' + cfg.fullLevels + '. The full game is $10 USD on <a href="' + shop + '">ringovinc.com/games</a>.</p>' : '') +
         (bests ? '<p class="best">Best: ' + bests + '</p>' : ''), btns);
     }
     function begin(li) {
@@ -602,7 +605,7 @@
       const L = g.L, li = g.li, next = li + 1;
       if (!win) {
         return screen('<p class="kicker">' + L.name + '</p><h2>' + title + '</h2><p class="story">' + why + '</p>',
-          [{ label: 'Try again', primary: true, fn: () => begin(li) }, { label: 'Main menu', fn: menu }]);
+          [{ label: 'Try again', primary: true, fn: () => begin(li) }, ...offer(), { label: 'Main menu', fn: menu }]);
       }
       let stats, value, rec = false;
       if (cfg.mode === 'courier') { value = Math.round(g.left * 10) / 10; stats = 'Delivered with ' + fmt(g.left) + ' to spare · close passes ' + g.passes + ' · bumps ' + g.hits; }
@@ -615,7 +618,7 @@
           [{ label: 'Next: ' + levels[next].name, primary: true, fn: () => begin(next) }, { label: 'Again', fn: () => begin(li) }, { label: 'Main menu', fn: menu }]);
       } else if (demo) {
         screen('<p class="kicker">Demo complete</p><h2>' + cfg.title + '</h2>' + s + '<p class="story">' + (cfg.demoEnd || '') + ' The full game has ' + cfg.fullLevels + ' ' + (cfg.unit || 'track').toLowerCase() + 's and runs offline. $10 USD.</p>',
-          [{ label: 'Get the full game · $10', primary: true, href: '../../#' + cfg.id }, { label: 'Play again', fn: () => begin(0) }]);
+          [Object.assign(offer()[0], { primary: true }), { label: 'Pay with PayPal', href: shop }, { label: 'Play again', fn: () => begin(0) }]);
       } else {
         screen('<p class="kicker">You win</p><h2>' + cfg.title + '</h2>' + s + '<p class="story">' + cfg.ending + '</p>', [{ label: 'Play again', primary: true, fn: () => begin(0) }, { label: 'Main menu', fn: menu }]);
       }
