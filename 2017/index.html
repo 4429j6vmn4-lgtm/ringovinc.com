@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<link rel="canonical" href="https://ringovinc.com/2017/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The 2017 sites — Ringov Inc</title>
+<meta name="description" content="Five small sites from 2017, collected on one page by Ringov Inc.">
+<meta name="theme-color" content="#08080b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { color: var(--text); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+  .grid { grid-template-columns: repeat(auto-fit, minmax(min(21rem, 100%), 1fr)); }
+  .shot { display: block; width: 100%; height: auto; aspect-ratio: 960 / 442; object-fit: cover; }
+  .thumbs { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; padding: .6rem .6rem 0; }
+  .thumbs button { padding: 0; border: 2px solid transparent; border-radius: 9px; background: none; cursor: pointer; overflow: hidden; opacity: .65; }
+  .thumbs button:hover, .thumbs button[aria-pressed="true"] { opacity: 1; }
+  .thumbs button[aria-pressed="true"] { border-color: var(--c); }
+  .thumbs img { display: block; width: 100%; height: auto; }
+  .game h3 { font-size: 1.6rem; color: var(--c); }
+  .game p.kind, .game p.maps { color: var(--muted); font-size: .88rem; }
+  .note { display: inline-block; margin-top: 1.4rem; padding: .7rem 1.1rem; border: 1px solid var(--line-2); border-radius: 12px; color: var(--text); font-size: .95rem; }
+  @media (max-width: 34rem) { .top .wrap { flex-wrap: wrap; padding: .9rem 0; } .top nav a { margin: 0 1rem 0 0; } }
+  .art { background: radial-gradient(120% 140% at 15% 0%, color-mix(in srgb, var(--c) 55%, transparent), transparent 60%), #0d0d13; display: flex; align-items: flex-end; padding: 1.1rem 1.35rem; aspect-ratio: 16 / 7; font: 700 clamp(1.9rem, 4vw, 2.6rem)/1 var(--display); letter-spacing: -.02em; }
+  .item { border-top: 1px solid var(--line); padding-top: .75rem; }
+  .item b { display: block; font-weight: 600; } .item span { color: var(--muted); font-size: .88rem; }
+  .body .btn { align-self: flex-start; margin-top: auto; }
+  .hero h1 { max-width: 18ch; }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="https://ringovinc.com/">Ringov Inc</a>
+  <nav aria-label="Site"><a href="https://ringovinc.com/">Home</a><a href="https://ringovinc.com/games/">Games</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="hero">
+    <p class="label">Since 2017</p>
+    <h1>Five small sites, now on one page</h1>
+    <p>Before ringovinc.com there were a few WordPress sites. This is what was shared on them.</p>
+  </div>
+  <div class="grid">
+    <article class="game" style="--c:#ff3d8b">
+      <h2 class="art">bratot</h2>
+      <div class="body">
+        <div class="item"><b>MFBAS Weekly Podcast, 13.12.2017</b><span>MarkoNastic · shared 19 December 2017</span></div>
+        <div class="item"><b>Al Dino Za tebe</b><span>Dino Ringov · noted 25 November 2017</span></div>
+        <a class="btn" href="https://soundcloud.com/markonastic/markonasticmfbasweeklypodcast13122017">Listen on SoundCloud</a>
+      </div>
+    </article>
+    <article class="game" style="--c:#35c8ff">
+      <h2 class="art">duc</h2>
+      <div class="body">
+        <div class="item"><b>Shadow Child, live from Printworks London</b><span>DJ Mag · shared 11 November 2017</span></div>
+        <a class="btn" href="https://www.youtube.com/watch?v=_MfVwFHdPz4">Watch on YouTube</a>
+      </div>
+    </article>
+    <article class="game" style="--c:#ff8420">
+      <h2 class="art">Ringov</h2>
+      <div class="body">
+        <div class="item"><b>The first blog</b><span>Opened 11 March 2017 with a video from DJ Mag</span></div>
+        <a class="btn" href="https://ringovinc.com/">Dino's mixes</a>
+      </div>
+    </article>
+    <article class="game" style="--c:#a98bff">
+      <h2 class="art">ice</h2>
+      <div class="body">
+        <div class="item"><b>Opened 8 March 2017</b><span>Nothing posted yet</span></div>
+      </div>
+    </article>
+    <article class="game" style="--c:#5fd38d">
+      <h2 class="art">Privaten sajt</h2>
+      <div class="body">
+        <div class="item"><b>Opened 8 March 2017</b><span>Nothing posted yet</span></div>
+      </div>
+    </article>
+  </div>
+</main>
+<footer><div class="wrap">© 2026 Ringov Inc · Skopje</div></footer>
+</body>
+</html>
