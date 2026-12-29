@@ -1,4 +1,5 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Snake - Ringovinc Games</title><style>body{margin:0;background:#0f172a;color:#e2e8f0;font-family:sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;height:100vh}canvas{border:2px solid #6366f1;border-radius:8px;background:#1e293b}h1{margin:0 0 10px}</style></head><body><h1>Snake</h1><canvas id="c" width="400" height="400"></canvas><p>Arrow keys to move</p><script>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script><title>Snake - Ringovinc Games</title><style>body{margin:0;background:#0f172a;color:#e2e8f0;font-family:sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;height:100vh}canvas{border:2px solid #6366f1;border-radius:8px;background:#1e293b}h1{margin:0 0 10px}</style></head><body><h1>Snake</h1><canvas id="c" width="400" height="400"></canvas><p>Arrow keys to move</p><script>
 const c=document.getElementById('c'),x=c.getContext('2d'),s=20;let snake=[{x:10,y:10}],dir={x:1,y:0},food={x:5,y:5},score=0,over=false;
 function place(){food={x:Math.floor(Math.random()*20),y:Math.floor(Math.random()*20)};}
 function tick(){
