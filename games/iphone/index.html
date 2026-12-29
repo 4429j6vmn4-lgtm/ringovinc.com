@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iPhone games preview — Shooters and driving games by Ringov Inc</title>
+<meta name="description" content="A first look at ten original iPhone and iPad games by Ringov Inc: five arena shooters and five driving games. $10 USD each, not on sale yet.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/">
+<meta name="theme-color" content="#08080b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Ten iPhone games by Ringov Inc: a first look">
+<meta property="og:description" content="Five arena shooters and five driving games. $10 USD each, not on sale yet.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/">
+<meta property="og:image" content="https://ringovinc.com/media/games-iphone.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+  .grid { grid-template-columns: repeat(auto-fit, minmax(min(21rem, 100%), 1fr)); }
+  .shot { display: block; width: 100%; height: auto; aspect-ratio: 960 / 442; object-fit: cover; }
+  .thumbs { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; padding: .6rem .6rem 0; }
+  .thumbs button { padding: 0; border: 2px solid transparent; border-radius: 9px; background: none; cursor: pointer; overflow: hidden; opacity: .65; }
+  .thumbs button:hover, .thumbs button[aria-pressed="true"] { opacity: 1; }
+  .thumbs button[aria-pressed="true"] { border-color: var(--c); }
+  .thumbs img { display: block; width: 100%; height: auto; }
+  .game h3 { font-size: 1.6rem; color: var(--c); }
+  .game p.kind, .game p.maps { color: var(--muted); font-size: .88rem; }
+  .note { display: inline-block; margin-top: 1.4rem; padding: .7rem 1.1rem; border: 1px solid var(--line-2); border-radius: 12px; color: var(--text); font-size: .95rem; }
+  @media (max-width: 34rem) { .top .wrap { flex-wrap: wrap; padding: .9rem 0; } .top nav a { margin: 0 1rem 0 0; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../">Ringov Inc</a>
+    <nav aria-label="Site"><a href="../../">Home</a><a href="../">Browser games</a><a href="#shooters">Shooters</a><a href="#driving">Driving</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <p class="label">Preview</p>
+    <h1>Ten games for iPhone</h1>
+    <p>Five arena shooters and five driving games, made from scratch for iPhone and iPad. Each has three maps, three difficulty levels, computer opponents and touch controls.</p>
+    <p class="note">Each game will cost $10 USD. They are not on sale yet and there is no download.</p>
+  </div>
+
+  <div class="section-head" id="shooters"><h2>Arena shooters</h2><p>Cartoon violence, no blood</p></div>
+  <div class="grid">
+    <article class="game" id="voltspire" style="--c:#35c8ff">
+      <img class="shot" src="img/voltspire-menu.webp" width="960" height="442" alt="Voltspire: title screen" fetchpriority="high" decoding="async">
+      <div class="thumbs" role="group" aria-label="Pictures of Voltspire">
+        <button type="button" aria-pressed="true" data-alt="Voltspire: title screen"><img src="img/voltspire-menu.webp" width="960" height="442" alt="Title screen" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Voltspire: Substation Nine"><img src="img/voltspire-map1.webp" width="960" height="442" alt="Substation Nine" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Voltspire: Coil Court"><img src="img/voltspire-map0.webp" width="960" height="442" alt="Coil Court" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Voltspire: Capacitor Heights"><img src="img/voltspire-map2.webp" width="960" height="442" alt="Capacitor Heights" loading="lazy" decoding="async"></button>
+      </div>
+      <div class="body">
+        <h3>Voltspire</h3>
+        <p class="kind">Free-for-all arena shooter · 3 maps · iPhone and iPad</p>
+        <p>Six fighters, every one for themselves. Jump pads, six weapons and an overcharge on top of the tower. First to 20 points wins.</p>
+        <p class="maps">Coil Court · Substation Nine · Capacitor Heights</p>
+        <div class="price"><b>$10</b><span>USD · not on sale yet</span></div>
+      </div>
+    </article>
+
+    <article class="game" id="emberline" style="--c:#ff8420">
+      <img class="shot" src="img/emberline-menu.webp" width="960" height="442" alt="Emberline: title screen" fetchpriority="high" decoding="async">
+      <div class="thumbs" role="group" aria-label="Pictures of Emberline">
+        <button type="button" aria-pressed="true" data-alt="Emberline: title screen"><img src="img/emberline-menu.webp" width="960" height="442" alt="Title screen" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Emberline: Kiln Channel"><img src="img/emberline-map1.webp" width="960" height="442" alt="Kiln Channel" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Emberline: Ash Terraces"><img src="img/emberline-map2.webp" width="960" height="442" alt="Ash Terraces" loading="lazy" decoding="async"></button>
+      </div>
+      <div class="body">
+        <h3>Emberline</h3>
+        <p class="kind">Capture the flag, 4 against 4 · 3 maps · iPhone and iPad</p>
+        <p>Carry the orange flag to your own stand while your own flag is at home. First to three flags wins.</p>
+        <p class="maps">Foundry Line · Kiln Channel · Ash Terraces</p>
+        <div class="price"><b>$10</b><span>USD · not on sale yet</span></div>
+      </div>
+    </article>
+
+    <article class="game" id="gravwellnine" style="--c:#a98bff">
+      <img class="shot" src="img/gravwellnine-menu.webp" width="960" height="442" alt="Gravwell Nine: title screen" loading="lazy" decoding="async">
+      <div class="thumbs" role="group" aria-label="Pictures of Gravwell Nine">
+        <button type="button" aria-pressed="true" data-alt="Gravwell Nine: title screen"><img src="img/gravwellnine-menu.webp" width="960" height="442" alt="Title screen" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Gravwell Nine: Orbit Dock"><img src="img/gravwellnine-map0.webp" width="960" height="442" alt="Orbit Dock" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Gravwell Nine: Shardfield"><img src="img/gravwellnine-map1.webp" width="960" height="442" alt="Shardfield" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Gravwell Nine: Hollow Ring"><img src="img/gravwellnine-map2.webp" width="960" height="442" alt="Hollow Ring" loading="lazy" decoding="async"></button>
+      </div>
+      <div class="body">
+        <h3>Gravwell Nine</h3>
+        <p class="kind">Low-gravity shooter · 3 maps · iPhone and iPad</p>
+        <p>Platforms in space, one shot is one hit, and every shot in the air pushes you back. A streak makes you the Star, worth three points.</p>
+        <p class="maps">Orbit Dock · Shardfield · Hollow Ring</p>
+        <div class="price"><b>$10</b><span>USD · not on sale yet</span></div>
+      </div>
+    </article>
+
+    <article class="game" id="cinderkeep" style="--c:#ff6a2a">
+      <img class="shot" src="img/cinderkeep-menu.webp" width="960" height="442" alt="Cinder Keep: title screen" loading="lazy" decoding="async">
+      <div class="thumbs" role="group" aria-label="Pictures of Cinder Keep">
+        <button type="button" aria-pressed="true" data-alt="Cinder Keep: title screen"><img src="img/cinderkeep-menu.webp" width="960" height="442" alt="Title screen" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Cinder Keep: The Old Keep"><img src="img/cinderkeep-map0.webp" width="960" height="442" alt="The Old Keep" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Cinder Keep: Bellows Shaft"><img src="img/cinderkeep-map1.webp" width="960" height="442" alt="Bellows Shaft" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Cinder Keep: Slag Bridges"><img src="img/cinderkeep-map2.webp" width="960" height="442" alt="Slag Bridges" loading="lazy" decoding="async"></button>
+      </div>
+      <div class="body">
+        <h3>Cinder Keep</h3>
+        <p class="kind">Last one standing · 3 maps · iPhone and iPad</p>
+        <p>Six fighters with five lives each on a stronghold that slowly sinks into lava. The last one standing wins.</p>
+        <p class="maps">The Old Keep · Bellows Shaft · Slag Bridges</p>
+        <div class="price"><b>$10</b><span>USD · not on sale yet</span></div>
+      </div>
+    </article>
+
+    <article class="game" id="hivenocturne" style="--c:#9dff5a">
+      <img class="shot" src="img/hivenocturne-menu.webp" width="960" height="442" alt="Hive Nocturne: title screen" loading="lazy" decoding="async">
+      <div class="thumbs" role="group" aria-label="Pictures of Hive Nocturne">
+        <button type="button" aria-pressed="true" data-alt="Hive Nocturne: title screen"><img src="img/hivenocturne-menu.webp" width="960" height="442" alt="Title screen" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Hive Nocturne: Drowned Chapel"><img src="img/hivenocturne-map2.webp" width="960" height="442" alt="Drowned Chapel" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Hive Nocturne: Moonlit Quarry"><img src="img/hivenocturne-map0.webp" width="960" height="442" alt="Moonlit Quarry" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Hive Nocturne: Fallen Observatory"><img src="img/hivenocturne-map1.webp" width="960" height="442" alt="Fallen Observatory" loading="lazy" decoding="async"></button>
+      </div>
+      <div class="body">
+        <h3>Hive Nocturne</h3>
+        <p class="kind">Two fighters against waves · 3 maps · iPhone and iPad</p>
+        <p>You and your partner Rook against eight waves of night creatures, with a giant Matriarch at the end.</p>
+        <p class="maps">Moonlit Quarry · Fallen Observatory · Drowned Chapel</p>
+        <div class="price"><b>$10</b><span>USD · not on sale yet</span></div>
+      </div>
+    </article>
+  </div>
+
+  <div class="section-head" id="driving"><h2>Driving games</h2><p>Steer with your thumbs, gas is automatic</p></div>
+  <div class="grid">
+    <article class="game" id="lapfall" style="--c:#ff5a3d">
+      <img class="shot" src="img/lapfall-menu.webp" width="960" height="442" alt="Lapfall: title screen" loading="lazy" decoding="async">
+      <div class="thumbs" role="group" aria-label="Pictures of Lapfall">
+        <button type="button" aria-pressed="true" data-alt="Lapfall: title screen"><img src="img/lapfall-menu.webp" width="960" height="442" alt="Title screen" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Lapfall: Harbor Lights"><img src="img/lapfall-map0.webp" width="960" height="442" alt="Harbor Lights" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Lapfall: Copper Canyon"><img src="img/lapfall-map1.webp" width="960" height="442" alt="Copper Canyon" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Lapfall: Cloudbreak Skyway"><img src="img/lapfall-map2.webp" width="960" height="442" alt="Cloudbreak Skyway" loading="lazy" decoding="async"></button>
+      </div>
+      <div class="body">
+        <h3>Lapfall</h3>
+        <p class="kind">Elimination racing · 3 maps · iPhone and iPad</p>
+        <p>Six cars start and the last car of every lap is out. Drift to fill the boost bar.</p>
+        <p class="maps">Harbor Lights · Copper Canyon · Cloudbreak Skyway</p>
+        <div class="price"><b>$10</b><span>USD · not on sale yet</span></div>
+      </div>
+    </article>
+
+    <article class="game" id="rustbowl" style="--c:#ffa51f">
+      <img class="shot" src="img/rustbowl-menu.webp" width="960" height="442" alt="Rustbowl: title screen" loading="lazy" decoding="async">
+      <div class="thumbs" role="group" aria-label="Pictures of Rustbowl">
+        <button type="button" aria-pressed="true" data-alt="Rustbowl: title screen"><img src="img/rustbowl-menu.webp" width="960" height="442" alt="Title screen" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Rustbowl: Scrapyard Bowl"><img src="img/rustbowl-map0.webp" width="960" height="442" alt="Scrapyard Bowl" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Rustbowl: Quarry Mound"><img src="img/rustbowl-map1.webp" width="960" height="442" alt="Quarry Mound" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Rustbowl: Boiler Deck"><img src="img/rustbowl-map2.webp" width="960" height="442" alt="Boiler Deck" loading="lazy" decoding="async"></button>
+      </div>
+      <div class="body">
+        <h3>Rustbowl</h3>
+        <p class="kind">Demolition derby · 3 maps · iPhone and iPad</p>
+        <p>Eight cars go in. Ram with your nose, boost into the hit and pick up repair kits. The last car running wins.</p>
+        <p class="maps">Scrapyard Bowl · Quarry Mound · Boiler Deck</p>
+        <div class="price"><b>$10</b><span>USD · not on sale yet</span></div>
+      </div>
+    </article>
+
+    <article class="game" id="redlightrunaway" style="--c:#ff4a68">
+      <img class="shot" src="img/redlightrunaway-menu.webp" width="960" height="442" alt="Redlight Runaway: title screen" loading="lazy" decoding="async">
+      <div class="thumbs" role="group" aria-label="Pictures of Redlight Runaway">
+        <button type="button" aria-pressed="true" data-alt="Redlight Runaway: title screen"><img src="img/redlightrunaway-menu.webp" width="960" height="442" alt="Title screen" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Redlight Runaway: Neon Downtown"><img src="img/redlightrunaway-map0.webp" width="960" height="442" alt="Neon Downtown" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Redlight Runaway: Sunset Port"><img src="img/redlightrunaway-map1.webp" width="960" height="442" alt="Sunset Port" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Redlight Runaway: Snowgate"><img src="img/redlightrunaway-map2.webp" width="960" height="442" alt="Snowgate" loading="lazy" decoding="async"></button>
+      </div>
+      <div class="body">
+        <h3>Redlight Runaway</h3>
+        <p class="kind">City chase · 3 maps · iPhone and iPad</p>
+        <p>Collect seven parcels in a city and reach the garage while more and more patrol cars hunt you.</p>
+        <p class="maps">Neon Downtown · Sunset Port · Snowgate</p>
+        <div class="price"><b>$10</b><span>USD · not on sale yet</span></div>
+      </div>
+    </article>
+
+    <article class="game" id="rampriot" style="--c:#38e0b0">
+      <img class="shot" src="img/rampriot-menu.webp" width="960" height="442" alt="Ramp Riot: title screen" loading="lazy" decoding="async">
+      <div class="thumbs" role="group" aria-label="Pictures of Ramp Riot">
+        <button type="button" aria-pressed="true" data-alt="Ramp Riot: title screen"><img src="img/rampriot-menu.webp" width="960" height="442" alt="Title screen" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Ramp Riot: Sandbox Yard"><img src="img/rampriot-map0.webp" width="960" height="442" alt="Sandbox Yard" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Ramp Riot: Dry Dock"><img src="img/rampriot-map1.webp" width="960" height="442" alt="Dry Dock" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Ramp Riot: Frostbite Park"><img src="img/rampriot-map2.webp" width="960" height="442" alt="Frostbite Park" loading="lazy" decoding="async"></button>
+      </div>
+      <div class="body">
+        <h3>Ramp Riot</h3>
+        <p class="kind">Stunt driving · 3 maps · iPhone and iPad</p>
+        <p>Two minutes in a stunt park. Air, spins, rings and drifts build your combo against three rivals.</p>
+        <p class="maps">Sandbox Yard · Dry Dock · Frostbite Park</p>
+        <div class="price"><b>$10</b><span>USD · not on sale yet</span></div>
+      </div>
+    </article>
+
+    <article class="game" id="slipstream88" style="--c:#ff58da">
+      <img class="shot" src="img/slipstream88-menu.webp" width="960" height="442" alt="Slipstream 88: title screen" loading="lazy" decoding="async">
+      <div class="thumbs" role="group" aria-label="Pictures of Slipstream 88">
+        <button type="button" aria-pressed="true" data-alt="Slipstream 88: title screen"><img src="img/slipstream88-menu.webp" width="960" height="442" alt="Title screen" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Slipstream 88: Midnight Loop"><img src="img/slipstream88-map0.webp" width="960" height="442" alt="Midnight Loop" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Slipstream 88: Palm Coast"><img src="img/slipstream88-map1.webp" width="960" height="442" alt="Palm Coast" loading="lazy" decoding="async"></button>
+        <button type="button" aria-pressed="false" data-alt="Slipstream 88: Timber Pass"><img src="img/slipstream88-map2.webp" width="960" height="442" alt="Timber Pass" loading="lazy" decoding="async"></button>
+      </div>
+      <div class="body">
+        <h3>Slipstream 88</h3>
+        <p class="kind">Highway traffic · 3 maps · iPhone and iPad</p>
+        <p>Seven kilometers of highway traffic against the clock and three street racers. Near misses score and fill the boost bar.</p>
+        <p class="maps">Midnight Loop · Palm Coast · Timber Pass</p>
+        <div class="price"><b>$10</b><span>USD · not on sale yet</span></div>
+      </div>
+    </article>
+  </div>
+
+  <section class="info">
+    <div>
+      <h3>When can I play?</h3>
+      <p>There is no release date yet. The pictures come from the iPhone simulator, and details may still change.</p>
+    </div>
+    <div>
+      <h3>Want to play now?</h3>
+      <p>Nine other games run in your browser, with the first level free. <a href="../">See the browser games</a>.</p>
+    </div>
+    <div>
+      <h3>Questions</h3>
+      <p>Write to <a href="mailto:dinoringov@gmail.com?subject=iPhone%20games">dinoringov@gmail.com</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© Ringov Inc · <a href="../../">ringovinc.com</a></div></footer>
+
+<script>
+  for (const g of document.querySelectorAll(".game")) {
+    const shot = g.querySelector(".shot"), bs = g.querySelectorAll(".thumbs button");
+    for (const b of bs) b.addEventListener("click", () => {
+      shot.src = b.firstElementChild.src; shot.alt = b.dataset.alt;
+      for (const x of bs) x.setAttribute("aria-pressed", String(x === b));
+    });
+  }
+</script>
+</body>
+</html>
