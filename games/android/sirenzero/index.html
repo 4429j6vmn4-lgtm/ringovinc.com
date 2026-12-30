@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Siren Zero — Ringov Inc Games</title>
+<meta name="description" content="Drive an ambulance through night rain and heavy traffic to reach the hospital in time.">
+<link rel="canonical" href="https://ringovinc.com/games/android/sirenzero/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Siren Zero: play the first level free">
+<meta property="og:description" content="Drive an ambulance through night rain and heavy traffic to reach the hospital in time.">
+<meta property="og:url" content="https://ringovinc.com/games/android/sirenzero/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/sirenzero.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../drive.css">
+<style>:root{--accent:#4aa0ff;--ink:#001f3a;--glow:rgba(74,160,255,0.4);--ally:#4aa0ff;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../drive.js"></script>
+<script src="../art.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Riverside Call","pal":"t0","surf":"a","seed":863,"road":[[100,0,0],[70,-2.5,11],[120,3,0],[70,-2,0],[90,2.5,0],[120,0,-18],[100,-3.5,0],[120,0,0],[110,0,-3],[60,3,0],[90,-2,0],[120,0,-13],[100,2.5,3],[60,2.5,0],[110,-2.5,0],[70,3.5,0],[110,0,-8],[110,-2.5,9],[110,-3,16],[100,0,-7],[90,0,-3],[140,0,0]],"decor":[{"k":"a","every":9,"min":2,"max":3.4,"side":"l"},{"k":"b","every":9,"min":2,"max":3.4,"side":"r"},{"k":"l","every":18,"min":1.12,"max":1.15,"side":"lr"},{"k":"t","every":16,"min":1.3,"max":1.6},{"k":"s","every":120,"min":1.3,"max":1.4}],"fx":"rain","outro":"Arrived in time. New call: the old town.","time":26,"bonus":10,"checkpoints":3,"traffic":12}];
+window.GAME_DEMO=true;
+ART.start({"id":"sirenzero","title":"Siren Zero","mode":"courier","unit":"Call","topKmh":165,"lanes":3,"fullLevels":3,"engineTone":1.1,"tagline":"Every second is somebody’s second.","story":"Night shift, heavy rain, three emergency calls. Get the ambulance through traffic without stopping. Checkpoints bring more time, and careful close passes bring a little extra.","demoEnd":"Riverside Call is done. Old Town Call and Storm Bridge are still ahead.","ending":"That was all of Siren Zero. Every call beaten.","playerColor":"#f3f0ea","carStyle":{"kind":"ambulance"},"props":{"a":["tower","#2a3448","#ffe0a0"],"b":["tower","#34283f","#8ad8ff"],"l":["lamp","rgba(180,215,255,.8)"],"s":["sign","#4aa0ff","#ffffff","GIVE WAY"],"r":["rail","#4aa0ff"],"t":["tree","#2f5a44"]},"pals":{"t0":{"sky":["#0c1428","#28405f","#5a7a90"],"fog":"#2f465c","fogDensity":3.4,"grass":["#1f2a30","#1d282e"],"rumble":["#f3f0ea","#4aa0ff"],"road":["#30343c","#2d3038"],"lane":"#f3f0ea","surf":{},"rut":"#272b31","dust":"#626a6e","far":"#1a2a40","near":"#121c2c","win":"#ffe0a0","win2":"#8ad8ff","lights":true,"layers":[{"k":"city","depth":1.5,"seed":78}]}},"gates":{"start":{"text":"STATION 0","color":"#4aa0ff","ink":"#001f3a","post":"#4a4e57"},"finish":{"text":"HOSPITAL","color":"#4aa0ff","ink":"#001f3a","post":"#4a4e57"},"check":{"text":"CHECKPOINT","color":"#ffd34d","ink":"#2a1d00","post":"#4a4e57"}},"traffic":[["sedan","#5a6070"],["sedan","#c8a03a"],["sedan","#8a3a44"],["bus","#3a6a8a"],["truck","#9aa3ad"],["sedan","#d0d4da"]]});
+</script>
+</body>
+</html>

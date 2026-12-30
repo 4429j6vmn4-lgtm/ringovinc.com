@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Velvet Pursuit — Ringov Inc Games</title>
+<meta name="description" content="Supercar pursuit through a purple midnight city. Catch the golden car before sunrise.">
+<link rel="canonical" href="https://ringovinc.com/games/android/nightpursuit/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Velvet Pursuit: play the first level free">
+<meta property="og:description" content="Supercar pursuit through a purple midnight city. Catch the golden car before sunrise.">
+<meta property="og:url" content="https://ringovinc.com/games/android/nightpursuit/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/nightpursuit.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../drive.css">
+<style>:root{--accent:#c86aff;--ink:#1f0033;--glow:rgba(200,106,255,0.4);--ally:#c86aff;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../drive.js"></script>
+<script src="../art.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"First Night","pal":"t0","surf":"a","seed":362,"road":[[120,0,0],[110,-3,3],[70,3,18],[70,3,-18],[110,-2,15],[80,-2.5,2],[90,-2,0],[60,2,6],[100,0,-5],[120,2.5,0],[80,-2.5,0],[120,2.5,-12],[90,2,0],[80,-3,-1],[60,2,-4],[90,-2,-9],[60,-2,5],[140,0,0]],"decor":[{"k":"a","every":9,"min":2,"max":3.4,"side":"l"},{"k":"b","every":9,"min":2,"max":3.4,"side":"r"},{"k":"n","every":24,"min":1.2,"max":1.3},{"k":"l","every":18,"min":1.12,"max":1.15,"side":"lr"},{"k":"s","every":100,"min":1.3,"max":1.4}],"outro":"Close. The Fox will be back tomorrow.","time":60,"traffic":9,"hits":6,"pace":0.79}];
+window.GAME_DEMO=true;
+ART.start({"id":"nightpursuit","title":"Velvet Pursuit","mode":"hunt","unit":"Night","topKmh":330,"lanes":3,"fullLevels":3,"engineTone":1.5,"tagline":"Catch the Fox before the city wakes up.","story":"The Fox steals one car every month and always gets away. Tonight you are driving something faster. Thread the velvet city, save your boost for the straights and end the streak.","demoEnd":"First Night is done. Second Night and Before Sunrise are still ahead.","ending":"That was all of Velvet Pursuit. Every night beaten.","playerColor":"#1f1a2e","carStyle":{"kind":"super","glow":"#c86aff"},"props":{"a":["tower","#2a1f48","#d8a0ff"],"b":["tower","#1f2a4a","#ffd88a"],"n":["neon","#c86aff"],"l":["lamp","rgba(230,190,255,.8)"],"s":["sign","#c86aff","#1f0033","CLUB VELVET"],"r":["rail","#c86aff"]},"pals":{"t0":{"sky":["#0c0624","#3f1f6a","#b04a9a"],"fog":"#4a2a6a","fogDensity":3.4,"grass":["#1f1a30","#1d192e"],"rumble":["#f3f0ea","#c86aff"],"road":["#2c2a3a","#292736"],"lane":"#f3f0ea","surf":{},"rut":"#242230","dust":"#625f6e","far":"#2f1a50","near":"#170f2c","win":"#ffd88a","win2":"#ff7ad8","lights":true,"layers":[{"k":"stars","depth":0.4,"seed":27},{"k":"city","depth":1.5,"seed":28}]}},"gates":{"start":{"text":"VELVET CITY","color":"#c86aff","ink":"#1f0033","post":"#4a4e57"},"finish":{"text":"FINISH","color":"#c86aff","ink":"#1f0033","post":"#4a4e57"},"check":{"text":"CHECKPOINT","color":"#ffd34d","ink":"#2a1d00","post":"#4a4e57"}},"traffic":[["sedan","#3a4a6a"],["sedan","#7a2f4a"],["bus","#2f6a6a"],["sedan","#c8ccd4"],["truck","#5a5f70"]],"targetColor":"#ffd34d","targetName":"The Fox"});
+</script>
+</body>
+</html>

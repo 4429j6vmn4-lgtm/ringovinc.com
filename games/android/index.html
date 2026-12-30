@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>30 Android games: shooters and driving, by Ringov Inc</title>
+<meta name="description" content="Thirty original Android games by Ringov Inc: 15 first-person shooters and 15 driving games. Play level 1 of each free in your browser. Full game as an APK, $10 USD.">
+<link rel="canonical" href="https://ringovinc.com/games/android/">
+<meta name="theme-color" content="#08080b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="30 Android games by Ringov Inc">
+<meta property="og:description" content="15 shooters and 15 driving games. Level 1 of each is free in your browser. Full game $10 USD.">
+<meta property="og:url" content="https://ringovinc.com/games/android/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/frosthold.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+
+  .grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+  .game h3 { font-size: 1.5rem; color: var(--c); }
+  .art { height: auto; object-fit: cover; }
+  .top .wrap { flex-wrap: wrap; padding-block: .6rem; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../">Ringov Inc</a>
+    <nav aria-label="Site"><a href="../../">Home</a><a href="../">Browser games</a><a href="#shooters">Shooters</a><a href="#driving">Driving</a><a href="#how">How to buy</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="hero">
+    <p class="label">Android games · $10 each</p>
+    <h1>Thirty games for your phone</h1>
+    <p>Fifteen first-person shooters and fifteen driving games. Play level 1 of any of them free, right here, on a phone or a computer. The full game has three levels, comes as an Android app and works offline.</p>
+  </div>
+
+  <div class="section-head" id="shooters"><h2>Shooters</h2><p>Fifteen games · bots only, no account</p></div>
+  <div class="grid">
+    <article class="game" id="ironveil" style="--c:#ff9a2f;--ink:#2a1200">
+      <a href="ironveil/"><img class="art" src="img/ironveil.webp" alt="Ironveil Breach: a scene from level 1" width="800" height="450" decoding="async"></a>
+      <div class="body">
+        <h3>Ironveil Breach</h3>
+        <p class="kind">5 v 5 rounds · Furnace Yard, Slag Canals, Crown Smelter</p>
+        <p>Plant the core charge or hold both furnaces in a round-based five-on-five steelworks battle.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="ironveil" data-title="Ironveil Breach">Buy with PayPal</a><a class="btn" href="ironveil/" aria-label="Play level 1 of Ironveil Breach free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="frosthold" style="--c:#4fc3ff;--ink:#00202e">
+      <a href="frosthold/"><img class="art" src="img/frosthold.webp" alt="Frosthold Vanguard: a scene from level 1" width="800" height="450" decoding="async"></a>
+      <div class="body">
+        <h3>Frosthold Vanguard</h3>
+        <p class="kind">5 v 5 team battle · Gatehouse Court, Icebound Barracks, Aurora Keep</p>
+        <p>Armoured five-on-five team battle across a frozen fortress. Pick your gun and hold the walls.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="frosthold" data-title="Frosthold Vanguard">Buy with PayPal</a><a class="btn" href="frosthold/" aria-label="Play level 1 of Frosthold Vanguard free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="nebula" style="--c:#8dff6a;--ink:#0a2400">
+      <a href="nebula/"><img class="art" src="img/nebula.webp" alt="Nebula Outriders: a scene from level 1" width="800" height="450" decoding="async"></a>
+      <div class="body">
+        <h3>Nebula Outriders</h3>
+        <p class="kind">5 v 5 team battle · Halcyon Docks, Greenhouse Ring, Reactor Deck</p>
+        <p>Robot squads fight for a glowing deep-space station in a fast five-on-five team battle.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="nebula" data-title="Nebula Outriders">Buy with PayPal</a><a class="btn" href="nebula/" aria-label="Play level 1 of Nebula Outriders free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="emberwatch" style="--c:#ffb03d;--ink:#2a1200">
+      <a href="emberwatch/"><img class="art" src="img/emberwatch.webp" alt="Emberwatch Legion: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Emberwatch Legion</h3>
+        <p class="kind">Wave survival · Cinder Gate, Obsidian Stair, Pyre Throne</p>
+        <p>Hold the lava gate with two allies against waves of ember fiends and the Pyrelord himself.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="emberwatch" data-title="Emberwatch Legion">Buy with PayPal</a><a class="btn" href="emberwatch/" aria-label="Play level 1 of Emberwatch Legion free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="thornwood" style="--c:#5ad06a;--ink:#04240a">
+      <a href="thornwood/"><img class="art" src="img/thornwood.webp" alt="Thornwood Hunters: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Thornwood Hunters</h3>
+        <p class="kind">Wave survival · Hunter Camp, Fern Hollow, The Heartroot</p>
+        <p>Survive waves of thornbeasts in a giant forest, earn money and face Old Bramblemaw.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="thornwood" data-title="Thornwood Hunters">Buy with PayPal</a><a class="btn" href="thornwood/" aria-label="Play level 1 of Thornwood Hunters free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="neonward" style="--c:#34e0ff;--ink:#002a33">
+      <a href="neonward/"><img class="art" src="img/neonward.webp" alt="Neonward Strike: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Neonward Strike</h3>
+        <p class="kind">5 v 5 rounds · Relay Row, Night Market, Skyline Plaza</p>
+        <p>Tactical five-on-five in a neon city. Plant the pulse bomb or keep the lights on.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="neonward" data-title="Neonward Strike">Buy with PayPal</a><a class="btn" href="neonward/" aria-label="Play level 1 of Neonward Strike free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="dunebreak" style="--c:#ffd34d;--ink:#2a1d00">
+      <a href="dunebreak/"><img class="art" src="img/dunebreak.webp" alt="Dunebreak Rescue: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Dunebreak Rescue</h3>
+        <p class="kind">5 v 5 rescue · Saltmarket Fort, Wadi Vaults, Moon Bastion</p>
+        <p>Storm a desert stronghold, free the captives and walk them home before time runs out.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="dunebreak" data-title="Dunebreak Rescue">Buy with PayPal</a><a class="btn" href="dunebreak/" aria-label="Play level 1 of Dunebreak Rescue free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="skyforge" style="--c:#7ab8ff;--ink:#001a33">
+      <a href="skyforge/"><img class="art" src="img/skyforge.webp" alt="Skyforge Arena: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Skyforge Arena</h3>
+        <p class="kind">8-player arena · Cloudgate, Anvil Terrace, Star Crucible</p>
+        <p>Free-for-all arena above the clouds: every step hands you a new weapon, and the knife wins it.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="skyforge" data-title="Skyforge Arena">Buy with PayPal</a><a class="btn" href="skyforge/" aria-label="Play level 1 of Skyforge Arena free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="gravemoor" style="--c:#b48aff;--ink:#1a0033">
+      <a href="gravemoor/"><img class="art" src="img/gravemoor.webp" alt="Gravemoor Stand: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Gravemoor Stand</h3>
+        <p class="kind">Wave survival · Lychgate, Sunken Chapel, Hollow Throne</p>
+        <p>Spooky wave survival on a haunted moor, with skeletons, crypt wardens and the Hollow King.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="gravemoor" data-title="Gravemoor Stand">Buy with PayPal</a><a class="btn" href="gravemoor/" aria-label="Play level 1 of Gravemoor Stand free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="tidebreaker" style="--c:#2fd0c0;--ink:#00262a">
+      <a href="tidebreaker/"><img class="art" src="img/tidebreaker.webp" alt="Tidebreaker Raid: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Tidebreaker Raid</h3>
+        <p class="kind">5 v 5 rescue · Lantern Pier, Coral Warehouses, Storm Drydock</p>
+        <p>Harbour rescue missions against corsairs: find the crew, lead them out and beat the clock.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="tidebreaker" data-title="Tidebreaker Raid">Buy with PayPal</a><a class="btn" href="tidebreaker/" aria-label="Play level 1 of Tidebreaker Raid free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="clockfall" style="--c:#e8b04a;--ink:#2a1800">
+      <a href="clockfall/"><img class="art" src="img/clockfall.webp" alt="Clockfall Duel: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Clockfall Duel</h3>
+        <p class="kind">8-player arena · Pendulum Hall, The Gearworks, The Clock Face</p>
+        <p>Steampunk free-for-all inside a giant clock. Climb the weapon ladder before the hour strikes.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="clockfall" data-title="Clockfall Duel">Buy with PayPal</a><a class="btn" href="clockfall/" aria-label="Play level 1 of Clockfall Duel free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="jadecitadel" style="--c:#3fe0a0;--ink:#00281a">
+      <a href="jadecitadel/"><img class="art" src="img/jadecitadel.webp" alt="Jade Citadel: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Jade Citadel</h3>
+        <p class="kind">5 v 5 rounds · Lotus Garden, Bamboo Steps, Dragon Court</p>
+        <p>Five-on-five temple siege. Light the sky lantern at a shrine, or snuff it out in time.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="jadecitadel" data-title="Jade Citadel">Buy with PayPal</a><a class="btn" href="jadecitadel/" aria-label="Play level 1 of Jade Citadel free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="candyriot" style="--c:#ff7ac0;--ink:#33001c">
+      <a href="candyriot/"><img class="art" src="img/candyriot.webp" alt="Candy Riot: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Candy Riot</h3>
+        <p class="kind">5 v 5 team battle · Sprinkle Bakery, Ice Cream Docks, Birthday Cake</p>
+        <p>A silly, colourful team battle in a world of cake, wafers and jelly. No blood, lots of sprinkles.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="candyriot" data-title="Candy Riot">Buy with PayPal</a><a class="btn" href="candyriot/" aria-label="Play level 1 of Candy Riot free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="rustmoon" style="--c:#ff8a4a;--ink:#2a0e00">
+      <a href="rustmoon/"><img class="art" src="img/rustmoon.webp" alt="Rustmoon Colony: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Rustmoon Colony</h3>
+        <p class="kind">Wave survival · Landing Pad 3, Ore Works, Deep Shaft</p>
+        <p>Hold a red-moon mining colony against waves of rogue machines and their giant foreman.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="rustmoon" data-title="Rustmoon Colony">Buy with PayPal</a><a class="btn" href="rustmoon/" aria-label="Play level 1 of Rustmoon Colony free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="stormkeep" style="--c:#ffd34d;--ink:#2a1d00">
+      <a href="stormkeep/"><img class="art" src="img/stormkeep.webp" alt="Stormkeep Siege: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Stormkeep Siege</h3>
+        <p class="kind">5 v 5 team battle · East Ramparts, The Great Hall, Lightning Spire</p>
+        <p>Castle battle in a thunderstorm: two armoured teams, big halls and a race to the target score.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="stormkeep" data-title="Stormkeep Siege">Buy with PayPal</a><a class="btn" href="stormkeep/" aria-label="Play level 1 of Stormkeep Siege free">Play free</a></div>
+      </div>
+    </article>
+  </div>
+
+  <div class="section-head" id="driving"><h2>Driving</h2><p>Fifteen games · races, rallies, traffic runs and chases</p></div>
+  <div class="grid">
+    <article class="game" id="lagoon" style="--c:#2fe0d0;--ink:#00302c">
+      <a href="lagoon/"><img class="art" src="img/lagoon.webp" alt="Turbo Lagoon GP: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Turbo Lagoon GP</h3>
+        <p class="kind">Racing, 6 drivers · Coral Loop, Mangrove Mile, Moonlit Bay</p>
+        <p>Three-lap open-wheel races on island circuits, with slipstream boost and six drivers.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="lagoon" data-title="Turbo Lagoon GP">Buy with PayPal</a><a class="btn" href="lagoon/" aria-label="Play level 1 of Turbo Lagoon GP free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="neoncircuit" style="--c:#ff3dc8;--ink:#33002a">
+      <a href="neoncircuit/"><img class="art" src="img/neoncircuit.webp" alt="Neon Circuit 99: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Neon Circuit 99</h3>
+        <p class="kind">Racing, 6 drivers · Sunset Grid, Chrome Harbor, Midnight Spire</p>
+        <p>Supercars, a striped sun and glowing pillars: retro neon racing against five rivals.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="neoncircuit" data-title="Neon Circuit 99">Buy with PayPal</a><a class="btn" href="neoncircuit/" aria-label="Play level 1 of Neon Circuit 99 free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="frostcup" style="--c:#6ad0ff;--ink:#00263a">
+      <a href="frostcup/"><img class="art" src="img/frostcup.webp" alt="Frostline Kart Cup: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Frostline Kart Cup</h3>
+        <p class="kind">Racing, 6 drivers · Village Square, Glacier Lane, Aurora Bowl</p>
+        <p>Bouncy kart racing on snow and ice against five cheeky rivals.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="frostcup" data-title="Frostline Kart Cup">Buy with PayPal</a><a class="btn" href="frostcup/" aria-label="Play level 1 of Frostline Kart Cup free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="canyoncrown" style="--c:#ff7a2f;--ink:#2a1000">
+      <a href="canyoncrown/"><img class="art" src="img/canyoncrown.webp" alt="Canyon Crown: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Canyon Crown</h3>
+        <p class="kind">Racing, 6 drivers · Redstone Run, Copper Gorge, Coyote Moon</p>
+        <p>V8 muscle-car racing through red canyons, from noon heat to a desert night.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="canyoncrown" data-title="Canyon Crown">Buy with PayPal</a><a class="btn" href="canyoncrown/" aria-label="Play level 1 of Canyon Crown free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="sakurasprint" style="--c:#ff9ac8;--ink:#330018">
+      <a href="sakurasprint/"><img class="art" src="img/sakurasprint.webp" alt="Sakura Sprint: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Sakura Sprint</h3>
+        <p class="kind">Racing, 6 drivers · Petal Pass, Lantern Ridge, Night Blossom</p>
+        <p>Tight mountain-pass racing between cherry trees, lanterns and temples.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="sakurasprint" data-title="Sakura Sprint">Buy with PayPal</a><a class="btn" href="sakurasprint/" aria-label="Play level 1 of Sakura Sprint free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="mudhammer" style="--c:#8ad03f;--ink:#102400">
+      <a href="mudhammer/"><img class="art" src="img/mudhammer.webp" alt="Mudhammer Trail: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Mudhammer Trail</h3>
+        <p class="kind">Rally, against the clock · River Road, Monsoon Gulch, Temple Swamp</p>
+        <p>Monster-truck trail runs through jungle mud. Beat the clock and keep the truck in one piece.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="mudhammer" data-title="Mudhammer Trail">Buy with PayPal</a><a class="btn" href="mudhammer/" aria-label="Play level 1 of Mudhammer Trail free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="glacierrun" style="--c:#8ae0ff;--ink:#002a3a">
+      <a href="glacierrun/"><img class="art" src="img/glacierrun.webp" alt="Glacier Run: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Glacier Run</h3>
+        <p class="kind">Rally, against the clock · White Shelf, Blue Crevasse, Summit Storm</p>
+        <p>Ice-and-snow rally stages over a glacier, with pace notes, hand brake and real danger.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="glacierrun" data-title="Glacier Run">Buy with PayPal</a><a class="btn" href="glacierrun/" aria-label="Play level 1 of Glacier Run free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="ashfall" style="--c:#ff5a2f;--ink:#2a0800">
+      <a href="ashfall/"><img class="art" src="img/ashfall.webp" alt="Ashfall Rally: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Ashfall Rally</h3>
+        <p class="kind">Rally, against the clock · Ember Slope, Black Forest, Lava Bridge</p>
+        <p>Rally down an erupting volcano on gravel and ash, with glowing lava at your side.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="ashfall" data-title="Ashfall Rally">Buy with PayPal</a><a class="btn" href="ashfall/" aria-label="Play level 1 of Ashfall Rally free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="sandstorm" style="--c:#ffc83d;--ink:#2a1a00">
+      <a href="sandstorm/"><img class="art" src="img/sandstorm.webp" alt="Sandstorm 500: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Sandstorm 500</h3>
+        <p class="kind">Rally, against the clock · Dune Sea, Ruins of Tamur, Storm Wall</p>
+        <p>Dune-buggy desert raid: jump the crests, read the notes and race a sandstorm home.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="sandstorm" data-title="Sandstorm 500">Buy with PayPal</a><a class="btn" href="sandstorm/" aria-label="Play level 1 of Sandstorm 500 free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="pizzapanic" style="--c:#ff5a3a;--ink:#2a0600">
+      <a href="pizzapanic/"><img class="art" src="img/pizzapanic.webp" alt="Pizza Panic: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Pizza Panic</h3>
+        <p class="kind">Traffic run · Lunch Rush, Dinner Rush, Midnight Slice</p>
+        <p>Deliver hot pizza through sunny city traffic. Checkpoints add time, close passes add more.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="pizzapanic" data-title="Pizza Panic">Buy with PayPal</a><a class="btn" href="pizzapanic/" aria-label="Play level 1 of Pizza Panic free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="sirenzero" style="--c:#4aa0ff;--ink:#001f3a">
+      <a href="sirenzero/"><img class="art" src="img/sirenzero.webp" alt="Siren Zero: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Siren Zero</h3>
+        <p class="kind">Traffic run · Riverside Call, Old Town Call, Storm Bridge</p>
+        <p>Drive an ambulance through night rain and heavy traffic to reach the hospital in time.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="sirenzero" data-title="Siren Zero">Buy with PayPal</a><a class="btn" href="sirenzero/" aria-label="Play level 1 of Siren Zero free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="orbitalexpress" style="--c:#9a8aff;--ink:#12083a">
+      <a href="orbitalexpress/"><img class="art" src="img/orbitalexpress.webp" alt="Orbital Express: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Orbital Express</h3>
+        <p class="kind">Traffic run · Violet Flats, Verdant Moon, Ice Ring</p>
+        <p>Hover-van deliveries on moon roads between crystal fields, domes and ringed planets.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="orbitalexpress" data-title="Orbital Express">Buy with PayPal</a><a class="btn" href="orbitalexpress/" aria-label="Play level 1 of Orbital Express free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="highwaymarshal" style="--c:#4a7aff;--ink:#ffffff">
+      <a href="highwaymarshal/"><img class="art" src="img/highwaymarshal.webp" alt="Highway Marshal: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Highway Marshal</h3>
+        <p class="kind">Car chase · Case 1: Interstate, Case 2: Golden Hour, Case 3: Rain on 88</p>
+        <p>Police chase: weave through highway traffic and stop the runaway car before the clock ends.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="highwaymarshal" data-title="Highway Marshal">Buy with PayPal</a><a class="btn" href="highwaymarshal/" aria-label="Play level 1 of Highway Marshal free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="bountyroad" style="--c:#d8e03f;--ink:#1f2200">
+      <a href="bountyroad/"><img class="art" src="img/bountyroad.webp" alt="Bounty Road: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Bounty Road</h3>
+        <p class="kind">Car chase · Dead Mile, Acid Flats, Raider King</p>
+        <p>Wasteland car hunt: ram raiders off the road in an armoured wreck and claim the bounty.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="bountyroad" data-title="Bounty Road">Buy with PayPal</a><a class="btn" href="bountyroad/" aria-label="Play level 1 of Bounty Road free">Play free</a></div>
+      </div>
+    </article>
+    <article class="game" id="nightpursuit" style="--c:#c86aff;--ink:#1f0033">
+      <a href="nightpursuit/"><img class="art" src="img/nightpursuit.webp" alt="Velvet Pursuit: a scene from level 1" width="800" height="450" loading="lazy" decoding="async"></a>
+      <div class="body">
+        <h3>Velvet Pursuit</h3>
+        <p class="kind">Car chase · First Night, Second Night, Before Sunrise</p>
+        <p>Supercar pursuit through a purple midnight city. Catch the golden car before sunrise.</p>
+        <div class="price"><b>$10</b><span>USD, one time</span></div>
+        <div class="chips"><a class="pay" data-paypal="nightpursuit" data-title="Velvet Pursuit">Buy with PayPal</a><a class="btn" href="nightpursuit/" aria-label="Play level 1 of Velvet Pursuit free">Play free</a></div>
+      </div>
+    </article>
+  </div>
+
+  <section class="info" id="how">
+    <div>
+      <h3>How to buy</h3>
+      <ol>
+        <li>Play level 1 here first, on the phone you want to use.</li>
+        <li>Pay $10 USD with PayPal. You can use a card there too, where PayPal offers it.</li>
+        <li>I e-mail the full game (APK file) to your PayPal e-mail address, usually within a day.</li>
+        <li>Open the APK on your phone. Android asks if you allow apps from this source: allow it, then install.</li>
+      </ol>
+      <p style="margin:.8rem 0 0">Prefer a bank transfer? E-mail me at <a href="mailto:dinoringov@gmail.com?subject=Android%20game%20order">dinoringov@gmail.com</a>.</p>
+    </div>
+    <div>
+      <h3>What you need</h3>
+      <ul>
+        <li>A phone or tablet with Android 8 or newer, held sideways</li>
+        <li>The games are not on Google Play, so Android shows an extra question when you install. In some countries it may ask for more steps</li>
+        <li>The full games are for Android only, not for iPhone</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Good to know</h3>
+      <ul>
+        <li>All thirty are original games on Ringov Inc’s own game engine</li>
+        <li>The apps have no internet permission, no ads and collect no data</li>
+        <li>Shooters: cartoon action, no blood</li>
+        <li>Questions: <a href="mailto:dinoringov@gmail.com">dinoringov@gmail.com</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© Ringov Inc · <a href="../../">ringovinc.com</a> · <a href="../">All games</a></div></footer>
+<script>
+  for (const a of document.querySelectorAll("a[data-paypal]")) {
+    a.href = "https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=7V69Z3CZFBT4G&currency_code=USD&amount=10.00&no_shipping=1"
+      + "&return=" + encodeURIComponent("https://ringovinc.com/thank-you.html")
+      + "&cancel_return=" + encodeURIComponent("https://ringovinc.com/games/android/#" + a.dataset.paypal)
+      + "&item_name=" + encodeURIComponent(a.dataset.title + " — full Android game (APK) by Ringov Inc");
+    a.target = "_blank"; a.rel = "noopener noreferrer";
+    a.setAttribute("aria-label", "Buy " + a.dataset.title + " for 10 US dollars with PayPal");
+  }
+</script>
+</body>
+</html>

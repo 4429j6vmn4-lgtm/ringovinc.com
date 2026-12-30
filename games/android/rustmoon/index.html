@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rustmoon Colony — Ringov Inc Games</title>
+<meta name="description" content="Hold a red-moon mining colony against waves of rogue machines and their giant foreman.">
+<link rel="canonical" href="https://ringovinc.com/games/android/rustmoon/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Rustmoon Colony: play the first level free">
+<meta property="og:description" content="Hold a red-moon mining colony against waves of rogue machines and their giant foreman.">
+<meta property="og:url" content="https://ringovinc.com/games/android/rustmoon/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/rustmoon.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../shoot.css">
+<style>:root{--accent:#ff8a4a;--ink:#2a0e00;--glow:rgba(255,138,74,0.4);--ally:#ff8a4a;--enemy:#8fa3b8}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../shoot.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Landing Pad 3","pal":"m0","skill":0.34,"seed":604,"map":["############################","#.XXX.=......,,......==*..O#","#.XXX.......#,,..XX........#","#.........O*#,,..XX...######","#....O.XX...#,,.....O.*....#","#XX....XX...#,,.O...*......#","#XX.*.*...=.#,,...=.#..#####","#....O.......,,hh...#......#","#hh....O.....,,.....#.=...##","#............,,.....#...=.##","####..##.....,,.....#....*##","##*,,,,#,,,,,,,,,,,,##,,####","##.=...#.....,,............#","##...=.#.....,,.....O....hh#","#......#...hh,,.......O....#","#####..#.=...,,#.=...*.*.XX#","#......*...O.,,#...XX....XX#","#....*.O.....,,#...XX.O....#","######...XX..,,#*O.........#","#........XX..,,#.......XXX.#","#O..*==......,,......=.XXX.#","############################"],"waves":4,"outro":"Pad 3 is clear. The machines regroup at the Ore Works."}];
+window.GAME_DEMO=true;
+TAC.start({"id":"rustmoon","title":"Rustmoon Colony","mode":"horde","fullLevels":3,"tagline":"The mining robots have stopped taking orders.","story":"Foreman Zero rewrote its own rules last night, and every mining robot on Rustmoon followed. Three colonists are still inside the wall. Hold until the evacuation ship lands.","demoEnd":"Landing Pad 3 is won. Ore Works and Deep Shaft are still to come.","ending":"All three maps of Rustmoon Colony are yours. Well fought.","allyColor":"#ff8a4a","enemyColor":"#8fa3b8","teamNames":["Colonists","Machines"],"sides":["Attack","Defence"],"names":["Okoro","Vance"],"look":"soldier","foeLook":"robot","weap":{"rifle":{"name":"Prospector"},"smg":{"name":"Rock Drill"},"shotgun":{"name":"Blast Cap"},"marks":{"name":"Surveyor"}},"gunColor":"#ff8a4a","glow":"#ffd34d","tracer":"#ffe6a0","accent":"#ffd34d","pals":{"m0":{"sky":["#b0603a","#ffd0a0"],"fog":"#f5bf8f","fogNear":38,"fogFar":165,"amb":[0.54,0.54,0.56],"sun":[0.5,0.8,0.3],"walls":[{"c":"#d8d0c8","tex":1},{"c":"#b05a3a","tex":2},{"c":"#7a3a2a","tex":2},{"c":"#5a7a8a","tex":3}],"trim":"#ffd34d","floor":["#d88a5a","#cd8356"],"path":"#a55a37","site":"#ff8f7a","spawnA":"#e68a54","spawnB":"#c29276","rescue":"#7ad07a","vista":["#7a3a2a","#d88a5a","#9a4a30"],"ground":"#b05a34","floorTex":4}},"bossName":"Foreman Zero","foes":"mining machines","kindNames":{"runner":"Scrapper","gunner":"Welder Bot","brute":"Hauler"},"loseTip":"Spend your money between waves: armour first, then a bigger gun. Stay close to your squad."});
+</script>
+</body>
+</html>

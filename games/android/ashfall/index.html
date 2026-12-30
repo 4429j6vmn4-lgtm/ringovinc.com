@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ashfall Rally — Ringov Inc Games</title>
+<meta name="description" content="Rally down an erupting volcano on gravel and ash, with glowing lava at your side.">
+<link rel="canonical" href="https://ringovinc.com/games/android/ashfall/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Ashfall Rally: play the first level free">
+<meta property="og:description" content="Rally down an erupting volcano on gravel and ash, with glowing lava at your side.">
+<meta property="og:url" content="https://ringovinc.com/games/android/ashfall/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/ashfall.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../drive.css">
+<style>:root{--accent:#ff5a2f;--ink:#2a0800;--glow:rgba(255,90,47,0.4);--ally:#ff5a2f;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../drive.js"></script>
+<script src="../art.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Ember Slope","pal":"t0","surf":"g","seed":77,"road":[[100,0,0],[120,2.5,18],[90,-3,0],[80,4,5],[110,-4,0],[90,0,2,"a"],[110,-4.5,0,"a"],[100,3.5,-9],[80,-3,-7],[80,3,3],[60,-3,12],[100,0,-5],[90,0,0],[60,3.5,-17],[110,0,-17,"d"],[100,3.5,13,"a"],[90,0,-11],[70,-3.5,11],[110,-2,2,"d"],[70,2.5,9],[120,-2,2],[140,0,0]],"decor":[{"k":"a","every":8,"min":1.4,"max":3.2},{"k":"b","every":9,"min":1.5,"max":3},{"k":"c","every":18,"min":1.6,"max":3},{"k":"p","every":10,"min":1.08,"max":1.08,"side":"lr"},{"k":"s","every":160,"min":1.3,"max":1.4}],"fx":"dust","outro":"Down the slope. Now the Black Forest.","medals":[50,56,64]}];
+window.GAME_DEMO=true;
+ART.start({"id":"ashfall","title":"Ashfall Rally","mode":"rally","unit":"Stage","topKmh":185,"lanes":0,"fullLevels":3,"engineTone":1,"tagline":"Outrun the volcano. Mind the rocks.","story":"The mountain gave one hour of warning. The rally went ahead anyway. Three stages down the side of a live volcano, on loose ash, with rocks where the trees used to be.","demoEnd":"Ember Slope is done. Black Forest and Lava Bridge are still ahead.","ending":"That was all of Ashfall Rally. Every stage beaten.","playerColor":"#2f3440","carStyle":{"kind":"hatch","tag":"ASH 1","accent":"#ff8a2a"},"props":{"a":["rock","#3a3036"],"b":["dead","#2a2226"],"c":["crystal","#ff6a2a"],"s":["sign","#1f1a1e","#ff8a2a","LAVA AHEAD"],"k":["crowd","#ff5a2f"],"l":["chevL","#ff8a2a"],"m":["chevR","#ff8a2a"],"p":["post","#ff5a2f"]},"pals":{"t0":{"sky":["#3a2a3a","#a04a3a","#ffb070"],"fog":"#b87860","fogDensity":3.4,"grass":["#5a4a4e","#56464a"],"rumble":["#554648","#4c3f41"],"road":["#6a585a","#635254"],"lane":"#f3f0ea","surf":{"g":["#807170","#7a6b6a"],"d":["#806154","#7a5c50"],"a":["#6a585a","#655456"]},"rut":"#57484a","dust":"#8c8083","far":"#3a2a34","near":"#4a3a40","layers":[{"k":"volcano","depth":0.7,"seed":4}]}},"gates":{"start":{"text":"ASHFALL","color":"#ff5a2f","ink":"#2a0800","post":"#4a4e57"},"finish":{"text":"FINISH","color":"#ff5a2f","ink":"#2a0800","post":"#4a4e57"},"check":{"text":"CHECKPOINT","color":"#ffd34d","ink":"#2a1d00","post":"#4a4e57"}},"cornerSigns":{"l":"l","r":"m"},"crowds":["k"]});
+</script>
+</body>
+</html>

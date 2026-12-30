@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clockfall Duel — Ringov Inc Games</title>
+<meta name="description" content="Steampunk free-for-all inside a giant clock. Climb the weapon ladder before the hour strikes.">
+<link rel="canonical" href="https://ringovinc.com/games/android/clockfall/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Clockfall Duel: play the first level free">
+<meta property="og:description" content="Steampunk free-for-all inside a giant clock. Climb the weapon ladder before the hour strikes.">
+<meta property="og:url" content="https://ringovinc.com/games/android/clockfall/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/clockfall.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../shoot.css">
+<style>:root{--accent:#e8b04a;--ink:#2a1800;--glow:rgba(232,176,74,0.4);--ally:#e8b04a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../shoot.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Pendulum Hall","pal":"m0","skill":0.34,"seed":804,"map":["################################","#####........####..#####......##","#.......XXX....,*..........#####","#....=..XXX....hh.hh....=......#","#.........*.O..,,..............#","#####..=.hh...*XXX..XXX....#..##","#..*.*.........XXX..XXX.*..#..##","#.......O.XX...,,..........#..##","#.XX.==.*.XX...,,....==..O.....#","#.XX..........####...*.........#","#,,,,,,,,,*,,,####,,,,,,,,,,XX,#","#.....O..==....,,...XX.*.==.XX.#","##..#..........,,...XX.O.......#","##..#..*.XXX..XXX.........*.*..#","##..#....XXX..XXX*...hh.=..#####","#..............,,..O.*.........#","#......=....hh.hh....XXX..=....#","#####..........*,....XXX.......#","##......#####..####........#####","################################"],"bots":7,"outro":"Pendulum Hall won. Up to the Gearworks."}];
+window.GAME_DEMO=true;
+TAC.start({"id":"clockfall","title":"Clockfall Duel","mode":"ladder","fullLevels":3,"tagline":"Brass, steam and one very sharp minute hand.","story":"Inside the great clock of Verrin, eight duellists settle who winds it next. Three kills per weapon, six weapons, and the final strike must be with the minute hand.","demoEnd":"Pendulum Hall is won. The Gearworks and The Clock Face are still to come.","ending":"All three maps of Clockfall Duel are yours. Well fought.","allyColor":"#e8b04a","enemyColor":"#ff5a5a","teamNames":["You","Rivals"],"sides":["Attack","Defence"],"names":["Pell","Ottilie","Fenwick","Brasso","Cog","Ada","Tick"],"look":"soldier","weap":{"pistol":{"name":"Pocket Watch"},"rifle":{"name":"Steam Repeater"},"smg":{"name":"Whistler"},"shotgun":{"name":"Pressure Valve"},"marks":{"name":"Midnight"},"knife":{"name":"Minute Hand"}},"gunColor":"#e8b04a","glow":"#ffd36b","tracer":"#ffe6a0","accent":"#ffd36b","pals":{"m0":{"sky":["#7a9ac8","#ffe8c0"],"fog":"#f7e0b8","fogNear":38,"fogFar":165,"amb":[0.54,0.54,0.56],"sun":[0.5,0.8,0.3],"walls":[{"c":"#c89a5a","tex":2},{"c":"#8a4a34","tex":3},{"c":"#6a4a3a","tex":2},{"c":"#4a7a78","tex":3}],"trim":"#ffd36b","floor":["#bfab89","#b5a282"],"path":"#9e7344","site":"#ff8f7a","spawnA":"#e3c082","spawnB":"#e9a78b","rescue":"#7ad07a","vista":["#c89a5a","#6a4a3a","#4a7a78"],"ground":"#7a5a44","floorTex":4}},"ladder":["rifle","smg","shotgun","marks","pistol","knife"],"killsPerLevel":3,"ladderIntro":"Three kills per weapon. Win with the Minute Hand."});
+</script>
+</body>
+</html>

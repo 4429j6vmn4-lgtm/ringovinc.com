@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stormkeep Siege — Ringov Inc Games</title>
+<meta name="description" content="Castle battle in a thunderstorm: two armoured teams, big halls and a race to the target score.">
+<link rel="canonical" href="https://ringovinc.com/games/android/stormkeep/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Stormkeep Siege: play the first level free">
+<meta property="og:description" content="Castle battle in a thunderstorm: two armoured teams, big halls and a race to the target score.">
+<meta property="og:url" content="https://ringovinc.com/games/android/stormkeep/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/stormkeep.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../shoot.css">
+<style>:root{--accent:#ffd34d;--ink:#2a1d00;--glow:rgba(255,211,77,0.4);--ally:#ffd34d;--enemy:#8a6aff}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../shoot.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"East Ramparts","pal":"m0","skill":0.34,"seed":975,"map":["################################","#*...........hhh,.hhh..........#","#O...==.*.XX...,,..........#..##","#.........XX..####......####..##","#######*......#,,..=..O.......##","#.......hhh....,O............*.#","#..O.hh........,,........#*..O.#","#............WW,,WWW.....#.....#","#.**....*#..WW.,WWWW..#.*#..**.#","#.**..#..#..WW.,,=WW..#.*#..**.#","#,**,,#*,#,,WW=,,,WW,,#,,#,,**,#","#.**..#*.#..WWWW,.WW..#*....**.#","#.....#.....WWW,,WW............#","#.O..*#........,,........hh.O..#","#.*............O,....hhh.......#","##.......O..=..,,#......*#######","##..####......####..XX.........#","##..#..........,,...XX.*.==...O#","#..........hhh.,hhh...........*#","################################"],"goal":50,"outro":"The ramparts hold. They have reached the Great Hall."}];
+window.GAME_DEMO=true;
+TAC.start({"id":"stormkeep","title":"Stormkeep Siege","mode":"tdm","fullLevels":3,"tagline":"Thunder on the walls. Steel in the halls.","story":"The Stormborn landed under cover of thunder. The Lionguard will not give up a single hall. Fight across the ramparts, the great hall and the lightning spire, and keep your team in front.","demoEnd":"East Ramparts is won. The Great Hall and Lightning Spire are still to come.","ending":"All three maps of Stormkeep Siege are yours. Well fought.","allyColor":"#ffd34d","enemyColor":"#8a6aff","teamNames":["Lionguard","Stormborn"],"sides":["Attack","Defence"],"names":["Roland","Maude","Percy","Gisla","Odo","Skarn","Ulla","Grim","Thora"],"look":"knight","weap":{"rifle":{"name":"Lion Rifle"},"smg":{"name":"Hailstorm"},"shotgun":{"name":"Portcullis"},"marks":{"name":"Thunderbolt"}},"gunColor":"#ffd34d","glow":"#ffd34d","tracer":"#ffe6a0","accent":"#ffd34d","pals":{"m0":{"sky":["#4a6a9a","#d8e0e8"],"fog":"#cad4d2","fogNear":38,"fogFar":165,"amb":[0.54,0.54,0.56],"sun":[0.5,0.8,0.3],"walls":[{"c":"#a8a8b8","tex":0},{"c":"#6a6f8a","tex":0},{"c":"#5a4a6a","tex":2},{"c":"#8a6240","tex":3}],"trim":"#ffd34d","floor":["#a0b090","#98a789"],"path":"#b1a37f","site":"#ff8f7a","spawnA":"#c1bc79","spawnB":"#999bb1","rescue":"#7ad07a","vista":["#5a4a6a","#6a6f8a","#8a8aa0"],"ground":"#5a7060","floorTex":5}},"loseTip":"Stay near team mates and change your gun for the distance: shotgun indoors, rifle outside."});
+</script>
+</body>
+</html>

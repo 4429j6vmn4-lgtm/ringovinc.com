@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Orbital Express — Ringov Inc Games</title>
+<meta name="description" content="Hover-van deliveries on moon roads between crystal fields, domes and ringed planets.">
+<link rel="canonical" href="https://ringovinc.com/games/android/orbitalexpress/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Orbital Express: play the first level free">
+<meta property="og:description" content="Hover-van deliveries on moon roads between crystal fields, domes and ringed planets.">
+<meta property="og:url" content="https://ringovinc.com/games/android/orbitalexpress/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/orbitalexpress.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../drive.css">
+<style>:root{--accent:#9a8aff;--ink:#12083a;--glow:rgba(154,138,255,0.4);--ally:#9a8aff;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../drive.js"></script>
+<script src="../art.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Violet Flats","pal":"t0","surf":"a","seed":553,"road":[[100,0,0],[90,-2.5,0],[120,-2.5,8],[140,0,0],[100,3.5,0],[60,-2.5,0],[70,2.5,-8],[100,3,-3],[70,-3,-9],[100,-2.5,0],[140,0,7],[70,-2.5,0],[100,3.5,12],[130,0,0],[70,-3,14],[90,3,0],[120,-3,0],[70,-3,0],[140,0,-9],[140,0,-10],[120,0,0],[140,0,0]],"decor":[{"k":"d","every":12,"min":1.5,"max":3.4},{"k":"a","every":14,"min":1.5,"max":3},{"k":"b","every":20,"min":1.6,"max":3.2},{"k":"c","every":30,"min":2.2,"max":3.8},{"k":"n","every":16,"min":1.15,"max":1.2,"side":"lr"},{"k":"s","every":130,"min":1.4,"max":1.5}],"outro":"Delivered. Next: the green moon.","time":27,"bonus":10,"checkpoints":3,"traffic":12}];
+window.GAME_DEMO=true;
+ART.start({"id":"orbitalexpress","title":"Orbital Express","mode":"courier","unit":"Route","topKmh":480,"lanes":3,"fullLevels":3,"engineTone":2.1,"tagline":"Same-day delivery. Different planet.","story":"Orbital Express promises same-day delivery to every moon. Hold the hover van steady at four hundred, slip past the ore haulers and reach each dock before the launch window closes.","demoEnd":"Violet Flats is done. Verdant Moon and Ice Ring are still ahead.","ending":"That was all of Orbital Express. Every route beaten.","playerColor":"#c8c0ff","carStyle":{"kind":"hover","glow":"#7df9ff","tr":{"glow":"#ffb03d"}},"props":{"a":["crystal","#7df9ff"],"b":["crystal","#ff7ad8"],"c":["dome","#8a90b0","#ffe08a"],"d":["rock","#6a6488"],"n":["neon","#9a8aff"],"s":["sign","#1a1440","#7df9ff","AIR 20 KM"]},"pals":{"t0":{"sky":["#0a0624","#3a2a7a","#a06ac0"],"fog":"#4a3a80","fogDensity":3.4,"grass":["#5a4a7a","#564674"],"rumble":["#f3f0ea","#9a8aff"],"road":["#3a3854","#36344e"],"lane":"#7df9ff","surf":{},"rut":"#302e45","dust":"#8c80a2","far":"#3a2f6a","near":"#4a3a70","sun":"#ffb07a","cloud":"#ffe0c0","lights":true,"layers":[{"k":"stars","depth":0.4,"seed":24},{"k":"planet","depth":0.35,"seed":23},{"k":"peaks","depth":0.8,"seed":26}]}},"gates":{"start":{"text":"DOCK 7","color":"#9a8aff","ink":"#12083a","post":"#4a4e57"},"finish":{"text":"LAUNCH BAY","color":"#9a8aff","ink":"#12083a","post":"#4a4e57"},"check":{"text":"CHECKPOINT","color":"#ffd34d","ink":"#2a1d00","post":"#4a4e57"}},"traffic":[["hover","#5a7a9a"],["hover","#a04a6a"],["hover","#c8a04a"],["truck","#6a7288"],["hover","#4a8a7a"]]});
+</script>
+</body>
+</html>
