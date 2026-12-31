@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ring of Cinders — Ringov Inc Games</title>
+<meta name="description" content="Dogfights inside a burning asteroid ring, where every rock is cover and every mistake is a crash.">
+<link rel="canonical" href="https://ringovinc.com/games/android/ringofcinders/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Ring of Cinders: play the first level free">
+<meta property="og:description" content="Dogfights inside a burning asteroid ring, where every rock is cover and every mistake is a crash.">
+<meta property="og:url" content="https://ringovinc.com/games/android/ringofcinders/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/ringofcinders.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ffb84a;--ink:#2a1400;--glow:rgba(255,184,74,0.4);--ally:#ffb84a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../star.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Outer Rocks","type":"waves","sky":["#120a06","#5a3014","#ffb060"],"planet":["#a8582a","#ffa85a",[0.4,-0.1,0.9],180],"foe":"drone","c1":"#5a6070","c2":"#30343f","eye":"#ff5a3a","seed":39,"hp":2.25,"dmg":2.64,"rocks":60,"outro":"The outer rocks are quiet. The haulers have to leave now.","waves":[{"fighter":4},{"fighter":5},{"fighter":5,"bomber":1},{"fighter":6,"ace":1}]}];
+window.GAME_DEMO=true;
+CORE.start({"id":"ringofcinders","title":"Ring of Cinders","unit":"Mission","fullLevels":3,"tune":"space","tagline":"A planet broke. The war moved into the pieces.","story":"When Halden broke apart, its people moved into the pieces. Now a machine swarm is eating the ring rock by rock. Fly the Magpie and keep the last homes standing.","fall":"Fly through the rocks when they chase you. They are worse at it than you are.","demoEnd":"Outer Rocks is done. Haulers Away and The Swarm Mother are still ahead.","ending":"That was all of Ring of Cinders. Well played.","mode":"star","ship":{"name":"Magpie","style":"twin","c1":"#d8a04a","c2":"#3a3f4c","glow":"#ffb84a","special":"shield","hp":110,"sh":60,"dmg":12,"rate":0.15,"turn":1.65,"v":31,"salvo":3},"rock":"#806652","help":{"touch":"\u003cb>Left thumb\u003c/b> steer · \u003cb>Fire\u003c/b>, \u003cb>Missiles\u003c/b>, special and \u003cb>Boost\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> steer · \u003cb>Space\u003c/b> fire · \u003cb>K\u003c/b> missiles · \u003cb>L\u003c/b> special · \u003cb>Shift\u003c/b> boost · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⌖","label":"Fire","key":"Space"},{"k":"b","icon":"➶","label":"Missiles","key":"K"},{"k":"c","icon":"⛨","label":"Shield","key":"L"},{"k":"d","icon":"»","label":"Boost","key":"Shift"}]},CORE.kinds.star);
+</script>
+</body>
+</html>

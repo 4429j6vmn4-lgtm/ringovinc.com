@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Harbor Express — Ringov Inc Games</title>
+<meta name="description" content="Drive a delivery van through a busy harbour town and reach the ferry before it sails.">
+<link rel="canonical" href="https://ringovinc.com/games/android/harborexpress/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Harbor Express: play the first level free">
+<meta property="og:description" content="Drive a delivery van through a busy harbour town and reach the ferry before it sails.">
+<meta property="og:url" content="https://ringovinc.com/games/android/harborexpress/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/harborexpress.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../drive.css">
+<style>:root{--accent:#2f9aff;--ink:#ffffff;--glow:rgba(47,154,255,0.4);--ally:#2f9aff;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../drive.js"></script>
+<script src="../art.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Morning Tour","pal":"t0","surf":"a","seed":142,"road":[[100,0,0],[120,3.5,15],[120,-2,-5],[100,3.5,0],[90,-2,-15],[100,3,-16],[120,0,0],[140,0,0],[70,2.5,10],[90,2,0],[110,-2,15],[80,2,-17],[90,-2.5,0],[110,2.5,0],[110,2.5,-1],[120,-3,0],[110,-2.5,-5],[110,0,11],[80,2,0],[130,0,-15],[90,-3,9],[140,0,0]],"decor":[{"k":"a","every":12,"min":1.8,"max":2.8,"side":"l"},{"k":"r","every":4,"min":1.14,"max":1.14,"side":"r"},{"k":"p","every":11,"min":1.4,"max":1.8,"side":"r"},{"k":"b","every":30,"min":2,"max":3,"side":"l"},{"k":"l","every":22,"min":1.12,"max":1.15,"side":"l"},{"k":"c","every":36,"min":1.25,"max":1.4},{"k":"s","every":110,"min":1.3,"max":1.4}],"outro":"Made it. The afternoon boat is fuller.","time":27,"bonus":12,"checkpoints":3,"traffic":12}];
+window.GAME_DEMO=true;
+ART.start({"id":"harborexpress","title":"Harbor Express","mode":"courier","unit":"Tour","topKmh":130,"lanes":3,"fullLevels":3,"engineTone":1.2,"tagline":"The ferry leaves in two minutes. So do you.","story":"Every parcel on the island goes through your van, and the ferry waits for nobody. Three tours through the old harbour, with trucks, trams and tourists in the way.","demoEnd":"Morning Tour is done. Harbour Fog and Last Boat are still ahead.","ending":"That was all of Harbor Express. Every tour beaten.","playerColor":"#2f7ae0","carStyle":{"kind":"van","tag":"EXPRESS","accent":"#ffffff"},"props":{"a":["house","#f4e0c0","#c8543a"],"b":["house","#c0dce8","#3f5a7a"],"c":["barrel","#2f9aff"],"p":["palm","#4a9a5a"],"l":["lamp","rgba(255,235,190,.7)"],"s":["sign","#2f9aff","#ffffff","FERRY 2 KM"],"r":["rail","#f3f0ea"]},"pals":{"t0":{"sky":["#4aa8f0","#b0e0fa","#f8fcff"],"fog":"#e0f2fa","fogDensity":3.4,"grass":["#a8b888","#a0af81"],"rumble":["#f3f0ea","#2f9aff"],"road":["#6c7078","#646870"],"lane":"#f3f0ea","surf":{},"rut":"#595c62","dust":"#c2cdac","far":"#8ab0c8","near":"#a0b8b0","sea":"#3a98d0","layers":[{"k":"clouds","depth":0.4,"seed":3},{"k":"sea","depth":0.7,"seed":4}]}},"gates":{"start":{"text":"DEPOT","color":"#2f9aff","ink":"#ffffff","post":"#4a4e57"},"finish":{"text":"FERRY","color":"#2f9aff","ink":"#ffffff","post":"#4a4e57"},"check":{"text":"CHECKPOINT","color":"#ffd34d","ink":"#2a1d00","post":"#4a4e57"}},"traffic":[["truck","#c8543a"],["truck","#4a7a5a"],["sedan","#f3f0ea"],["sedan","#d8b04a"],["bus","#8a4a6a"],["sedan","#4a5a70"]]});
+</script>
+</body>
+</html>

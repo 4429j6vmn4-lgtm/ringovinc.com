@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Serpent Sector — Ringov Inc Games</title>
+<meta name="description" content="A border patrol pilot fights serpent ships in green space and strikes at their mother ship.">
+<link rel="canonical" href="https://ringovinc.com/games/android/serpentsector/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Serpent Sector: play the first level free">
+<meta property="og:description" content="A border patrol pilot fights serpent ships in green space and strikes at their mother ship.">
+<meta property="og:url" content="https://ringovinc.com/games/android/serpentsector/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/serpentsector.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#a8ff6a;--ink:#0a2400;--glow:rgba(168,255,106,0.4);--ally:#a8ff6a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../star.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Border Alarm","type":"waves","sky":["#04140a","#1a5a2f","#d0ff8a"],"planet":["#4a9a5a","#c8f0a0",[0.5,0.1,0.85],180],"foe":"alien","c1":"#4a8a4a","c2":"#c8b04a","eye":"#ff5a4a","seed":8619,"hp":2.25,"dmg":2.64,"outro":"They pull back, but not far.","waves":[{"fighter":4},{"fighter":5},{"fighter":5,"bomber":1},{"fighter":6,"ace":1}]}];
+window.GAME_DEMO=true;
+CORE.start({"id":"serpentsector","title":"Serpent Sector","unit":"Mission","fullLevels":3,"tune":"space","tagline":"Green space. Long teeth.","story":"The Serpent Sector has one patrol ship, one coffee machine and no backup. When the serpent clans cross the border, the coffee has to wait.","fall":"Turn towards them, not away. It gives them less time to shoot.","demoEnd":"Border Alarm is done. Serpent Coils and The Great Coil are still ahead.","ending":"That was all of Serpent Sector. Well played.","mode":"star","ship":{"name":"Patrol 1","style":"dart","c1":"#5a8a5a","c2":"#f0e8c8","glow":"#a8ff6a","special":"repair","hp":125,"sh":60,"dmg":12,"rate":0.15,"turn":1.5,"v":30,"salvo":3},"rock":"#67775d","help":{"touch":"\u003cb>Left thumb\u003c/b> steer · \u003cb>Fire\u003c/b>, \u003cb>Missiles\u003c/b>, special and \u003cb>Boost\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> steer · \u003cb>Space\u003c/b> fire · \u003cb>K\u003c/b> missiles · \u003cb>L\u003c/b> special · \u003cb>Shift\u003c/b> boost · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⌖","label":"Fire","key":"Space"},{"k":"b","icon":"➶","label":"Missiles","key":"K"},{"k":"c","icon":"✚","label":"Repair","key":"L"},{"k":"d","icon":"»","label":"Boost","key":"Shift"}]},CORE.kinds.star);
+</script>
+</body>
+</html>

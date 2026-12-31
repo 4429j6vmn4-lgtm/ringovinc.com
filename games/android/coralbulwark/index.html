@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Coral Bulwark — Ringov Inc Games</title>
+<meta name="description" content="Defend an underwater city with eels, clams and needlefish against the people of the deep.">
+<link rel="canonical" href="https://ringovinc.com/games/android/coralbulwark/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Coral Bulwark: play the first level free">
+<meta property="og:description" content="Defend an underwater city with eels, clams and needlefish against the people of the deep.">
+<meta property="og:url" content="https://ringovinc.com/games/android/coralbulwark/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/coralbulwark.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#6affe0;--ink:#00261f;--glow:rgba(106,255,224,0.4);--ally:#6affe0;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../tower.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Shell Garden","pal":{"floor":"#3c6a78","floor2":"#4a7e8a","path":"#c8b88a","wall":"#2c5464","top":"#5a94a0","leaf":"#e07a8a","glow":"#5affe0","fog":"#0c2c40","light":"#b8f4ff","amb":"#5a90a8","gnd":"#1c3c4c","props":["mushroom","crystal","rock"],"rough":1},"foe":"fish","c1":"#4aa08a","c2":"#2a5a6a","eye":"#ffe08a","boss":"Snapjaw","outro":"The garden is safe. The old temple is not.","seed":7385,"waves":8,"gold":270,"hp":1.92}];
+window.GAME_DEMO=true;
+CORE.start({"id":"coralbulwark","title":"Coral Bulwark","unit":"Battle","fullLevels":3,"tune":"space","tagline":"Tower defence. Twenty thousand bubbles deep.","story":"Pearl City shines so brightly that the deep ones finally came to look. They would like to eat it. Build your reef towers and show them the way back down.","fall":"Eel Towers hit several enemies at once. Two together clear a small group.","demoEnd":"Shell Garden is done. Temple of Tides and The Trench are still ahead.","ending":"That was all of Coral Bulwark. Well played.","mode":"tower","noStick":true,"glow":"#6affe0","base":"Pearl City","coin":"pearls","metal":"#7ab0b0","stone":"#4a7a84","towers":{"bolt":{"name":"Needlefish","icon":"➹","g":"#ffd86a","c":"#d0ca83"},"cannon":{"name":"Clam Mortar","icon":"●","g":"#ff8a4a","c":"#d0976e"},"frost":{"name":"Ink Cloud","icon":"❄","g":"#7ae0ff","c":"#7acfe3"},"arc":{"name":"Eel Tower","icon":"ϟ","g":"#c89aff","c":"#ada2e3"},"rail":{"name":"Swordfish","icon":"☀","g":"#ff6a8a","c":"#d08397"}},"help":{"touch":"\u003cb>Tap\u003c/b> a tower below, then a free tile · \u003cb>Tap\u003c/b> a tower to upgrade or sell","keys":"\u003cb>1 to 5\u003c/b> pick a tower · \u003cb>Click\u003c/b> a free tile to build · \u003cb>Click\u003c/b> a tower to upgrade or sell · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"☄","label":"Strike","key":"Space"},{"k":"b","icon":"»","label":"Next","key":"K"}]},CORE.kinds.tower);
+</script>
+</body>
+</html>

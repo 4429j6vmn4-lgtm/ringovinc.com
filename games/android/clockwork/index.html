@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clockwork Catacombs — Ringov Inc Games</title>
+<meta name="description" content="A brass gunner blasts through halls of old machines to collect the master cogs and stop the great engine.">
+<link rel="canonical" href="https://ringovinc.com/games/android/clockwork/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Clockwork Catacombs: play the first level free">
+<meta property="og:description" content="A brass gunner blasts through halls of old machines to collect the master cogs and stop the great engine.">
+<meta property="og:url" content="https://ringovinc.com/games/android/clockwork/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/clockwork.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ffc85a;--ink:#2a1a00;--glow:rgba(255,200,90,0.4);--ally:#ffc85a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../quest.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Winding Halls","pal":{"floor":"#7a6450","floor2":"#8e7660","path":"#c89a5a","wall":"#6a5040","top":"#b88a4a","leaf":"#8a6a3a","glow":"#ffc85a","fog":"#2a1e18","light":"#ffe8c0","amb":"#86786e","gnd":"#4a3828","props":["machine","pillar","machine"]},"foe":"robot","c1":"#a8783a","c2":"#5a4a3a","eye":"#ff6a3a","boss":"The Doorman","outro":"The doorman has stopped. The assembly floor has not.","seed":73303,"nx":3,"nz":2,"seals":2,"n":7,"hp":1.43,"dmg":0.99}];
+window.GAME_DEMO=true;
+CORE.start({"id":"clockwork","title":"Clockwork Catacombs","unit":"Chapter","fullLevels":3,"tune":"machine","tagline":"The machines kept working. Nobody told them to stop.","story":"Under the old city a clockwork army is still building itself. Unit Bellamy was made to stop it. Collect the master cogs, open the vault and switch off the great engine.","fall":"Keep firing while you walk sideways. Machines aim at where you were.","demoEnd":"Winding Halls is done. Assembly Floor and The Great Engine are still ahead.","ending":"That was all of Clockwork Catacombs. Well played.","mode":"quest","seal":"Master cogs","hero":{"name":"Bellamy Mk IV","look":"robot","weapon":"gun","main":"#b8863a","trim":"#7a4a2a","glow":"#ffc85a","skills":["fan","ward"],"hp":125,"dmg":17},"help":{"touch":"\u003cb>Left thumb\u003c/b> move · \u003cb>Attack\u003c/b>, two skills and \u003cb>Dodge\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> move · \u003cb>Space\u003c/b> or mouse attack · \u003cb>K\u003c/b> skill · \u003cb>L\u003c/b> big skill · \u003cb>Shift\u003c/b> dodge · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⌖","label":"Attack","key":"Space"},{"k":"b","icon":"❋","label":"Fan","key":"K"},{"k":"c","icon":"⛨","label":"Ward","key":"L"},{"k":"d","icon":"➠","label":"Dodge","key":"Shift"}]},CORE.kinds.quest);
+</script>
+</body>
+</html>

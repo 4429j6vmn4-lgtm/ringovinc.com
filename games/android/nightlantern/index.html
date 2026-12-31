@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Night Lantern — Ringov Inc Games</title>
+<meta name="description" content="A masked thief slips through a demon-held city to steal back the lanterns that keep the night away.">
+<link rel="canonical" href="https://ringovinc.com/games/android/nightlantern/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="The Night Lantern: play the first level free">
+<meta property="og:description" content="A masked thief slips through a demon-held city to steal back the lanterns that keep the night away.">
+<meta property="og:url" content="https://ringovinc.com/games/android/nightlantern/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/nightlantern.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ffc45a;--ink:#241500;--glow:rgba(255,196,90,0.4);--ally:#ffc45a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../quest.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Moonlit Market","pal":{"floor":"#4a5268","floor2":"#586178","path":"#7c7a8e","wall":"#3c4256","top":"#6c7690","leaf":"#3a5a6a","glow":"#ffc45a","fog":"#10142a","light":"#c8d8ff","amb":"#64709c","gnd":"#262a40","props":["pillar","statue"]},"foe":"demon","c1":"#5a5a8a","c2":"#2a2a48","eye":"#ffd34d","boss":"The Tax Collector","outro":"The market is lit. The bridge guards saw it.","seed":72188,"nx":3,"nz":3,"seals":2,"n":7,"hp":1.78,"dmg":2.07}];
+window.GAME_DEMO=true;
+CORE.start({"id":"nightlantern","title":"The Night Lantern","unit":"Chapter","fullLevels":3,"tune":"hero","tagline":"Steal back the light, one roof at a time.","story":"The city bought safety from the Night Court, and paid with its lanterns. Corvin never signed anything. Break into three palaces, take the lanterns back and wake the city up.","fall":"Use the pillars: arrows and fire cannot turn corners.","demoEnd":"Moonlit Market is done. Palace of Masks and The Night Court are still ahead.","ending":"That was all of The Night Lantern. Well played.","mode":"quest","seal":"Stolen lanterns","hero":{"name":"Corvin Hale","look":"rogue","weapon":"sword","main":"#2f3448","trim":"#c8384a","glow":"#ffc45a","skills":["fan","quake"],"hp":122,"dmg":18,"spd":6},"help":{"touch":"\u003cb>Left thumb\u003c/b> move · \u003cb>Attack\u003c/b>, two skills and \u003cb>Dodge\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> move · \u003cb>Space\u003c/b> or mouse attack · \u003cb>K\u003c/b> skill · \u003cb>L\u003c/b> big skill · \u003cb>Shift\u003c/b> dodge · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⚔","label":"Attack","key":"Space"},{"k":"b","icon":"❋","label":"Fan","key":"K"},{"k":"c","icon":"▲","label":"Quake","key":"L"},{"k":"d","icon":"➠","label":"Dodge","key":"Shift"}]},CORE.kinds.quest);
+</script>
+</body>
+</html>

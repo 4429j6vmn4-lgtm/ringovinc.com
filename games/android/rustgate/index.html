@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rustgate Defenders — Ringov Inc Games</title>
+<meta name="description" content="Build scrap-metal towers and defend a junkyard town from waves of angry robots.">
+<link rel="canonical" href="https://ringovinc.com/games/android/rustgate/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Rustgate Defenders: play the first level free">
+<meta property="og:description" content="Build scrap-metal towers and defend a junkyard town from waves of angry robots.">
+<meta property="og:url" content="https://ringovinc.com/games/android/rustgate/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/rustgate.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ffb04a;--ink:#2a1200;--glow:rgba(255,176,74,0.4);--ally:#ffb04a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../tower.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Scrap Road","pal":{"floor":"#7a6450","floor2":"#8e7660","path":"#c89a5a","wall":"#6a5040","top":"#b88a4a","leaf":"#8a6a3a","glow":"#ffc85a","fog":"#2a1e18","light":"#ffe8c0","amb":"#86786e","gnd":"#4a3828","props":["machine","pillar","machine"]},"foe":"robot","c1":"#a8783a","c2":"#5a4a3a","eye":"#ff6a3a","boss":"Crusher Bill","outro":"The road is safe. They came back with better armour.","seed":5379,"waves":8,"gold":270,"hp":1.92}];
+window.GAME_DEMO=true;
+CORE.start({"id":"rustgate","title":"Rustgate Defenders","unit":"Battle","fullLevels":3,"tune":"machine","tagline":"Junkyard town against the robots it threw away.","story":"Rustgate is built from robots nobody wanted. This week the robots came to ask about that. Bolt some guns to the scrap heap and hold the gate.","fall":"The Railgun shoots the strongest robot first. One near the gate saves lives.","demoEnd":"Scrap Road is done. The Assembly and Foundry Nine are still ahead.","ending":"That was all of Rustgate Defenders. Well played.","mode":"tower","noStick":true,"glow":"#ffb04a","base":"Rustgate","coin":"scrap","metal":"#8a7a70","stone":"#5a504c","towers":{"bolt":{"name":"Rivet Gun","icon":"➹","g":"#ffd86a","c":"#d6b76c"},"cannon":{"name":"Boiler","icon":"●","g":"#ff8a4a","c":"#d68457"},"frost":{"name":"Coolant","icon":"❄","g":"#7ae0ff","c":"#80bccd"},"arc":{"name":"Spark Tower","icon":"ϟ","g":"#c89aff","c":"#b28fcd"},"rail":{"name":"Railgun","icon":"☀","g":"#ff6a8a","c":"#d67081"}},"help":{"touch":"\u003cb>Tap\u003c/b> a tower below, then a free tile · \u003cb>Tap\u003c/b> a tower to upgrade or sell","keys":"\u003cb>1 to 5\u003c/b> pick a tower · \u003cb>Click\u003c/b> a free tile to build · \u003cb>Click\u003c/b> a tower to upgrade or sell · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"☄","label":"Strike","key":"Space"},{"k":"b","icon":"»","label":"Next","key":"K"}]},CORE.kinds.tower);
+</script>
+</body>
+</html>

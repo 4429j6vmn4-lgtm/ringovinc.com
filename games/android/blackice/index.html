@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blackice Protocol — Ringov Inc Games</title>
+<meta name="description" content="Tactical five-on-five in an arctic data centre: plant the data spike or keep the servers cold.">
+<link rel="canonical" href="https://ringovinc.com/games/android/blackice/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Blackice Protocol: play the first level free">
+<meta property="og:description" content="Tactical five-on-five in an arctic data centre: plant the data spike or keep the servers cold.">
+<meta property="og:url" content="https://ringovinc.com/games/android/blackice/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/blackice.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../shoot.css">
+<style>:root{--accent:#5ae0ff;--ink:#00242e;--glow:rgba(90,224,255,0.4);--ally:#5ae0ff;--enemy:#ff5a4a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../shoot.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Loading Dock","pal":"m0","skill":0.34,"seed":366,"map":["##################################","#...............,,...............#","#.aaaaa..hhhh..DDDD..hhhh..bbbbb.#","#.aaaaa........DDDD........bbbbb.#","#.aaaaa.O.#.....,,.....#.O.bbbbb.#","#.aaaaa...#.....,,.....#...bbbbb.#","#.aaaaa...#.....,,.....#...bbbbb.#","#.........#...XX,,XX...#.........#","#.........#...XX,,XX...#.........#","#XX.............,,.............XX#","#XX...==.......O,,O.......==...XX#","#...............,,...............#","#,,==,,,,#,,####,,####,,#,,,,==,,#","#........#.....#,,#.....#........#","#....XX..#.....#,,#.....#..XX....#","#hh..XX..#.O.=..,,..=.O.#..XX..hh#","#........#.....#,,#.....#........#","#........#..####,,####..#........#","#######.........,,.........#######","#...............,,...............#","#.....hh.==...TTTTTT...==.hh.....#","#.............TTTTTT.............#","#...######......,,......######...#","##################################"],"outro":"The dock is yours. Next: the Cooling Halls."}];
+window.GAME_DEMO=true;
+TAC.start({"id":"blackice","title":"Blackice Protocol","mode":"defuse","fullLevels":3,"tagline":"One data spike. Two server halls. No signal.","story":"The world keeps its secrets in a data centre under the ice. Protocol carries a data spike to server hall A or B. Overcast is paid to stop them. Teams change sides after three rounds; first to four wins.","demoEnd":"Loading Dock is won. Cooling Halls and Core Vault are still to come.","ending":"All three maps of Blackice Protocol are yours. Well fought.","allyColor":"#5ae0ff","enemyColor":"#ff5a4a","teamNames":["Protocol","Overcast"],"sides":["Protocol","Overcast"],"names":["Vik","Saga","Moreau","Pell","Anders","Quist","Ravn","Lund","Frey"],"look":"soldier","foeLook":"soldier","weap":{"pistol":{"name":"Pocket Frost"},"rifle":{"name":"Polar Carbine"},"smg":{"name":"Snowcat"},"shotgun":{"name":"Icebreaker"},"marks":{"name":"Whiteout"}},"gunColor":"#5ae0ff","glow":"#5ae0ff","tracer":"#a8f0ff","accent":"#5ae0ff","pals":{"m0":{"sky":["#4a90d0","#eaf6ff"],"fog":"#e7f3fc","fogNear":38,"fogFar":165,"amb":[0.54,0.54,0.56],"sun":[0.5,0.8,0.3],"walls":[{"c":"#c4d2e0","tex":2},{"c":"#4a6a8a","tex":1},{"c":"#2f4a68","tex":2},{"c":"#d8703a","tex":3}],"trim":"#5ae0ff","floor":["#a5aeb5","#9da5ac"],"path":"#82a5bc","site":"#ff8f7a","spawnA":"#afe5f7","spawnB":"#e7bdc0","rescue":"#7ad07a","vista":["#2f4a68","#e8f2fa","#4a6a8a"],"ground":"#b8ccdc","floorTex":4}},"bombName":"Data spike"});
+</script>
+</body>
+</html>

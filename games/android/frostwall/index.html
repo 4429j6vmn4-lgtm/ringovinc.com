@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Frostwall Keep — Ringov Inc Games</title>
+<meta name="description" content="Tower defence on a frozen pass against frost giants and walking bones.">
+<link rel="canonical" href="https://ringovinc.com/games/android/frostwall/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Frostwall Keep: play the first level free">
+<meta property="og:description" content="Tower defence on a frozen pass against frost giants and walking bones.">
+<meta property="og:url" content="https://ringovinc.com/games/android/frostwall/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/frostwall.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#7ae8ff;--ink:#00202e;--glow:rgba(122,232,255,0.4);--ally:#7ae8ff;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../tower.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Snow Pass","pal":{"floor":"#8aa6c0","floor2":"#a0bad0","path":"#5c80a6","wall":"#6a8cb0","top":"#c4d8e6","leaf":"#7ab0d0","glow":"#5ac8f0","fog":"#6a90b4","light":"#f0dcc8","amb":"#7088ac","gnd":"#4a5e7c","props":["crystal","rock"],"rough":1,"lk":0.95},"foe":"frost","c1":"#7aa8d0","c2":"#3f6a9a","eye":"#c0f4ff","boss":"Hoarfang","outro":"The pass is safe. They are digging under the wall.","seed":3547,"waves":8,"gold":270,"hp":1.32}];
+window.GAME_DEMO=true;
+CORE.start({"id":"frostwall","title":"Frostwall Keep","unit":"Battle","fullLevels":3,"tune":"dark","tagline":"The wall is ice. So is everything trying to climb it.","story":"Behind Frostwall live eleven villages and one very good bakery. In front of it: winter itself. Place your towers in the snow and keep the ovens warm.","fall":"Slow them with the Whiteout, then let the Snowball hit the whole group.","demoEnd":"Snow Pass is done. Under the Wall and Giant Ridge are still ahead.","ending":"That was all of Frostwall Keep. Well played.","mode":"tower","noStick":true,"glow":"#7ae8ff","base":"Frostwall Keep","coin":"silver","metal":"#9ab0c8","stone":"#6a7a90","towers":{"bolt":{"name":"Crossbow","icon":"➹","g":"#ffd86a","c":"#dcca8b"},"cannon":{"name":"Snowball","icon":"●","g":"#ff8a4a","c":"#dc9776"},"frost":{"name":"Whiteout","icon":"❄","g":"#7ae0ff","c":"#85cfec"},"arc":{"name":"Aurora","icon":"ϟ","g":"#c89aff","c":"#b8a2ec"},"rail":{"name":"Icicle Gun","icon":"☀","g":"#ff6a8a","c":"#dc83a0"}},"help":{"touch":"\u003cb>Tap\u003c/b> a tower below, then a free tile · \u003cb>Tap\u003c/b> a tower to upgrade or sell","keys":"\u003cb>1 to 5\u003c/b> pick a tower · \u003cb>Click\u003c/b> a free tile to build · \u003cb>Click\u003c/b> a tower to upgrade or sell · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"☄","label":"Strike","key":"Space"},{"k":"b","icon":"»","label":"Next","key":"K"}]},CORE.kinds.tower);
+</script>
+</body>
+</html>

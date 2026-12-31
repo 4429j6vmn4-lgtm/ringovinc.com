@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Glacier Star — Ringov Inc Games</title>
+<meta name="description" content="Fight around a frozen world with a tough ice breaker ship that can repair itself in flight.">
+<link rel="canonical" href="https://ringovinc.com/games/android/glacierstar/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Glacier Star: play the first level free">
+<meta property="og:description" content="Fight around a frozen world with a tough ice breaker ship that can repair itself in flight.">
+<meta property="og:url" content="https://ringovinc.com/games/android/glacierstar/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/glacierstar.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#8ae8ff;--ink:#00202e;--glow:rgba(138,232,255,0.4);--ally:#8ae8ff;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../star.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Frozen Orbit","type":"waves","sky":["#06101c","#2a5a8a","#e0f8ff"],"planet":["#d8eefa","#ffffff",[0.5,0.05,0.85],240],"foe":"drone","c1":"#8a94a8","c2":"#3f4a60","eye":"#ff6a5a","seed":1899,"hp":2.25,"dmg":2.64,"rocks":40,"outro":"Orbit is ours. The mining train is leaving.","waves":[{"fighter":4},{"fighter":5},{"fighter":5,"bomber":1},{"fighter":6,"ace":1}]}];
+window.GAME_DEMO=true;
+CORE.start({"id":"glacierstar","title":"Glacier Star","unit":"Mission","fullLevels":3,"tune":"space","tagline":"White star. Blue ice. Very cold shoulders.","story":"The Glacier Star warms nothing. Under the ice of its only moon lies fuel for a thousand years, and two navies found it on the same day. Yours came with one ship.","fall":"Repair in flight when your energy is full.","demoEnd":"Frozen Orbit is done. The Fuel Train and Battle of White Noon are still ahead.","ending":"That was all of Glacier Star. Well played.","mode":"star","ship":{"name":"Icebreaker","style":"heavy","c1":"#c8dcec","c2":"#2f8ad8","glow":"#8ae8ff","special":"repair","hp":150,"sh":60,"dmg":12,"rate":0.15,"turn":1.35,"v":28,"salvo":4},"rock":"#6d7782","help":{"touch":"\u003cb>Left thumb\u003c/b> steer · \u003cb>Fire\u003c/b>, \u003cb>Missiles\u003c/b>, special and \u003cb>Boost\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> steer · \u003cb>Space\u003c/b> fire · \u003cb>K\u003c/b> missiles · \u003cb>L\u003c/b> special · \u003cb>Shift\u003c/b> boost · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⌖","label":"Fire","key":"Space"},{"k":"b","icon":"➶","label":"Missiles","key":"K"},{"k":"c","icon":"✚","label":"Repair","key":"L"},{"k":"d","icon":"»","label":"Boost","key":"Shift"}]},CORE.kinds.star);
+</script>
+</body>
+</html>

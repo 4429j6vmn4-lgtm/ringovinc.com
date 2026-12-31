@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bonegate Keeper — Ringov Inc Games</title>
+<meta name="description" content="A holy knight walks the haunted moor, wins back the grave keys and locks the restless dead behind the gate.">
+<link rel="canonical" href="https://ringovinc.com/games/android/bonegate/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Bonegate Keeper: play the first level free">
+<meta property="og:description" content="A holy knight walks the haunted moor, wins back the grave keys and locks the restless dead behind the gate.">
+<meta property="og:url" content="https://ringovinc.com/games/android/bonegate/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/bonegate.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#a8ffc8;--ink:#00260e;--glow:rgba(168,255,200,0.4);--ally:#a8ffc8;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../quest.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Misty Moor","pal":{"floor":"#5a6a5c","floor2":"#687a68","path":"#908478","wall":"#4a5060","top":"#6c7c70","leaf":"#3c5a4a","glow":"#9affc0","fog":"#2c3448","light":"#d0dcff","amb":"#74809c","gnd":"#343c3c","props":["tree","rock","statue"],"rough":1,"grass":1,"prop":"tree"},"foe":"bone","c1":"#e0dcc8","c2":"#5a5a4a","eye":"#8affb0","boss":"The Gravedigger","outro":"The moor is quiet. The crypt below it is not.","seed":53662,"nx":3,"nz":2,"seals":2,"n":7,"hp":1.98,"dmg":2.97}];
+window.GAME_DEMO=true;
+CORE.start({"id":"bonegate","title":"Bonegate Keeper","unit":"Chapter","fullLevels":3,"tune":"dark","tagline":"Somebody has to lock the graveyard. It is your turn.","story":"The keeper of Bonegate locks the dead in each evening. Last night the keys were stolen from the inside. Take your hammer and your lantern, and lock up properly this time.","fall":"Raise the ward when your health is low: nothing can hurt you while it glows.","demoEnd":"Misty Moor is done. Lower Crypt and Hall of the Bone King are still ahead.","ending":"That was all of Bonegate Keeper. Well played.","mode":"quest","seal":"Grave keys","hero":{"name":"Dame Oriel","look":"knight","weapon":"hammer","main":"#e4e0d4","trim":"#c8a03a","glow":"#a8ffc8","skills":["ward","nova"],"hp":145,"dmg":17,"spd":5.3},"help":{"touch":"\u003cb>Left thumb\u003c/b> move · \u003cb>Attack\u003c/b>, two skills and \u003cb>Dodge\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> move · \u003cb>Space\u003c/b> or mouse attack · \u003cb>K\u003c/b> skill · \u003cb>L\u003c/b> big skill · \u003cb>Shift\u003c/b> dodge · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⚒","label":"Attack","key":"Space"},{"k":"b","icon":"⛨","label":"Ward","key":"K"},{"k":"c","icon":"❄","label":"Nova","key":"L"},{"k":"d","icon":"➠","label":"Dodge","key":"Shift"}]},CORE.kinds.quest);
+</script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grimtusk Warpath — Ringov Inc Games</title>
+<meta name="description" content="Axe in hand, storm three tusker camps, win back the banners and fight their warlords.">
+<link rel="canonical" href="https://ringovinc.com/games/android/grimtusk/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Grimtusk Warpath: play the first level free">
+<meta property="og:description" content="Axe in hand, storm three tusker camps, win back the banners and fight their warlords.">
+<meta property="og:url" content="https://ringovinc.com/games/android/grimtusk/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/grimtusk.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ffb03d;--ink:#240a00;--glow:rgba(255,176,61,0.4);--ally:#ffb03d;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../quest.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Burned Fields","pal":{"floor":"#6f9450","floor2":"#7ea25a","path":"#d8b47c","wall":"#8a8474","top":"#a8c46a","leaf":"#4f9a44","glow":"#ffe06a","fog":"#a8d4e4","light":"#fff4d4","amb":"#90a4b8","gnd":"#5a6a40","props":["tree","tree","rock"],"rough":1,"grass":1,"prop":"tree","lk":1},"foe":"orc","c1":"#6a8a4a","c2":"#6a4a34","eye":"#ffd34d","boss":"Mogrul Splitlip","outro":"The fields are free. The raiders fall back to the canyon.","seed":64570,"nx":3,"nz":3,"seals":2,"n":7,"hp":1.78,"dmg":2.07}];
+window.GAME_DEMO=true;
+CORE.start({"id":"grimtusk","title":"Grimtusk Warpath","unit":"Chapter","fullLevels":3,"tune":"epic","tagline":"They took the village banners. Go and take them back.","story":"The Grimtusk clans burned the harvest and carried off the banners of five villages. Hakon does not negotiate. Break their camps one by one and bring the banners home.","fall":"Heavy axe, heavy hits. Pull a few of them at a time, never the whole camp.","demoEnd":"Burned Fields is done. Tusk Canyon and The War Hall are still ahead.","ending":"That was all of Grimtusk Warpath. Well played.","mode":"quest","seal":"War banners","hero":{"name":"Hakon Redbraid","look":"brute","weapon":"axe","main":"#a83a2f","trim":"#e8c86a","glow":"#ffb03d","skills":["whirl","quake"],"hp":155,"dmg":17,"spd":5.4},"help":{"touch":"\u003cb>Left thumb\u003c/b> move · \u003cb>Attack\u003c/b>, two skills and \u003cb>Dodge\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> move · \u003cb>Space\u003c/b> or mouse attack · \u003cb>K\u003c/b> skill · \u003cb>L\u003c/b> big skill · \u003cb>Shift\u003c/b> dodge · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⚒","label":"Attack","key":"Space"},{"k":"b","icon":"↻","label":"Whirl","key":"K"},{"k":"c","icon":"▲","label":"Quake","key":"L"},{"k":"d","icon":"➠","label":"Dodge","key":"Shift"}]},CORE.kinds.quest);
+</script>
+</body>
+</html>

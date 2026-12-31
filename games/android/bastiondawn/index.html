@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bastion of Dawn — Ringov Inc Games</title>
+<meta name="description" content="Classic tower defence with towers you can upgrade four times, two roads and tusker armies.">
+<link rel="canonical" href="https://ringovinc.com/games/android/bastiondawn/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Bastion of Dawn: play the first level free">
+<meta property="og:description" content="Classic tower defence with towers you can upgrade four times, two roads and tusker armies.">
+<meta property="og:url" content="https://ringovinc.com/games/android/bastiondawn/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/bastiondawn.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ffd86a;--ink:#2a1c00;--glow:rgba(255,216,106,0.4);--ally:#ffd86a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../tower.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Green Valley","pal":{"floor":"#6f9450","floor2":"#7ea25a","path":"#d8b47c","wall":"#8a8474","top":"#a8c46a","leaf":"#4f9a44","glow":"#ffe06a","fog":"#a8d4e4","light":"#fff4d4","amb":"#90a4b8","gnd":"#5a6a40","props":["tree","tree","rock"],"rough":1,"grass":1,"prop":"tree","lk":1},"foe":"orc","c1":"#6a8a4a","c2":"#6a4a34","eye":"#ffd34d","boss":"Gruk the Loud","outro":"The valley holds. They try the forest road.","seed":7733,"waves":8,"gold":270,"hp":1.92}];
+window.GAME_DEMO=true;
+CORE.start({"id":"bastiondawn","title":"Bastion of Dawn","unit":"Battle","fullLevels":3,"tune":"hero","tagline":"Hold the valley until the sun comes up.","story":"The tuskers march at dusk, and the bastion has one night to hold. Build towers beside the road, upgrade the good ones and call down the sun when it gets crowded.","fall":"Build where the road bends: a tower there shoots twice as long.","demoEnd":"Green Valley is done. Forest Road and The Last Hour are still ahead.","ending":"That was all of Bastion of Dawn. Well played.","mode":"tower","noStick":true,"glow":"#ffd86a","base":"Dawn Bastion","coin":"gold","metal":"#b0a890","stone":"#8a8270","towers":{"bolt":{"name":"Archers","icon":"➹","g":"#ffd86a","c":"#e3c777"},"cannon":{"name":"Mortar","icon":"●","g":"#ff8a4a","c":"#e39563"},"frost":{"name":"Frost Well","icon":"❄","g":"#7ae0ff","c":"#8dccd8"},"arc":{"name":"Storm Coil","icon":"ϟ","g":"#c89aff","c":"#c09fd8"},"rail":{"name":"Sunlance","icon":"☀","g":"#ff6a8a","c":"#e3808c"}},"help":{"touch":"\u003cb>Tap\u003c/b> a tower below, then a free tile · \u003cb>Tap\u003c/b> a tower to upgrade or sell","keys":"\u003cb>1 to 5\u003c/b> pick a tower · \u003cb>Click\u003c/b> a free tile to build · \u003cb>Click\u003c/b> a tower to upgrade or sell · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"☄","label":"Strike","key":"Space"},{"k":"b","icon":"»","label":"Next","key":"K"}]},CORE.kinds.tower);
+</script>
+</body>
+</html>

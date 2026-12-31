@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Phantom Nebula — Ringov Inc Games</title>
+<meta name="description" content="Hunt living ships inside a pink nebula with a fast manta wing and a storm of missiles.">
+<link rel="canonical" href="https://ringovinc.com/games/android/phantomnebula/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Phantom Nebula: play the first level free">
+<meta property="og:description" content="Hunt living ships inside a pink nebula with a fast manta wing and a storm of missiles.">
+<meta property="og:url" content="https://ringovinc.com/games/android/phantomnebula/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/phantomnebula.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ff9ae8;--ink:#2a0026;--glow:rgba(255,154,232,0.4);--ally:#ff9ae8;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../star.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Rose Clouds","type":"waves","sky":["#1a0618","#7a1f6a","#ffa0e0"],"planet":["#d86ab0",null,[-0.4,0.2,0.85],110],"foe":"alien","c1":"#7a3a8a","c2":"#3a1a4a","eye":"#8affea","seed":904,"hp":2.02,"dmg":1.84,"rocks":14,"outro":"Pretty, and hungry. The survey crews are still in there.","waves":[{"fighter":4},{"fighter":5},{"fighter":5,"bomber":1},{"fighter":6,"ace":1}]}];
+window.GAME_DEMO=true;
+CORE.start({"id":"phantomnebula","title":"Phantom Nebula","unit":"Mission","fullLevels":3,"tune":"space","tagline":"Beautiful clouds. Terrible neighbours.","story":"The Phantom Nebula is the prettiest place in the sky, and something lives in it. Survey ships went in with cameras. You go in with missiles.","fall":"Watch the arrows at the edge of the view: they show who is behind you.","demoEnd":"Rose Clouds is done. Bring Them Home and The Nest are still ahead.","ending":"That was all of Phantom Nebula. Well played.","mode":"star","ship":{"name":"Rosefinch","style":"manta","c1":"#e86aa8","c2":"#f4e0f0","glow":"#ff9ae8","special":"swarm","hp":110,"sh":60,"dmg":12,"rate":0.15,"turn":1.6,"v":32,"salvo":3},"rock":"#8d5f75","help":{"touch":"\u003cb>Left thumb\u003c/b> steer · \u003cb>Fire\u003c/b>, \u003cb>Missiles\u003c/b>, special and \u003cb>Boost\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> steer · \u003cb>Space\u003c/b> fire · \u003cb>K\u003c/b> missiles · \u003cb>L\u003c/b> special · \u003cb>Shift\u003c/b> boost · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⌖","label":"Fire","key":"Space"},{"k":"b","icon":"➶","label":"Missiles","key":"K"},{"k":"c","icon":"✺","label":"Swarm","key":"L"},{"k":"d","icon":"»","label":"Boost","key":"Shift"}]},CORE.kinds.star);
+</script>
+</body>
+</html>

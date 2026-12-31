@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hive of Venom — Ringov Inc Games</title>
+<meta name="description" content="Fast blade fighting in a giant insect hive: dodge the venom, take the royal eggs and meet the queen.">
+<link rel="canonical" href="https://ringovinc.com/games/android/venomhive/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Hive of Venom: play the first level free">
+<meta property="og:description" content="Fast blade fighting in a giant insect hive: dodge the venom, take the royal eggs and meet the queen.">
+<meta property="og:url" content="https://ringovinc.com/games/android/venomhive/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/venomhive.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#c8ff4a;--ink:#1a2400;--glow:rgba(200,255,74,0.4);--ally:#c8ff4a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../quest.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Orchard Tunnels","pal":{"floor":"#5c7a44","floor2":"#6e8e50","path":"#b89a68","wall":"#4c5c3c","top":"#6e8a4a","leaf":"#3f7a3a","glow":"#c8ff7a","fog":"#2c4432","light":"#fff0c0","amb":"#74886e","gnd":"#3c4a2c","props":["tree","rock","mushroom"],"rough":1,"grass":1,"prop":"tree"},"foe":"bug","c1":"#a8782a","c2":"#4a3a1a","eye":"#ff5a3a","boss":"The Burrower","outro":"The tunnels go deeper, and they are getting warmer.","seed":76182,"nx":3,"nz":2,"seals":2,"n":7,"hp":1.78,"dmg":2.07}];
+window.GAME_DEMO=true;
+CORE.start({"id":"venomhive","title":"Hive of Venom","unit":"Chapter","fullLevels":3,"tune":"machine","tagline":"Two blades, eight legs, a great many eggs.","story":"The orchard valley went silent in a week. Sable followed the tunnels and found the hive. Take the royal eggs, bring down the guards and end the swarm at its source.","fall":"Keep moving. Blades are fast, and so is the swarm.","demoEnd":"Orchard Tunnels is done. Honey Vaults and Throne of Wings are still ahead.","ending":"That was all of Hive of Venom. Well played.","mode":"quest","seal":"Royal eggs","hero":{"name":"Sable Finch","look":"rogue","weapon":"blades","main":"#3a4a3a","trim":"#c8ff3a","glow":"#c8ff4a","skills":["whirl","fan"],"hp":112,"dmg":20,"spd":6.3},"help":{"touch":"\u003cb>Left thumb\u003c/b> move · \u003cb>Attack\u003c/b>, two skills and \u003cb>Dodge\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> move · \u003cb>Space\u003c/b> or mouse attack · \u003cb>K\u003c/b> skill · \u003cb>L\u003c/b> big skill · \u003cb>Shift\u003c/b> dodge · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⚔","label":"Attack","key":"Space"},{"k":"b","icon":"↻","label":"Whirl","key":"K"},{"k":"c","icon":"❋","label":"Fan","key":"L"},{"k":"d","icon":"➠","label":"Dodge","key":"Shift"}]},CORE.kinds.quest);
+</script>
+</body>
+</html>

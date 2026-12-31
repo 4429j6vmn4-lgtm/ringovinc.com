@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wasteland Toll — Ringov Inc Games</title>
+<meta name="description" content="Chase smugglers over broken desert roads in an armoured wreck and make them pay the toll.">
+<link rel="canonical" href="https://ringovinc.com/games/android/tollroad/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Wasteland Toll: play the first level free">
+<meta property="og:description" content="Chase smugglers over broken desert roads in an armoured wreck and make them pay the toll.">
+<meta property="og:url" content="https://ringovinc.com/games/android/tollroad/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/tollroad.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../drive.css">
+<style>:root{--accent:#ff9a2a;--ink:#2a1400;--glow:rgba(255,154,42,0.4);--ally:#ff9a2a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../drive.js"></script>
+<script src="../art.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Bridge Road","pal":"t0","surf":"a","seed":177,"road":[[120,0,0],[130,0,0],[120,0,0],[110,0,8],[90,2.5,0],[140,0,-12],[120,0,0],[90,2.5,-12],[80,-2,0],[80,3,0],[110,2,0],[120,-2,0],[70,2,17],[80,-2,0],[110,2.5,0],[90,-2.5,0],[120,0,-1],[140,0,0]],"decor":[{"k":"b","every":11,"min":1.6,"max":3.4},{"k":"a","every":10,"min":1.5,"max":3.2},{"k":"c","every":30,"min":1.2,"max":1.4},{"k":"s","every":100,"min":1.3,"max":1.4},{"k":"t","every":46,"min":1.25,"max":1.35},{"k":"h","every":70,"min":2.2,"max":3.6},{"k":"o","every":50,"min":1.8,"max":3}],"outro":"Toll paid. Two still owe you.","time":60,"traffic":9,"hits":6,"pace":0.79}];
+window.GAME_DEMO=true;
+ART.start({"id":"tollroad","title":"Wasteland Toll","mode":"hunt","unit":"Toll","topKmh":240,"lanes":0,"fullLevels":3,"engineTone":0.65,"tagline":"Everybody pays. Especially at two hundred.","story":"You own the only bridge in the wasteland, and the smugglers stopped paying. Take the old wreck, catch them on the open road and collect the toll the loud way.","demoEnd":"Bridge Road is done. Salt Pans and Burning Fields are still ahead.","ending":"That was all of Wasteland Toll. Every toll beaten.","playerColor":"#7a3a2f","carStyle":{"kind":"wreck"},"props":{"a":["dead","#4a3a30"],"b":["rock","#a8683f"],"c":["barrel","#8ad03f"],"s":["sign","#3a302a","#ff9a2a","PAY HERE"],"t":["tyres","#ff9a2a"],"h":["house","#7a6a5a","#4a3a34"],"o":["column","#b89a78"]},"pals":{"t0":{"sky":["#4a78a8","#d8b88a","#f8e4b8"],"fog":"#e8cca0","fogDensity":3.4,"grass":["#c08a58","#b68354"],"rumble":["#f3f0ea","#ff9a2a"],"road":["#6c6058","#645952"],"lane":"#f3f0ea","surf":{},"rut":"#594f48","dust":"#d3ad8a","far":"#9a6a50","near":"#b88858","cloud":"rgba(255,240,210,.7)","layers":[{"k":"clouds","depth":0.4,"seed":68},{"k":"mesas","depth":1,"seed":67}]}},"gates":{"start":{"text":"THE BRIDGE","color":"#ff9a2a","ink":"#2a1400","post":"#4a4e57"},"finish":{"text":"FINISH","color":"#ff9a2a","ink":"#2a1400","post":"#4a4e57"},"check":{"text":"CHECKPOINT","color":"#ffd34d","ink":"#2a1d00","post":"#4a4e57"}},"traffic":[["wreck","#7a6a5a"],["truck","#6a5a48"],["wreck","#5a5a64"],["sedan","#9a8a6a"]],"targetColor":"#8ad03f","targetName":"Smuggler"});
+</script>
+</body>
+</html>

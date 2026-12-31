@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Comet Brigade — Ringov Inc Games</title>
+<meta name="description" content="Chase raiders around a glowing comet in a nimble hawk fighter with four engines.">
+<link rel="canonical" href="https://ringovinc.com/games/android/cometbrigade/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Comet Brigade: play the first level free">
+<meta property="og:description" content="Chase raiders around a glowing comet in a nimble hawk fighter with four engines.">
+<meta property="og:url" content="https://ringovinc.com/games/android/cometbrigade/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/cometbrigade.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#5affd8;--ink:#002a26;--glow:rgba(90,255,216,0.4);--ally:#5affd8;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../star.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Into the Tail","type":"waves","sky":["#02120f","#0f5a4a","#a0ffe0"],"planet":["#8af0e0",null,[0.5,0.25,0.8],90],"foe":"alien","c1":"#5a7a3a","c2":"#2f4a2a","eye":"#d8ff5a","seed":2907,"hp":2.02,"dmg":1.84,"outro":"First contact went well. For us.","waves":[{"fighter":4},{"fighter":5},{"fighter":5,"bomber":1},{"fighter":6,"ace":1}]}];
+window.GAME_DEMO=true;
+CORE.start({"id":"cometbrigade","title":"Comet Brigade","unit":"Mission","fullLevels":3,"tune":"space","tagline":"Riding a comet to war was not in the manual.","story":"The Brigade hid its base inside a comet. Good idea, until the comet flew through enemy space. Launch, clear the way and make it back before the tail burns off.","fall":"Hold boost to catch the runners, let go to turn.","demoEnd":"Into the Tail is done. Close Escort and Aces of the Dark are still ahead.","ending":"That was all of Comet Brigade. Well played.","mode":"star","ship":{"name":"Kestrel","style":"hawk","c1":"#f0f0f4","c2":"#2fc0a0","glow":"#5affd8","special":"pulse","hp":110,"sh":60,"dmg":12,"rate":0.15,"turn":1.6,"v":30,"salvo":3},"rock":"#627768","help":{"touch":"\u003cb>Left thumb\u003c/b> steer · \u003cb>Fire\u003c/b>, \u003cb>Missiles\u003c/b>, special and \u003cb>Boost\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> steer · \u003cb>Space\u003c/b> fire · \u003cb>K\u003c/b> missiles · \u003cb>L\u003c/b> special · \u003cb>Shift\u003c/b> boost · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⌖","label":"Fire","key":"Space"},{"k":"b","icon":"➶","label":"Missiles","key":"K"},{"k":"c","icon":"◎","label":"Pulse","key":"L"},{"k":"d","icon":"»","label":"Boost","key":"Shift"}]},CORE.kinds.star);
+</script>
+</body>
+</html>

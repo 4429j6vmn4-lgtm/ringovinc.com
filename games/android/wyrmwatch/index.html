@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wyrmwatch — Ringov Inc Games</title>
+<meta name="description" content="Hold a castle against waves of wyrmlings, buy better guns between waves and face the winged dread.">
+<link rel="canonical" href="https://ringovinc.com/games/android/wyrmwatch/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Wyrmwatch: play the first level free">
+<meta property="og:description" content="Hold a castle against waves of wyrmlings, buy better guns between waves and face the winged dread.">
+<meta property="og:url" content="https://ringovinc.com/games/android/wyrmwatch/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/wyrmwatch.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../shoot.css">
+<style>:root{--accent:#6aa8ff;--ink:#001a3a;--glow:rgba(106,168,255,0.4);--ally:#6aa8ff;--enemy:#c83a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../shoot.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Outer Bailey","pal":"m0","skill":0.34,"seed":601,"map":["############################","#.......###..*XX...####..#.#","#..#.O..#....,XX...#.....#.#","#..#.........,,......=.O.#.#","#..#..O...*..,,....#...*.#.#","#........######.hh.##..###.#","#=...........,,......*.....#","#.....hhhh.==,,.==.=..*=.*.#","##..#........,,............#","##..#..#.....,,.....#..#..##","##.*#..#.hh..,,.....#..#..##","##,,#,,#,,,,,,,,,hh,#,,#*,##","##..#..#.....,,.....#..#..##","#............,,........#..##","#.*.=*..=.==.,,==.hhhh.....#","#.....*......,,...........=#","#.###..##.hh.######........#","#.#.*...#....,,..*...O..#..#","#.#.O.=......,,.........#..#","#.#.....#...XX,....#..O.#..#","#.#..####...XX*..###.......#","############################"],"waves":4,"outro":"The bailey holds. The shells crack in the crypt."}];
+window.GAME_DEMO=true;
+TAC.start({"id":"wyrmwatch","title":"Wyrmwatch","mode":"horde","fullLevels":3,"tagline":"Eggs hatch at midnight. All of them.","story":"Someone moved the castle on top of a wyrm nest. Tonight the eggs hatch. You and two knights of the Watch hold the walls until the mother comes looking.","demoEnd":"Outer Bailey is won. Hatching Crypt and Dragon Tower are still to come.","ending":"All three maps of Wyrmwatch are yours. Well fought.","allyColor":"#6aa8ff","enemyColor":"#c83a5a","teamNames":["Watch","Brood"],"sides":["Attack","Defence"],"names":["Percival","Ysolde"],"look":"knight","foeLook":"beast","weap":{"pistol":{"name":"Squire"},"rifle":{"name":"Watch Rifle"},"smg":{"name":"Scalebiter"},"shotgun":{"name":"Drakebane"},"marks":{"name":"Skypiercer"}},"gunColor":"#6aa8ff","glow":"#8ac0ff","tracer":"#a8d0ff","accent":"#8ac0ff","pals":{"m0":{"sky":["#2a3a6a","#c8a0b0"],"fog":"#b99dac","fogNear":26,"fogFar":120,"amb":[0.56,0.54,0.64],"sun":[0.5,0.8,0.3],"walls":[{"c":"#9aa4b8","tex":0},{"c":"#4a5a8a","tex":0},{"c":"#3a3f5a","tex":2},{"c":"#8a5a3a","tex":3}],"trim":"#8ac0ff","floor":["#8a94a0","#838d98"],"path":"#ad9e87","site":"#ff8f7a","spawnA":"#7f9bc1","spawnB":"#9d798b","rescue":"#7ad07a","vista":["#3a3f5a","#5a6a8a","#8a5a6a"],"ground":"#4a5a5a","floorTex":5}},"bossName":"Aldra the Winged Dread","foes":"wyrmlings","kindNames":{"runner":"Hatchling","gunner":"Flame Whelp","brute":"Drake"},"loseTip":"Spend your money between waves: armour first, then a bigger gun. Stay close to your squad."});
+</script>
+</body>
+</html>

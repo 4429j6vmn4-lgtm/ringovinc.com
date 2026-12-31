@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Emberhold Depths — Ringov Inc Games</title>
+<meta name="description" content="Action role play in burning halls: cut through demons, find the seals and beat the guardian of each depth.">
+<link rel="canonical" href="https://ringovinc.com/games/android/emberhold/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Emberhold Depths: play the first level free">
+<meta property="og:description" content="Action role play in burning halls: cut through demons, find the seals and beat the guardian of each depth.">
+<meta property="og:url" content="https://ringovinc.com/games/android/emberhold/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/emberhold.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ff9a3a;--ink:#2a0e00;--glow:rgba(255,154,58,0.4);--ally:#ff9a3a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../quest.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"The Cinder Mine","pal":{"floor":"#5a4448","floor2":"#6e5254","path":"#a8563a","wall":"#4a343c","top":"#7a5258","leaf":"#8a3a2a","glow":"#ff7a2a","fog":"#2a1014","light":"#ffd0a0","amb":"#7a5a64","gnd":"#6a2a1a","props":["rock","pillar","crystal"],"rough":1},"foe":"demon","c1":"#b8402a","c2":"#5a2024","eye":"#ffd34d","boss":"Gorrath the Gatekeeper","outro":"The gatekeeper is ash. Below him lies the Forge of Chains.","seed":15957,"nx":3,"nz":3,"seals":2,"n":7,"hp":1.78,"dmg":2.07}];
+window.GAME_DEMO=true;
+CORE.start({"id":"emberhold","title":"Emberhold Depths","unit":"Chapter","fullLevels":3,"tune":"dark","tagline":"One knight. Three burning halls. No way back up.","story":"The mines under Emberhold opened a door that should have stayed shut. Take your sword down three burning depths, find the ember seals and put the fire back to sleep.","fall":"Step out of the red circles before they close, and save your dodge for the big hits.","demoEnd":"The Cinder Mine is done. Forge of Chains and Heart of Fire are still ahead.","ending":"That was all of Emberhold Depths. Well played.","mode":"quest","seal":"Ember seals","hero":{"name":"Sir Aldric","look":"knight","weapon":"sword","main":"#3a5aa8","trim":"#ffd34d","glow":"#ff9a3a","skills":["whirl","quake"],"hp":135,"dmg":17},"help":{"touch":"\u003cb>Left thumb\u003c/b> move · \u003cb>Attack\u003c/b>, two skills and \u003cb>Dodge\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> move · \u003cb>Space\u003c/b> or mouse attack · \u003cb>K\u003c/b> skill · \u003cb>L\u003c/b> big skill · \u003cb>Shift\u003c/b> dodge · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⚔","label":"Attack","key":"Space"},{"k":"b","icon":"↻","label":"Whirl","key":"K"},{"k":"c","icon":"▲","label":"Quake","key":"L"},{"k":"d","icon":"➠","label":"Dodge","key":"Shift"}]},CORE.kinds.quest);
+</script>
+</body>
+</html>

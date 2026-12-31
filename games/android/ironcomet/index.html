@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Iron Comet Squadron — Ringov Inc Games</title>
+<meta name="description" content="Old iron fighters against a machine air force: waves, aces and a factory ship the size of a city.">
+<link rel="canonical" href="https://ringovinc.com/games/android/ironcomet/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Iron Comet Squadron: play the first level free">
+<meta property="og:description" content="Old iron fighters against a machine air force: waves, aces and a factory ship the size of a city.">
+<meta property="og:url" content="https://ringovinc.com/games/android/ironcomet/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/ironcomet.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ffc06a;--ink:#24100a;--glow:rgba(255,192,106,0.4);--ally:#ffc06a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../star.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Museum Launch","type":"waves","sky":["#0a0c10","#3a4450","#ffb080"],"planet":["#5a7a8a",null,[0.6,0.2,0.75],200],"foe":"drone","c1":"#d8dce8","c2":"#6a7488","eye":"#4ae0ff","seed":5443,"hp":2.25,"dmg":2.64,"outro":"Not bad for museum pieces. The aces are coming.","waves":[{"fighter":4},{"fighter":5},{"fighter":5,"bomber":1},{"fighter":6,"ace":1}]}];
+window.GAME_DEMO=true;
+CORE.start({"id":"ironcomet","title":"Iron Comet Squadron","unit":"Mission","fullLevels":3,"tune":"space","tagline":"Old ships, old pilots, new tricks.","story":"The new drone fleet replaced every pilot in the navy. Then it stopped taking orders. The Iron Comets were in the museum. Good thing somebody kept them fuelled.","fall":"Aces fly better than the rest. Use missiles on them.","demoEnd":"Museum Launch is done. Aces High and Factory Ship are still ahead.","ending":"That was all of Iron Comet Squadron. Well played.","mode":"star","ship":{"name":"Rusty Nail","style":"hawk","c1":"#b8685a","c2":"#e8d8b0","glow":"#ffc06a","special":"pulse","hp":140,"sh":60,"dmg":14,"rate":0.17,"turn":1.45,"v":30,"salvo":3},"rock":"#746e6a","help":{"touch":"\u003cb>Left thumb\u003c/b> steer · \u003cb>Fire\u003c/b>, \u003cb>Missiles\u003c/b>, special and \u003cb>Boost\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> steer · \u003cb>Space\u003c/b> fire · \u003cb>K\u003c/b> missiles · \u003cb>L\u003c/b> special · \u003cb>Shift\u003c/b> boost · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⌖","label":"Fire","key":"Space"},{"k":"b","icon":"➶","label":"Missiles","key":"K"},{"k":"c","icon":"◎","label":"Pulse","key":"L"},{"k":"d","icon":"»","label":"Boost","key":"Shift"}]},CORE.kinds.star);
+</script>
+</body>
+</html>

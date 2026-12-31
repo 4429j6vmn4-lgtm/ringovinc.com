@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sporefall Grove — Ringov Inc Games</title>
+<meta name="description" content="Grow living towers in a magic forest and stop the beetle swarm before it reaches the Heart Tree.">
+<link rel="canonical" href="https://ringovinc.com/games/android/sporefall/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Sporefall Grove: play the first level free">
+<meta property="og:description" content="Grow living towers in a magic forest and stop the beetle swarm before it reaches the Heart Tree.">
+<meta property="og:url" content="https://ringovinc.com/games/android/sporefall/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/sporefall.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#b8ff6a;--ink:#0a2400;--glow:rgba(184,255,106,0.4);--ally:#b8ff6a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../tower.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Fern Hill","pal":{"floor":"#5c7a44","floor2":"#6e8e50","path":"#b89a68","wall":"#4c5c3c","top":"#6e8a4a","leaf":"#3f7a3a","glow":"#c8ff7a","fog":"#2c4432","light":"#fff0c0","amb":"#74886e","gnd":"#3c4a2c","props":["tree","rock","mushroom"],"rough":1,"grass":1,"prop":"tree"},"foe":"bug","c1":"#a8782a","c2":"#4a3a1a","eye":"#ff5a3a","boss":"The Leafcutter","outro":"Fern Hill is green. The mushrooms are next.","seed":3682,"waves":8,"gold":270,"hp":1.92}];
+window.GAME_DEMO=true;
+CORE.start({"id":"sporefall","title":"Sporefall Grove","unit":"Battle","fullLevels":3,"tune":"hero","tagline":"The trees asked for help. They pay in seeds.","story":"A beetle swarm is eating the oldest forest in the world. The forest would like to fight back, and it has chosen you as its gardener. Plant thorns. Water often.","fall":"Glow Vines jump between beetles. Put them where the swarm is thick.","demoEnd":"Fern Hill is done. Mushroom Hollow and Heart of the Grove are still ahead.","ending":"That was all of Sporefall Grove. Well played.","mode":"tower","noStick":true,"glow":"#b8ff6a","base":"Heart Tree","coin":"seeds","metal":"#8a7a5a","stone":"#6a6a4a","towers":{"bolt":{"name":"Thorn Shooter","icon":"➹","g":"#ffd86a","c":"#d6b764"},"cannon":{"name":"Puffball","icon":"●","g":"#ff8a4a","c":"#d68450"},"frost":{"name":"Sap Spray","icon":"❄","g":"#7ae0ff","c":"#80bcc5"},"arc":{"name":"Glow Vine","icon":"ϟ","g":"#c89aff","c":"#b28fc5"},"rail":{"name":"Sunflower","icon":"☀","g":"#ff6a8a","c":"#d67079"}},"help":{"touch":"\u003cb>Tap\u003c/b> a tower below, then a free tile · \u003cb>Tap\u003c/b> a tower to upgrade or sell","keys":"\u003cb>1 to 5\u003c/b> pick a tower · \u003cb>Click\u003c/b> a free tile to build · \u003cb>Click\u003c/b> a tower to upgrade or sell · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"☄","label":"Strike","key":"Space"},{"k":"b","icon":"»","label":"Next","key":"K"}]},CORE.kinds.tower);
+</script>
+</body>
+</html>

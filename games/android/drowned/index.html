@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Drowned Cathedral — Ringov Inc Games</title>
+<meta name="description" content="A storm mage explores a sunken cathedral full of deep dwellers, ringing the tide bells one by one.">
+<link rel="canonical" href="https://ringovinc.com/games/android/drowned/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Drowned Cathedral: play the first level free">
+<meta property="og:description" content="A storm mage explores a sunken cathedral full of deep dwellers, ringing the tide bells one by one.">
+<meta property="og:url" content="https://ringovinc.com/games/android/drowned/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/drowned.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#6affe0;--ink:#00261f;--glow:rgba(106,255,224,0.4);--ally:#6affe0;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../quest.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Coral Nave","pal":{"floor":"#4a7078","floor2":"#5c848a","path":"#a8c0b0","wall":"#3e5e6c","top":"#84aaa8","leaf":"#4aa08a","glow":"#6affd0","fog":"#0e2a36","light":"#c8fff0","amb":"#5c8c9c","gnd":"#1c3a44","props":["pillar","statue","mushroom"]},"foe":"fish","c1":"#4aa08a","c2":"#2a5a6a","eye":"#ffe08a","boss":"The Abbot of Eels","outro":"The first bell rings clear. Something in the kelp answers.","seed":76631,"nx":3,"nz":2,"seals":2,"n":7,"hp":1.05,"dmg":0.45}];
+window.GAME_DEMO=true;
+CORE.start({"id":"drowned","title":"Drowned Cathedral","unit":"Chapter","fullLevels":3,"tune":"dark","tagline":"The bells still ring. The choir has gills.","story":"A cathedral sank in one night, and its bells still ring under the water. Walk the drowned halls in a bubble of storm light, ring the tide bells and let the sea go home.","fall":"Use the nova when they crowd you: it slows everything around you.","demoEnd":"Coral Nave is done. Kelp Labyrinth and The Black Organ are still ahead.","ending":"That was all of Drowned Cathedral. Well played.","mode":"quest","seal":"Tide bells","hero":{"name":"Maris Vell","look":"mage","weapon":"staff","main":"#2f5aa0","trim":"#e8c86a","glow":"#6affe0","skills":["nova","beam"],"hp":110,"dmg":16},"help":{"touch":"\u003cb>Left thumb\u003c/b> move · \u003cb>Attack\u003c/b>, two skills and \u003cb>Dodge\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> move · \u003cb>Space\u003c/b> or mouse attack · \u003cb>K\u003c/b> skill · \u003cb>L\u003c/b> big skill · \u003cb>Shift\u003c/b> dodge · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"✦","label":"Attack","key":"Space"},{"k":"b","icon":"❄","label":"Nova","key":"K"},{"k":"c","icon":"☀","label":"Beam","key":"L"},{"k":"d","icon":"➠","label":"Dodge","key":"Shift"}]},CORE.kinds.quest);
+</script>
+</body>
+</html>

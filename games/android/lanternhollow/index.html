@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lantern Hollow — Ringov Inc Games</title>
+<meta name="description" content="Spooky tower defence with pumpkins, witch lamps and moonbeams against the walking dead.">
+<link rel="canonical" href="https://ringovinc.com/games/android/lanternhollow/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Lantern Hollow: play the first level free">
+<meta property="og:description" content="Spooky tower defence with pumpkins, witch lamps and moonbeams against the walking dead.">
+<meta property="og:url" content="https://ringovinc.com/games/android/lanternhollow/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/lanternhollow.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ffc86a;--ink:#00260e;--glow:rgba(255,200,106,0.4);--ally:#ffc86a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../tower.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Village Road","pal":{"floor":"#5a6a5c","floor2":"#687a68","path":"#908478","wall":"#4a5060","top":"#6c7c70","leaf":"#3c5a4a","glow":"#9affc0","fog":"#2c3448","light":"#d0dcff","amb":"#74809c","gnd":"#343c3c","props":["tree","rock","statue"],"rough":1,"grass":1,"prop":"tree"},"foe":"bone","c1":"#e0dcc8","c2":"#5a5a4a","eye":"#8affb0","boss":"The Night Watchman","outro":"The village sleeps. The graveyard does not.","seed":1868,"waves":8,"gold":270,"hp":1.92}];
+window.GAME_DEMO=true;
+CORE.start({"id":"lanternhollow","title":"Lantern Hollow","unit":"Battle","fullLevels":3,"tune":"dark","tagline":"Keep the lantern lit. The bones are afraid of it.","story":"As long as the great lantern burns, the dead stay polite. Tonight it is flickering. Light every post in Lantern Hollow and make it to morning.","fall":"Pumpkins hit whole groups. Put one where two roads come close.","demoEnd":"Village Road is done. Old Graveyard and Midnight are still ahead.","ending":"That was all of Lantern Hollow. Well played.","mode":"tower","noStick":true,"glow":"#ffc86a","base":"The Great Lantern","coin":"candles","metal":"#7a7488","stone":"#54505e","towers":{"bolt":{"name":"Candle Post","icon":"➹","g":"#ffd86a","c":"#d0b575"},"cannon":{"name":"Pumpkin","icon":"●","g":"#ff8a4a","c":"#d08260"},"frost":{"name":"Fog Bell","icon":"❄","g":"#7ae0ff","c":"#7abad5"},"arc":{"name":"Witch Lamp","icon":"ϟ","g":"#c89aff","c":"#ad8dd5"},"rail":{"name":"Moonbeam","icon":"☀","g":"#ff6a8a","c":"#d06e89"}},"help":{"touch":"\u003cb>Tap\u003c/b> a tower below, then a free tile · \u003cb>Tap\u003c/b> a tower to upgrade or sell","keys":"\u003cb>1 to 5\u003c/b> pick a tower · \u003cb>Click\u003c/b> a free tile to build · \u003cb>Click\u003c/b> a tower to upgrade or sell · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"☄","label":"Strike","key":"Space"},{"k":"b","icon":"»","label":"Next","key":"K"}]},CORE.kinds.tower);
+</script>
+</body>
+</html>

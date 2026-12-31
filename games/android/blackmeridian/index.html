@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Black Meridian — Ringov Inc Games</title>
+<meta name="description" content="A stealth wing slips behind the last border and hunts the ghost fleet in purple dark.">
+<link rel="canonical" href="https://ringovinc.com/games/android/blackmeridian/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Black Meridian: play the first level free">
+<meta property="og:description" content="A stealth wing slips behind the last border and hunts the ghost fleet in purple dark.">
+<meta property="og:url" content="https://ringovinc.com/games/android/blackmeridian/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/blackmeridian.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#b08aff;--ink:#14003a;--glow:rgba(176,138,255,0.4);--ally:#b08aff;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../star.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Crossing the Line","type":"waves","sky":["#07041a","#301a6a","#b88aff"],"planet":["#5a4aa0","#c8a8ff",[-0.5,0.18,0.8],190],"foe":"raider","c1":"#3a3f50","c2":"#1f2430","eye":"#5affea","seed":9327,"hp":2.02,"dmg":1.84,"outro":"You are across. Somebody noticed.","waves":[{"fighter":4},{"fighter":5},{"fighter":5,"bomber":1},{"fighter":6,"ace":1}]}];
+window.GAME_DEMO=true;
+CORE.start({"id":"blackmeridian","title":"Black Meridian","unit":"Mission","fullLevels":3,"tune":"space","tagline":"Past this line the maps are empty.","story":"Nobody comes back from beyond the Black Meridian, except the ships, and they come back empty. Fly the Manta across the line and find out who sends them.","fall":"Your ship is fast but thin. Do not fly straight at a turret.","demoEnd":"Crossing the Line is done. Ghost Convoy and The Pale Signal are still ahead.","ending":"That was all of Black Meridian. Well played.","mode":"star","ship":{"name":"Manta","style":"manta","c1":"#3a3f5a","c2":"#8a5aff","glow":"#b08aff","special":"swarm","hp":95,"sh":70,"dmg":13,"rate":0.15,"turn":1.6,"v":33,"salvo":3},"rock":"#705d75","help":{"touch":"\u003cb>Left thumb\u003c/b> steer · \u003cb>Fire\u003c/b>, \u003cb>Missiles\u003c/b>, special and \u003cb>Boost\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> steer · \u003cb>Space\u003c/b> fire · \u003cb>K\u003c/b> missiles · \u003cb>L\u003c/b> special · \u003cb>Shift\u003c/b> boost · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⌖","label":"Fire","key":"Space"},{"k":"b","icon":"➶","label":"Missiles","key":"K"},{"k":"c","icon":"✺","label":"Swarm","key":"L"},{"k":"d","icon":"»","label":"Boost","key":"Shift"}]},CORE.kinds.star);
+</script>
+</body>
+</html>

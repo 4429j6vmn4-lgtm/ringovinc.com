@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sugar Citadel — Ringov Inc Games</title>
+<meta name="description" content="Cheerful tower defence in a candy land: ice cream slows, cupcakes explode and jelly wants your cake.">
+<link rel="canonical" href="https://ringovinc.com/games/android/sugarcitadel/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Sugar Citadel: play the first level free">
+<meta property="og:description" content="Cheerful tower defence in a candy land: ice cream slows, cupcakes explode and jelly wants your cake.">
+<meta property="og:url" content="https://ringovinc.com/games/android/sugarcitadel/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/sugarcitadel.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ff7ac8;--ink:#33001c;--glow:rgba(255,122,200,0.4);--ally:#ff7ac8;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../tower.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Frosting Fields","pal":{"floor":"#c47a9e","floor2":"#d490b0","path":"#e0c08e","wall":"#b0608e","top":"#ecc8da","leaf":"#5ac0a8","glow":"#ff5ab4","fog":"#d89ab8","light":"#f0dcd0","amb":"#94789f","gnd":"#80466a","props":["mushroom","crystal","mushroom"],"rough":1,"lk":0.9},"foe":"slime","c1":"#7ad0ff","c2":"#4a7ae0","eye":"#ffffff","boss":"Jumbo Jelly","outro":"One slice safe. The jellies are regrouping in the woods.","seed":4689,"waves":8,"gold":270,"hp":1.92}];
+window.GAME_DEMO=true;
+CORE.start({"id":"sugarcitadel","title":"Sugar Citadel","unit":"Battle","fullLevels":3,"tune":"hero","tagline":"Protect the cake. That is the whole story.","story":"It took four hundred bakers a year to make the cake. The jellies smelled it from three valleys away. They are small, they are bouncy and there are thousands of them.","fall":"Ice Cream first, Cupcake second. Dessert in the right order.","demoEnd":"Frosting Fields is done. Lollipop Woods and The Birthday are still ahead.","ending":"That was all of Sugar Citadel. Well played.","mode":"tower","noStick":true,"glow":"#ff7ac8","base":"The Cake","coin":"sweets","metal":"#f0d8e8","stone":"#c88ab0","towers":{"bolt":{"name":"Gumdrop","icon":"➹","g":"#ffd86a","c":"#fad896"},"cannon":{"name":"Cupcake","icon":"●","g":"#ff8a4a","c":"#faa581"},"frost":{"name":"Ice Cream","icon":"❄","g":"#7ae0ff","c":"#a3ddf7"},"arc":{"name":"Fizz Tower","icon":"ϟ","g":"#c89aff","c":"#d6b0f7"},"rail":{"name":"Candy Cane","icon":"☀","g":"#ff6a8a","c":"#fa91ab"}},"help":{"touch":"\u003cb>Tap\u003c/b> a tower below, then a free tile · \u003cb>Tap\u003c/b> a tower to upgrade or sell","keys":"\u003cb>1 to 5\u003c/b> pick a tower · \u003cb>Click\u003c/b> a free tile to build · \u003cb>Click\u003c/b> a tower to upgrade or sell · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"☄","label":"Strike","key":"Space"},{"k":"b","icon":"»","label":"Next","key":"K"}]},CORE.kinds.tower);
+</script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tomb of the Sun Scarab — Ringov Inc Games</title>
+<meta name="description" content="A tomb runner races through desert ruins with twin blades to win back the sun discs from the guardians.">
+<link rel="canonical" href="https://ringovinc.com/games/android/sunscarab/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Tomb of the Sun Scarab: play the first level free">
+<meta property="og:description" content="A tomb runner races through desert ruins with twin blades to win back the sun discs from the guardians.">
+<meta property="og:url" content="https://ringovinc.com/games/android/sunscarab/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/sunscarab.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ffe06a;--ink:#241600;--glow:rgba(255,224,106,0.4);--ally:#ffe06a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../quest.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Dune Gate","pal":{"floor":"#d0a868","floor2":"#deb878","path":"#b0824c","wall":"#b08450","top":"#e4c488","leaf":"#8a9a4a","glow":"#ffe08a","fog":"#d8b484","light":"#fff0c8","amb":"#a09088","gnd":"#7a5a3c","props":["rock","statue","pillar"],"rough":1,"lk":1},"foe":"bug","c1":"#2f8a8a","c2":"#c89a3a","eye":"#ffd34d","boss":"The Dune Scuttler","outro":"The gate is open. The air below smells of dust and oil.","seed":54894,"nx":3,"nz":3,"seals":2,"n":7,"hp":1.98,"dmg":2.97}];
+window.GAME_DEMO=true;
+CORE.start({"id":"sunscarab","title":"Tomb of the Sun Scarab","unit":"Chapter","fullLevels":3,"tune":"epic","tagline":"Rob the robbers. Mind the scarabs.","story":"Grave robbers broke the seal on the Scarab tomb and ran. Nadia is going in the other direction. Put the sun discs back before the desert buries the town.","fall":"Dodge through the shots, not away from them.","demoEnd":"Dune Gate is done. Hall of Scribes and Chamber of the Sun are still ahead.","ending":"That was all of Tomb of the Sun Scarab. Well played.","mode":"quest","seal":"Sun discs","hero":{"name":"Nadia Rahal","look":"rogue","weapon":"blades","main":"#c8a05a","trim":"#2fa8a0","glow":"#ffe06a","skills":["fan","whirl"],"hp":115,"dmg":20,"spd":6.2,"skin":"#b8805a"},"help":{"touch":"\u003cb>Left thumb\u003c/b> move · \u003cb>Attack\u003c/b>, two skills and \u003cb>Dodge\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> move · \u003cb>Space\u003c/b> or mouse attack · \u003cb>K\u003c/b> skill · \u003cb>L\u003c/b> big skill · \u003cb>Shift\u003c/b> dodge · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⚔","label":"Attack","key":"Space"},{"k":"b","icon":"❋","label":"Fan","key":"K"},{"k":"c","icon":"↻","label":"Whirl","key":"L"},{"k":"d","icon":"➠","label":"Dodge","key":"Shift"}]},CORE.kinds.quest);
+</script>
+</body>
+</html>

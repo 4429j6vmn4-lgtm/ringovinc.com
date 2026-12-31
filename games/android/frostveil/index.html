@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Frostveil Crypt — Ringov Inc Games</title>
+<meta name="description" content="Smash through frost giants and frozen halls with a war hammer, and wake the sun again.">
+<link rel="canonical" href="https://ringovinc.com/games/android/frostveil/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Frostveil Crypt: play the first level free">
+<meta property="og:description" content="Smash through frost giants and frozen halls with a war hammer, and wake the sun again.">
+<meta property="og:url" content="https://ringovinc.com/games/android/frostveil/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/frostveil.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#6ad8ff;--ink:#00202e;--glow:rgba(106,216,255,0.4);--ally:#6ad8ff;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../quest.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Glacier Steps","pal":{"floor":"#8aa6c0","floor2":"#a0bad0","path":"#5c80a6","wall":"#6a8cb0","top":"#c4d8e6","leaf":"#7ab0d0","glow":"#5ac8f0","fog":"#6a90b4","light":"#f0dcc8","amb":"#7088ac","gnd":"#4a5e7c","props":["crystal","rock"],"rough":1,"lk":0.95},"foe":"frost","c1":"#7aa8d0","c2":"#3f6a9a","eye":"#c0f4ff","boss":"Hrimjaw","outro":"The steps are clear. Cold light shines from the Hall of Sleepers.","seed":96769,"nx":3,"nz":3,"seals":2,"n":7,"hp":1.98,"dmg":2.97}];
+window.GAME_DEMO=true;
+CORE.start({"id":"frostveil","title":"Frostveil Crypt","unit":"Chapter","fullLevels":3,"tune":"dark","tagline":"A very big hammer against a very old winter.","story":"Winter has lasted nine years. Brunna of the high clans knows why: something under the glacier is dreaming it. Break in, collect the rune stones and end the dream.","fall":"Your hammer is slow: hit first, then step away from the circle.","demoEnd":"Glacier Steps is done. Hall of Sleepers and The Dreaming Throne are still ahead.","ending":"That was all of Frostveil Crypt. Well played.","mode":"quest","seal":"Rune stones","hero":{"name":"Brunna Stormfist","look":"brute","weapon":"hammer","main":"#8a5a3a","trim":"#d8e8f8","glow":"#6ad8ff","skills":["quake","nova"],"hp":160,"dmg":18,"spd":5.2},"help":{"touch":"\u003cb>Left thumb\u003c/b> move · \u003cb>Attack\u003c/b>, two skills and \u003cb>Dodge\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> move · \u003cb>Space\u003c/b> or mouse attack · \u003cb>K\u003c/b> skill · \u003cb>L\u003c/b> big skill · \u003cb>Shift\u003c/b> dodge · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⚒","label":"Attack","key":"Space"},{"k":"b","icon":"▲","label":"Quake","key":"K"},{"k":"c","icon":"❄","label":"Nova","key":"L"},{"k":"d","icon":"➠","label":"Dodge","key":"Shift"}]},CORE.kinds.quest);
+</script>
+</body>
+</html>

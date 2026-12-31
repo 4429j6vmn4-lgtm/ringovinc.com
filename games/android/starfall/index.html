@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Starfall Sanctum — Ringov Inc Games</title>
+<meta name="description" content="A star mage climbs a floating sanctum, wins back fallen stars and pops a lot of very hungry jelly.">
+<link rel="canonical" href="https://ringovinc.com/games/android/starfall/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Starfall Sanctum: play the first level free">
+<meta property="og:description" content="A star mage climbs a floating sanctum, wins back fallen stars and pops a lot of very hungry jelly.">
+<meta property="og:url" content="https://ringovinc.com/games/android/starfall/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/starfall.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#d8a0ff;--ink:#1a0033;--glow:rgba(216,160,255,0.4);--ally:#d8a0ff;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../quest.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Broken Observatory","pal":{"floor":"#54508a","floor2":"#66629e","path":"#a48ad0","wall":"#443e78","top":"#8a82c8","leaf":"#c87ae0","glow":"#c89aff","fog":"#181238","light":"#f0e0ff","amb":"#7a76b4","gnd":"#302858","props":["crystal","statue","pillar"]},"foe":"slime","c1":"#7ad0ff","c2":"#4a7ae0","eye":"#ffffff","boss":"Big Wobble","outro":"The observatory is clean, more or less. Up to the gardens.","seed":40140,"nx":3,"nz":2,"seals":2,"n":7,"hp":1.43,"dmg":0.99}];
+window.GAME_DEMO=true;
+CORE.start({"id":"starfall","title":"Starfall Sanctum","unit":"Chapter","fullLevels":3,"tune":"space","tagline":"Stars fell into the tower. The jelly ate them.","story":"On the longest night the stars fell through the roof of the Sanctum, and the jellies in the cellar ate them. Now the jellies glow, and they are growing. Quill has a staff and a plan.","fall":"Freeze the crowd with the nova, then finish them with the beam.","demoEnd":"Broken Observatory is done. Hanging Gardens and The Star Dome are still ahead.","ending":"That was all of Starfall Sanctum. Well played.","mode":"quest","seal":"Fallen stars","hero":{"name":"Quill Astor","look":"mage","weapon":"staff","main":"#5a3f9a","trim":"#ffd34d","glow":"#d8a0ff","skills":["rain","nova"],"hp":112,"dmg":16},"help":{"touch":"\u003cb>Left thumb\u003c/b> move · \u003cb>Attack\u003c/b>, two skills and \u003cb>Dodge\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> move · \u003cb>Space\u003c/b> or mouse attack · \u003cb>K\u003c/b> skill · \u003cb>L\u003c/b> big skill · \u003cb>Shift\u003c/b> dodge · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"✦","label":"Attack","key":"Space"},{"k":"b","icon":"☄","label":"Rain","key":"K"},{"k":"c","icon":"❄","label":"Nova","key":"L"},{"k":"d","icon":"➠","label":"Dodge","key":"Shift"}]},CORE.kinds.quest);
+</script>
+</body>
+</html>

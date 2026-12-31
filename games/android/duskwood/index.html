@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Duskwood Oath — Ringov Inc Games</title>
+<meta name="description" content="Hunt through a haunted forest with a bow, light the spirit lanterns and face the beasts of the wood.">
+<link rel="canonical" href="https://ringovinc.com/games/android/duskwood/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Duskwood Oath: play the first level free">
+<meta property="og:description" content="Hunt through a haunted forest with a bow, light the spirit lanterns and face the beasts of the wood.">
+<meta property="og:url" content="https://ringovinc.com/games/android/duskwood/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/duskwood.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#b8ff6a;--ink:#0a2400;--glow:rgba(184,255,106,0.4);--ally:#b8ff6a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../quest.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Lantern Trail","pal":{"floor":"#5c7a44","floor2":"#6e8e50","path":"#b89a68","wall":"#4c5c3c","top":"#6e8a4a","leaf":"#3f7a3a","glow":"#c8ff7a","fog":"#2c4432","light":"#fff0c0","amb":"#74886e","gnd":"#3c4a2c","props":["tree","rock","mushroom"],"rough":1,"grass":1,"prop":"tree"},"foe":"beast","c1":"#8a6a4a","c2":"#4a3a2a","eye":"#ffd34d","boss":"Old Thornback","outro":"The trail glows again. Deeper in, the trees are listening.","seed":83537,"nx":3,"nz":3,"seals":2,"n":7,"hp":1.43,"dmg":0.99}];
+window.GAME_DEMO=true;
+CORE.start({"id":"duskwood","title":"Duskwood Oath","unit":"Chapter","fullLevels":3,"tune":"hero","tagline":"Seven arrows, one oath and a forest that bites.","story":"Every ranger swears to bring the lanterns home before midnight. Tonight the wood has taken three. Follow the paths, shoot straight and keep the oath.","fall":"Keep your distance. A bow is strongest from the other side of the clearing.","demoEnd":"Lantern Trail is done. The Listening Trees and Lake of Roots are still ahead.","ending":"That was all of Duskwood Oath. Well played.","mode":"quest","seal":"Spirit lanterns","hero":{"name":"Wren Ashdown","look":"ranger","weapon":"bow","main":"#3f7a4a","trim":"#d8c07a","glow":"#b8ff6a","skills":["fan","rain"],"hp":115,"dmg":15,"spd":6},"help":{"touch":"\u003cb>Left thumb\u003c/b> move · \u003cb>Attack\u003c/b>, two skills and \u003cb>Dodge\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> move · \u003cb>Space\u003c/b> or mouse attack · \u003cb>K\u003c/b> skill · \u003cb>L\u003c/b> big skill · \u003cb>Shift\u003c/b> dodge · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"➶","label":"Attack","key":"Space"},{"k":"b","icon":"❋","label":"Fan","key":"K"},{"k":"c","icon":"☄","label":"Rain","key":"L"},{"k":"d","icon":"➠","label":"Dodge","key":"Shift"}]},CORE.kinds.quest);
+</script>
+</body>
+</html>

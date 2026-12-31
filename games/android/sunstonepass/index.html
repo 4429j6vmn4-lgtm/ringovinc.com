@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sunstone Pass — Ringov Inc Games</title>
+<meta name="description" content="Desert tower defence with mirror rays and sand traps against scarabs and tomb guards.">
+<link rel="canonical" href="https://ringovinc.com/games/android/sunstonepass/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Sunstone Pass: play the first level free">
+<meta property="og:description" content="Desert tower defence with mirror rays and sand traps against scarabs and tomb guards.">
+<meta property="og:url" content="https://ringovinc.com/games/android/sunstonepass/">
+<meta property="og:image" content="https://ringovinc.com/games/android/img/sunstonepass.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ffe06a;--ink:#241600;--glow:rgba(255,224,106,0.4);--ally:#ffe06a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All Android games</a>
+<div id="game"></div>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../tower.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Caravan Road","pal":{"floor":"#d0a868","floor2":"#deb878","path":"#b0824c","wall":"#b08450","top":"#e4c488","leaf":"#8a9a4a","glow":"#ffe08a","fog":"#d8b484","light":"#fff0c8","amb":"#a09088","gnd":"#7a5a3c","props":["rock","statue","pillar"],"rough":1,"lk":1},"foe":"bug","c1":"#2f8a8a","c2":"#c89a3a","eye":"#ffd34d","boss":"Dune Crawler","outro":"The caravans roll again. Something stirs in the tombs.","seed":8147,"waves":8,"gold":270,"hp":1.92}];
+window.GAME_DEMO=true;
+CORE.start({"id":"sunstonepass","title":"Sunstone Pass","unit":"Battle","fullLevels":3,"tune":"epic","tagline":"One pass, one stone, a desert full of scarabs.","story":"The Sunstone lights the whole desert, and tonight the tombs opened. Hold the pass with slingers, sand and mirrors until the scarabs give up.","fall":"Mirror Rays reach almost the whole field. Place them in the middle.","demoEnd":"Caravan Road is done. Valley of Tombs and The Sunstone are still ahead.","ending":"That was all of Sunstone Pass. Well played.","mode":"tower","noStick":true,"glow":"#ffe06a","base":"Sunstone","coin":"coins","metal":"#d8b46a","stone":"#a8844a","towers":{"bolt":{"name":"Slingers","icon":"➹","g":"#ffd86a","c":"#f1cb6a"},"cannon":{"name":"Rockfall","icon":"●","g":"#ff8a4a","c":"#f19955"},"frost":{"name":"Sandtrap","icon":"❄","g":"#7ae0ff","c":"#9bd1cb"},"arc":{"name":"Sun Coil","icon":"ϟ","g":"#c89aff","c":"#cea3cb"},"rail":{"name":"Mirror Ray","icon":"☀","g":"#ff6a8a","c":"#f1847f"}},"help":{"touch":"\u003cb>Tap\u003c/b> a tower below, then a free tile · \u003cb>Tap\u003c/b> a tower to upgrade or sell","keys":"\u003cb>1 to 5\u003c/b> pick a tower · \u003cb>Click\u003c/b> a free tile to build · \u003cb>Click\u003c/b> a tower to upgrade or sell · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"☄","label":"Strike","key":"Space"},{"k":"b","icon":"»","label":"Next","key":"K"}]},CORE.kinds.tower);
+</script>
+</body>
+</html>
