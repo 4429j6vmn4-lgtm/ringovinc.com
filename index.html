@@ -168,6 +168,11 @@
   /* Featured film */
   .deal { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .35rem .9rem; padding: .75rem 1.25rem; background: var(--navy); color: #fff; text-decoration: none; text-align: center; font-weight: 500; }
   .deal b { font-weight: 700; } .deal span { text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+  .insta { --w: min(60rem, 100vw - 2.5rem); width: var(--w); margin: 1.5rem auto 1.75rem; text-align: center; }
+  .insta h2 { margin: 0 0 1rem; font-size: clamp(1.6rem, 5vw, 2.6rem); line-height: 1.1; }
+  .insta iframe { display: block; width: 100%; height: calc(var(--w) * .667 + 10.2rem); border: 1px solid var(--line); border-radius: var(--r-lg); background: #fff; }
+  .insta .igbtn { display: inline-flex; align-items: center; justify-content: center; gap: .7rem; min-height: 4rem; margin-top: 1.1rem; padding: .7rem 2.2rem; border-radius: 999px; background: #b3246b; color: #fff; text-decoration: none; font-weight: 700; font-size: clamp(1.1rem, 4.5vw, 1.45rem); }
+  .insta .igbtn:hover { background: #8f1a54; } .insta .igbtn:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; } .insta svg { flex: none; width: 1.7rem; height: 1.7rem; }
   .callme { display: flex; align-items: center; justify-content: center; gap: .8rem; width: min(34rem, 100% - 2.5rem); min-height: 4.5rem; margin: 1.5rem auto 0; padding: .8rem 1.5rem; border-radius: 999px; background: #0f7a43; color: #fff; text-decoration: none; font: 700 clamp(1.2rem, 5.2vw, 1.65rem)/1.15 var(--font); text-align: center; }
   .callme:hover { background: #0b6336; } .callme:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; } .callme svg { flex: none; width: 1.75rem; height: 1.75rem; } .callme span { white-space: nowrap; }
   .callalt { margin: .8rem auto 0; padding: 0 1.25rem; text-align: center; color: var(--muted); } .callalt a { display: inline-block; padding: .35rem .3rem; color: var(--navy); font-weight: 600; } @media (max-width: 767px) { .callalt { display: none; } }
@@ -300,6 +305,11 @@
 </header>
 
 <main id="top">
+  <section class="insta" id="instagram" aria-labelledby="ig-h">
+    <h2 id="ig-h">@ringov on Instagram</h2>
+    <iframe src="https://www.instagram.com/ringov/embed/" title="Instagram profile of Dino Ringov, @ringov: latest posts" scrolling="no" allow="encrypted-media" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    <a class="igbtn" href="https://www.instagram.com/ringov/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r=".7" fill="currentColor"/></svg>Follow @ringov</a>
+  </section>
   <a class="deal" href="games/android/"><b>New: 30 Android games, $10 each</b> First level free in your browser <span>Play now</span></a>
   <a class="callme" href="tel:+38970235878"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call me <span>+389 70 235 878</span></a>
   <p class="callalt">On a computer? Reach me on <a href="viber://chat?number=%2B38970235878">Viber</a></p>
