@@ -226,8 +226,7 @@
   .dlg-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
 
   /* Hire */
-  .hire { display: grid; grid-template-columns: 1.1fr 1fr; gap: 1rem; align-items: start; }
-  @media (max-width: 860px) { .hire { grid-template-columns: 1fr; } }
+  .hire .stack { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr)); gap: 1rem; }
   .stack { display: grid; gap: 1rem; margin-top: 1rem; }
   .ticks { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: .45rem; }
   .ticks li::before { content: "✓"; color: #1f8a52; margin-right: .6rem; font-weight: 700; }
@@ -653,23 +652,6 @@
           </div>
         </div>
       </div>
-      <div class="card">
-        <h3>About</h3>
-        <p class="muted" style="margin:.8rem 0 0">Software engineer and DJ in Skopje. The same desk runs AI tools, generative video, Android apps and the DinoRingovAI mixes.</p>
-        <ul class="tags">
-          <li>Systems Admin</li><li>Networking</li><li>Red Hat / Linux</li><li>Software Eng.</li>
-          <li>AI Tools</li><li>Generative Video</li><li>Web Dev</li><li>Cloud</li>
-        </ul>
-        <div class="chips" style="margin-top:1.4rem">
-          <a class="btn" href="dinoringovtv/">DinoRingovTV app</a>
-          <a class="btn" href="games/">Browser games</a>
-          <a class="btn" href="games/android/">Android games</a>
-          <a class="btn" href="games/iphone/">iPhone games preview</a>
-          <a class="btn" href="games/snake.html">Snake game</a>
-          <a class="btn" href="2017/">Old sites (2017)</a>
-          <a class="btn" href="https://github.com/dinoringov" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -762,6 +744,26 @@
       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3317.766071638663!2d21.4405958!3d41.97255219999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1354156426c711fd%3A0x90ba58375c968196!2sringovinc!5e0!3m2!1sen!2smk!4v1798547356212!5m2!1sen!2smk" title="Map: ringovinc in Skopje" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
     </div>
     <p style="margin:.8rem 0 0"><a class="go" href="https://www.google.com/maps?cid=10428744881929617814" target="_blank" rel="noopener noreferrer">Open in Google Maps</a></p>
+  </section>
+
+  <section id="about" class="wrap reveal">
+    <div class="card">
+      <h2>About</h2>
+      <p class="muted" style="margin:.8rem 0 0">Software engineer and DJ in Skopje. The same desk runs AI tools, generative video, Android apps and the DinoRingovAI mixes.</p>
+      <ul class="tags">
+        <li>Systems Admin</li><li>Networking</li><li>Red Hat / Linux</li><li>Software Eng.</li>
+        <li>AI Tools</li><li>Generative Video</li><li>Web Dev</li><li>Cloud</li>
+      </ul>
+      <div class="chips" style="margin-top:1.4rem">
+        <a class="btn" href="dinoringovtv/">DinoRingovTV app</a>
+        <a class="btn" href="games/">Browser games</a>
+        <a class="btn" href="games/android/">Android games</a>
+        <a class="btn" href="games/iphone/">iPhone games preview</a>
+        <a class="btn" href="games/snake.html">Snake game</a>
+        <a class="btn" href="2017/">Old sites (2017)</a>
+        <a class="btn" href="https://github.com/dinoringov" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
   </section>
 </main>
 
