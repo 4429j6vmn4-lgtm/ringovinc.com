@@ -168,11 +168,20 @@
   /* Featured film */
   .deal { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .35rem .9rem; padding: .75rem 1.25rem; background: var(--navy); color: #fff; text-decoration: none; text-align: center; font-weight: 500; }
   .deal b { font-weight: 700; } .deal span { text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
-  .insta { --w: min(60rem, 100vw - 2.5rem); width: var(--w); margin: 1.5rem auto 1.75rem; text-align: center; }
+  .insta { --w: min(66rem, 100vw - 2.5rem); --c: var(--w); width: var(--w); margin: 1.5rem auto 1.75rem; text-align: center; }
   .insta h2 { margin: 0 0 1rem; font-size: clamp(1.6rem, 5vw, 2.6rem); line-height: 1.1; }
-  .insta iframe { display: block; width: 100%; height: calc(var(--w) * .667 + 10.2rem); border: 1px solid var(--line); border-radius: var(--r-lg); background: #fff; }
+  .insta iframe { display: block; width: 100%; border: 1px solid var(--line); border-radius: var(--r-lg); background: #fff; }
+  .insta .igprofile iframe { height: calc(var(--c) * .667 + 10.2rem); }
+  .insta .igstage { position: relative; height: calc(var(--c) * 1.25 + 12rem); }
+  .insta .igstage iframe { position: absolute; inset: 0; height: 100%; opacity: 0; pointer-events: none; transition: opacity .5s; }
+  .insta .igstage iframe.on { opacity: 1; pointer-events: auto; }
+  .insta .igctl { display: flex; align-items: center; justify-content: center; gap: .6rem; margin-top: .8rem; }
+  .insta .igctl button { min-width: 3rem; height: 3rem; padding: 0 1rem; border: 1px solid var(--line); border-radius: 999px; background: var(--soft); color: var(--ink); font: 600 1rem var(--font); cursor: pointer; }
+  .insta .igctl button:hover { background: var(--soft-2); } .insta .igctl button:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; } .insta .igctl span { min-width: 3.5rem; color: var(--muted); font-variant-numeric: tabular-nums; }
   .insta .igbtn { display: inline-flex; align-items: center; justify-content: center; gap: .7rem; min-height: 4rem; margin-top: 1.1rem; padding: .7rem 2.2rem; border-radius: 999px; background: #b3246b; color: #fff; text-decoration: none; font-weight: 700; font-size: clamp(1.1rem, 4.5vw, 1.45rem); }
   .insta .igbtn:hover { background: #8f1a54; } .insta .igbtn:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; } .insta svg { flex: none; width: 1.7rem; height: 1.7rem; }
+  @media (min-width: 56rem) { .insta { --c: calc((var(--w) - 1.5rem) / 2); } .insta .igcols { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: center; } }
+  @media (max-width: 55.99rem) { .insta .igprofile iframe { display: none; } .insta .igcols { display: flex; flex-direction: column-reverse; } }
   .callme { display: flex; align-items: center; justify-content: center; gap: .8rem; width: min(34rem, 100% - 2.5rem); min-height: 4.5rem; margin: 1.5rem auto 0; padding: .8rem 1.5rem; border-radius: 999px; background: #0f7a43; color: #fff; text-decoration: none; font: 700 clamp(1.2rem, 5.2vw, 1.65rem)/1.15 var(--font); text-align: center; }
   .callme:hover { background: #0b6336; } .callme:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; } .callme svg { flex: none; width: 1.75rem; height: 1.75rem; } .callme span { white-space: nowrap; }
   .callalt { margin: .8rem auto 0; padding: 0 1.25rem; text-align: center; color: var(--muted); } .callalt a { display: inline-block; padding: .35rem .3rem; color: var(--navy); font-weight: 600; } @media (max-width: 767px) { .callalt { display: none; } }
@@ -307,8 +316,46 @@
 <main id="top">
   <section class="insta" id="instagram" aria-labelledby="ig-h">
     <h2 id="ig-h">@ringov on Instagram</h2>
-    <iframe src="https://www.instagram.com/ringov/embed/" title="Instagram profile of Dino Ringov, @ringov: latest posts" scrolling="no" allow="encrypted-media" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-    <a class="igbtn" href="https://www.instagram.com/ringov/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r=".7" fill="currentColor"/></svg>Follow @ringov</a>
+    <div class="igcols">
+      <div class="igprofile">
+        <iframe src="https://www.instagram.com/ringov/embed/" title="Instagram profile of Dino Ringov, @ringov" scrolling="no" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <a class="igbtn" href="https://www.instagram.com/ringov/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r=".7" fill="currentColor"/></svg>Follow @ringov</a>
+      </div>
+      <div>
+        <div class="igstage" id="ig-stage"><iframe class="on" src="https://www.instagram.com/p/DhnI78UvzDr/embed/" title="Instagram post by @ringov" scrolling="no" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        <div class="igctl"><button type="button" id="ig-prev" aria-label="Previous post">&#8592;</button><button type="button" id="ig-pause">Pause</button><span id="ig-n">1 / 6</span><button type="button" id="ig-next" aria-label="Next post">&#8594;</button></div>
+      </div>
+    </div>
+    <script>
+      /* Rotates own @ringov posts. To change them, edit the codes: instagram.com/p/CODE/ */
+      (() => {
+        const codes = ["DhnI78UvzDr", "DhmovWni-l_", "Dhl-4YWP8k3", "DhlvBu9P1fF", "DhljyiTPFjl", "Dhk-qK6Pmo-"];
+        const $ = (id) => document.getElementById(id), stage = $("ig-stage"), pause = $("ig-pause");
+        let at = 0, seen = false, stopped = matchMedia("(prefers-reduced-motion: reduce)").matches, last = Date.now(), want = 0;
+        const label = () => { pause.textContent = stopped ? "Play" : "Pause"; $("ig-n").textContent = (at + 1) + " / " + codes.length; };
+        const go = (step) => {
+          at = (at + step + codes.length) % codes.length; last = Date.now(); label();
+          const mine = ++want, f = document.createElement("iframe");
+          f.title = "Instagram post by @ringov"; f.setAttribute("scrolling", "no"); f.referrerPolicy = "strict-origin-when-cross-origin";
+          f.tabIndex = -1; stage.querySelectorAll("iframe:not(.on)").forEach((x) => x.remove());
+          f.ready = () => { if (mine !== want || f.classList.contains("on")) return; const old = [...stage.children].filter((x) => x !== f); f.removeAttribute("tabindex"); f.classList.add("on"); old.forEach((x) => { x.classList.remove("on"); setTimeout(() => x.remove(), 600); }); last = Date.now(); };
+          f.src = "https://www.instagram.com/p/" + codes[at] + "/embed/"; stage.append(f);
+        };
+        /* Instagram reports the height once a post is drawn: only then is it shown, so a slow or deleted post never leaves an empty box. */
+        addEventListener("message", (e) => {
+          if (e.origin !== "https://www.instagram.com") return;
+          let d = e.data; try { if (typeof d === "string") d = JSON.parse(d); } catch { return; }
+          if (d && d.type === "MEASURE" && d.details && d.details.height > 300) for (const f of stage.children) if (f.contentWindow === e.source && f.ready) setTimeout(f.ready, 500);
+        });
+        $("ig-prev").onclick = () => go(-1); $("ig-next").onclick = () => go(1);
+        pause.onclick = () => { stopped = !stopped; last = Date.now(); label(); };
+        /* A visitor who clicks into a post (to play a video) keeps that post. */
+        addEventListener("blur", () => setTimeout(() => { if (stage.contains(document.activeElement)) { stopped = true; label(); } }, 0));
+        new IntersectionObserver((e) => { seen = e[0].isIntersecting; last = Date.now(); }, { threshold: .3 }).observe(stage);
+        setInterval(() => { if (seen && !stopped && !document.hidden && Date.now() - last > 7000) go(1); }, 500);
+        label();
+      })();
+    </script>
   </section>
   <a class="deal" href="games/android/"><b>New: 50 more Android games, $10 each</b> First level free in your browser <span>Play now</span></a>
   <a class="callme" href="tel:+38970235878"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call me <span>+389 70 235 878</span></a>
