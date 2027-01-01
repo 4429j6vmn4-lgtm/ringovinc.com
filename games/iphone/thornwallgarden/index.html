@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Thornwall Garden — Ringov Inc Games</title>
+<meta name="description" content="Plant prickly towers and keep beetles out of a prize-winning garden.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/thornwallgarden/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Thornwall Garden: play the first level free">
+<meta property="og:description" content="Plant prickly towers and keep beetles out of a prize-winning garden.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/thornwallgarden/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/thornwallgarden.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ffa0c8;--ink:#291a20;--glow:rgba(255,160,200,0.4);--ally:#ffa0c8;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../tower.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Front Lawn","pal":{"floor":"#6f9450","floor2":"#7ea25a","path":"#d8b47c","wall":"#8a8474","top":"#a8c46a","leaf":"#4f9a44","glow":"#ffe06a","fog":"#a8d4e4","light":"#fff4d4","amb":"#90a4b8","gnd":"#5a6a40","props":["tree","tree","rock"],"rough":1,"grass":1,"prop":"tree","lk":1},"foe":"bug","c1":"#6a3a7a","c2":"#c8b03a","eye":"#c8ff3a","boss":"Sir Nibbles","outro":"The lawn is safe. They found the vegetables.","seed":979,"waves":8,"gold":270,"hp":1.92}];
+window.GAME_DEMO=true;
+CORE.start({"id":"thornwallgarden","title":"Thornwall Garden","unit":"Battle","fullLevels":3,"tune":"hero","tagline":"The garden gate is closed. Tell the beetles.","story":"Grandmother’s roses win every year, and the beetles know it. She has gone to buy tea. You have the garden, the seeds and one afternoon.","fall":"Keep some money for the boss wave.","demoEnd":"Front Lawn is done. Vegetable Patch and The Greenhouse are still ahead.","ending":"That was all of Thornwall Garden. Well played.","mode":"tower","noStick":true,"glow":"#ffa0c8","base":"The Rose House","coin":"petals","metal":"#8a9a6a","stone":"#7a7460","towers":{"bolt":{"name":"Rose Thorn","icon":"➹","g":"#ffd86a","c":"#d6c26a"},"cannon":{"name":"Pumpkin Pot","icon":"●","g":"#ff8a4a","c":"#d69055"},"frost":{"name":"Mint Spray","icon":"❄","g":"#7ae0ff","c":"#80c8cb"},"arc":{"name":"Nettle Coil","icon":"ϟ","g":"#c89aff","c":"#b29acb"},"rail":{"name":"Sunflower Eye","icon":"☀","g":"#ff6a8a","c":"#d67b7f"}},"help":{"touch":"\u003cb>Tap\u003c/b> a tower below, then a free tile · \u003cb>Tap\u003c/b> a tower to upgrade or sell","keys":"\u003cb>1 to 5\u003c/b> pick a tower · \u003cb>Click\u003c/b> a free tile to build · \u003cb>Click\u003c/b> a tower to upgrade or sell · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"☄","label":"Strike","key":"Space"},{"k":"b","icon":"»","label":"Next","key":"K"}]},CORE.kinds.tower);
+</script>
+</body>
+</html>

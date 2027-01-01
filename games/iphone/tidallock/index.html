@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tidal Lock — Ringov Inc Games</title>
+<meta name="description" content="Battles in the thin twilight of a world that never turns.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/tidallock/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Tidal Lock: play the first level free">
+<meta property="og:description" content="Battles in the thin twilight of a world that never turns.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/tidallock/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/tidallock.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#7ac8ff;--ink:#142029;--glow:rgba(122,200,255,0.4);--ally:#7ac8ff;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../star.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Twilight Line","type":"waves","sky":["#1e1b24","#6c3e48","#f2c1aa"],"planet":["#cf806b",null,[0.3,0.05,0.75],130],"foe":"alien","c1":"#5a7a3a","c2":"#2f4a2a","eye":"#d8ff5a","seed":7137,"hp":2.34,"dmg":3.04,"outro":"The line holds. Move the town.","waves":[{"fighter":4},{"fighter":5},{"fighter":5,"bomber":1},{"fighter":6,"ace":1}]}];
+window.GAME_DEMO=true;
+CORE.start({"id":"tidallock","title":"Tidal Lock","unit":"Mission","fullLevels":3,"tune":"space","tagline":"One side burns. One side freezes. You fly between.","story":"On Tidal Lock the sun never moves, and people live on a line one town wide. Two fleets want that line. Fly between fire and ice.","fall":"Turn towards them, not away: it gives them less time to shoot.","demoEnd":"Twilight Line is done. A Town Moves and The Long Night are still ahead.","ending":"That was all of Tidal Lock. Well played.","mode":"star","ship":{"name":"Breakwater","style":"dart","c1":"#3a7ab0","c2":"#f0f8ff","glow":"#7ac8ff","special":"repair","hp":112,"sh":60,"dmg":12,"rate":0.15,"turn":1.55,"v":31,"salvo":3},"rock":"#886c67","help":{"touch":"\u003cb>Left thumb\u003c/b> steer · \u003cb>Fire\u003c/b>, \u003cb>Missiles\u003c/b>, special and \u003cb>Boost\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> steer · \u003cb>Space\u003c/b> fire · \u003cb>K\u003c/b> missiles · \u003cb>L\u003c/b> special · \u003cb>Shift\u003c/b> boost · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⌖","label":"Fire","key":"Space"},{"k":"b","icon":"➶","label":"Missiles","key":"K"},{"k":"c","icon":"✚","label":"Repair","key":"L"},{"k":"d","icon":"»","label":"Boost","key":"Shift"}]},CORE.kinds.star);
+</script>
+</body>
+</html>

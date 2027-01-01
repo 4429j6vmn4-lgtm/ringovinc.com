@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Redshift Raiders — Ringov Inc Games</title>
+<meta name="description" content="Play the pirates for once: three raids, three getaways.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/redshiftraiders/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Redshift Raiders: play the first level free">
+<meta property="og:description" content="Play the pirates for once: three raids, three getaways.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/redshiftraiders/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/redshiftraiders.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ff7a4a;--ink:#29140c;--glow:rgba(255,122,74,0.4);--ally:#ff7a4a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../star.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Customs Check","type":"waves","sky":["#26100d","#6b1e24","#ff7a58"],"planet":["#b1402d",null,[0.3,0.05,0.75],130],"foe":"drone","c1":"#5a6070","c2":"#30343f","eye":"#ff5a3a","seed":4955,"hp":2.34,"dmg":3.04,"outro":"No papers, no problem. The convoy is ours to guard now.","waves":[{"fighter":4},{"fighter":5},{"fighter":5,"bomber":1},{"fighter":6,"ace":1}]}];
+window.GAME_DEMO=true;
+CORE.start({"id":"redshiftraiders","title":"Redshift Raiders","unit":"Mission","fullLevels":3,"tune":"space","tagline":"Steal it fast. Leave faster.","story":"The empire taxes air, so the Raiders took up redistribution. Three ships full of oxygen are leaving port. They will not arrive there.","fall":"Turn towards them, not away: it gives them less time to shoot.","demoEnd":"Customs Check is done. Our Convoy Now and The Tax Office are still ahead.","ending":"That was all of Redshift Raiders. Well played.","mode":"star","ship":{"name":"Getaway","style":"twin","c1":"#c8382a","c2":"#2a2a34","glow":"#ff7a4a","special":"swarm","hp":122,"sh":60,"dmg":12,"rate":0.15,"turn":1.6,"v":30,"salvo":3},"rock":"#875f59","help":{"touch":"\u003cb>Left thumb\u003c/b> steer · \u003cb>Fire\u003c/b>, \u003cb>Missiles\u003c/b>, special and \u003cb>Boost\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> steer · \u003cb>Space\u003c/b> fire · \u003cb>K\u003c/b> missiles · \u003cb>L\u003c/b> special · \u003cb>Shift\u003c/b> boost · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⌖","label":"Fire","key":"Space"},{"k":"b","icon":"➶","label":"Missiles","key":"K"},{"k":"c","icon":"✺","label":"Swarm","key":"L"},{"k":"d","icon":"»","label":"Boost","key":"Shift"}]},CORE.kinds.star);
+</script>
+</body>
+</html>

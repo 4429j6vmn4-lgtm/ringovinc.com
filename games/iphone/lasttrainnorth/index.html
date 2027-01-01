@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Last Train North — Ringov Inc Games</title>
+<meta name="description" content="Defend a stopped night train from waves of robot conductors.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/lasttrainnorth/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Last Train North: play the first level free">
+<meta property="og:description" content="Defend a stopped night train from waves of robot conductors.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/lasttrainnorth/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/lasttrainnorth.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../shoot.css">
+<style>:root{--accent:#ff6a5a;--ink:#29110e;--glow:rgba(255,106,90,0.4);--ally:#ff6a5a;--enemy:#5ad8ff}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../shoot.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Snow Halt","pal":"m0","skill":0.2,"seed":185,"map":["############################","#.#.....*.WWW,,W.....XX.==.#","#.#..XX...W..,,W.==..XX....#","#.#..XX...W.=,,W..*........#","#.#.......W..,,W...*.......#","#.#..........,,W.=..O.==...#","#.*..###..WW.,WW.......*..##","#hhh.*.......,,...WW..WW..##","#............,,...W..*.W..##","#.=.WWW..W...,,...W.=..W...#","#...W....W...,,...W....W...#","#,,,W,,,,W,,,,,,,,W,,,,W,,,#","#...W..=.W...,,...W..WWW.=.#","##..W.*..W...,,............#","##..WW..WW...,,.......*.hhh#","##..*.......WW,.WW..###..*.#","#...==.O..=.W,,..........#.#","#.......*...W,,..W.......#.#","#........*..W,,=.W...XX..#.#","#....XX..==.W,,..W...XX..#.#","#.==.XX.....W,,WWW.*.....#.#","############################"],"waves":4,"outro":"The engine is warm. Next stop: the tunnel."}];
+window.GAME_DEMO=true;
+TAC.start({"id":"lasttrainnorth","title":"Last Train North","mode":"horde","fullLevels":3,"tagline":"Tickets, please. All of them.","story":"The night train stopped in the snow, and the conductors started checking tickets with machine guns. Three passengers bought theirs at the wrong counter.","demoEnd":"Snow Halt is won. Tunnel Stop and The Terminus are still to come.","ending":"All three maps of Last Train North are yours. Well fought.","allyColor":"#ff6a5a","enemyColor":"#5ad8ff","teamNames":["Passengers","Conductors"],"sides":["Passengers","Conductors"],"names":["Klara","Anton"],"look":"soldier","foeLook":"robot","weap":{"pistol":{"name":"Return Ticket"},"rifle":{"name":"Express"},"smg":{"name":"Timetable"},"shotgun":{"name":"Emergency Exit"},"marks":{"name":"First Class"}},"gunColor":"#ff6a5a","glow":"#ffb08a","tracer":"#ffe6a0","accent":"#ffb08a","pals":{"m0":{"sky":["#4a88b8","#e8f8ff"],"fog":"#e0eff7","fogNear":38,"fogFar":165,"amb":[0.54,0.54,0.56],"sun":[0.5,0.8,0.3],"walls":[{"c":"#a8b0c0","tex":2},{"c":"#a83a3a","tex":3},{"c":"#3a4258","tex":2},{"c":"#7a5a3a","tex":3}],"trim":"#ffb08a","floor":["#a4adb7","#9ca4ae"],"path":"#b2969e","site":"#ff8f7a","spawnA":"#dbafb1","spawnB":"#a7d5e9","rescue":"#7ad07a","vista":["#3a4258","#a8b0c0","#a83a3a"],"ground":"#8892a3","floorTex":4}},"bossName":"The Chief Conductor","foes":"conductor robots","kindNames":{"runner":"Ticket Checker","gunner":"Platform Guard","brute":"Buffer"},"loseTip":"Spend your money between waves: armour first, then a bigger gun. Stay close to your squad."});
+</script>
+</body>
+</html>

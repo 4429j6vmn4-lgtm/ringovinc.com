@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sporelight Wanderer — Ringov Inc Games</title>
+<meta name="description" content="A tiny explorer with a spark gun travels through glowing mushroom caves.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/sporelightwanderer/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Sporelight Wanderer: play the first level free">
+<meta property="og:description" content="A tiny explorer with a spark gun travels through glowing mushroom caves.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/sporelightwanderer/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/sporelightwanderer.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#8affea;--ink:#162925;--glow:rgba(138,255,234,0.4);--ally:#8affea;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../quest.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Glowcap Hollow","pal":{"floor":"#3c6a78","floor2":"#4a7e8a","path":"#c8b88a","wall":"#2c5464","top":"#5a94a0","leaf":"#e07a8a","glow":"#5affe0","fog":"#0c2c40","light":"#b8f4ff","amb":"#5a90a8","gnd":"#1c3c4c","props":["mushroom","crystal","rock"],"rough":1},"foe":"slime","c1":"#7ad0ff","c2":"#4a7ae0","eye":"#ffffff","boss":"The Big Cap","outro":"Light again. The tunnels lead to the hive.","seed":37964,"nx":3,"nz":2,"seals":2,"n":7,"hp":1.46,"dmg":1.08}];
+window.GAME_DEMO=true;
+CORE.start({"id":"sporelightwanderer","title":"Sporelight Wanderer","unit":"Chapter","fullLevels":3,"tune":"space","tagline":"Small hero. Large mushrooms.","story":"Under the hills the spore lamps are going out one by one, and the mushrooms are getting hungry. Pip is small, curious and heavily armed.","fall":"Keep firing while you walk sideways. They aim at where you were.","demoEnd":"Glowcap Hollow is done. Honeyfall and The Dark Below are still ahead.","ending":"That was all of Sporelight Wanderer. Well played.","mode":"quest","seal":"Spore lamps","hero":{"name":"Pip Underhill","look":"ranger","weapon":"gun","main":"#8a5ac8","trim":"#ffe08a","glow":"#8affea","skills":["fan","nova"],"hp":115,"dmg":15,"spd":6},"help":{"touch":"\u003cb>Left thumb\u003c/b> move · \u003cb>Attack\u003c/b>, two skills and \u003cb>Dodge\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> move · \u003cb>Space\u003c/b> or mouse attack · \u003cb>K\u003c/b> skill · \u003cb>L\u003c/b> big skill · \u003cb>Shift\u003c/b> dodge · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⌖","label":"Attack","key":"Space"},{"k":"b","icon":"❋","label":"Fan","key":"K"},{"k":"c","icon":"❄","label":"Nova","key":"L"},{"k":"d","icon":"➠","label":"Dodge","key":"Shift"}]},CORE.kinds.quest);
+</script>
+</body>
+</html>

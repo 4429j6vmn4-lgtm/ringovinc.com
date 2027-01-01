@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ravenhold — Ringov Inc Games</title>
+<meta name="description" content="A raven archer breaks into a cursed castle to open its last locked door.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/ravenhold/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Ravenhold: play the first level free">
+<meta property="og:description" content="A raven archer breaks into a cursed castle to open its last locked door.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/ravenhold/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/ravenhold.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#b8a8ff;--ink:#1d1b29;--glow:rgba(184,168,255,0.4);--ally:#b8a8ff;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../quest.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"The Long Bridge","pal":{"floor":"#56627a","floor2":"#64728c","path":"#a09aa8","wall":"#444e64","top":"#7c8caa","leaf":"#4a6a8a","glow":"#8ab8ff","fog":"#1c2438","light":"#dce8ff","amb":"#7080a8","gnd":"#2c344a","props":["pillar","rock","statue"],"rough":1},"foe":"bone","c1":"#f0ead0","c2":"#8a2a3a","eye":"#ff5a6a","boss":"The Bridge Warden","outro":"The bridge is yours. The halls smell of dust.","seed":69263,"nx":3,"nz":2,"seals":2,"n":7,"hp":1.13,"dmg":0.45}];
+window.GAME_DEMO=true;
+CORE.start({"id":"ravenhold","title":"Ravenhold","unit":"Chapter","fullLevels":3,"tune":"dark","tagline":"Every window is watching.","story":"Ravenhold has ninety-nine doors, and one of them should never have been locked. The ravens carry the keys. Mordane speaks raven.","fall":"Keep your distance and let the arrows do the walking.","demoEnd":"The Long Bridge is done. Hall of Portraits and Door Ninety-Nine are still ahead.","ending":"That was all of Ravenhold. Well played.","mode":"quest","seal":"Raven keys","hero":{"name":"Mordane Crow","look":"ranger","weapon":"bow","main":"#2a2a38","trim":"#a8a8c0","glow":"#b8a8ff","skills":["rain","fan"],"hp":115,"dmg":15,"spd":6},"help":{"touch":"\u003cb>Left thumb\u003c/b> move · \u003cb>Attack\u003c/b>, two skills and \u003cb>Dodge\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> move · \u003cb>Space\u003c/b> or mouse attack · \u003cb>K\u003c/b> skill · \u003cb>L\u003c/b> big skill · \u003cb>Shift\u003c/b> dodge · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"➶","label":"Attack","key":"Space"},{"k":"b","icon":"☄","label":"Rain","key":"K"},{"k":"c","icon":"❋","label":"Fan","key":"L"},{"k":"d","icon":"➠","label":"Dodge","key":"Shift"}]},CORE.kinds.quest);
+</script>
+</body>
+</html>

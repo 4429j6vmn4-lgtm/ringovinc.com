@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Titan’s Lance — Ringov Inc Games</title>
+<meta name="description" content="A heavy gunship hunts capital ships around the moons of a giant planet.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/titanslance/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Titan’s Lance: play the first level free">
+<meta property="og:description" content="A heavy gunship hunts capital ships around the moons of a giant planet.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/titanslance/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/titanslance.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ffd08a;--ink:#292116;--glow:rgba(255,208,138,0.4);--ally:#ffd08a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../star.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Moon Shadow","type":"waves","sky":["#221f1c","#4d5055","#d5dbdf"],"planet":["#96989c",null,[0.54,0.15500000000000003,0.75],196],"foe":"raider","c1":"#5a3a7a","c2":"#2f2444","eye":"#ff8ad8","seed":974,"hp":2.15,"dmg":2.28,"rocks":34,"outro":"Warm-up is over. Bigger targets ahead.","waves":[{"fighter":4},{"fighter":5},{"fighter":5,"bomber":1},{"fighter":6,"ace":1}]}];
+window.GAME_DEMO=true;
+CORE.start({"id":"titanslance","title":"Titan’s Lance","unit":"Mission","fullLevels":3,"tune":"space","tagline":"Small gun. Very small gun. Huge gun.","story":"Somebody built a gun too big for any ship, and then built a ship around it. Fly the Longspear and poke holes in an empire.","fall":"Let go of the boost before you turn.","demoEnd":"Moon Shadow is done. Shield Carrier and The Flagship are still ahead.","ending":"That was all of Titan’s Lance. Well played.","mode":"star","ship":{"name":"Longspear","style":"heavy","c1":"#8a94a8","c2":"#ffb03d","glow":"#ffd08a","special":"swarm","hp":150,"sh":60,"dmg":12,"rate":0.15,"turn":1.36,"v":28,"salvo":4},"rock":"#7b736c","help":{"touch":"\u003cb>Left thumb\u003c/b> steer · \u003cb>Fire\u003c/b>, \u003cb>Missiles\u003c/b>, special and \u003cb>Boost\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> steer · \u003cb>Space\u003c/b> fire · \u003cb>K\u003c/b> missiles · \u003cb>L\u003c/b> special · \u003cb>Shift\u003c/b> boost · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⌖","label":"Fire","key":"Space"},{"k":"b","icon":"➶","label":"Missiles","key":"K"},{"k":"c","icon":"✺","label":"Swarm","key":"L"},{"k":"d","icon":"»","label":"Boost","key":"Shift"}]},CORE.kinds.star);
+</script>
+</body>
+</html>

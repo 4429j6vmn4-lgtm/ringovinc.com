@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jungle Relay — Ringov Inc Games</title>
+<meta name="description" content="Protect a radio mast in the jungle until the rescue plane hears you.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/junglerelay/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Jungle Relay: play the first level free">
+<meta property="og:description" content="Protect a radio mast in the jungle until the rescue plane hears you.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/junglerelay/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/junglerelay.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#a8ff6a;--ink:#1b2911;--glow:rgba(168,255,106,0.4);--ally:#a8ff6a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../tower.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"First Night","pal":{"floor":"#5c7a44","floor2":"#6e8e50","path":"#b89a68","wall":"#4c5c3c","top":"#6e8a4a","leaf":"#3f7a3a","glow":"#c8ff7a","fog":"#2c4432","light":"#fff0c0","amb":"#74886e","gnd":"#3c4a2c","props":["tree","rock","mushroom"],"rough":1,"grass":1,"prop":"tree"},"foe":"beast","c1":"#a85a3a","c2":"#4a2a1f","eye":"#8affb0","boss":"Spotted Tail","outro":"One night done. Static, then a voice.","seed":6446,"waves":8,"gold":270,"hp":1.92}];
+window.GAME_DEMO=true;
+CORE.start({"id":"junglerelay","title":"Jungle Relay","unit":"Battle","fullLevels":3,"tune":"machine","tagline":"Keep the signal alive.","story":"The plane crashed, the radio works, and the jungle has noticed. Hold the mast for three nights. Someone is listening.","fall":"Slow them first, then hit the whole group.","demoEnd":"First Night is done. Second Night and Third Night are still ahead.","ending":"That was all of Jungle Relay. Well played.","mode":"tower","noStick":true,"glow":"#a8ff6a","base":"The Relay Mast","coin":"batteries","metal":"#8a9488","stone":"#4f5f4a","towers":{"bolt":{"name":"Dart Trap","icon":"➹","g":"#ffd86a","c":"#d6c075"},"cannon":{"name":"Fruit Bomb","icon":"●","g":"#ff8a4a","c":"#d68e60"},"frost":{"name":"Mud Pump","icon":"❄","g":"#7ae0ff","c":"#80c5d5"},"arc":{"name":"Shock Vine","icon":"ϟ","g":"#c89aff","c":"#b298d5"},"rail":{"name":"Laser Eye","icon":"☀","g":"#ff6a8a","c":"#d67989"}},"help":{"touch":"\u003cb>Tap\u003c/b> a tower below, then a free tile · \u003cb>Tap\u003c/b> a tower to upgrade or sell","keys":"\u003cb>1 to 5\u003c/b> pick a tower · \u003cb>Click\u003c/b> a free tile to build · \u003cb>Click\u003c/b> a tower to upgrade or sell · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"☄","label":"Strike","key":"Space"},{"k":"b","icon":"»","label":"Next","key":"K"}]},CORE.kinds.tower);
+</script>
+</body>
+</html>

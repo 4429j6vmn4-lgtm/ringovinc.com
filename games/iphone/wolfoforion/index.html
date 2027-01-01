@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wolf of Orion — Ringov Inc Games</title>
+<meta name="description" content="Duel famous aces one wave at a time in a lone fighter.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/wolfoforion/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Wolf of Orion: play the first level free">
+<meta property="og:description" content="Duel famous aces one wave at a time in a lone fighter.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/wolfoforion/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/wolfoforion.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#a8c8ff;--ink:#1b2029;--glow:rgba(168,200,255,0.4);--ally:#a8c8ff;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../star.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"First Name","type":"waves","sky":["#151d35","#233f79","#62b2ff"],"planet":["#5390d5","#c5d6f2",[0.7,0.22500000000000003,0.75],240],"foe":"raider","c1":"#3f4050","c2":"#a8582a","eye":"#ff8a2a","seed":7198,"hp":1.97,"dmg":1.72,"outro":"Two names crossed out.","waves":[{"fighter":5},{"fighter":4,"ace":1},{"fighter":5,"ace":2},{"ace":4},{"fighter":5,"ace":3}]}];
+window.GAME_DEMO=true;
+CORE.start({"id":"wolfoforion","title":"Wolf of Orion","unit":"Mission","fullLevels":3,"tune":"space","tagline":"Every pack has one that hunts alone.","story":"Seven aces shot down his wing over the Orion belt. He kept a list. It fits on one page.","fall":"Use missiles on aces and turrets, lasers on the rest.","demoEnd":"First Name is done. Second Page and Last Name are still ahead.","ending":"That was all of Wolf of Orion. Well played.","mode":"star","ship":{"name":"Lone Wolf","style":"dart","c1":"#6a7488","c2":"#ffd34d","glow":"#a8c8ff","special":"pulse","hp":112,"sh":60,"dmg":13,"rate":0.15,"turn":1.55,"v":31,"salvo":3},"rock":"#6a6c7b","help":{"touch":"\u003cb>Left thumb\u003c/b> steer · \u003cb>Fire\u003c/b>, \u003cb>Missiles\u003c/b>, special and \u003cb>Boost\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> steer · \u003cb>Space\u003c/b> fire · \u003cb>K\u003c/b> missiles · \u003cb>L\u003c/b> special · \u003cb>Shift\u003c/b> boost · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⌖","label":"Fire","key":"Space"},{"k":"b","icon":"➶","label":"Missiles","key":"K"},{"k":"c","icon":"◎","label":"Pulse","key":"L"},{"k":"d","icon":"»","label":"Boost","key":"Shift"}]},CORE.kinds.star);
+</script>
+</body>
+</html>

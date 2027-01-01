@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cinderwake Oath — Ringov Inc Games</title>
+<meta name="description" content="A flame-sworn knight crosses a burned kingdom to light three oath stones.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/cinderwakeoath/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Cinderwake Oath: play the first level free">
+<meta property="og:description" content="A flame-sworn knight crosses a burned kingdom to light three oath stones.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/cinderwakeoath/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/cinderwakeoath.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ff8a3a;--ink:#291609;--glow:rgba(255,138,58,0.4);--ally:#ff8a3a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../quest.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Ashen Village","pal":{"floor":"#8a6e44","floor2":"#9c7e50","path":"#d8b070","wall":"#6a5040","top":"#b8843a","leaf":"#d8702a","glow":"#ffc04a","fog":"#6a4434","light":"#ffe6b8","amb":"#8a7c80","gnd":"#5a4030","props":["tree","rock","tree"],"rough":1,"grass":1,"prop":"tree"},"foe":"demon","c1":"#7a3a5a","c2":"#3a2030","eye":"#ff9a3a","boss":"The Torchbearer","outro":"The village can sleep. The road leads to the kilns.","seed":56811,"nx":3,"nz":2,"seals":2,"n":7,"hp":1.23,"dmg":0.61}];
+window.GAME_DEMO=true;
+CORE.start({"id":"cinderwakeoath","title":"Cinderwake Oath","unit":"Chapter","fullLevels":3,"tune":"epic","tagline":"Swear once. Swing often.","story":"The king broke his oath, and his kingdom has burned ever since. Halvard was the only knight who stayed. Light the oath stones again and ask the king why.","fall":"Dodge through the swing, then hit from behind.","demoEnd":"Ashen Village is done. The Royal Kilns and Throne of Cinders are still ahead.","ending":"That was all of Cinderwake Oath. Well played.","mode":"quest","seal":"Oath stones","hero":{"name":"Ser Halvard","look":"knight","weapon":"sword","main":"#8a2f2a","trim":"#e8d8b0","glow":"#ff8a3a","skills":["whirl","beam"],"hp":135,"dmg":17,"spd":5.6},"help":{"touch":"\u003cb>Left thumb\u003c/b> move · \u003cb>Attack\u003c/b>, two skills and \u003cb>Dodge\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> move · \u003cb>Space\u003c/b> or mouse attack · \u003cb>K\u003c/b> skill · \u003cb>L\u003c/b> big skill · \u003cb>Shift\u003c/b> dodge · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⚔","label":"Attack","key":"Space"},{"k":"b","icon":"↻","label":"Whirl","key":"K"},{"k":"c","icon":"☀","label":"Beam","key":"L"},{"k":"d","icon":"➠","label":"Dodge","key":"Shift"}]},CORE.kinds.quest);
+</script>
+</body>
+</html>

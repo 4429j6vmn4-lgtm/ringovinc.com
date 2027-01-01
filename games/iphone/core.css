@@ -1,0 +1,61 @@
+/* Page styles for the Ringov Inc quest, star and tower games. Each game sets --accent and --ink. */
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #050507; color: #f3f0ea; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+body { display: grid; place-items: center; overflow: hidden; touch-action: none; }
+#game { position: relative; width: min(100vw, calc(100dvh * 16 / 9)); aspect-ratio: 16 / 9; background: #000; overflow: hidden; user-select: none; -webkit-user-select: none; }
+#game canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.flash { position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 40%, var(--hurt, #ff2d55) 100%); opacity: 0; pointer-events: none; }
+.msg { position: absolute; top: 20%; left: 0; right: 0; text-align: center; font: 700 clamp(16px, 3vw, 34px)/1.2 "Space Grotesk", Inter, sans-serif; letter-spacing: .02em; color: #fff; text-shadow: 0 2px 0 #000, 0 0 18px var(--accent); transition: opacity .4s; pointer-events: none; padding: 0 1rem; }
+.screen { position: absolute; inset: 0; display: grid; place-items: center; background: radial-gradient(ellipse at center, rgba(0,0,0,.55), rgba(0,0,0,.88)); padding: 1rem; overflow: auto; z-index: 3; }
+.panel { max-width: 42rem; text-align: center; }
+.panel h1 { margin: .2em 0 0; font: 700 clamp(30px, 6.5vw, 72px)/1 "Space Grotesk", Inter, sans-serif; letter-spacing: -.03em; color: var(--accent); text-shadow: 0 0 32px var(--glow, transparent); }
+.panel h2 { margin: .2em 0 0; font: 700 clamp(24px, 4.5vw, 46px)/1.05 "Space Grotesk", Inter, sans-serif; }
+.panel p { margin: .8em auto 0; color: rgba(243,240,234,.8); font-size: clamp(12px, 1.5vw, 16px); line-height: 1.55; max-width: 36rem; }
+.panel .kicker { color: var(--accent); font-weight: 700; letter-spacing: .16em; text-transform: uppercase; font-size: clamp(10px, 1.2vw, 13px); margin: 0; }
+.panel .tag { font-size: clamp(14px, 1.9vw, 20px); color: #fff; }
+.panel .controls { font-size: clamp(11px, 1.3vw, 14px); color: rgba(243,240,234,.65); }
+.panel .controls b { color: #fff; }
+.panel .demo { color: #fff; border: 1px solid var(--accent); border-radius: 10px; padding: .6em .9em; display: inline-block; }
+.panel .demo a, .panel .story a { color: var(--accent); }
+.panel .stats { color: #fff; }
+.btns { display: flex; gap: .6rem; justify-content: center; flex-wrap: wrap; margin-top: 1.4rem; }
+.b { font: 600 clamp(13px, 1.5vw, 16px)/1 Inter, system-ui, sans-serif; min-height: 2.6em; padding: 0 1.2em; border-radius: 999px; border: 1px solid rgba(255,255,255,.35); background: rgba(255,255,255,.04); color: #fff; cursor: pointer; display: inline-flex; align-items: center; text-decoration: none; }
+.b:hover { border-color: #fff; }
+.b.primary { background: var(--accent); border-color: var(--accent); color: var(--ink, #000); }
+.b:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.back { position: fixed; top: 8px; left: 10px; z-index: 5; font: 600 12px/1 Inter, sans-serif; color: rgba(255,255,255,.55); text-decoration: none; }
+.back:hover { color: #fff; }
+/* touch controls: shown only on touch screens while driving */
+.rotate { display: none; }
+/* phones: fill the screen */
+#game { width: 100vw; height: 100vh; height: 100dvh; aspect-ratio: auto; }
+#game canvas.ov { touch-action: none; }
+.hud, .acts, .tools, .stick, .pz { visibility: hidden; }
+.live .hud, .live .acts, .live .tools, .live .pz { visibility: visible; }
+.hud { position: absolute; inset: 0; pointer-events: none; font: 600 clamp(11px, 2.7vmin, 19px)/1.15 "Space Grotesk", Inter, sans-serif; text-shadow: 0 2px 0 rgba(0,0,0,.75), 0 0 8px rgba(0,0,0,.5); }
+.vit { position: absolute; left: max(2vmin, env(safe-area-inset-left)); top: 2vmin; width: 40vmin; }
+.vit .nm { font-size: 1.05em; } .vit .lvl { color: var(--accent); margin-top: .25em; }
+.barr { position: relative; height: 1.15em; margin-top: .3em; border: 2px solid rgba(0,0,0,.75); outline: 1px solid rgba(255,255,255,.28); border-radius: .35em; background: rgba(0,0,0,.6); overflow: hidden; }
+.barr i { display: block; height: 100%; width: 100%; background: linear-gradient(#ff8a70, #d8283a 55%, #97142a); transition: width .12s; }
+.barr em { position: absolute; inset: 0; text-align: center; font-style: normal; font-size: .8em; line-height: 1.2; }
+.barr.en { height: .6em; } .barr.en i { background: linear-gradient(#fff, var(--accent) 60%); }
+.obj { position: absolute; top: 2vmin; left: 30%; right: 30%; text-align: center; } .obj b { display: block; font-size: 1.15em; } .obj span { color: rgba(255,255,255,.8); font-size: .88em; }
+.res { position: absolute; top: 2vmin; right: calc(13vmin + env(safe-area-inset-right)); text-align: right; font-size: 1.1em; } .res b { color: var(--accent); }
+.boss { display: none; position: absolute; left: 28%; right: 28%; top: 11.5vmin; text-align: center; } .boss .barr i { background: linear-gradient(#ffc070, #e05a1a 55%, #8a2408); }
+.pz { position: absolute; top: 1.6vmin; right: calc(1.6vmin + env(safe-area-inset-right)); width: 9.5vmin; height: 9.5vmin; border-radius: 50%; border: 2px solid rgba(255,255,255,.4); background: rgba(0,0,0,.35); color: #fff; font: 700 3vmin/1 Inter, sans-serif; cursor: pointer; z-index: 2; }
+.acts button { position: absolute; border-radius: 50%; border: .5vmin solid rgba(255,255,255,.5); background: radial-gradient(circle at 50% 30%, rgba(255,255,255,.22), rgba(0,0,0,.5)); color: #fff; overflow: hidden; touch-action: none; -webkit-tap-highlight-color: transparent; padding: 0; z-index: 2; cursor: pointer; }
+.acts span { display: block; font: 700 5vmin/1 "Segoe UI Symbol", "Noto Sans Symbols", Inter, sans-serif; position: relative; z-index: 1; } .acts small { display: block; font: 700 1.9vmin/1.2 Inter, sans-serif; position: relative; z-index: 1; margin-top: .4vmin; }
+.acts u { position: absolute; left: 0; right: 0; bottom: 0; height: 0; background: rgba(0,0,0,.66); } .acts .wait { border-color: rgba(255,255,255,.22); } .acts .down { border-color: var(--accent); transform: scale(.94); }
+.acts .ka { right: calc(3vmin + env(safe-area-inset-right)); bottom: 4vmin; width: 22vmin; height: 22vmin; border-color: var(--accent); } .acts .ka span { font-size: 7.5vmin; }
+.acts .kb { right: calc(27vmin + env(safe-area-inset-right)); bottom: 3vmin; width: 15vmin; height: 15vmin; } .acts .kc { right: calc(23vmin + env(safe-area-inset-right)); bottom: 21vmin; width: 15vmin; height: 15vmin; } .acts .kd { right: calc(5vmin + env(safe-area-inset-right)); bottom: 29vmin; width: 15vmin; height: 15vmin; }
+#game:not(.is-touch) .acts button { width: 11vmin; height: 11vmin; bottom: 2.5vmin; } #game:not(.is-touch) .acts .ka { right: 2.5vmin; } #game:not(.is-touch) .acts .kb { right: 15vmin; } #game:not(.is-touch) .acts .kc { right: 27.5vmin; } #game:not(.is-touch) .acts .kd { right: 40vmin; } #game:not(.is-touch) .acts span { font-size: 4.4vmin; }
+.stick { position: absolute; width: 26vmin; height: 26vmin; margin: -13vmin 0 0 -13vmin; border-radius: 50%; border: .5vmin solid rgba(255,255,255,.35); background: rgba(0,0,0,.2); pointer-events: none; display: grid; place-items: center; } .stick.on { visibility: visible; }
+.stick i { width: 46%; height: 46%; border-radius: 50%; background: rgba(255,255,255,.55); }
+.tools { position: absolute; left: 50%; bottom: 1.6vmin; transform: translateX(-50%); display: flex; gap: 1.2vmin; z-index: 2; max-width: 98vw; } .tools:empty { display: none; }
+.tools button { min-width: 17vmin; min-height: 13vmin; border-radius: 2vmin; border: .45vmin solid rgba(255,255,255,.35); background: linear-gradient(rgba(40,44,60,.92), rgba(12,14,22,.94)); color: #fff; font: 700 2.5vmin/1.2 "Space Grotesk", Inter, sans-serif; padding: .8vmin 1.2vmin; cursor: pointer; touch-action: manipulation; } .tools button span { display: block; font-size: 4.4vmin; line-height: 1.1; } .tools button small { color: #ffd970; font-size: 2.3vmin; } .tools button.sel { border-color: var(--accent); box-shadow: 0 0 3vmin var(--glow); } .tools button.no { opacity: .5; }
+.screen { background: radial-gradient(ellipse at center, rgba(4,5,10,.5), rgba(0,0,0,.86)); } .panel h1 { text-shadow: 0 .06em 0 rgba(0,0,0,.6), 0 0 36px var(--glow); }
+.pick { max-width: 60rem; } .pick .btns { gap: 1rem; flex-wrap: nowrap; } .cardb, .cardb.primary { display: block; width: min(30vw, 15rem); border-radius: 14px; padding: 1.1em .9em; background: linear-gradient(rgba(60,66,92,.95), rgba(16,18,30,.97)); border: 2px solid var(--accent); color: #fff; white-space: normal; line-height: 1.35; } .cardb b { display: block; font: 700 1.2em/1.2 "Space Grotesk", Inter, sans-serif; color: var(--accent); margin-bottom: .4em; } .cardb span { color: rgba(255,255,255,.85); }
+.no-stick .tools { left: 2vmin; transform: none; } .is-touch.no-stick .acts .kb { right: calc(27vmin + env(safe-area-inset-right)); }
+.back { left: auto; right: 12px; top: auto; bottom: 8px; } body:has(.live) .back { display: none; }
+@media (max-height: 430px) { .panel p { margin-top: .5em; font-size: 12px; line-height: 1.4; } .btns { margin-top: .7rem; } .panel h1 { font-size: 34px; } }
+@media (orientation: portrait) and (hover: none) and (pointer: coarse) { body::after { content: "Turn your phone sideways"; position: fixed; bottom: 34px; left: 0; right: 0; text-align: center; font: 600 13px Inter, sans-serif; color: rgba(255,255,255,.75); } }

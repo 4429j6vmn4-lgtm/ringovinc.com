@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Starfort Andromeda — Ringov Inc Games</title>
+<meta name="description" content="Hold the last star fort against three kinds of alien invaders.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/starfortandromeda/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Starfort Andromeda: play the first level free">
+<meta property="og:description" content="Hold the last star fort against three kinds of alien invaders.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/starfortandromeda/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/starfortandromeda.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#a8a0ff;--ink:#1b1a29;--glow:rgba(168,160,255,0.4);--ally:#a8a0ff;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../tower.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Outer Dock","pal":{"floor":"#8a8c98","floor2":"#9c9eaa","path":"#6a7488","wall":"#6e707e","top":"#b0b2c0","leaf":"#5a8a9a","glow":"#5ad8ff","fog":"#0a0c18","light":"#ffffff","amb":"#7078a0","gnd":"#34363f","props":["rock","machine","crystal"],"rough":1,"lk":1.15},"foe":"bug","c1":"#a8782a","c2":"#4a3a1a","eye":"#ff5a3a","boss":"Scout Mother","outro":"The dock is clear. They walk through the walls.","seed":1597,"waves":8,"gold":270,"hp":1.92}];
+window.GAME_DEMO=true;
+CORE.start({"id":"starfortandromeda","title":"Starfort Andromeda","unit":"Battle","fullLevels":3,"tune":"space","tagline":"The last fort on the map.","story":"Every other fort has gone quiet. Andromeda still has power, five kinds of guns and a commander who reads the manual: you.","fall":"Keep some money for the boss wave.","demoEnd":"Outer Dock is done. Phase Corridor and Core Breach are still ahead.","ending":"That was all of Starfort Andromeda. Well played.","mode":"tower","noStick":true,"glow":"#a8a0ff","base":"Starfort Core","coin":"energy","metal":"#b0b8d8","stone":"#5a5f7a","towers":{"bolt":{"name":"Ion Turret","icon":"➹","g":"#ffd86a","c":"#e3cd91"},"cannon":{"name":"Nova Bomb","icon":"●","g":"#ff8a4a","c":"#e39a7c"},"frost":{"name":"Stasis Field","icon":"❄","g":"#7ae0ff","c":"#8dd2f1"},"arc":{"name":"Plasma Net","icon":"ϟ","g":"#c89aff","c":"#c0a5f1"},"rail":{"name":"Photon Lance","icon":"☀","g":"#ff6a8a","c":"#e385a5"}},"help":{"touch":"\u003cb>Tap\u003c/b> a tower below, then a free tile · \u003cb>Tap\u003c/b> a tower to upgrade or sell","keys":"\u003cb>1 to 5\u003c/b> pick a tower · \u003cb>Click\u003c/b> a free tile to build · \u003cb>Click\u003c/b> a tower to upgrade or sell · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"☄","label":"Strike","key":"Space"},{"k":"b","icon":"»","label":"Next","key":"K"}]},CORE.kinds.tower);
+</script>
+</body>
+</html>

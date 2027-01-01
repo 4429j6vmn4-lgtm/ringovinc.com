@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Scarlet Pagoda — Ringov Inc Games</title>
+<meta name="description" content="A lone blade fights up a red tower full of masked demons.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/scarletpagoda/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Scarlet Pagoda: play the first level free">
+<meta property="og:description" content="A lone blade fights up a red tower full of masked demons.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/scarletpagoda/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/scarletpagoda.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ff6a7a;--ink:#291114;--glow:rgba(255,106,122,0.4);--ally:#ff6a7a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../quest.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Lantern Court","pal":{"floor":"#7a4450","floor2":"#8c5260","path":"#d09a7a","wall":"#5c303c","top":"#a86474","leaf":"#c84a5a","glow":"#ff5a6a","fog":"#28101a","light":"#ffd8d0","amb":"#8a6478","gnd":"#4a1c28","props":["crystal","pillar","rock"],"rough":1},"foe":"demon","c1":"#b8402a","c2":"#5a2024","eye":"#ffd34d","boss":"The Gate Mask","outro":"The gate falls. The garden is inside the tower.","seed":27461,"nx":3,"nz":3,"seals":2,"n":7,"hp":1.74,"dmg":1.94}];
+window.GAME_DEMO=true;
+CORE.start({"id":"scarletpagoda","title":"Scarlet Pagoda","unit":"Chapter","fullLevels":3,"tune":"epic","tagline":"Seven floors. No stairs down.","story":"The Scarlet Pagoda grows one floor each night, and each floor needs a servant. Ren has come for a brother, and will not leave the tower standing.","fall":"Never stop moving: two quick hits, then away.","demoEnd":"Lantern Court is done. Inner Garden and The Roof of Masks are still ahead.","ending":"That was all of Scarlet Pagoda. Well played.","mode":"quest","seal":"Jade tigers","hero":{"name":"Ren Kaze","look":"rogue","weapon":"blades","main":"#b8283a","trim":"#f0e0c0","glow":"#ff6a7a","skills":["fan","quake"],"hp":114,"dmg":20,"spd":6.2},"help":{"touch":"\u003cb>Left thumb\u003c/b> move · \u003cb>Attack\u003c/b>, two skills and \u003cb>Dodge\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> move · \u003cb>Space\u003c/b> or mouse attack · \u003cb>K\u003c/b> skill · \u003cb>L\u003c/b> big skill · \u003cb>Shift\u003c/b> dodge · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⚔","label":"Attack","key":"Space"},{"k":"b","icon":"❋","label":"Fan","key":"K"},{"k":"c","icon":"▲","label":"Quake","key":"L"},{"k":"d","icon":"➠","label":"Dodge","key":"Shift"}]},CORE.kinds.quest);
+</script>
+</body>
+</html>

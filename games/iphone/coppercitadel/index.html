@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Copper Citadel — Ringov Inc Games</title>
+<meta name="description" content="Steam-powered towers defend a copper city from runaway machines.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/coppercitadel/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Copper Citadel: play the first level free">
+<meta property="og:description" content="Steam-powered towers defend a copper city from runaway machines.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/coppercitadel/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/coppercitadel.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ffb86a;--ink:#291d11;--glow:rgba(255,184,106,0.4);--ally:#ffb86a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../tower.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Night Shift","pal":{"floor":"#7a6450","floor2":"#8e7660","path":"#c89a5a","wall":"#6a5040","top":"#b88a4a","leaf":"#8a6a3a","glow":"#ffc85a","fog":"#2a1e18","light":"#ffe8c0","amb":"#86786e","gnd":"#4a3828","props":["machine","pillar","machine"]},"foe":"robot","c1":"#6a7a90","c2":"#c8803a","eye":"#ff4a3a","boss":"Shift Leader","outro":"Shift over. The day robots are bigger.","seed":2749,"waves":8,"gold":270,"hp":1.92}];
+window.GAME_DEMO=true;
+CORE.start({"id":"coppercitadel","title":"Copper Citadel","unit":"Battle","fullLevels":3,"tune":"machine","tagline":"Full steam. No retreat.","story":"The night shift at the robot works went wrong, and the robots are coming to ask for holidays. The Citadel cannot afford holidays.","fall":"Build where the road bends: a tower there shoots twice as long.","demoEnd":"Night Shift is done. Day Shift and Overtime are still ahead.","ending":"That was all of Copper Citadel. Well played.","mode":"tower","noStick":true,"glow":"#ffb86a","base":"The Boiler Heart","coin":"bolts","metal":"#c8804a","stone":"#6a5a50","towers":{"bolt":{"name":"Nail Gun","icon":"➹","g":"#ffd86a","c":"#ecb95f"},"cannon":{"name":"Steam Mortar","icon":"●","g":"#ff8a4a","c":"#ec874a"},"frost":{"name":"Cold Pipe","icon":"❄","g":"#7ae0ff","c":"#95bec0"},"arc":{"name":"Arc Lamp","icon":"ϟ","g":"#c89aff","c":"#c891c0"},"rail":{"name":"Copper Ray","icon":"☀","g":"#ff6a8a","c":"#ec7274"}},"help":{"touch":"\u003cb>Tap\u003c/b> a tower below, then a free tile · \u003cb>Tap\u003c/b> a tower to upgrade or sell","keys":"\u003cb>1 to 5\u003c/b> pick a tower · \u003cb>Click\u003c/b> a free tile to build · \u003cb>Click\u003c/b> a tower to upgrade or sell · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"☄","label":"Strike","key":"Space"},{"k":"b","icon":"»","label":"Next","key":"K"}]},CORE.kinds.tower);
+</script>
+</body>
+</html>

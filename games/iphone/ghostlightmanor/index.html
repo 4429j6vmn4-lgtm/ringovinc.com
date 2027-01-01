@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ghostlight Manor — Ringov Inc Games</title>
+<meta name="description" content="Defend a haunted house from guests who should have left a century ago.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/ghostlightmanor/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Ghostlight Manor: play the first level free">
+<meta property="og:description" content="Defend a haunted house from guests who should have left a century ago.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/ghostlightmanor/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/ghostlightmanor.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#c8a8ff;--ink:#201b29;--glow:rgba(200,168,255,0.4);--ally:#c8a8ff;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../tower.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"The Driveway","pal":{"floor":"#5a6a5c","floor2":"#687a68","path":"#908478","wall":"#4a5060","top":"#6c7c70","leaf":"#3c5a4a","glow":"#9affc0","fog":"#2c3448","light":"#d0dcff","amb":"#74809c","gnd":"#343c3c","props":["tree","rock","statue"],"rough":1,"grass":1,"prop":"tree"},"foe":"bone","c1":"#d8c08a","c2":"#2f7a7a","eye":"#5affe0","boss":"The Coachman","outro":"Gate shut. They are already in the cellar.","seed":6772,"waves":8,"gold":270,"hp":1.44}];
+window.GAME_DEMO=true;
+CORE.start({"id":"ghostlightmanor","title":"Ghostlight Manor","unit":"Battle","fullLevels":3,"tune":"dark","tagline":"The guests are dead. The party is not.","story":"The manor was cheap, and now you know why. A hundred dead guests are back for the ball. Nobody may reach the attic.","fall":"Call the next wave early only when the road is empty.","demoEnd":"The Driveway is done. Wine Cellar and The Ballroom are still ahead.","ending":"That was all of Ghostlight Manor. Well played.","mode":"tower","noStick":true,"glow":"#c8a8ff","base":"The Attic Lamp","coin":"candles","metal":"#8a84a0","stone":"#54506a","towers":{"bolt":{"name":"Mousetrap","icon":"➹","g":"#ffd86a","c":"#d6bb7d"},"cannon":{"name":"Chandelier","icon":"●","g":"#ff8a4a","c":"#d68868"},"frost":{"name":"Cold Draft","icon":"❄","g":"#7ae0ff","c":"#80c0de"},"arc":{"name":"Haunted Organ","icon":"ϟ","g":"#c89aff","c":"#b292de"},"rail":{"name":"Moon Window","icon":"☀","g":"#ff6a8a","c":"#d67392"}},"help":{"touch":"\u003cb>Tap\u003c/b> a tower below, then a free tile · \u003cb>Tap\u003c/b> a tower to upgrade or sell","keys":"\u003cb>1 to 5\u003c/b> pick a tower · \u003cb>Click\u003c/b> a free tile to build · \u003cb>Click\u003c/b> a tower to upgrade or sell · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"☄","label":"Strike","key":"Space"},{"k":"b","icon":"»","label":"Next","key":"K"}]},CORE.kinds.tower);
+</script>
+</body>
+</html>

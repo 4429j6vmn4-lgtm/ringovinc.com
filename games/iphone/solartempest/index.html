@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Solar Tempest — Ringov Inc Games</title>
+<meta name="description" content="Dogfights close to a boiling star, with the heat on your back.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/solartempest/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Solar Tempest: play the first level free">
+<meta property="og:description" content="Dogfights close to a boiling star, with the heat on your back.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/solartempest/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/solartempest.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ffc04a;--ink:#291f0c;--glow:rgba(255,192,74,0.4);--ally:#ffc04a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../star.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Hot Start","type":"waves","sky":["#2a200b","#674f19","#ffdd84"],"planet":["#dcaa4a","#ffeba6",[0.45999999999999996,0.12000000000000001,0.75],174],"foe":"drone","c1":"#6a5a70","c2":"#c88a3a","eye":"#ffd34d","seed":611,"hp":2.15,"dmg":2.28,"outro":"Cool down later. The tankers are late.","waves":[{"fighter":4},{"fighter":5},{"fighter":5,"bomber":1},{"fighter":6,"ace":1}]}];
+window.GAME_DEMO=true;
+CORE.start({"id":"solartempest","title":"Solar Tempest","unit":"Mission","fullLevels":3,"tune":"space","tagline":"Fight the fleet. Mind the sun.","story":"The mining fleet works so close to the sun that the paint melts. That is a good place for an ambush, and a better one for an ace.","fall":"Boost out when your shield is gone. It comes back after three seconds.","demoEnd":"Hot Start is done. Tanker Line and Eye of the Storm are still ahead.","ending":"That was all of Solar Tempest. Well played.","mode":"star","ship":{"name":"Helios","style":"hawk","c1":"#ffd34d","c2":"#e8582a","glow":"#ffc04a","special":"pulse","hp":112,"sh":60,"dmg":12,"rate":0.15,"turn":1.62,"v":31,"salvo":3},"rock":"#867254","help":{"touch":"\u003cb>Left thumb\u003c/b> steer · \u003cb>Fire\u003c/b>, \u003cb>Missiles\u003c/b>, special and \u003cb>Boost\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> steer · \u003cb>Space\u003c/b> fire · \u003cb>K\u003c/b> missiles · \u003cb>L\u003c/b> special · \u003cb>Shift\u003c/b> boost · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⌖","label":"Fire","key":"Space"},{"k":"b","icon":"➶","label":"Missiles","key":"K"},{"k":"c","icon":"◎","label":"Pulse","key":"L"},{"k":"d","icon":"»","label":"Boost","key":"Shift"}]},CORE.kinds.star);
+</script>
+</body>
+</html>

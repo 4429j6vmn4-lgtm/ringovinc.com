@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crystal Meridian — Ringov Inc Games</title>
+<meta name="description" content="Bright space battles between crystal moons and mirror fleets.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/crystalmeridian/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Crystal Meridian: play the first level free">
+<meta property="og:description" content="Bright space battles between crystal moons and mirror fleets.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/crystalmeridian/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/crystalmeridian.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#a8d8ff;--ink:#1b2329;--glow:rgba(168,216,255,0.4);--ally:#a8d8ff;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../star.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"First Light","type":"waves","sky":["#1a2835","#537ca1","#f6fbff"],"planet":["#e9f5ff",null,[0.3,0.05,0.75],130],"foe":"drone","c1":"#5a6070","c2":"#30343f","eye":"#ff5a3a","seed":7347,"hp":2.15,"dmg":2.28,"rocks":26,"outro":"You shine. They scatter.","waves":[{"fighter":4},{"fighter":5},{"fighter":5,"bomber":1},{"fighter":6,"ace":1}]}];
+window.GAME_DEMO=true;
+CORE.start({"id":"crystalmeridian","title":"Crystal Meridian","unit":"Mission","fullLevels":3,"tune":"space","tagline":"Straight through the light.","story":"The Meridian is a line of crystal moons that bends light, and lasers too. Learn the angles before the enemy does.","fall":"Watch the arrows at the edge: they show who is behind you.","demoEnd":"First Light is done. Refraction and The Prism Core are still ahead.","ending":"That was all of Crystal Meridian. Well played.","mode":"star","ship":{"name":"Prism","style":"manta","c1":"#e8f0ff","c2":"#5a8aff","glow":"#a8d8ff","special":"pulse","hp":98,"sh":70,"dmg":13,"rate":0.15,"turn":1.6,"v":33,"salvo":3},"rock":"#7e848b","help":{"touch":"\u003cb>Left thumb\u003c/b> steer · \u003cb>Fire\u003c/b>, \u003cb>Missiles\u003c/b>, special and \u003cb>Boost\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> steer · \u003cb>Space\u003c/b> fire · \u003cb>K\u003c/b> missiles · \u003cb>L\u003c/b> special · \u003cb>Shift\u003c/b> boost · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⌖","label":"Fire","key":"Space"},{"k":"b","icon":"➶","label":"Missiles","key":"K"},{"k":"c","icon":"◎","label":"Pulse","key":"L"},{"k":"d","icon":"»","label":"Boost","key":"Shift"}]},CORE.kinds.star);
+</script>
+</body>
+</html>

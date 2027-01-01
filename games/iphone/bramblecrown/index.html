@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bramblecrown — Ringov Inc Games</title>
+<meta name="description" content="Quick blade fights in an overgrown palace where the garden has taken the throne.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/bramblecrown/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Bramblecrown: play the first level free">
+<meta property="og:description" content="Quick blade fights in an overgrown palace where the garden has taken the throne.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/bramblecrown/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/bramblecrown.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#c8ff6a;--ink:#202911;--glow:rgba(200,255,106,0.4);--ally:#c8ff6a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../quest.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Rose Gate","pal":{"floor":"#5c7a44","floor2":"#6e8e50","path":"#b89a68","wall":"#4c5c3c","top":"#6e8a4a","leaf":"#3f7a3a","glow":"#c8ff7a","fog":"#2c4432","light":"#fff0c0","amb":"#74886e","gnd":"#3c4a2c","props":["tree","rock","mushroom"],"rough":1,"grass":1,"prop":"tree"},"foe":"bug","c1":"#2f8a8a","c2":"#c89a3a","eye":"#ffd34d","boss":"The Head Gardener","outro":"The gate is trimmed. The ballroom has roots.","seed":73640,"nx":3,"nz":3,"seals":2,"n":7,"hp":1.9,"dmg":2.57}];
+window.GAME_DEMO=true;
+CORE.start({"id":"bramblecrown","title":"Bramblecrown","unit":"Chapter","fullLevels":3,"tune":"hero","tagline":"A crown of thorns fits nobody.","story":"The royal garden ate the royal palace. Linnet was hired to prune it. Collect the crown thorns and cut down whoever is wearing the crown.","fall":"Never stop moving: two quick hits, then away.","demoEnd":"Rose Gate is done. Ballroom of Roots and The Green Throne are still ahead.","ending":"That was all of Bramblecrown. Well played.","mode":"quest","seal":"Crown thorns","hero":{"name":"Linnet Rook","look":"rogue","weapon":"blades","main":"#4a6a2f","trim":"#e8a84a","glow":"#c8ff6a","skills":["whirl","nova"],"hp":114,"dmg":20,"spd":6.2},"help":{"touch":"\u003cb>Left thumb\u003c/b> move · \u003cb>Attack\u003c/b>, two skills and \u003cb>Dodge\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> move · \u003cb>Space\u003c/b> or mouse attack · \u003cb>K\u003c/b> skill · \u003cb>L\u003c/b> big skill · \u003cb>Shift\u003c/b> dodge · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⚔","label":"Attack","key":"Space"},{"k":"b","icon":"↻","label":"Whirl","key":"K"},{"k":"c","icon":"❄","label":"Nova","key":"L"},{"k":"d","icon":"➠","label":"Dodge","key":"Shift"}]},CORE.kinds.quest);
+</script>
+</body>
+</html>

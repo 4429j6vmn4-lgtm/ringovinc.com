@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Neon Bastion — Ringov Inc Games</title>
+<meta name="description" content="Cyber tower defence inside a computer that refuses to shut down.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/neonbastion/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Neon Bastion: play the first level free">
+<meta property="og:description" content="Cyber tower defence inside a computer that refuses to shut down.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/neonbastion/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/neonbastion.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ff6ae0;--ink:#291124;--glow:rgba(255,106,224,0.4);--ally:#ff6ae0;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../tower.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Port 80","pal":{"floor":"#4a5268","floor2":"#586178","path":"#7c7a8e","wall":"#3c4256","top":"#6c7690","leaf":"#3a5a6a","glow":"#ffc45a","fog":"#10142a","light":"#c8d8ff","amb":"#64709c","gnd":"#262a40","props":["pillar","statue"]},"foe":"robot","c1":"#3a3a48","c2":"#d8a03a","eye":"#5ae0ff","boss":"Pop-Up","outro":"Window closed. Nine more opened.","seed":5000,"waves":8,"gold":270,"hp":1.92}];
+window.GAME_DEMO=true;
+CORE.start({"id":"neonbastion","title":"Neon Bastion","unit":"Battle","fullLevels":3,"tune":"machine","tagline":"The virus is polite. It says hello first.","story":"Somewhere a computer runs a whole city, and a virus has just said hello. Build firewalls with real fire.","fall":"Keep some money for the boss wave.","demoEnd":"Port 80 is done. The Cache and Root Access are still ahead.","ending":"That was all of Neon Bastion. Well played.","mode":"tower","noStick":true,"glow":"#ff6ae0","base":"The Grid Core","coin":"bits","metal":"#8a8ab8","stone":"#3a3a5a","towers":{"bolt":{"name":"Bit Gun","icon":"➹","g":"#ffd86a","c":"#d6bd85"},"cannon":{"name":"Logic Bomb","icon":"●","g":"#ff8a4a","c":"#d68a71"},"frost":{"name":"Lag Field","icon":"❄","g":"#7ae0ff","c":"#80c2e6"},"arc":{"name":"Chain Ping","icon":"ϟ","g":"#c89aff","c":"#b294e6"},"rail":{"name":"Root Laser","icon":"☀","g":"#ff6a8a","c":"#d6759a"}},"help":{"touch":"\u003cb>Tap\u003c/b> a tower below, then a free tile · \u003cb>Tap\u003c/b> a tower to upgrade or sell","keys":"\u003cb>1 to 5\u003c/b> pick a tower · \u003cb>Click\u003c/b> a free tile to build · \u003cb>Click\u003c/b> a tower to upgrade or sell · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"☄","label":"Strike","key":"Space"},{"k":"b","icon":"»","label":"Next","key":"K"}]},CORE.kinds.tower);
+</script>
+</body>
+</html>

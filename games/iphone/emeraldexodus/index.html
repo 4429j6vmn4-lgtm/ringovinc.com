@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Emerald Exodus — Ringov Inc Games</title>
+<meta name="description" content="Lead the last colony ships through swarm space and keep the flock together.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/emeraldexodus/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Emerald Exodus: play the first level free">
+<meta property="og:description" content="Lead the last colony ships through swarm space and keep the flock together.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/emeraldexodus/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/emeraldexodus.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#a0ffb0;--ink:#1a291c;--glow:rgba(160,255,176,0.4);--ally:#a0ffb0;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../star.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Leaving Home","type":"guard","sky":["#142c1b","#276b40","#bdff8e"],"planet":["#53a463","#c4f2a2",[0.7,0.22500000000000003,0.75],240],"foe":"alien","c1":"#7a3a8a","c2":"#3a1a4a","eye":"#8affea","seed":8015,"hp":1.66,"dmg":0.96,"outro":"Forty ships, all counted.","waves":[{"fighter":4},{"fighter":4,"bomber":1},{"fighter":5,"bomber":1},{"fighter":4,"bomber":2},{"fighter":4,"bomber":2,"ace":1}]}];
+window.GAME_DEMO=true;
+CORE.start({"id":"emeraldexodus","title":"Emerald Exodus","unit":"Mission","fullLevels":3,"tune":"space","tagline":"Forty ships. One shepherd.","story":"The green world is dying, and forty ships carry what is left. They are slow, they are scared, and they follow your tail light.","fall":"Use missiles on aces and turrets, lasers on the rest.","demoEnd":"Leaving Home is done. The Narrow Way and New Ground are still ahead.","ending":"That was all of Emerald Exodus. Well played.","mode":"star","ship":{"name":"Shepherd","style":"heavy","c1":"#3a8a5a","c2":"#f0e0a8","glow":"#a0ffb0","special":"repair","hp":150,"sh":60,"dmg":12,"rate":0.15,"turn":1.36,"v":28,"salvo":4},"rock":"#6c7e64","help":{"touch":"\u003cb>Left thumb\u003c/b> steer · \u003cb>Fire\u003c/b>, \u003cb>Missiles\u003c/b>, special and \u003cb>Boost\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> steer · \u003cb>Space\u003c/b> fire · \u003cb>K\u003c/b> missiles · \u003cb>L\u003c/b> special · \u003cb>Shift\u003c/b> boost · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⌖","label":"Fire","key":"Space"},{"k":"b","icon":"➶","label":"Missiles","key":"K"},{"k":"c","icon":"✚","label":"Repair","key":"L"},{"k":"d","icon":"»","label":"Boost","key":"Shift"}]},CORE.kinds.star);
+</script>
+</body>
+</html>

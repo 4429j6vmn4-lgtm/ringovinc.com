@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Skyhook Harbor — Ringov Inc Games</title>
+<meta name="description" content="Defend a harbour in the clouds from things that climb up the anchor chains.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/skyhookharbor/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Skyhook Harbor: play the first level free">
+<meta property="og:description" content="Defend a harbour in the clouds from things that climb up the anchor chains.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/skyhookharbor/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/skyhookharbor.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#8ad8ff;--ink:#162329;--glow:rgba(138,216,255,0.4);--ally:#8ad8ff;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../tower.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Chain One","pal":{"floor":"#56627a","floor2":"#64728c","path":"#a09aa8","wall":"#444e64","top":"#7c8caa","leaf":"#4a6a8a","glow":"#8ab8ff","fog":"#1c2438","light":"#dce8ff","amb":"#7080a8","gnd":"#2c344a","props":["pillar","rock","statue"],"rough":1},"foe":"fish","c1":"#5a3a8a","c2":"#2a2a5a","eye":"#ff5ac8","boss":"The Climber","outro":"Chain one is clear. They try the cargo lift.","seed":8870,"waves":8,"gold":270,"hp":1.92}];
+window.GAME_DEMO=true;
+CORE.start({"id":"skyhookharbor","title":"Skyhook Harbor","unit":"Battle","fullLevels":3,"tune":"space","tagline":"Airships in. Monsters out.","story":"Skyhook hangs three kilometres above the sea, on four chains. Something at the bottom has learned to climb.","fall":"Keep some money for the boss wave.","demoEnd":"Chain One is done. Cargo Lift and Storm Dock are still ahead.","ending":"That was all of Skyhook Harbor. Well played.","mode":"tower","noStick":true,"glow":"#8ad8ff","base":"The Skyhook","coin":"crates","metal":"#a8b4c8","stone":"#6a7488","towers":{"bolt":{"name":"Harpoon","icon":"➹","g":"#ffd86a","c":"#e1cb8b"},"cannon":{"name":"Depth Keg","icon":"●","g":"#ff8a4a","c":"#e19976"},"frost":{"name":"Fog Horn","icon":"❄","g":"#7ae0ff","c":"#8ad1ec"},"arc":{"name":"Signal Mast","icon":"ϟ","g":"#c89aff","c":"#bda3ec"},"rail":{"name":"Lighthouse","icon":"☀","g":"#ff6a8a","c":"#e184a0"}},"help":{"touch":"\u003cb>Tap\u003c/b> a tower below, then a free tile · \u003cb>Tap\u003c/b> a tower to upgrade or sell","keys":"\u003cb>1 to 5\u003c/b> pick a tower · \u003cb>Click\u003c/b> a free tile to build · \u003cb>Click\u003c/b> a tower to upgrade or sell · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"☄","label":"Strike","key":"Space"},{"k":"b","icon":"»","label":"Next","key":"K"}]},CORE.kinds.tower);
+</script>
+</body>
+</html>

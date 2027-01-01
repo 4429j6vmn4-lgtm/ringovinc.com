@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chapel of Echoes — Ringov Inc Games</title>
+<meta name="description" content="A huge nun with a hammer clears a haunted monastery, bell by bell.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/chapelofechoes/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Chapel of Echoes: play the first level free">
+<meta property="og:description" content="A huge nun with a hammer clears a haunted monastery, bell by bell.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/chapelofechoes/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/chapelofechoes.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#d8b0ff;--ink:#231c29;--glow:rgba(216,176,255,0.4);--ally:#d8b0ff;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../quest.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"The Cloister","pal":{"floor":"#56586a","floor2":"#66687c","path":"#8a8698","wall":"#464858","top":"#7a7c90","leaf":"#4a6a5a","glow":"#8affb0","fog":"#14161f","light":"#d8e0ff","amb":"#6c7090","gnd":"#2c2c3a","props":["statue","pillar"]},"foe":"bone","c1":"#f0ead0","c2":"#8a2a3a","eye":"#ff5a6a","boss":"Brother Silence","outro":"The first bell rings. Something below rings back.","seed":23517,"nx":3,"nz":2,"seals":2,"n":7,"hp":1.74,"dmg":1.94}];
+window.GAME_DEMO=true;
+CORE.start({"id":"chapelofechoes","title":"Chapel of Echoes","unit":"Chapter","fullLevels":3,"tune":"dark","tagline":"She came to ring the bells.","story":"The monastery bells went silent, then the monks did. Sister Agnes is two metres tall and carries the bell hammer. She has questions.","fall":"One good hammer blow stops three enemies. Let them come close.","demoEnd":"The Cloister is done. The Ossuary and The Broken Nave are still ahead.","ending":"That was all of Chapel of Echoes. Well played.","mode":"quest","seal":"Silent bells","hero":{"name":"Sister Agnes","look":"brute","weapon":"hammer","main":"#4a4a5e","trim":"#e8e0d0","glow":"#d8b0ff","skills":["whirl","ward"],"hp":158,"dmg":17,"spd":5.3},"help":{"touch":"\u003cb>Left thumb\u003c/b> move · \u003cb>Attack\u003c/b>, two skills and \u003cb>Dodge\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> move · \u003cb>Space\u003c/b> or mouse attack · \u003cb>K\u003c/b> skill · \u003cb>L\u003c/b> big skill · \u003cb>Shift\u003c/b> dodge · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⚒","label":"Attack","key":"Space"},{"k":"b","icon":"↻","label":"Whirl","key":"K"},{"k":"c","icon":"⛨","label":"Ward","key":"L"},{"k":"d","icon":"➠","label":"Dodge","key":"Shift"}]},CORE.kinds.quest);
+</script>
+</body>
+</html>

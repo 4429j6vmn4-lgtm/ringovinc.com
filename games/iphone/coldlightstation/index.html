@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Coldlight Station — Ringov Inc Games</title>
+<meta name="description" content="A space engineer in a power suit restarts a dead station full of things that grew.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/coldlightstation/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Coldlight Station: play the first level free">
+<meta property="og:description" content="A space engineer in a power suit restarts a dead station full of things that grew.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/coldlightstation/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/coldlightstation.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#5affea;--ink:#0e2925;--glow:rgba(90,255,234,0.4);--ally:#5affea;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../quest.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Docking Ring","pal":{"floor":"#8a8c98","floor2":"#9c9eaa","path":"#6a7488","wall":"#6e707e","top":"#b0b2c0","leaf":"#5a8a9a","glow":"#5ad8ff","fog":"#0a0c18","light":"#ffffff","amb":"#7078a0","gnd":"#34363f","props":["rock","machine","crystal"],"rough":1,"lk":1.15},"foe":"slime","c1":"#ff8ac8","c2":"#a83a8a","eye":"#fff0a0","boss":"Airlock Nine","outro":"The ring has air. The lab has company.","seed":13006,"nx":3,"nz":3,"seals":2,"n":7,"hp":1.59,"dmg":1.44}];
+window.GAME_DEMO=true;
+CORE.start({"id":"coldlightstation","title":"Coldlight Station","unit":"Chapter","fullLevels":3,"tune":"machine","tagline":"The distress call is forty years old.","story":"Coldlight Station sent one message forty years ago. Ada answered it, because the pay was good. Start the reactor, find the crew, trust nothing that drips.","fall":"Use a pillar as cover while your skills come back.","demoEnd":"Docking Ring is done. Hydroponics and Reactor Floor are still ahead.","ending":"That was all of Coldlight Station. Well played.","mode":"quest","seal":"Power cells","hero":{"name":"Ada Kessler","look":"robot","weapon":"gun","main":"#d8dce4","trim":"#ff6a3a","glow":"#5affea","skills":["beam","ward"],"hp":127,"dmg":17,"spd":5.6},"help":{"touch":"\u003cb>Left thumb\u003c/b> move · \u003cb>Attack\u003c/b>, two skills and \u003cb>Dodge\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> move · \u003cb>Space\u003c/b> or mouse attack · \u003cb>K\u003c/b> skill · \u003cb>L\u003c/b> big skill · \u003cb>Shift\u003c/b> dodge · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⌖","label":"Attack","key":"Space"},{"k":"b","icon":"☀","label":"Beam","key":"K"},{"k":"c","icon":"⛨","label":"Ward","key":"L"},{"k":"d","icon":"➠","label":"Dodge","key":"Shift"}]},CORE.kinds.quest);
+</script>
+</body>
+</html>

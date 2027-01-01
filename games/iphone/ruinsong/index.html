@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ruinsong — Ringov Inc Games</title>
+<meta name="description" content="A fighting bard collects the verses of a song that can close old doors.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/ruinsong/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Ruinsong: play the first level free">
+<meta property="og:description" content="A fighting bard collects the verses of a song that can close old doors.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/ruinsong/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/ruinsong.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#b0ffb0;--ink:#1c291c;--glow:rgba(176,255,176,0.4);--ally:#b0ffb0;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../quest.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"First Verse","pal":{"floor":"#4a7a66","floor2":"#588c76","path":"#d8c89a","wall":"#35594c","top":"#7ab498","leaf":"#3fa070","glow":"#8affc8","fog":"#16302a","light":"#f0ffe0","amb":"#6a9488","gnd":"#22443a","props":["statue","pillar","tree"]},"foe":"beast","c1":"#a85a3a","c2":"#4a2a1f","eye":"#8affb0","boss":"The Lion of Moss","outro":"Hum it quietly. The second verse is in the sand.","seed":45027,"nx":3,"nz":2,"seals":2,"n":7,"hp":1.74,"dmg":1.94}];
+window.GAME_DEMO=true;
+CORE.start({"id":"ruinsong","title":"Ruinsong","unit":"Chapter","fullLevels":3,"tune":"epic","tagline":"He forgot the last verse. It did not forget him.","story":"The Ruinsong keeps the old gods asleep, and the last singer forgot three verses. They are carved into ruins where the gods already stretch their arms.","fall":"Blades are fast. Hit, dodge, hit again.","demoEnd":"First Verse is done. Second Verse and The Chorus are still ahead.","ending":"That was all of Ruinsong. Well played.","mode":"quest","seal":"Lost verses","hero":{"name":"Bard Orrin","look":"ranger","weapon":"blades","main":"#3a7a5a","trim":"#ffcf6a","glow":"#b0ffb0","skills":["fan","ward"],"hp":115,"dmg":15,"spd":6},"help":{"touch":"\u003cb>Left thumb\u003c/b> move · \u003cb>Attack\u003c/b>, two skills and \u003cb>Dodge\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> move · \u003cb>Space\u003c/b> or mouse attack · \u003cb>K\u003c/b> skill · \u003cb>L\u003c/b> big skill · \u003cb>Shift\u003c/b> dodge · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⚔","label":"Attack","key":"Space"},{"k":"b","icon":"❋","label":"Fan","key":"K"},{"k":"c","icon":"⛨","label":"Ward","key":"L"},{"k":"d","icon":"➠","label":"Dodge","key":"Shift"}]},CORE.kinds.quest);
+</script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dustdevil Junction — Ringov Inc Games</title>
+<meta name="description" content="Wild-west tower defence at a railway junction full of bandits and beasts.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/dustdeviljunction/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Dustdevil Junction: play the first level free">
+<meta property="og:description" content="Wild-west tower defence at a railway junction full of bandits and beasts.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/dustdeviljunction/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/dustdeviljunction.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ffc86a;--ink:#292011;--glow:rgba(255,200,106,0.4);--ally:#ffc86a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../tower.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Main Street","pal":{"floor":"#d0a868","floor2":"#deb878","path":"#b0824c","wall":"#b08450","top":"#e4c488","leaf":"#8a9a4a","glow":"#ffe08a","fog":"#d8b484","light":"#fff0c8","amb":"#a09088","gnd":"#7a5a3c","props":["rock","statue","pillar"],"rough":1,"lk":1},"foe":"orc","c1":"#8a7a4a","c2":"#5a3a2a","eye":"#ff8a3a","boss":"Big Tusk McGraw","outro":"Main street is clear. They dug a tunnel.","seed":4483,"waves":8,"gold":270,"hp":1.92}];
+window.GAME_DEMO=true;
+CORE.start({"id":"dustdeviljunction","title":"Dustdevil Junction","unit":"Battle","fullLevels":3,"tune":"epic","tagline":"High noon comes in waves.","story":"The gold train stops at Dustdevil for one day. So does everyone who wants it. The sheriff is you, and the sheriff is late.","fall":"Keep some money for the boss wave.","demoEnd":"Main Street is done. The Mine and Gold Train are still ahead.","ending":"That was all of Dustdevil Junction. Well played.","mode":"tower","noStick":true,"glow":"#ffc86a","base":"The Junction","coin":"dollars","metal":"#a87a4a","stone":"#8a5f44","towers":{"bolt":{"name":"Rifle Nest","icon":"➹","g":"#ffd86a","c":"#e1b75f"},"cannon":{"name":"Dynamite","icon":"●","g":"#ff8a4a","c":"#e1844a"},"frost":{"name":"Water Tank","icon":"❄","g":"#7ae0ff","c":"#8abcc0"},"arc":{"name":"Telegraph","icon":"ϟ","g":"#c89aff","c":"#bd8fc0"},"rail":{"name":"Gatling Eye","icon":"☀","g":"#ff6a8a","c":"#e17074"}},"help":{"touch":"\u003cb>Tap\u003c/b> a tower below, then a free tile · \u003cb>Tap\u003c/b> a tower to upgrade or sell","keys":"\u003cb>1 to 5\u003c/b> pick a tower · \u003cb>Click\u003c/b> a free tile to build · \u003cb>Click\u003c/b> a tower to upgrade or sell · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"☄","label":"Strike","key":"Space"},{"k":"b","icon":"»","label":"Next","key":"K"}]},CORE.kinds.tower);
+</script>
+</body>
+</html>

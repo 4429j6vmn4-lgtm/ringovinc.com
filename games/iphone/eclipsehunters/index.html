@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eclipse Hunters — Ringov Inc Games</title>
+<meta name="description" content="When the moon covers the sun, the shadow fleet comes out, and so do you.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/eclipsehunters/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Eclipse Hunters: play the first level free">
+<meta property="og:description" content="When the moon covers the sun, the shadow fleet comes out, and so do you.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/eclipsehunters/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/eclipsehunters.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#ffc88a;--ink:#292016;--glow:rgba(255,200,138,0.4);--ally:#ffc88a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../star.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"First Shadow","type":"waves","sky":["#241d25","#5c3e5f","#ffb28a"],"planet":["#87658a","#ffb28a",[0.38,0.085,0.75],152],"foe":"alien","c1":"#7a3a8a","c2":"#3a1a4a","eye":"#8affea","seed":2816,"hp":2.15,"dmg":2.28,"outro":"Six minutes left.","waves":[{"fighter":4},{"fighter":5},{"fighter":5,"bomber":1},{"fighter":6,"ace":1}]}];
+window.GAME_DEMO=true;
+CORE.start({"id":"eclipsehunters","title":"Eclipse Hunters","unit":"Mission","fullLevels":3,"tune":"space","tagline":"Hunt while the sun is gone.","story":"Every eclipse lasts seven minutes, and for seven minutes the shadow fleet is real. The Hunters have trained a year for this one.","fall":"Lead your shots: aim at the small ring, not at the ship.","demoEnd":"First Shadow is done. Totality and The Dark Crown are still ahead.","ending":"That was all of Eclipse Hunters. Well played.","mode":"star","ship":{"name":"Umbra","style":"manta","c1":"#4a2f5a","c2":"#ffb84a","glow":"#ffc88a","special":"swarm","hp":98,"sh":70,"dmg":13,"rate":0.15,"turn":1.6,"v":33,"salvo":3},"rock":"#816c70","help":{"touch":"\u003cb>Left thumb\u003c/b> steer · \u003cb>Fire\u003c/b>, \u003cb>Missiles\u003c/b>, special and \u003cb>Boost\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> steer · \u003cb>Space\u003c/b> fire · \u003cb>K\u003c/b> missiles · \u003cb>L\u003c/b> special · \u003cb>Shift\u003c/b> boost · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⌖","label":"Fire","key":"Space"},{"k":"b","icon":"➶","label":"Missiles","key":"K"},{"k":"c","icon":"✺","label":"Swarm","key":"L"},{"k":"d","icon":"»","label":"Boost","key":"Shift"}]},CORE.kinds.star);
+</script>
+</body>
+</html>

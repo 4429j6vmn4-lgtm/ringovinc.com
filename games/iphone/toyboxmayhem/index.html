@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Toybox Mayhem — Ringov Inc Games</title>
+<meta name="description" content="Tiny robots, giant toy room: free-for-all with six toy weapons.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/toyboxmayhem/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Toybox Mayhem: play the first level free">
+<meta property="og:description" content="Tiny robots, giant toy room: free-for-all with six toy weapons.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/toyboxmayhem/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/toyboxmayhem.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../shoot.css">
+<style>:root{--accent:#ffd32a;--ink:#292207;--glow:rgba(255,211,42,0.4);--ally:#ffd32a;--enemy:#4a8aff}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../shoot.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"The Carpet","pal":"m0","skill":0.26,"seed":271,"map":["################################","#O...O.........XX......*.#####.#","#.........hhh..XX..=.#......*..#","#..#####.......,,...*#......==.#","#.............*,,....#..XX.*...#","#.hhhh.=.O..##.,##......XX...=.#","#...........#..,,#.............#","#.#*.O.XX...#.=,,#.........O...#","#.#....XX......,,#..==.==....#.#","#.#.*.......##.,##*.......=..#.#","#,#,,=,,,,,,,*##,,##,,,,,,,*,#,#","#.#....==.==..#,,......XX....#.#","#...O.........#,,=.#...XX.O.*#.#","#.............#,,..#...........#","#.=...XX......##,.##..O.=.hhhh.#","#...*.XX..#....,,*.............#","#.==......#*...,,.......#####..#","#..*......#.=..XX..hhh.........#","#.#####.*......XX.........O...O#","################################"],"bots":7,"outro":"The carpet is yours. Under the bed it is dark."}];
+window.GAME_DEMO=true;
+TAC.start({"id":"toyboxmayhem","title":"Toybox Mayhem","mode":"ladder","fullLevels":3,"tagline":"Batteries included. Manners not.","story":"The child is at school until three. Eight toys have a discussion about who gets the top shelf. The last word belongs to the Ruler.","demoEnd":"The Carpet is won. Under the Bed and The Top Shelf are still to come.","ending":"All three maps of Toybox Mayhem are yours. Well fought.","allyColor":"#ffd32a","enemyColor":"#4a8aff","teamNames":["You","Rivals"],"sides":["Attack","Defence"],"names":["Winder","Blocky","Tin Tom","Zoomer","Patch","Boing","Marble"],"look":"robot","weap":{"pistol":{"name":"Pop Gun"},"rifle":{"name":"Building Brick"},"smg":{"name":"Marble Run"},"shotgun":{"name":"Jack in the Box"},"marks":{"name":"Periscope"},"knife":{"name":"Ruler"}},"gunColor":"#ffd32a","glow":"#ffe04a","tracer":"#ffe6a0","accent":"#ffe04a","pals":{"m0":{"sky":["#3f90e0","#e4f4ff"],"fog":"#e7ebe7","fogNear":38,"fogFar":165,"amb":[0.54,0.54,0.56],"sun":[0.5,0.8,0.3],"walls":[{"c":"#ffe8c0","tex":7},{"c":"#e8483a","tex":1},{"c":"#3a6ac0","tex":2},{"c":"#4ab06a","tex":3}],"trim":"#ffe04a","floor":["#c4aa83","#baa27c"],"path":"#d69371","site":"#ff8f7a","spawnA":"#f5d177","spawnB":"#bebbbd","rescue":"#7ad07a","vista":["#3a6ac0","#ffe8c0","#e8483a"],"ground":"#9ea2ae","floorTex":4}},"ladder":["rifle","smg","shotgun","marks","pistol","knife"],"killsPerLevel":3,"ladderIntro":"Three kills per weapon. Win with the Ruler."});
+</script>
+</body>
+</html>

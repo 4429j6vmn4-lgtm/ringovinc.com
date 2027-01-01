@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ironbark Warden — Ringov Inc Games</title>
+<meta name="description" content="A wooden knight guards an ancient forest against axes, fire and worse.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/ironbarkwarden/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Ironbark Warden: play the first level free">
+<meta property="og:description" content="A wooden knight guards an ancient forest against axes, fire and worse.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/ironbarkwarden/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/ironbarkwarden.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#b8ff8a;--ink:#1d2916;--glow:rgba(184,255,138,0.4);--ally:#b8ff8a;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../cast.js"></script>
+<script src="../quest.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Lumber Camp","pal":{"floor":"#8a6e44","floor2":"#9c7e50","path":"#d8b070","wall":"#6a5040","top":"#b8843a","leaf":"#d8702a","glow":"#ffc04a","fog":"#6a4434","light":"#ffe6b8","amb":"#8a7c80","gnd":"#5a4030","props":["tree","rock","tree"],"rough":1,"grass":1,"prop":"tree"},"foe":"orc","c1":"#6a8a4a","c2":"#6a4a34","eye":"#ffd34d","boss":"Foreman Splitter","outro":"The camp is quiet. Smoke rises behind the hill.","seed":41749,"nx":3,"nz":2,"seals":2,"n":7,"hp":1.74,"dmg":1.94}];
+window.GAME_DEMO=true;
+CORE.start({"id":"ironbarkwarden","title":"Ironbark Warden","unit":"Chapter","fullLevels":3,"tune":"hero","tagline":"The forest hired a bodyguard.","story":"The oldest tree in Ironbark carved itself a knight. The knight has one job: find the three root hearts before the woodcutters burn them.","fall":"One good hammer blow stops three enemies. Let them come close.","demoEnd":"Lumber Camp is done. Burning Glade and The Deep Root are still ahead.","ending":"That was all of Ironbark Warden. Well played.","mode":"quest","seal":"Root hearts","hero":{"name":"Warden Oake","look":"knight","weapon":"hammer","main":"#5a6a3a","trim":"#b88a4a","glow":"#b8ff8a","skills":["ward","quake"],"hp":135,"dmg":17,"spd":5.6},"help":{"touch":"\u003cb>Left thumb\u003c/b> move · \u003cb>Attack\u003c/b>, two skills and \u003cb>Dodge\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> move · \u003cb>Space\u003c/b> or mouse attack · \u003cb>K\u003c/b> skill · \u003cb>L\u003c/b> big skill · \u003cb>Shift\u003c/b> dodge · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⚒","label":"Attack","key":"Space"},{"k":"b","icon":"⛨","label":"Ward","key":"K"},{"k":"c","icon":"▲","label":"Quake","key":"L"},{"k":"d","icon":"➠","label":"Dodge","key":"Shift"}]},CORE.kinds.quest);
+</script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ghostline Express — Ringov Inc Games</title>
+<meta name="description" content="Deliver the mail through haunted space in an armoured courier ship.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone/ghostlineexpress/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Ghostline Express: play the first level free">
+<meta property="og:description" content="Deliver the mail through haunted space in an armoured courier ship.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone/ghostlineexpress/">
+<meta property="og:image" content="https://ringovinc.com/games/iphone/img/ghostlineexpress.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050507">
+<link rel="stylesheet" href="../core.css">
+<style>:root{--accent:#8affd8;--ink:#162923;--glow:rgba(138,255,216,0.4);--ally:#8affd8;--enemy:#ff5a5a}</style>
+</head>
+<body>
+<a class="back" href="../">&larr; All iPhone games</a>
+<div id="game"></div>
+<script src="../ios.js"></script>
+<script src="../core.js"></script>
+<script src="../star.js"></script>
+<script>
+window.GAME_LEVELS=[{"name":"Route 13","type":"waves","sky":["#102a23","#1b675e","#8affdf"],"planet":["#47a492",null,[0.62,0.19,0.75],218],"foe":"raider","c1":"#a83a34","c2":"#4a2a2e","eye":"#ff6a4a","seed":5224,"hp":2.15,"dmg":2.28,"rocks":28,"outro":"Halfway. The mail train needs an escort.","waves":[{"fighter":4},{"fighter":5},{"fighter":5,"bomber":1},{"fighter":6,"ace":1}]}];
+window.GAME_DEMO=true;
+CORE.start({"id":"ghostlineexpress","title":"Ghostline Express","unit":"Mission","fullLevels":3,"tune":"space","tagline":"The mail goes through. Even here.","story":"Route 13 crosses a graveyard of ships. The pay is triple, and the last three drivers still send postcards. Deliver, defend, do not read them.","fall":"Boost out when your shield is gone. It comes back after three seconds.","demoEnd":"Route 13 is done. Mail Train and Return to Sender are still ahead.","ending":"That was all of Ghostline Express. Well played.","mode":"star","ship":{"name":"Night Mail","style":"heavy","c1":"#4a5a7a","c2":"#8affc8","glow":"#8affd8","special":"shield","hp":150,"sh":60,"dmg":12,"rate":0.15,"turn":1.36,"v":28,"salvo":4},"rock":"#677c70","help":{"touch":"\u003cb>Left thumb\u003c/b> steer · \u003cb>Fire\u003c/b>, \u003cb>Missiles\u003c/b>, special and \u003cb>Boost\u003c/b> on the right","keys":"\u003cb>W A S D\u003c/b> steer · \u003cb>Space\u003c/b> fire · \u003cb>K\u003c/b> missiles · \u003cb>L\u003c/b> special · \u003cb>Shift\u003c/b> boost · \u003cb>Esc\u003c/b> pause · \u003cb>M\u003c/b> sound"},"actions":[{"k":"a","icon":"⌖","label":"Fire","key":"Space"},{"k":"b","icon":"➶","label":"Missiles","key":"K"},{"k":"c","icon":"⛨","label":"Shield","key":"L"},{"k":"d","icon":"»","label":"Boost","key":"Shift"}]},CORE.kinds.star);
+</script>
+</body>
+</html>
