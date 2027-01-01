@@ -17,7 +17,7 @@
     d.append(s, a); return d;
   };
   const hero = document.querySelector('main .hero, .hero');
-  if (hero) hero.appendChild(line('The maker of these games also makes music.'));
+  if (hero) hero.appendChild(line(hero.dataset.sub || 'The maker of these games also makes music.'));
   const scr = document.querySelector('#game .screen');
   if (!scr) return;
   const put = () => {
