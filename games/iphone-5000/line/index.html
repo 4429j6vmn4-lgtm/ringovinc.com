@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>One line: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 one line games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/line/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="One line: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 one line games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/line/">
+<meta property="og:image" content="https://ringovinc.com/apps/img/lawn-mower-deadline.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>One line</h1>
+    <p>Draw one line through every free field, without visiting a field twice. Swipe, tap the next field or use the arrows. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../odd/">Next: Find the odd one</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#firefly-one-line"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly One Line</b><span>Classic. You may always go back.</span></a>
+<a class="g" href="#ember-trace"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Trace</b><span>Lamp. The line must end at the prize.</span></a>
+<a class="g" href="#golden-footprints"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Footprints</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#abyss-full-circle"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Full Circle</b><span>Star clock. Going back costs a heart.</span></a>
+<a class="g" href="#synth-single-stroke"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Single Stroke</b><span>Sprint. A bigger field.</span></a>
+<a class="g" href="#galactic-string-along"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic String Along</b><span>Lamp. You may always go back.</span></a>
+<a class="g" href="#cactus-yarn"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Yarn</b><span>Two in a row. The line must end at the prize.</span></a>
+<a class="g" href="#marble-unbroken-path"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Unbroken Path</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#mossy-thread"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Thread</b><span>Sprint. Going back costs a heart.</span></a>
+<a class="g" href="#icicle-signature"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Signature</b><span>Classic. A bigger field.</span></a>
+<a class="g" href="#turret-unbroken-path"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Unbroken Path</b><span>Two in a row. You may always go back.</span></a>
+<a class="g" href="#lagoon-thread"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Thread</b><span>Star clock. The line must end at the prize.</span></a>
+<a class="g" href="#metro-signature"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Signature</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#nebula-one-line"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula One Line</b><span>Classic. Going back costs a heart.</span></a>
+<a class="g" href="#surfing-trace"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Trace</b><span>Lamp. A bigger field.</span></a>
+<a class="g" href="#jellybean-footprints"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Footprints</b><span>Star clock. You may always go back.</span></a>
+<a class="g" href="#daisy-full-circle"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Full Circle</b><span>Sprint. The line must end at the prize.</span></a>
+<a class="g" href="#avalanche-single-stroke"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Single Stroke</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#drawbridge-string-along"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge String Along</b><span>Lamp. Going back costs a heart.</span></a>
+<a class="g" href="#amber-yarn"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Yarn</b><span>Two in a row. A bigger field.</span></a>
+<a class="g" href="#furnace-single-stroke"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Single Stroke</b><span>Sprint. You may always go back.</span></a>
+<a class="g" href="#midnight-string-along"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight String Along</b><span>Classic. The line must end at the prize.</span></a>
+<a class="g" href="#kelp-yarn"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Yarn</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#sugar-unbroken-path"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Unbroken Path</b><span>Two in a row. Going back costs a heart.</span></a>
+<a class="g" href="#red-dust-thread"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Thread</b><span>Star clock. A bigger field.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#sandstorm-signature"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Signature</b><span>Classic. You may always go back.</span></a>
+<a class="g" href="#gadget-one-line"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget One Line</b><span>Lamp. The line must end at the prize.</span></a>
+<a class="g" href="#pinewood-trace"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Trace</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#magma-footprints"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Footprints</b><span>Star clock. Going back costs a heart.</span></a>
+<a class="g" href="#sunrise-full-circle"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Full Circle</b><span>Sprint. A bigger field.</span></a>
+<a class="g" href="#seahorse-trace"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Trace</b><span>Lamp. You may always go back.</span></a>
+<a class="g" href="#laser-footprints"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Footprints</b><span>Two in a row. The line must end at the prize.</span></a>
+<a class="g" href="#cosmic-full-circle"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Full Circle</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#dune-single-stroke"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Single Stroke</b><span>Sprint. Going back costs a heart.</span></a>
+<a class="g" href="#cardboard-string-along"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard String Along</b><span>Classic. A bigger field.</span></a>
+<a class="g" href="#windmill-yarn"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Yarn</b><span>Two in a row. You may always go back.</span></a>
+<a class="g" href="#frosty-unbroken-path"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Unbroken Path</b><span>Star clock. The line must end at the prize.</span></a>
+<a class="g" href="#torchlit-thread"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Thread</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#coral-signature"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Signature</b><span>Classic. Going back costs a heart.</span></a>
+<a class="g" href="#skyline-one-line"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline One Line</b><span>Lamp. A bigger field.</span></a>
+<a class="g" href="#sleepy-thread"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Thread</b><span>Star clock. You may always go back.</span></a>
+<a class="g" href="#palm-signature"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Signature</b><span>Sprint. The line must end at the prize.</span></a>
+<a class="g" href="#syrup-one-line"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup One Line</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#clover-trace"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Trace</b><span>Lamp. Going back costs a heart.</span></a>
+<a class="g" href="#alpine-footprints"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Footprints</b><span>Two in a row. A bigger field.</span></a>
+<a class="g" href="#robot-full-circle"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Full Circle</b><span>Sprint. You may always go back.</span></a>
+<a class="g" href="#harvest-single-stroke"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Single Stroke</b><span>Classic. The line must end at the prize.</span></a>
+<a class="g" href="#ashen-string-along"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen String Along</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#moonlit-yarn"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Yarn</b><span>Two in a row. Going back costs a heart.</span></a>
+<a class="g" href="#sunken-unbroken-path"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Unbroken Path</b><span>Star clock. A bigger field.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#midtown-string-along"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown String Along</b><span>Classic. You may always go back.</span></a>
+<a class="g" href="#crater-yarn"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Yarn</b><span>Lamp. The line must end at the prize.</span></a>
+<a class="g" href="#mirage-unbroken-path"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Unbroken Path</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#static-thread"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Thread</b><span>Star clock. Going back costs a heart.</span></a>
+<a class="g" href="#fern-signature"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Signature</b><span>Sprint. A bigger field.</span></a>
+<a class="g" href="#crystal-one-line"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal One Line</b><span>Lamp. You may always go back.</span></a>
+<a class="g" href="#misty-trace"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Trace</b><span>Two in a row. The line must end at the prize.</span></a>
+<a class="g" href="#tidal-footprints"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Footprints</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#neon-full-circle"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Full Circle</b><span>Sprint. Going back costs a heart.</span></a>
+<a class="g" href="#orbital-single-stroke"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Single Stroke</b><span>Classic. A bigger field.</span></a>
+<a class="g" href="#umbrella-footprints"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Footprints</b><span>Two in a row. You may always go back.</span></a>
+<a class="g" href="#wind-up-full-circle"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Full Circle</b><span>Star clock. The line must end at the prize.</span></a>
+<a class="g" href="#picnic-single-stroke"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Single Stroke</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#glacier-string-along"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier String Along</b><span>Classic. Going back costs a heart.</span></a>
+<a class="g" href="#banner-yarn"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Yarn</b><span>Lamp. A bigger field.</span></a>
+<a class="g" href="#foggy-unbroken-path"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Unbroken Path</b><span>Star clock. You may always go back.</span></a>
+<a class="g" href="#downtown-thread"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Thread</b><span>Sprint. The line must end at the prize.</span></a>
+<a class="g" href="#starry-signature"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Signature</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#sandy-one-line"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy One Line</b><span>Lamp. Going back costs a heart.</span></a>
+<a class="g" href="#marshmallow-trace"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Trace</b><span>Two in a row. A bigger field.</span></a>
+<a class="g" href="#rover-signature"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Signature</b><span>Sprint. You may always go back.</span></a>
+<a class="g" href="#blizzard-one-line"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard One Line</b><span>Classic. The line must end at the prize.</span></a>
+<a class="g" href="#quantum-trace"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Trace</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#maple-footprints"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Footprints</b><span>Two in a row. Going back costs a heart.</span></a>
+<a class="g" href="#volcano-full-circle"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Full Circle</b><span>Star clock. A bigger field.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#dewdrop-single-stroke"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Single Stroke</b><span>Classic. You may always go back.</span></a>
+<a class="g" href="#trench-string-along"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench String Along</b><span>Lamp. The line must end at the prize.</span></a>
+<a class="g" href="#electric-yarn"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Yarn</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#rusty-unbroken-path"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Unbroken Path</b><span>Star clock. Going back costs a heart.</span></a>
+<a class="g" href="#oasis-thread"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Thread</b><span>Sprint. A bigger field.</span></a>
+<a class="g" href="#button-yarn"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Yarn</b><span>Lamp. You may always go back.</span></a>
+<a class="g" href="#acorn-unbroken-path"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Unbroken Path</b><span>Two in a row. The line must end at the prize.</span></a>
+<a class="g" href="#polar-thread"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Thread</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#early-signature"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Signature</b><span>Sprint. Going back costs a heart.</span></a>
+<a class="g" href="#anchor-one-line"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor One Line</b><span>Classic. A bigger field.</span></a>
+<a class="g" href="#backstreet-trace"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Trace</b><span>Two in a row. You may always go back.</span></a>
+<a class="g" href="#comet-footprints"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Footprints</b><span>Star clock. The line must end at the prize.</span></a>
+<a class="g" href="#seaside-full-circle"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Full Circle</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#wooden-single-stroke"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Single Stroke</b><span>Classic. Going back costs a heart.</span></a>
+<a class="g" href="#sunny-string-along"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny String Along</b><span>Lamp. A bigger field.</span></a>
+<a class="g" href="#sledge-full-circle"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Full Circle</b><span>Star clock. You may always go back.</span></a>
+<a class="g" href="#dungeon-single-stroke"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Single Stroke</b><span>Sprint. The line must end at the prize.</span></a>
+<a class="g" href="#cider-string-along"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider String Along</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#rooftop-yarn"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Yarn</b><span>Lamp. Going back costs a heart.</span></a>
+<a class="g" href="#lantern-unbroken-path"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Unbroken Path</b><span>Two in a row. A bigger field.</span></a>
+<a class="g" href="#submarine-thread"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Thread</b><span>Sprint. You may always go back.</span></a>
+<a class="g" href="#toffee-signature"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Signature</b><span>Classic. The line must end at the prize.</span></a>
+<a class="g" href="#canyon-one-line"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon One Line</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#snowy-trace"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Trace</b><span>Two in a row. Going back costs a heart.</span></a>
+<a class="g" href="#bubbling-footprints"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Footprints</b><span>Star clock. A bigger field.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../odd/">Next: Find the odd one</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; One line</a>
+<div id="game"></div>
+<script>window.GAMES=[["firefly-one-line","Firefly One Line",0,0,0,"🦝","🍇","🦉","forest",0],["ember-trace","Ember Trace",1,0,1,"🦖","🥚","🌋","lava",0],["golden-footprints","Golden Footprints",2,0,2,"🦁","🥇","🐝","dawn",0],["abyss-full-circle","Abyss Full Circle",3,0,5,"🐙","💎","🦈","deep",60],["synth-single-stroke","Synth Single Stroke",4,0,6,"🕶️","🎵","🔇","neon",40],["galactic-string-along","Galactic String Along",0,0,1,"👽","🌙","🪨","space",0],["cactus-yarn","Cactus Yarn",1,0,2,"🦎","🌺","🐍","desert",0],["marble-unbroken-path","Marble Unbroken Path",2,0,5,"🤡","🔵","🪨","toy",60],["mossy-thread","Mossy Thread",3,0,6,"🦔","🍄","🦡","forest",40],["icicle-signature","Icicle Signature",4,0,0,"🐧","💠","🪨","ice",0],["turret-unbroken-path","Turret Unbroken Path",0,0,2,"🐲","🪙","🏹","castle",0],["lagoon-thread","Lagoon Thread",1,0,5,"🐬","🐟","🪼","sea",60],["metro-signature","Metro Signature",2,0,6,"🐭","🧀","🐈","city",40],["nebula-one-line","Nebula One Line",3,0,0,"🚀","🪐","☄️","space",0],["surfing-trace","Surfing Trace",4,0,1,"🏄","🍍","🦈","beach",0],["jellybean-footprints","Jellybean Footprints",0,0,5,"🐹","🍫","🍋","candy",60],["daisy-full-circle","Daisy Full Circle",1,0,6,"🐝","🌼","🕷️","meadow",40],["avalanche-single-stroke","Avalanche Single Stroke",2,0,0,"🦣","🌿","🏔️","snow",0],["drawbridge-string-along","Drawbridge String Along",3,0,1,"🐴","🛡️","🐉","castle",0],["amber-yarn","Amber Yarn",4,0,2,"🐿️","🌰","🦝","autumn",0],["furnace-single-stroke","Furnace Single Stroke",0,0,6,"🐉","💰","🛡️","lava",40],["midnight-string-along","Midnight String Along",1,0,0,"🐈‍⬛","🐟","🐕","night",0],["kelp-yarn","Kelp Yarn",2,0,1,"🦀","🐚","🐡","deep",0],["sugar-unbroken-path","Sugar Unbroken Path",3,0,2,"🦄","🍬","🧅","candy",0],["red-dust-thread","Red Dust Thread",4,0,5,"👽","🥔","☄️","mars",60],["sandstorm-signature","Sandstorm Signature",0,1,0,"🐎","💧","🪨","desert",0],["gadget-one-line","Gadget One Line",1,1,1,"🤖","⚙️","🧲","lab",0],["pinewood-trace","Pinewood Trace",2,1,2,"🐻","🍯","🐝","forest",0],["magma-footprints","Magma Footprints",3,1,5,"🐲","🍗","🧊","lava",75],["sunrise-full-circle","Sunrise Full Circle",4,1,6,"🦩","🦐","🐆","dawn",45],["seahorse-trace","Seahorse Trace",0,1,1,"🐡","🌟","🦞","sea",0],["laser-footprints","Laser Footprints",1,1,2,"🦾","🔋","💣","neon",0],["cosmic-full-circle","Cosmic Full Circle",2,1,5,"🤖","💠","💥","space",75],["dune-single-stroke","Dune Single Stroke",3,1,6,"🐪","🌴","🦂","desert",45],["cardboard-string-along","Cardboard String Along",4,1,0,"🐥","🎁","✂️","toy",0],["windmill-yarn","Windmill Yarn",0,1,2,"🐑","🌾","🐺","meadow",0],["frosty-unbroken-path","Frosty Unbroken Path",1,1,5,"🐻‍❄️","🍧","🔥","ice",75],["torchlit-thread","Torchlit Thread",2,1,6,"🧛","🍷","🧄","castle",45],["coral-signature","Coral Signature",3,1,0,"🐠","🦐","🦈","sea",0],["skyline-one-line","Skyline One Line",4,1,1,"🦸","🌟","⚡","city",0],["sleepy-thread","Sleepy Thread",0,1,5,"🐨","🌿","🔔","night",75],["palm-signature","Palm Signature",1,1,6,"🦜","🥥","🦂","beach",45],["syrup-one-line","Syrup One Line",2,1,0,"🐝","🧁","🧂","candy",0],["clover-trace","Clover Trace",3,1,1,"🐰","🥕","🦊","meadow",0],["alpine-footprints","Alpine Footprints",4,1,2,"🐐","🧀","🪨","snow",0],["robot-full-circle","Robot Full Circle",0,1,6,"🦿","🔧","💧","lab",45],["harvest-single-stroke","Harvest Single Stroke",1,1,0,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-string-along","Ashen String Along",2,1,1,"😈","🌶️","🪨","lava",0],["moonlit-yarn","Moonlit Yarn",3,1,2,"🦉","🐭","🦇","night",0],["sunken-unbroken-path","Sunken Unbroken Path",4,1,5,"🤿","🏺","🪼","deep",75],["midtown-string-along","Midtown String Along",0,2,0,"🛵","🍣","🚧","neon",0],["crater-yarn","Crater Yarn",1,2,1,"🧑‍🚀","🧊","🪨","mars",0],["mirage-unbroken-path","Mirage Unbroken Path",2,2,2,"🧞","🏺","🌪️","desert",0],["static-thread","Static Thread",3,2,5,"🧑‍🔬","💡","⚡","lab",90],["fern-signature","Fern Signature",4,2,6,"🦌","🍃","🐺","forest",55],["crystal-one-line","Crystal One Line",0,2,1,"🧚","💎","❄️","ice",0],["misty-trace","Misty Trace",1,2,2,"🦢","🌸","🐊","dawn",0],["tidal-footprints","Tidal Footprints",2,2,5,"🐳","🫧","⚓","sea",90],["neon-full-circle","Neon Full Circle",3,2,6,"🤖","💾","⚡","neon",55],["orbital-single-stroke","Orbital Single Stroke",4,2,0,"👾","🔋","🌑","space",0],["umbrella-footprints","Umbrella Footprints",0,2,2,"🐧","🍦","🌵","beach",0],["wind-up-full-circle","Wind-Up Full Circle",1,2,5,"🐵","🔑","🔨","toy",90],["picnic-single-stroke","Picnic Single Stroke",2,2,6,"🐻","🍓","🐜","meadow",55],["glacier-string-along","Glacier String Along",3,2,0,"🦭","🐟","🧊","ice",0],["banner-yarn","Banner Yarn",4,2,1,"👸","👑","🗡️","castle",0],["foggy-unbroken-path","Foggy Unbroken Path",0,2,5,"🦡","🍐","🕸️","autumn",90],["downtown-thread","Downtown Thread",1,2,6,"🚕","💼","🚧","city",55],["starry-signature","Starry Signature",2,2,0,"🧑‍🚀","⭐","☄️","night",0],["sandy-one-line","Sandy One Line",3,2,1,"🦀","🐚","🐦","beach",0],["marshmallow-trace","Marshmallow Trace",4,2,2,"🐰","🍩","🌶️","candy",0],["rover-signature","Rover Signature",0,2,6,"🚙","📡","🕳️","mars",55],["blizzard-one-line","Blizzard One Line",1,2,0,"🐺","🍖","🌲","snow",0],["quantum-trace","Quantum Trace",2,2,1,"🐱","🔬","📦","lab",0],["maple-footprints","Maple Footprints",3,2,2,"🦊","🍁","🌵","autumn",0],["volcano-full-circle","Volcano Full Circle",4,2,5,"🦎","🔥","💧","lava",90],["dewdrop-single-stroke","Dewdrop Single Stroke",0,3,0,"🐞","🌷","🐸","dawn",0],["trench-string-along","Trench String Along",1,3,1,"🦑","🔮","🪨","deep",0],["electric-yarn","Electric Yarn",2,3,2,"🐼","🍜","🔌","neon",0],["rusty-unbroken-path","Rusty Unbroken Path",3,3,5,"🤖","🔩","🌋","mars",105],["oasis-thread","Oasis Thread",4,3,6,"🦁","🍈","🌵","desert",65],["button-yarn","Button Yarn",0,3,1,"🐘","🧩","🪡","toy",0],["acorn-unbroken-path","Acorn Unbroken Path",1,3,2,"🐿️","🌰","🦅","forest",0],["polar-thread","Polar Thread",2,3,5,"🦌","🫐","🐺","ice",105],["early-signature","Early Signature",3,3,6,"🐓","🌽","🦊","dawn",65],["anchor-one-line","Anchor One Line",4,3,0,"🧜","🐚","🦑","sea",0],["backstreet-trace","Backstreet Trace",0,3,2,"🦝","🍕","👮","city",0],["comet-footprints","Comet Footprints",1,3,5,"🛸","🌟","🛰️","space",105],["seaside-full-circle","Seaside Full Circle",2,3,6,"🐢","🍉","🪨","beach",65],["wooden-single-stroke","Wooden Single Stroke",3,3,0,"🧸","🎈","📌","toy",0],["sunny-string-along","Sunny String Along",4,3,1,"🐮","🌻","🐍","meadow",0],["sledge-full-circle","Sledge Full Circle",0,3,5,"🐕","🦴","🌲","snow",105],["dungeon-single-stroke","Dungeon Single Stroke",1,3,6,"🧝","🗝️","🕷️","castle",65],["cider-string-along","Cider String Along",2,3,0,"🐗","🍎","🐛","autumn",0],["rooftop-yarn","Rooftop Yarn",3,3,1,"🐱","🐟","🐕","city",0],["lantern-unbroken-path","Lantern Unbroken Path",4,3,2,"🧙","🕯️","👻","night",0],["submarine-thread","Submarine Thread",0,3,6,"🐋","💡","💣","deep",65],["toffee-signature","Toffee Signature",1,3,0,"🐻","🍭","🥦","candy",0],["canyon-one-line","Canyon One Line",2,3,1,"🦎","💎","🦂","mars",0],["snowy-trace","Snowy Trace",3,3,2,"🐧","🐟","⛄","snow",0],["bubbling-footprints","Bubbling Footprints",4,3,5,"🐹","🧪","☣️","lab",105]];window.KIND="line"</script>
+<script src="../core.js"></script>
+<script src="../g2.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

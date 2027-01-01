@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mini golf: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 mini golf games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/golf/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Mini golf: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 mini golf games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/golf/">
+<meta property="og:image" content="https://ringovinc.com/games/arcade/img/camel-bunker.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Mini golf</h1>
+    <p>Pull back from the ball and let go, like a slingshot. With keys: arrows aim, hold Space for power. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../whack/">Next: Whack them</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#oasis-mini-golf"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Mini Golf</b><span>Classic. Find the way around the walls.</span></a>
+<a class="g" href="#button-fairway"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Fairway</b><span>Lamp. Water: the ball goes back, and the shot counts.</span></a>
+<a class="g" href="#acorn-nine-iron"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Nine Iron</b><span>Two in a row. Sand slows the ball down.</span></a>
+<a class="g" href="#polar-tee-time"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Tee Time</b><span>Star clock. A block moves in front of the hole.</span></a>
+<a class="g" href="#early-hole-in-one"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Hole in One</b><span>Sprint. Bumpers throw the ball away.</span></a>
+<a class="g" href="#anchor-clubhouse"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Clubhouse</b><span>Lamp. Find the way around the walls.</span></a>
+<a class="g" href="#backstreet-chip-shot"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Chip Shot</b><span>Two in a row. Water: the ball goes back, and the shot counts.</span></a>
+<a class="g" href="#comet-putt"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Putt</b><span>Star clock. Sand slows the ball down.</span></a>
+<a class="g" href="#seaside-birdie"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Birdie</b><span>Sprint. A block moves in front of the hole.</span></a>
+<a class="g" href="#wooden-green"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Green</b><span>Classic. Bumpers throw the ball away.</span></a>
+<a class="g" href="#sunny-putt"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Putt</b><span>Two in a row. Find the way around the walls.</span></a>
+<a class="g" href="#sledge-birdie"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Birdie</b><span>Star clock. Water: the ball goes back, and the shot counts.</span></a>
+<a class="g" href="#dungeon-green"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Green</b><span>Sprint. Sand slows the ball down.</span></a>
+<a class="g" href="#cider-mini-golf"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Mini Golf</b><span>Classic. A block moves in front of the hole.</span></a>
+<a class="g" href="#rooftop-fairway"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Fairway</b><span>Lamp. Bumpers throw the ball away.</span></a>
+<a class="g" href="#lantern-nine-iron"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Nine Iron</b><span>Star clock. Find the way around the walls.</span></a>
+<a class="g" href="#submarine-tee-time"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Tee Time</b><span>Sprint. Water: the ball goes back, and the shot counts.</span></a>
+<a class="g" href="#toffee-hole-in-one"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Hole in One</b><span>Classic. Sand slows the ball down.</span></a>
+<a class="g" href="#canyon-clubhouse"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Clubhouse</b><span>Lamp. A block moves in front of the hole.</span></a>
+<a class="g" href="#snowy-chip-shot"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Chip Shot</b><span>Two in a row. Bumpers throw the ball away.</span></a>
+<a class="g" href="#bubbling-hole-in-one"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Hole in One</b><span>Sprint. Find the way around the walls.</span></a>
+<a class="g" href="#firefly-clubhouse"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Clubhouse</b><span>Classic. Water: the ball goes back, and the shot counts.</span></a>
+<a class="g" href="#ember-chip-shot"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Chip Shot</b><span>Lamp. Sand slows the ball down.</span></a>
+<a class="g" href="#golden-putt"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Putt</b><span>Two in a row. A block moves in front of the hole.</span></a>
+<a class="g" href="#abyss-birdie"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Birdie</b><span>Star clock. Bumpers throw the ball away.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#synth-green"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Green</b><span>Classic. Find the way around the walls.</span></a>
+<a class="g" href="#galactic-mini-golf"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Mini Golf</b><span>Lamp. Water: the ball goes back, and the shot counts.</span></a>
+<a class="g" href="#cactus-fairway"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Fairway</b><span>Two in a row. Sand slows the ball down.</span></a>
+<a class="g" href="#marble-nine-iron"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Nine Iron</b><span>Star clock. A block moves in front of the hole.</span></a>
+<a class="g" href="#mossy-tee-time"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Tee Time</b><span>Sprint. Bumpers throw the ball away.</span></a>
+<a class="g" href="#icicle-fairway"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Fairway</b><span>Lamp. Find the way around the walls.</span></a>
+<a class="g" href="#turret-nine-iron"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Nine Iron</b><span>Two in a row. Water: the ball goes back, and the shot counts.</span></a>
+<a class="g" href="#lagoon-tee-time"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Tee Time</b><span>Star clock. Sand slows the ball down.</span></a>
+<a class="g" href="#metro-hole-in-one"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Hole in One</b><span>Sprint. A block moves in front of the hole.</span></a>
+<a class="g" href="#nebula-clubhouse"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Clubhouse</b><span>Classic. Bumpers throw the ball away.</span></a>
+<a class="g" href="#surfing-chip-shot"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Chip Shot</b><span>Two in a row. Find the way around the walls.</span></a>
+<a class="g" href="#jellybean-putt"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Putt</b><span>Star clock. Water: the ball goes back, and the shot counts.</span></a>
+<a class="g" href="#daisy-birdie"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Birdie</b><span>Sprint. Sand slows the ball down.</span></a>
+<a class="g" href="#avalanche-green"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Green</b><span>Classic. A block moves in front of the hole.</span></a>
+<a class="g" href="#drawbridge-mini-golf"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Mini Golf</b><span>Lamp. Bumpers throw the ball away.</span></a>
+<a class="g" href="#amber-birdie"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Birdie</b><span>Star clock. Find the way around the walls.</span></a>
+<a class="g" href="#furnace-green"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Green</b><span>Sprint. Water: the ball goes back, and the shot counts.</span></a>
+<a class="g" href="#midnight-mini-golf"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Mini Golf</b><span>Classic. Sand slows the ball down.</span></a>
+<a class="g" href="#kelp-fairway"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Fairway</b><span>Lamp. A block moves in front of the hole.</span></a>
+<a class="g" href="#sugar-nine-iron"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Nine Iron</b><span>Two in a row. Bumpers throw the ball away.</span></a>
+<a class="g" href="#red-dust-tee-time"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Tee Time</b><span>Sprint. Find the way around the walls.</span></a>
+<a class="g" href="#sandstorm-hole-in-one"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Hole in One</b><span>Classic. Water: the ball goes back, and the shot counts.</span></a>
+<a class="g" href="#gadget-clubhouse"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Clubhouse</b><span>Lamp. Sand slows the ball down.</span></a>
+<a class="g" href="#pinewood-chip-shot"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Chip Shot</b><span>Two in a row. A block moves in front of the hole.</span></a>
+<a class="g" href="#magma-putt"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Putt</b><span>Star clock. Bumpers throw the ball away.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#sunrise-clubhouse"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Clubhouse</b><span>Classic. Find the way around the walls.</span></a>
+<a class="g" href="#seahorse-chip-shot"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Chip Shot</b><span>Lamp. Water: the ball goes back, and the shot counts.</span></a>
+<a class="g" href="#laser-putt"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Putt</b><span>Two in a row. Sand slows the ball down.</span></a>
+<a class="g" href="#cosmic-birdie"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Birdie</b><span>Star clock. A block moves in front of the hole.</span></a>
+<a class="g" href="#dune-green"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Green</b><span>Sprint. Bumpers throw the ball away.</span></a>
+<a class="g" href="#cardboard-mini-golf"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Mini Golf</b><span>Lamp. Find the way around the walls.</span></a>
+<a class="g" href="#windmill-fairway"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Fairway</b><span>Two in a row. Water: the ball goes back, and the shot counts.</span></a>
+<a class="g" href="#frosty-nine-iron"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Nine Iron</b><span>Star clock. Sand slows the ball down.</span></a>
+<a class="g" href="#torchlit-tee-time"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Tee Time</b><span>Sprint. A block moves in front of the hole.</span></a>
+<a class="g" href="#coral-hole-in-one"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Hole in One</b><span>Classic. Bumpers throw the ball away.</span></a>
+<a class="g" href="#skyline-nine-iron"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Nine Iron</b><span>Two in a row. Find the way around the walls.</span></a>
+<a class="g" href="#sleepy-tee-time"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Tee Time</b><span>Star clock. Water: the ball goes back, and the shot counts.</span></a>
+<a class="g" href="#palm-hole-in-one"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Hole in One</b><span>Sprint. Sand slows the ball down.</span></a>
+<a class="g" href="#syrup-clubhouse"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Clubhouse</b><span>Classic. A block moves in front of the hole.</span></a>
+<a class="g" href="#clover-chip-shot"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Chip Shot</b><span>Lamp. Bumpers throw the ball away.</span></a>
+<a class="g" href="#alpine-putt"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Putt</b><span>Star clock. Find the way around the walls.</span></a>
+<a class="g" href="#robot-birdie"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Birdie</b><span>Sprint. Water: the ball goes back, and the shot counts.</span></a>
+<a class="g" href="#harvest-green"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Green</b><span>Classic. Sand slows the ball down.</span></a>
+<a class="g" href="#ashen-mini-golf"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Mini Golf</b><span>Lamp. A block moves in front of the hole.</span></a>
+<a class="g" href="#moonlit-fairway"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Fairway</b><span>Two in a row. Bumpers throw the ball away.</span></a>
+<a class="g" href="#sunken-green"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Green</b><span>Sprint. Find the way around the walls.</span></a>
+<a class="g" href="#midtown-mini-golf"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Mini Golf</b><span>Classic. Water: the ball goes back, and the shot counts.</span></a>
+<a class="g" href="#crater-fairway"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Fairway</b><span>Lamp. Sand slows the ball down.</span></a>
+<a class="g" href="#mirage-nine-iron"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Nine Iron</b><span>Two in a row. A block moves in front of the hole.</span></a>
+<a class="g" href="#static-tee-time"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Tee Time</b><span>Star clock. Bumpers throw the ball away.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#fern-hole-in-one"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Hole in One</b><span>Classic. Find the way around the walls.</span></a>
+<a class="g" href="#crystal-clubhouse"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Clubhouse</b><span>Lamp. Water: the ball goes back, and the shot counts.</span></a>
+<a class="g" href="#misty-chip-shot"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Chip Shot</b><span>Two in a row. Sand slows the ball down.</span></a>
+<a class="g" href="#tidal-putt"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Putt</b><span>Star clock. A block moves in front of the hole.</span></a>
+<a class="g" href="#neon-birdie"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Birdie</b><span>Sprint. Bumpers throw the ball away.</span></a>
+<a class="g" href="#orbital-chip-shot"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Chip Shot</b><span>Lamp. Find the way around the walls.</span></a>
+<a class="g" href="#umbrella-putt"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Putt</b><span>Two in a row. Water: the ball goes back, and the shot counts.</span></a>
+<a class="g" href="#wind-up-birdie"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Birdie</b><span>Star clock. Sand slows the ball down.</span></a>
+<a class="g" href="#picnic-green"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Green</b><span>Sprint. A block moves in front of the hole.</span></a>
+<a class="g" href="#glacier-mini-golf"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Mini Golf</b><span>Classic. Bumpers throw the ball away.</span></a>
+<a class="g" href="#banner-fairway"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Fairway</b><span>Two in a row. Find the way around the walls.</span></a>
+<a class="g" href="#foggy-nine-iron"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Nine Iron</b><span>Star clock. Water: the ball goes back, and the shot counts.</span></a>
+<a class="g" href="#downtown-tee-time"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Tee Time</b><span>Sprint. Sand slows the ball down.</span></a>
+<a class="g" href="#starry-hole-in-one"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Hole in One</b><span>Classic. A block moves in front of the hole.</span></a>
+<a class="g" href="#sandy-clubhouse"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Clubhouse</b><span>Lamp. Bumpers throw the ball away.</span></a>
+<a class="g" href="#marshmallow-tee-time"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Tee Time</b><span>Star clock. Find the way around the walls.</span></a>
+<a class="g" href="#rover-hole-in-one"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Hole in One</b><span>Sprint. Water: the ball goes back, and the shot counts.</span></a>
+<a class="g" href="#blizzard-clubhouse"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Clubhouse</b><span>Classic. Sand slows the ball down.</span></a>
+<a class="g" href="#quantum-chip-shot"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Chip Shot</b><span>Lamp. A block moves in front of the hole.</span></a>
+<a class="g" href="#maple-putt"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Putt</b><span>Two in a row. Bumpers throw the ball away.</span></a>
+<a class="g" href="#volcano-birdie"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Birdie</b><span>Sprint. Find the way around the walls.</span></a>
+<a class="g" href="#dewdrop-green"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Green</b><span>Classic. Water: the ball goes back, and the shot counts.</span></a>
+<a class="g" href="#trench-mini-golf"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Mini Golf</b><span>Lamp. Sand slows the ball down.</span></a>
+<a class="g" href="#electric-fairway"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Fairway</b><span>Two in a row. A block moves in front of the hole.</span></a>
+<a class="g" href="#rusty-nine-iron"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Nine Iron</b><span>Star clock. Bumpers throw the ball away.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../whack/">Next: Whack them</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Mini golf</a>
+<div id="game"></div>
+<script>window.GAMES=[["oasis-mini-golf","Oasis Mini Golf",0,0,0,"🦁","🍈","🌵","desert",0],["button-fairway","Button Fairway",1,0,1,"🐘","🧩","🪡","toy",0],["acorn-nine-iron","Acorn Nine Iron",2,0,2,"🐿️","🌰","🦅","forest",0],["polar-tee-time","Polar Tee Time",3,0,5,"🦌","🫐","🐺","ice",45],["early-hole-in-one","Early Hole in One",4,0,6,"🐓","🌽","🦊","dawn",30],["anchor-clubhouse","Anchor Clubhouse",0,0,1,"🧜","🐚","🦑","sea",0],["backstreet-chip-shot","Backstreet Chip Shot",1,0,2,"🦝","🍕","👮","city",0],["comet-putt","Comet Putt",2,0,5,"🛸","🌟","🛰️","space",45],["seaside-birdie","Seaside Birdie",3,0,6,"🐢","🍉","🪨","beach",30],["wooden-green","Wooden Green",4,0,0,"🧸","🎈","📌","toy",0],["sunny-putt","Sunny Putt",0,0,2,"🐮","🌻","🐍","meadow",0],["sledge-birdie","Sledge Birdie",1,0,5,"🐕","🦴","🌲","snow",45],["dungeon-green","Dungeon Green",2,0,6,"🧝","🗝️","🕷️","castle",30],["cider-mini-golf","Cider Mini Golf",3,0,0,"🐗","🍎","🐛","autumn",0],["rooftop-fairway","Rooftop Fairway",4,0,1,"🐱","🐟","🐕","city",0],["lantern-nine-iron","Lantern Nine Iron",0,0,5,"🧙","🕯️","👻","night",45],["submarine-tee-time","Submarine Tee Time",1,0,6,"🐋","💡","💣","deep",30],["toffee-hole-in-one","Toffee Hole in One",2,0,0,"🐻","🍭","🥦","candy",0],["canyon-clubhouse","Canyon Clubhouse",3,0,1,"🦎","💎","🦂","mars",0],["snowy-chip-shot","Snowy Chip Shot",4,0,2,"🐧","🐟","⛄","snow",0],["bubbling-hole-in-one","Bubbling Hole in One",0,0,6,"🐹","🧪","☣️","lab",30],["firefly-clubhouse","Firefly Clubhouse",1,0,0,"🦝","🍇","🦉","forest",0],["ember-chip-shot","Ember Chip Shot",2,0,1,"🦖","🥚","🌋","lava",0],["golden-putt","Golden Putt",3,0,2,"🦁","🥇","🐝","dawn",0],["abyss-birdie","Abyss Birdie",4,0,5,"🐙","💎","🦈","deep",45],["synth-green","Synth Green",0,1,0,"🕶️","🎵","🔇","neon",0],["galactic-mini-golf","Galactic Mini Golf",1,1,1,"👽","🌙","🪨","space",0],["cactus-fairway","Cactus Fairway",2,1,2,"🦎","🌺","🐍","desert",0],["marble-nine-iron","Marble Nine Iron",3,1,5,"🤡","🔵","🪨","toy",60],["mossy-tee-time","Mossy Tee Time",4,1,6,"🦔","🍄","🦡","forest",35],["icicle-fairway","Icicle Fairway",0,1,1,"🐧","💠","🪨","ice",0],["turret-nine-iron","Turret Nine Iron",1,1,2,"🐲","🪙","🏹","castle",0],["lagoon-tee-time","Lagoon Tee Time",2,1,5,"🐬","🐟","🪼","sea",60],["metro-hole-in-one","Metro Hole in One",3,1,6,"🐭","🧀","🐈","city",35],["nebula-clubhouse","Nebula Clubhouse",4,1,0,"🚀","🪐","☄️","space",0],["surfing-chip-shot","Surfing Chip Shot",0,1,2,"🏄","🍍","🦈","beach",0],["jellybean-putt","Jellybean Putt",1,1,5,"🐹","🍫","🍋","candy",60],["daisy-birdie","Daisy Birdie",2,1,6,"🐝","🌼","🕷️","meadow",35],["avalanche-green","Avalanche Green",3,1,0,"🦣","🌿","🏔️","snow",0],["drawbridge-mini-golf","Drawbridge Mini Golf",4,1,1,"🐴","🛡️","🐉","castle",0],["amber-birdie","Amber Birdie",0,1,5,"🐿️","🌰","🦝","autumn",60],["furnace-green","Furnace Green",1,1,6,"🐉","💰","🛡️","lava",35],["midnight-mini-golf","Midnight Mini Golf",2,1,0,"🐈‍⬛","🐟","🐕","night",0],["kelp-fairway","Kelp Fairway",3,1,1,"🦀","🐚","🐡","deep",0],["sugar-nine-iron","Sugar Nine Iron",4,1,2,"🦄","🍬","🧅","candy",0],["red-dust-tee-time","Red Dust Tee Time",0,1,6,"👽","🥔","☄️","mars",35],["sandstorm-hole-in-one","Sandstorm Hole in One",1,1,0,"🐎","💧","🪨","desert",0],["gadget-clubhouse","Gadget Clubhouse",2,1,1,"🤖","⚙️","🧲","lab",0],["pinewood-chip-shot","Pinewood Chip Shot",3,1,2,"🐻","🍯","🐝","forest",0],["magma-putt","Magma Putt",4,1,5,"🐲","🍗","🧊","lava",60],["sunrise-clubhouse","Sunrise Clubhouse",0,2,0,"🦩","🦐","🐆","dawn",0],["seahorse-chip-shot","Seahorse Chip Shot",1,2,1,"🐡","🌟","🦞","sea",0],["laser-putt","Laser Putt",2,2,2,"🦾","🔋","💣","neon",0],["cosmic-birdie","Cosmic Birdie",3,2,5,"🤖","💠","💥","space",70],["dune-green","Dune Green",4,2,6,"🐪","🌴","🦂","desert",45],["cardboard-mini-golf","Cardboard Mini Golf",0,2,1,"🐥","🎁","✂️","toy",0],["windmill-fairway","Windmill Fairway",1,2,2,"🐑","🌾","🐺","meadow",0],["frosty-nine-iron","Frosty Nine Iron",2,2,5,"🐻‍❄️","🍧","🔥","ice",70],["torchlit-tee-time","Torchlit Tee Time",3,2,6,"🧛","🍷","🧄","castle",45],["coral-hole-in-one","Coral Hole in One",4,2,0,"🐠","🦐","🦈","sea",0],["skyline-nine-iron","Skyline Nine Iron",0,2,2,"🦸","🌟","⚡","city",0],["sleepy-tee-time","Sleepy Tee Time",1,2,5,"🐨","🌿","🔔","night",70],["palm-hole-in-one","Palm Hole in One",2,2,6,"🦜","🥥","🦂","beach",45],["syrup-clubhouse","Syrup Clubhouse",3,2,0,"🐝","🧁","🧂","candy",0],["clover-chip-shot","Clover Chip Shot",4,2,1,"🐰","🥕","🦊","meadow",0],["alpine-putt","Alpine Putt",0,2,5,"🐐","🧀","🪨","snow",70],["robot-birdie","Robot Birdie",1,2,6,"🦿","🔧","💧","lab",45],["harvest-green","Harvest Green",2,2,0,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-mini-golf","Ashen Mini Golf",3,2,1,"😈","🌶️","🪨","lava",0],["moonlit-fairway","Moonlit Fairway",4,2,2,"🦉","🐭","🦇","night",0],["sunken-green","Sunken Green",0,2,6,"🤿","🏺","🪼","deep",45],["midtown-mini-golf","Midtown Mini Golf",1,2,0,"🛵","🍣","🚧","neon",0],["crater-fairway","Crater Fairway",2,2,1,"🧑‍🚀","🧊","🪨","mars",0],["mirage-nine-iron","Mirage Nine Iron",3,2,2,"🧞","🏺","🌪️","desert",0],["static-tee-time","Static Tee Time",4,2,5,"🧑‍🔬","💡","⚡","lab",70],["fern-hole-in-one","Fern Hole in One",0,3,0,"🦌","🍃","🐺","forest",0],["crystal-clubhouse","Crystal Clubhouse",1,3,1,"🧚","💎","❄️","ice",0],["misty-chip-shot","Misty Chip Shot",2,3,2,"🦢","🌸","🐊","dawn",0],["tidal-putt","Tidal Putt",3,3,5,"🐳","🫧","⚓","sea",80],["neon-birdie","Neon Birdie",4,3,6,"🤖","💾","⚡","neon",50],["orbital-chip-shot","Orbital Chip Shot",0,3,1,"👾","🔋","🌑","space",0],["umbrella-putt","Umbrella Putt",1,3,2,"🐧","🍦","🌵","beach",0],["wind-up-birdie","Wind-Up Birdie",2,3,5,"🐵","🔑","🔨","toy",80],["picnic-green","Picnic Green",3,3,6,"🐻","🍓","🐜","meadow",50],["glacier-mini-golf","Glacier Mini Golf",4,3,0,"🦭","🐟","🧊","ice",0],["banner-fairway","Banner Fairway",0,3,2,"👸","👑","🗡️","castle",0],["foggy-nine-iron","Foggy Nine Iron",1,3,5,"🦡","🍐","🕸️","autumn",80],["downtown-tee-time","Downtown Tee Time",2,3,6,"🚕","💼","🚧","city",50],["starry-hole-in-one","Starry Hole in One",3,3,0,"🧑‍🚀","⭐","☄️","night",0],["sandy-clubhouse","Sandy Clubhouse",4,3,1,"🦀","🐚","🐦","beach",0],["marshmallow-tee-time","Marshmallow Tee Time",0,3,5,"🐰","🍩","🌶️","candy",80],["rover-hole-in-one","Rover Hole in One",1,3,6,"🚙","📡","🕳️","mars",50],["blizzard-clubhouse","Blizzard Clubhouse",2,3,0,"🐺","🍖","🌲","snow",0],["quantum-chip-shot","Quantum Chip Shot",3,3,1,"🐱","🔬","📦","lab",0],["maple-putt","Maple Putt",4,3,2,"🦊","🍁","🌵","autumn",0],["volcano-birdie","Volcano Birdie",0,3,6,"🦎","🔥","💧","lava",50],["dewdrop-green","Dewdrop Green",1,3,0,"🐞","🌷","🐸","dawn",0],["trench-mini-golf","Trench Mini Golf",2,3,1,"🦑","🔮","🪨","deep",0],["electric-fairway","Electric Fairway",3,3,2,"🐼","🍜","🔌","neon",0],["rusty-nine-iron","Rusty Nine Iron",4,3,5,"🤖","🔩","🌋","mars",80]];window.KIND="golf"</script>
+<script src="../core.js"></script>
+<script src="../puzzle.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mazes: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 mazes games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/maze/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Mazes: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 mazes games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/maze/">
+<meta property="og:image" content="https://ringovinc.com/games/arcade/img/hedge-wolf.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Mazes</h1>
+    <p>Swipe or use the arrow keys. You run until the next corner. Take all the prizes, then find the door. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../bubble/">Next: Bubble shooters</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#acorn-maze"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Maze</b><span>Classic. A quiet maze.</span></a>
+<a class="g" href="#polar-corridors"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Corridors</b><span>Lamp. It is dark in there.</span></a>
+<a class="g" href="#early-dead-ends"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Dead Ends</b><span>Two in a row. Someone is looking for you.</span></a>
+<a class="g" href="#anchor-catacomb"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Catacomb</b><span>Fast. The door stays shut until you find the key.</span></a>
+<a class="g" href="#backstreet-lost-and-found"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Lost and Found</b><span>One heart. Beat the clock.</span></a>
+<a class="g" href="#comet-winding-halls"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Winding Halls</b><span>Lamp. A quiet maze.</span></a>
+<a class="g" href="#seaside-wander"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Wander</b><span>Two in a row. It is dark in there.</span></a>
+<a class="g" href="#wooden-labyrinth"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Labyrinth</b><span>Fast. Someone is looking for you.</span></a>
+<a class="g" href="#sunny-way-out"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Way Out</b><span>One heart. The door stays shut until you find the key.</span></a>
+<a class="g" href="#sledge-passage"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Passage</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#dungeon-labyrinth"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Labyrinth</b><span>Two in a row. A quiet maze.</span></a>
+<a class="g" href="#cider-way-out"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Way Out</b><span>Fast. It is dark in there.</span></a>
+<a class="g" href="#rooftop-passage"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Passage</b><span>One heart. Someone is looking for you.</span></a>
+<a class="g" href="#lantern-maze"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Maze</b><span>Classic. The door stays shut until you find the key.</span></a>
+<a class="g" href="#submarine-corridors"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Corridors</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#toffee-dead-ends"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Dead Ends</b><span>Fast. A quiet maze.</span></a>
+<a class="g" href="#canyon-catacomb"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Catacomb</b><span>One heart. It is dark in there.</span></a>
+<a class="g" href="#snowy-lost-and-found"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Lost and Found</b><span>Classic. Someone is looking for you.</span></a>
+<a class="g" href="#bubbling-winding-halls"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Winding Halls</b><span>Lamp. The door stays shut until you find the key.</span></a>
+<a class="g" href="#firefly-wander"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Wander</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#ember-lost-and-found"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Lost and Found</b><span>One heart. A quiet maze.</span></a>
+<a class="g" href="#golden-winding-halls"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Winding Halls</b><span>Classic. It is dark in there.</span></a>
+<a class="g" href="#abyss-wander"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Wander</b><span>Lamp. Someone is looking for you.</span></a>
+<a class="g" href="#synth-labyrinth"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Labyrinth</b><span>Two in a row. The door stays shut until you find the key.</span></a>
+<a class="g" href="#galactic-way-out"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Way Out</b><span>Fast. Beat the clock.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#cactus-passage"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Passage</b><span>Classic. A quiet maze.</span></a>
+<a class="g" href="#marble-maze"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Maze</b><span>Lamp. It is dark in there.</span></a>
+<a class="g" href="#mossy-corridors"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Corridors</b><span>Two in a row. Someone is looking for you.</span></a>
+<a class="g" href="#icicle-dead-ends"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Dead Ends</b><span>Fast. The door stays shut until you find the key.</span></a>
+<a class="g" href="#turret-catacomb"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Catacomb</b><span>One heart. Beat the clock.</span></a>
+<a class="g" href="#lagoon-corridors"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Corridors</b><span>Lamp. A quiet maze.</span></a>
+<a class="g" href="#metro-dead-ends"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Dead Ends</b><span>Two in a row. It is dark in there.</span></a>
+<a class="g" href="#nebula-catacomb"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Catacomb</b><span>Fast. Someone is looking for you.</span></a>
+<a class="g" href="#surfing-lost-and-found"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Lost and Found</b><span>One heart. The door stays shut until you find the key.</span></a>
+<a class="g" href="#jellybean-winding-halls"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Winding Halls</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#daisy-wander"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Wander</b><span>Two in a row. A quiet maze.</span></a>
+<a class="g" href="#avalanche-labyrinth"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Labyrinth</b><span>Fast. It is dark in there.</span></a>
+<a class="g" href="#drawbridge-way-out"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Way Out</b><span>One heart. Someone is looking for you.</span></a>
+<a class="g" href="#amber-passage"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Passage</b><span>Classic. The door stays shut until you find the key.</span></a>
+<a class="g" href="#furnace-maze"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Maze</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#midnight-way-out"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Way Out</b><span>Fast. A quiet maze.</span></a>
+<a class="g" href="#kelp-passage"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Passage</b><span>One heart. It is dark in there.</span></a>
+<a class="g" href="#sugar-maze"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Maze</b><span>Classic. Someone is looking for you.</span></a>
+<a class="g" href="#red-dust-corridors"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Corridors</b><span>Lamp. The door stays shut until you find the key.</span></a>
+<a class="g" href="#sandstorm-dead-ends"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Dead Ends</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#gadget-catacomb"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Catacomb</b><span>One heart. A quiet maze.</span></a>
+<a class="g" href="#pinewood-lost-and-found"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Lost and Found</b><span>Classic. It is dark in there.</span></a>
+<a class="g" href="#magma-winding-halls"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Winding Halls</b><span>Lamp. Someone is looking for you.</span></a>
+<a class="g" href="#sunrise-wander"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Wander</b><span>Two in a row. The door stays shut until you find the key.</span></a>
+<a class="g" href="#seahorse-labyrinth"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Labyrinth</b><span>Fast. Beat the clock.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#laser-winding-halls"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Winding Halls</b><span>Classic. A quiet maze.</span></a>
+<a class="g" href="#cosmic-wander"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Wander</b><span>Lamp. It is dark in there.</span></a>
+<a class="g" href="#dune-labyrinth"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Labyrinth</b><span>Two in a row. Someone is looking for you.</span></a>
+<a class="g" href="#cardboard-way-out"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Way Out</b><span>Fast. The door stays shut until you find the key.</span></a>
+<a class="g" href="#windmill-passage"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Passage</b><span>One heart. Beat the clock.</span></a>
+<a class="g" href="#frosty-maze"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Maze</b><span>Lamp. A quiet maze.</span></a>
+<a class="g" href="#torchlit-corridors"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Corridors</b><span>Two in a row. It is dark in there.</span></a>
+<a class="g" href="#coral-dead-ends"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Dead Ends</b><span>Fast. Someone is looking for you.</span></a>
+<a class="g" href="#skyline-catacomb"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Catacomb</b><span>One heart. The door stays shut until you find the key.</span></a>
+<a class="g" href="#sleepy-lost-and-found"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Lost and Found</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#palm-dead-ends"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Dead Ends</b><span>Two in a row. A quiet maze.</span></a>
+<a class="g" href="#syrup-catacomb"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Catacomb</b><span>Fast. It is dark in there.</span></a>
+<a class="g" href="#clover-lost-and-found"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Lost and Found</b><span>One heart. Someone is looking for you.</span></a>
+<a class="g" href="#alpine-winding-halls"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Winding Halls</b><span>Classic. The door stays shut until you find the key.</span></a>
+<a class="g" href="#robot-wander"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Wander</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#harvest-labyrinth"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Labyrinth</b><span>Fast. A quiet maze.</span></a>
+<a class="g" href="#ashen-way-out"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Way Out</b><span>One heart. It is dark in there.</span></a>
+<a class="g" href="#moonlit-passage"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Passage</b><span>Classic. Someone is looking for you.</span></a>
+<a class="g" href="#sunken-maze"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Maze</b><span>Lamp. The door stays shut until you find the key.</span></a>
+<a class="g" href="#midtown-corridors"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Corridors</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#crater-passage"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Passage</b><span>One heart. A quiet maze.</span></a>
+<a class="g" href="#mirage-maze"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Maze</b><span>Classic. It is dark in there.</span></a>
+<a class="g" href="#static-corridors"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Corridors</b><span>Lamp. Someone is looking for you.</span></a>
+<a class="g" href="#fern-dead-ends"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Dead Ends</b><span>Two in a row. The door stays shut until you find the key.</span></a>
+<a class="g" href="#crystal-catacomb"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Catacomb</b><span>Fast. Beat the clock.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#misty-lost-and-found"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Lost and Found</b><span>Classic. A quiet maze.</span></a>
+<a class="g" href="#tidal-winding-halls"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Winding Halls</b><span>Lamp. It is dark in there.</span></a>
+<a class="g" href="#neon-wander"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Wander</b><span>Two in a row. Someone is looking for you.</span></a>
+<a class="g" href="#orbital-labyrinth"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Labyrinth</b><span>Fast. The door stays shut until you find the key.</span></a>
+<a class="g" href="#umbrella-way-out"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Way Out</b><span>One heart. Beat the clock.</span></a>
+<a class="g" href="#wind-up-wander"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Wander</b><span>Lamp. A quiet maze.</span></a>
+<a class="g" href="#picnic-labyrinth"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Labyrinth</b><span>Two in a row. It is dark in there.</span></a>
+<a class="g" href="#glacier-way-out"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Way Out</b><span>Fast. Someone is looking for you.</span></a>
+<a class="g" href="#banner-passage"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Passage</b><span>One heart. The door stays shut until you find the key.</span></a>
+<a class="g" href="#foggy-maze"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Maze</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#downtown-corridors"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Corridors</b><span>Two in a row. A quiet maze.</span></a>
+<a class="g" href="#starry-dead-ends"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Dead Ends</b><span>Fast. It is dark in there.</span></a>
+<a class="g" href="#sandy-catacomb"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Catacomb</b><span>One heart. Someone is looking for you.</span></a>
+<a class="g" href="#marshmallow-lost-and-found"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Lost and Found</b><span>Classic. The door stays shut until you find the key.</span></a>
+<a class="g" href="#rover-winding-halls"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Winding Halls</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#blizzard-catacomb"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Catacomb</b><span>Fast. A quiet maze.</span></a>
+<a class="g" href="#quantum-lost-and-found"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Lost and Found</b><span>One heart. It is dark in there.</span></a>
+<a class="g" href="#maple-winding-halls"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Winding Halls</b><span>Classic. Someone is looking for you.</span></a>
+<a class="g" href="#volcano-wander"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Wander</b><span>Lamp. The door stays shut until you find the key.</span></a>
+<a class="g" href="#dewdrop-labyrinth"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Labyrinth</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#trench-way-out"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Way Out</b><span>One heart. A quiet maze.</span></a>
+<a class="g" href="#electric-passage"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Passage</b><span>Classic. It is dark in there.</span></a>
+<a class="g" href="#rusty-maze"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Maze</b><span>Lamp. Someone is looking for you.</span></a>
+<a class="g" href="#oasis-corridors"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Corridors</b><span>Two in a row. The door stays shut until you find the key.</span></a>
+<a class="g" href="#button-dead-ends"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Dead Ends</b><span>Fast. Beat the clock.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../bubble/">Next: Bubble shooters</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Mazes</a>
+<div id="game"></div>
+<script>window.GAMES=[["acorn-maze","Acorn Maze",0,0,0,"🐿️","🌰","🦅","forest",0],["polar-corridors","Polar Corridors",1,0,1,"🦌","🫐","🐺","ice",0],["early-dead-ends","Early Dead Ends",2,0,2,"🐓","🌽","🦊","dawn",0],["anchor-catacomb","Anchor Catacomb",3,0,3,"🧜","🐚","🦑","sea",0],["backstreet-lost-and-found","Backstreet Lost and Found",4,0,4,"🦝","🍕","👮","city",0],["comet-winding-halls","Comet Winding Halls",0,0,1,"🛸","🌟","🛰️","space",0],["seaside-wander","Seaside Wander",1,0,2,"🐢","🍉","🪨","beach",0],["wooden-labyrinth","Wooden Labyrinth",2,0,3,"🧸","🎈","📌","toy",0],["sunny-way-out","Sunny Way Out",3,0,4,"🐮","🌻","🐍","meadow",0],["sledge-passage","Sledge Passage",4,0,0,"🐕","🦴","🌲","snow",0],["dungeon-labyrinth","Dungeon Labyrinth",0,0,2,"🧝","🗝️","🕷️","castle",0],["cider-way-out","Cider Way Out",1,0,3,"🐗","🍎","🐛","autumn",0],["rooftop-passage","Rooftop Passage",2,0,4,"🐱","🐟","🐕","city",0],["lantern-maze","Lantern Maze",3,0,0,"🧙","🕯️","👻","night",0],["submarine-corridors","Submarine Corridors",4,0,1,"🐋","💡","💣","deep",0],["toffee-dead-ends","Toffee Dead Ends",0,0,3,"🐻","🍭","🥦","candy",0],["canyon-catacomb","Canyon Catacomb",1,0,4,"🦎","💎","🦂","mars",0],["snowy-lost-and-found","Snowy Lost and Found",2,0,0,"🐧","🐟","⛄","snow",0],["bubbling-winding-halls","Bubbling Winding Halls",3,0,1,"🐹","🧪","☣️","lab",0],["firefly-wander","Firefly Wander",4,0,2,"🦝","🍇","🦉","forest",0],["ember-lost-and-found","Ember Lost and Found",0,0,4,"🦖","🥚","🌋","lava",0],["golden-winding-halls","Golden Winding Halls",1,0,0,"🦁","🥇","🐝","dawn",0],["abyss-wander","Abyss Wander",2,0,1,"🐙","💎","🦈","deep",0],["synth-labyrinth","Synth Labyrinth",3,0,2,"🕶️","🎵","🔇","neon",0],["galactic-way-out","Galactic Way Out",4,0,3,"👽","🌙","🪨","space",0],["cactus-passage","Cactus Passage",0,1,0,"🦎","🌺","🐍","desert",0],["marble-maze","Marble Maze",1,1,1,"🤡","🔵","🪨","toy",0],["mossy-corridors","Mossy Corridors",2,1,2,"🦔","🍄","🦡","forest",0],["icicle-dead-ends","Icicle Dead Ends",3,1,3,"🐧","💠","🪨","ice",0],["turret-catacomb","Turret Catacomb",4,1,4,"🐲","🪙","🏹","castle",0],["lagoon-corridors","Lagoon Corridors",0,1,1,"🐬","🐟","🪼","sea",0],["metro-dead-ends","Metro Dead Ends",1,1,2,"🐭","🧀","🐈","city",0],["nebula-catacomb","Nebula Catacomb",2,1,3,"🚀","🪐","☄️","space",0],["surfing-lost-and-found","Surfing Lost and Found",3,1,4,"🏄","🍍","🦈","beach",0],["jellybean-winding-halls","Jellybean Winding Halls",4,1,0,"🐹","🍫","🍋","candy",0],["daisy-wander","Daisy Wander",0,1,2,"🐝","🌼","🕷️","meadow",0],["avalanche-labyrinth","Avalanche Labyrinth",1,1,3,"🦣","🌿","🏔️","snow",0],["drawbridge-way-out","Drawbridge Way Out",2,1,4,"🐴","🛡️","🐉","castle",0],["amber-passage","Amber Passage",3,1,0,"🐿️","🌰","🦝","autumn",0],["furnace-maze","Furnace Maze",4,1,1,"🐉","💰","🛡️","lava",0],["midnight-way-out","Midnight Way Out",0,1,3,"🐈‍⬛","🐟","🐕","night",0],["kelp-passage","Kelp Passage",1,1,4,"🦀","🐚","🐡","deep",0],["sugar-maze","Sugar Maze",2,1,0,"🦄","🍬","🧅","candy",0],["red-dust-corridors","Red Dust Corridors",3,1,1,"👽","🥔","☄️","mars",0],["sandstorm-dead-ends","Sandstorm Dead Ends",4,1,2,"🐎","💧","🪨","desert",0],["gadget-catacomb","Gadget Catacomb",0,1,4,"🤖","⚙️","🧲","lab",0],["pinewood-lost-and-found","Pinewood Lost and Found",1,1,0,"🐻","🍯","🐝","forest",0],["magma-winding-halls","Magma Winding Halls",2,1,1,"🐲","🍗","🧊","lava",0],["sunrise-wander","Sunrise Wander",3,1,2,"🦩","🦐","🐆","dawn",0],["seahorse-labyrinth","Seahorse Labyrinth",4,1,3,"🐡","🌟","🦞","sea",0],["laser-winding-halls","Laser Winding Halls",0,2,0,"🦾","🔋","💣","neon",0],["cosmic-wander","Cosmic Wander",1,2,1,"🤖","💠","💥","space",0],["dune-labyrinth","Dune Labyrinth",2,2,2,"🐪","🌴","🦂","desert",0],["cardboard-way-out","Cardboard Way Out",3,2,3,"🐥","🎁","✂️","toy",0],["windmill-passage","Windmill Passage",4,2,4,"🐑","🌾","🐺","meadow",0],["frosty-maze","Frosty Maze",0,2,1,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-corridors","Torchlit Corridors",1,2,2,"🧛","🍷","🧄","castle",0],["coral-dead-ends","Coral Dead Ends",2,2,3,"🐠","🦐","🦈","sea",0],["skyline-catacomb","Skyline Catacomb",3,2,4,"🦸","🌟","⚡","city",0],["sleepy-lost-and-found","Sleepy Lost and Found",4,2,0,"🐨","🌿","🔔","night",0],["palm-dead-ends","Palm Dead Ends",0,2,2,"🦜","🥥","🦂","beach",0],["syrup-catacomb","Syrup Catacomb",1,2,3,"🐝","🧁","🧂","candy",0],["clover-lost-and-found","Clover Lost and Found",2,2,4,"🐰","🥕","🦊","meadow",0],["alpine-winding-halls","Alpine Winding Halls",3,2,0,"🐐","🧀","🪨","snow",0],["robot-wander","Robot Wander",4,2,1,"🦿","🔧","💧","lab",0],["harvest-labyrinth","Harvest Labyrinth",0,2,3,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-way-out","Ashen Way Out",1,2,4,"😈","🌶️","🪨","lava",0],["moonlit-passage","Moonlit Passage",2,2,0,"🦉","🐭","🦇","night",0],["sunken-maze","Sunken Maze",3,2,1,"🤿","🏺","🪼","deep",0],["midtown-corridors","Midtown Corridors",4,2,2,"🛵","🍣","🚧","neon",0],["crater-passage","Crater Passage",0,2,4,"🧑‍🚀","🧊","🪨","mars",0],["mirage-maze","Mirage Maze",1,2,0,"🧞","🏺","🌪️","desert",0],["static-corridors","Static Corridors",2,2,1,"🧑‍🔬","💡","⚡","lab",0],["fern-dead-ends","Fern Dead Ends",3,2,2,"🦌","🍃","🐺","forest",0],["crystal-catacomb","Crystal Catacomb",4,2,3,"🧚","💎","❄️","ice",0],["misty-lost-and-found","Misty Lost and Found",0,3,0,"🦢","🌸","🐊","dawn",0],["tidal-winding-halls","Tidal Winding Halls",1,3,1,"🐳","🫧","⚓","sea",0],["neon-wander","Neon Wander",2,3,2,"🤖","💾","⚡","neon",0],["orbital-labyrinth","Orbital Labyrinth",3,3,3,"👾","🔋","🌑","space",0],["umbrella-way-out","Umbrella Way Out",4,3,4,"🐧","🍦","🌵","beach",0],["wind-up-wander","Wind-Up Wander",0,3,1,"🐵","🔑","🔨","toy",0],["picnic-labyrinth","Picnic Labyrinth",1,3,2,"🐻","🍓","🐜","meadow",0],["glacier-way-out","Glacier Way Out",2,3,3,"🦭","🐟","🧊","ice",0],["banner-passage","Banner Passage",3,3,4,"👸","👑","🗡️","castle",0],["foggy-maze","Foggy Maze",4,3,0,"🦡","🍐","🕸️","autumn",0],["downtown-corridors","Downtown Corridors",0,3,2,"🚕","💼","🚧","city",0],["starry-dead-ends","Starry Dead Ends",1,3,3,"🧑‍🚀","⭐","☄️","night",0],["sandy-catacomb","Sandy Catacomb",2,3,4,"🦀","🐚","🐦","beach",0],["marshmallow-lost-and-found","Marshmallow Lost and Found",3,3,0,"🐰","🍩","🌶️","candy",0],["rover-winding-halls","Rover Winding Halls",4,3,1,"🚙","📡","🕳️","mars",0],["blizzard-catacomb","Blizzard Catacomb",0,3,3,"🐺","🍖","🌲","snow",0],["quantum-lost-and-found","Quantum Lost and Found",1,3,4,"🐱","🔬","📦","lab",0],["maple-winding-halls","Maple Winding Halls",2,3,0,"🦊","🍁","🌵","autumn",0],["volcano-wander","Volcano Wander",3,3,1,"🦎","🔥","💧","lava",0],["dewdrop-labyrinth","Dewdrop Labyrinth",4,3,2,"🐞","🌷","🐸","dawn",0],["trench-way-out","Trench Way Out",0,3,4,"🦑","🔮","🪨","deep",0],["electric-passage","Electric Passage",1,3,0,"🐼","🍜","🔌","neon",0],["rusty-maze","Rusty Maze",2,3,1,"🤖","🔩","🌋","mars",0],["oasis-corridors","Oasis Corridors",3,3,2,"🦁","🍈","🌵","desert",0],["button-dead-ends","Button Dead Ends",4,3,3,"🐘","🧩","🪡","toy",0]];window.KIND="maze"</script>
+<script src="../core.js"></script>
+<script src="../puzzle.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

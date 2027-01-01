@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Word builders: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 word builders games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/word/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Word builders: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 word builders games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/word/">
+<meta property="og:image" content="https://ringovinc.com/apps/img/first-letter-first.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Word builders</h1>
+    <p>Tap the letters in the right order to build the word. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../sum/">Next: Add it up</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#synth-words"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Words</b><span>Classic. The picture shows the word.</span></a>
+<a class="g" href="#galactic-alphabet"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Alphabet</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#cactus-dictionary"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Dictionary</b><span>Two in a row. The first letter is given, without a picture.</span></a>
+<a class="g" href="#marble-spelling-bee"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Spelling Bee</b><span>Fast. One letter too many is hiding in there.</span></a>
+<a class="g" href="#mossy-letters"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Letters</b><span>One heart. The letters change places now and then.</span></a>
+<a class="g" href="#icicle-anagram"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Anagram</b><span>Lamp. The picture shows the word.</span></a>
+<a class="g" href="#turret-vocabulary"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Vocabulary</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#lagoon-spelling"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Spelling</b><span>Fast. The first letter is given, without a picture.</span></a>
+<a class="g" href="#metro-word-workshop"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Word Workshop</b><span>One heart. One letter too many is hiding in there.</span></a>
+<a class="g" href="#nebula-typesetter"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Typesetter</b><span>Classic. The letters change places now and then.</span></a>
+<a class="g" href="#surfing-spelling"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Spelling</b><span>Two in a row. The picture shows the word.</span></a>
+<a class="g" href="#jellybean-word-workshop"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Word Workshop</b><span>Fast. Beat the clock.</span></a>
+<a class="g" href="#daisy-typesetter"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Typesetter</b><span>One heart. The first letter is given, without a picture.</span></a>
+<a class="g" href="#avalanche-words"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Words</b><span>Classic. One letter too many is hiding in there.</span></a>
+<a class="g" href="#drawbridge-alphabet"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Alphabet</b><span>Lamp. The letters change places now and then.</span></a>
+<a class="g" href="#amber-dictionary"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Dictionary</b><span>Fast. The picture shows the word.</span></a>
+<a class="g" href="#furnace-spelling-bee"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Spelling Bee</b><span>One heart. Beat the clock.</span></a>
+<a class="g" href="#midnight-letters"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Letters</b><span>Classic. The first letter is given, without a picture.</span></a>
+<a class="g" href="#kelp-anagram"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Anagram</b><span>Lamp. One letter too many is hiding in there.</span></a>
+<a class="g" href="#sugar-vocabulary"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Vocabulary</b><span>Two in a row. The letters change places now and then.</span></a>
+<a class="g" href="#red-dust-letters"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Letters</b><span>One heart. The picture shows the word.</span></a>
+<a class="g" href="#sandstorm-anagram"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Anagram</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#gadget-vocabulary"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Vocabulary</b><span>Lamp. The first letter is given, without a picture.</span></a>
+<a class="g" href="#pinewood-spelling"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Spelling</b><span>Two in a row. One letter too many is hiding in there.</span></a>
+<a class="g" href="#magma-word-workshop"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Word Workshop</b><span>Fast. The letters change places now and then.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#sunrise-typesetter"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Typesetter</b><span>Classic. The picture shows the word.</span></a>
+<a class="g" href="#seahorse-words"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Words</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#laser-alphabet"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Alphabet</b><span>Two in a row. The first letter is given, without a picture.</span></a>
+<a class="g" href="#cosmic-dictionary"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Dictionary</b><span>Fast. One letter too many is hiding in there.</span></a>
+<a class="g" href="#dune-spelling-bee"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Spelling Bee</b><span>One heart. The letters change places now and then.</span></a>
+<a class="g" href="#cardboard-alphabet"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Alphabet</b><span>Lamp. The picture shows the word.</span></a>
+<a class="g" href="#windmill-dictionary"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Dictionary</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#frosty-spelling-bee"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Spelling Bee</b><span>Fast. The first letter is given, without a picture.</span></a>
+<a class="g" href="#torchlit-letters"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Letters</b><span>One heart. One letter too many is hiding in there.</span></a>
+<a class="g" href="#coral-anagram"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Anagram</b><span>Classic. The letters change places now and then.</span></a>
+<a class="g" href="#skyline-vocabulary"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Vocabulary</b><span>Two in a row. The picture shows the word.</span></a>
+<a class="g" href="#sleepy-spelling"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Spelling</b><span>Fast. Beat the clock.</span></a>
+<a class="g" href="#palm-word-workshop"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Word Workshop</b><span>One heart. The first letter is given, without a picture.</span></a>
+<a class="g" href="#syrup-typesetter"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Typesetter</b><span>Classic. One letter too many is hiding in there.</span></a>
+<a class="g" href="#clover-words"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Words</b><span>Lamp. The letters change places now and then.</span></a>
+<a class="g" href="#alpine-word-workshop"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Word Workshop</b><span>Fast. The picture shows the word.</span></a>
+<a class="g" href="#robot-typesetter"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Typesetter</b><span>One heart. Beat the clock.</span></a>
+<a class="g" href="#harvest-words"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Words</b><span>Classic. The first letter is given, without a picture.</span></a>
+<a class="g" href="#ashen-alphabet"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Alphabet</b><span>Lamp. One letter too many is hiding in there.</span></a>
+<a class="g" href="#moonlit-dictionary"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Dictionary</b><span>Two in a row. The letters change places now and then.</span></a>
+<a class="g" href="#sunken-spelling-bee"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Spelling Bee</b><span>One heart. The picture shows the word.</span></a>
+<a class="g" href="#midtown-letters"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Letters</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#crater-anagram"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Anagram</b><span>Lamp. The first letter is given, without a picture.</span></a>
+<a class="g" href="#mirage-vocabulary"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Vocabulary</b><span>Two in a row. One letter too many is hiding in there.</span></a>
+<a class="g" href="#static-spelling"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Spelling</b><span>Fast. The letters change places now and then.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#fern-anagram"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Anagram</b><span>Classic. The picture shows the word.</span></a>
+<a class="g" href="#crystal-vocabulary"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Vocabulary</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#misty-spelling"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Spelling</b><span>Two in a row. The first letter is given, without a picture.</span></a>
+<a class="g" href="#tidal-word-workshop"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Word Workshop</b><span>Fast. One letter too many is hiding in there.</span></a>
+<a class="g" href="#neon-typesetter"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Typesetter</b><span>One heart. The letters change places now and then.</span></a>
+<a class="g" href="#orbital-words"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Words</b><span>Lamp. The picture shows the word.</span></a>
+<a class="g" href="#umbrella-alphabet"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Alphabet</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#wind-up-dictionary"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Dictionary</b><span>Fast. The first letter is given, without a picture.</span></a>
+<a class="g" href="#picnic-spelling-bee"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Spelling Bee</b><span>One heart. One letter too many is hiding in there.</span></a>
+<a class="g" href="#glacier-letters"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Letters</b><span>Classic. The letters change places now and then.</span></a>
+<a class="g" href="#banner-dictionary"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Dictionary</b><span>Two in a row. The picture shows the word.</span></a>
+<a class="g" href="#foggy-spelling-bee"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Spelling Bee</b><span>Fast. Beat the clock.</span></a>
+<a class="g" href="#downtown-letters"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Letters</b><span>One heart. The first letter is given, without a picture.</span></a>
+<a class="g" href="#starry-anagram"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Anagram</b><span>Classic. One letter too many is hiding in there.</span></a>
+<a class="g" href="#sandy-vocabulary"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Vocabulary</b><span>Lamp. The letters change places now and then.</span></a>
+<a class="g" href="#marshmallow-spelling"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Spelling</b><span>Fast. The picture shows the word.</span></a>
+<a class="g" href="#rover-word-workshop"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Word Workshop</b><span>One heart. Beat the clock.</span></a>
+<a class="g" href="#blizzard-typesetter"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Typesetter</b><span>Classic. The first letter is given, without a picture.</span></a>
+<a class="g" href="#quantum-words"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Words</b><span>Lamp. One letter too many is hiding in there.</span></a>
+<a class="g" href="#maple-alphabet"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Alphabet</b><span>Two in a row. The letters change places now and then.</span></a>
+<a class="g" href="#volcano-typesetter"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Typesetter</b><span>One heart. The picture shows the word.</span></a>
+<a class="g" href="#dewdrop-words"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Words</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#trench-alphabet"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Alphabet</b><span>Lamp. The first letter is given, without a picture.</span></a>
+<a class="g" href="#electric-dictionary"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Dictionary</b><span>Two in a row. One letter too many is hiding in there.</span></a>
+<a class="g" href="#rusty-spelling-bee"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Spelling Bee</b><span>Fast. The letters change places now and then.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#oasis-letters"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Letters</b><span>Classic. The picture shows the word.</span></a>
+<a class="g" href="#button-anagram"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Anagram</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#acorn-vocabulary"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Vocabulary</b><span>Two in a row. The first letter is given, without a picture.</span></a>
+<a class="g" href="#polar-spelling"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Spelling</b><span>Fast. One letter too many is hiding in there.</span></a>
+<a class="g" href="#early-word-workshop"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Word Workshop</b><span>One heart. The letters change places now and then.</span></a>
+<a class="g" href="#anchor-vocabulary"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Vocabulary</b><span>Lamp. The picture shows the word.</span></a>
+<a class="g" href="#backstreet-spelling"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Spelling</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#comet-word-workshop"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Word Workshop</b><span>Fast. The first letter is given, without a picture.</span></a>
+<a class="g" href="#seaside-typesetter"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Typesetter</b><span>One heart. One letter too many is hiding in there.</span></a>
+<a class="g" href="#wooden-words"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Words</b><span>Classic. The letters change places now and then.</span></a>
+<a class="g" href="#sunny-alphabet"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Alphabet</b><span>Two in a row. The picture shows the word.</span></a>
+<a class="g" href="#sledge-dictionary"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Dictionary</b><span>Fast. Beat the clock.</span></a>
+<a class="g" href="#dungeon-spelling-bee"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Spelling Bee</b><span>One heart. The first letter is given, without a picture.</span></a>
+<a class="g" href="#cider-letters"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Letters</b><span>Classic. One letter too many is hiding in there.</span></a>
+<a class="g" href="#rooftop-anagram"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Anagram</b><span>Lamp. The letters change places now and then.</span></a>
+<a class="g" href="#lantern-spelling-bee"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Spelling Bee</b><span>Fast. The picture shows the word.</span></a>
+<a class="g" href="#submarine-letters"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Letters</b><span>One heart. Beat the clock.</span></a>
+<a class="g" href="#toffee-anagram"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Anagram</b><span>Classic. The first letter is given, without a picture.</span></a>
+<a class="g" href="#canyon-vocabulary"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Vocabulary</b><span>Lamp. One letter too many is hiding in there.</span></a>
+<a class="g" href="#snowy-spelling"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Spelling</b><span>Two in a row. The letters change places now and then.</span></a>
+<a class="g" href="#bubbling-word-workshop"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Word Workshop</b><span>One heart. The picture shows the word.</span></a>
+<a class="g" href="#firefly-typesetter"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Typesetter</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#ember-words"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Words</b><span>Lamp. The first letter is given, without a picture.</span></a>
+<a class="g" href="#golden-alphabet"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Alphabet</b><span>Two in a row. One letter too many is hiding in there.</span></a>
+<a class="g" href="#abyss-dictionary"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Dictionary</b><span>Fast. The letters change places now and then.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../sum/">Next: Add it up</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Word builders</a>
+<div id="game"></div>
+<script>window.GAMES=[["synth-words","Synth Words",0,0,0,"🕶️","🎵","🔇","neon",0],["galactic-alphabet","Galactic Alphabet",1,0,1,"👽","🌙","🪨","space",0],["cactus-dictionary","Cactus Dictionary",2,0,2,"🦎","🌺","🐍","desert",0],["marble-spelling-bee","Marble Spelling Bee",3,0,3,"🤡","🔵","🪨","toy",0],["mossy-letters","Mossy Letters",4,0,4,"🦔","🍄","🦡","forest",0],["icicle-anagram","Icicle Anagram",0,0,1,"🐧","💠","🪨","ice",0],["turret-vocabulary","Turret Vocabulary",1,0,2,"🐲","🪙","🏹","castle",0],["lagoon-spelling","Lagoon Spelling",2,0,3,"🐬","🐟","🪼","sea",0],["metro-word-workshop","Metro Word Workshop",3,0,4,"🐭","🧀","🐈","city",0],["nebula-typesetter","Nebula Typesetter",4,0,0,"🚀","🪐","☄️","space",0],["surfing-spelling","Surfing Spelling",0,0,2,"🏄","🍍","🦈","beach",0],["jellybean-word-workshop","Jellybean Word Workshop",1,0,3,"🐹","🍫","🍋","candy",0],["daisy-typesetter","Daisy Typesetter",2,0,4,"🐝","🌼","🕷️","meadow",0],["avalanche-words","Avalanche Words",3,0,0,"🦣","🌿","🏔️","snow",0],["drawbridge-alphabet","Drawbridge Alphabet",4,0,1,"🐴","🛡️","🐉","castle",0],["amber-dictionary","Amber Dictionary",0,0,3,"🐿️","🌰","🦝","autumn",0],["furnace-spelling-bee","Furnace Spelling Bee",1,0,4,"🐉","💰","🛡️","lava",0],["midnight-letters","Midnight Letters",2,0,0,"🐈‍⬛","🐟","🐕","night",0],["kelp-anagram","Kelp Anagram",3,0,1,"🦀","🐚","🐡","deep",0],["sugar-vocabulary","Sugar Vocabulary",4,0,2,"🦄","🍬","🧅","candy",0],["red-dust-letters","Red Dust Letters",0,0,4,"👽","🥔","☄️","mars",0],["sandstorm-anagram","Sandstorm Anagram",1,0,0,"🐎","💧","🪨","desert",0],["gadget-vocabulary","Gadget Vocabulary",2,0,1,"🤖","⚙️","🧲","lab",0],["pinewood-spelling","Pinewood Spelling",3,0,2,"🐻","🍯","🐝","forest",0],["magma-word-workshop","Magma Word Workshop",4,0,3,"🐲","🍗","🧊","lava",0],["sunrise-typesetter","Sunrise Typesetter",0,1,0,"🦩","🦐","🐆","dawn",0],["seahorse-words","Seahorse Words",1,1,1,"🐡","🌟","🦞","sea",0],["laser-alphabet","Laser Alphabet",2,1,2,"🦾","🔋","💣","neon",0],["cosmic-dictionary","Cosmic Dictionary",3,1,3,"🤖","💠","💥","space",0],["dune-spelling-bee","Dune Spelling Bee",4,1,4,"🐪","🌴","🦂","desert",0],["cardboard-alphabet","Cardboard Alphabet",0,1,1,"🐥","🎁","✂️","toy",0],["windmill-dictionary","Windmill Dictionary",1,1,2,"🐑","🌾","🐺","meadow",0],["frosty-spelling-bee","Frosty Spelling Bee",2,1,3,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-letters","Torchlit Letters",3,1,4,"🧛","🍷","🧄","castle",0],["coral-anagram","Coral Anagram",4,1,0,"🐠","🦐","🦈","sea",0],["skyline-vocabulary","Skyline Vocabulary",0,1,2,"🦸","🌟","⚡","city",0],["sleepy-spelling","Sleepy Spelling",1,1,3,"🐨","🌿","🔔","night",0],["palm-word-workshop","Palm Word Workshop",2,1,4,"🦜","🥥","🦂","beach",0],["syrup-typesetter","Syrup Typesetter",3,1,0,"🐝","🧁","🧂","candy",0],["clover-words","Clover Words",4,1,1,"🐰","🥕","🦊","meadow",0],["alpine-word-workshop","Alpine Word Workshop",0,1,3,"🐐","🧀","🪨","snow",0],["robot-typesetter","Robot Typesetter",1,1,4,"🦿","🔧","💧","lab",0],["harvest-words","Harvest Words",2,1,0,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-alphabet","Ashen Alphabet",3,1,1,"😈","🌶️","🪨","lava",0],["moonlit-dictionary","Moonlit Dictionary",4,1,2,"🦉","🐭","🦇","night",0],["sunken-spelling-bee","Sunken Spelling Bee",0,1,4,"🤿","🏺","🪼","deep",0],["midtown-letters","Midtown Letters",1,1,0,"🛵","🍣","🚧","neon",0],["crater-anagram","Crater Anagram",2,1,1,"🧑‍🚀","🧊","🪨","mars",0],["mirage-vocabulary","Mirage Vocabulary",3,1,2,"🧞","🏺","🌪️","desert",0],["static-spelling","Static Spelling",4,1,3,"🧑‍🔬","💡","⚡","lab",0],["fern-anagram","Fern Anagram",0,2,0,"🦌","🍃","🐺","forest",0],["crystal-vocabulary","Crystal Vocabulary",1,2,1,"🧚","💎","❄️","ice",0],["misty-spelling","Misty Spelling",2,2,2,"🦢","🌸","🐊","dawn",0],["tidal-word-workshop","Tidal Word Workshop",3,2,3,"🐳","🫧","⚓","sea",0],["neon-typesetter","Neon Typesetter",4,2,4,"🤖","💾","⚡","neon",0],["orbital-words","Orbital Words",0,2,1,"👾","🔋","🌑","space",0],["umbrella-alphabet","Umbrella Alphabet",1,2,2,"🐧","🍦","🌵","beach",0],["wind-up-dictionary","Wind-Up Dictionary",2,2,3,"🐵","🔑","🔨","toy",0],["picnic-spelling-bee","Picnic Spelling Bee",3,2,4,"🐻","🍓","🐜","meadow",0],["glacier-letters","Glacier Letters",4,2,0,"🦭","🐟","🧊","ice",0],["banner-dictionary","Banner Dictionary",0,2,2,"👸","👑","🗡️","castle",0],["foggy-spelling-bee","Foggy Spelling Bee",1,2,3,"🦡","🍐","🕸️","autumn",0],["downtown-letters","Downtown Letters",2,2,4,"🚕","💼","🚧","city",0],["starry-anagram","Starry Anagram",3,2,0,"🧑‍🚀","⭐","☄️","night",0],["sandy-vocabulary","Sandy Vocabulary",4,2,1,"🦀","🐚","🐦","beach",0],["marshmallow-spelling","Marshmallow Spelling",0,2,3,"🐰","🍩","🌶️","candy",0],["rover-word-workshop","Rover Word Workshop",1,2,4,"🚙","📡","🕳️","mars",0],["blizzard-typesetter","Blizzard Typesetter",2,2,0,"🐺","🍖","🌲","snow",0],["quantum-words","Quantum Words",3,2,1,"🐱","🔬","📦","lab",0],["maple-alphabet","Maple Alphabet",4,2,2,"🦊","🍁","🌵","autumn",0],["volcano-typesetter","Volcano Typesetter",0,2,4,"🦎","🔥","💧","lava",0],["dewdrop-words","Dewdrop Words",1,2,0,"🐞","🌷","🐸","dawn",0],["trench-alphabet","Trench Alphabet",2,2,1,"🦑","🔮","🪨","deep",0],["electric-dictionary","Electric Dictionary",3,2,2,"🐼","🍜","🔌","neon",0],["rusty-spelling-bee","Rusty Spelling Bee",4,2,3,"🤖","🔩","🌋","mars",0],["oasis-letters","Oasis Letters",0,3,0,"🦁","🍈","🌵","desert",0],["button-anagram","Button Anagram",1,3,1,"🐘","🧩","🪡","toy",0],["acorn-vocabulary","Acorn Vocabulary",2,3,2,"🐿️","🌰","🦅","forest",0],["polar-spelling","Polar Spelling",3,3,3,"🦌","🫐","🐺","ice",0],["early-word-workshop","Early Word Workshop",4,3,4,"🐓","🌽","🦊","dawn",0],["anchor-vocabulary","Anchor Vocabulary",0,3,1,"🧜","🐚","🦑","sea",0],["backstreet-spelling","Backstreet Spelling",1,3,2,"🦝","🍕","👮","city",0],["comet-word-workshop","Comet Word Workshop",2,3,3,"🛸","🌟","🛰️","space",0],["seaside-typesetter","Seaside Typesetter",3,3,4,"🐢","🍉","🪨","beach",0],["wooden-words","Wooden Words",4,3,0,"🧸","🎈","📌","toy",0],["sunny-alphabet","Sunny Alphabet",0,3,2,"🐮","🌻","🐍","meadow",0],["sledge-dictionary","Sledge Dictionary",1,3,3,"🐕","🦴","🌲","snow",0],["dungeon-spelling-bee","Dungeon Spelling Bee",2,3,4,"🧝","🗝️","🕷️","castle",0],["cider-letters","Cider Letters",3,3,0,"🐗","🍎","🐛","autumn",0],["rooftop-anagram","Rooftop Anagram",4,3,1,"🐱","🐟","🐕","city",0],["lantern-spelling-bee","Lantern Spelling Bee",0,3,3,"🧙","🕯️","👻","night",0],["submarine-letters","Submarine Letters",1,3,4,"🐋","💡","💣","deep",0],["toffee-anagram","Toffee Anagram",2,3,0,"🐻","🍭","🥦","candy",0],["canyon-vocabulary","Canyon Vocabulary",3,3,1,"🦎","💎","🦂","mars",0],["snowy-spelling","Snowy Spelling",4,3,2,"🐧","🐟","⛄","snow",0],["bubbling-word-workshop","Bubbling Word Workshop",0,3,4,"🐹","🧪","☣️","lab",0],["firefly-typesetter","Firefly Typesetter",1,3,0,"🦝","🍇","🦉","forest",0],["ember-words","Ember Words",2,3,1,"🦖","🥚","🌋","lava",0],["golden-alphabet","Golden Alphabet",3,3,2,"🦁","🥇","🐝","dawn",0],["abyss-dictionary","Abyss Dictionary",4,3,3,"🐙","💎","🦈","deep",0]];window.KIND="word"</script>
+<script src="../core.js"></script>
+<script src="../g2.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

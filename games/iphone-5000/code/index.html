@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Code breakers: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 code breakers games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/code/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Code breakers: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 code breakers games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/code/">
+<meta property="og:image" content="https://ringovinc.com/apps/img/five-seals.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Code breakers</h1>
+    <p>Find the secret row. A green dot: right thing, right place. A white dot: right thing, wrong place. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../four/">Next: Four in a row</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#orbital-code"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Code</b><span>Classic. Nothing appears twice.</span></a>
+<a class="g" href="#umbrella-secret-row"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Secret Row</b><span>Lamp. Things can appear twice.</span></a>
+<a class="g" href="#wind-up-deduction"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Deduction</b><span>Two in a row. Five places.</span></a>
+<a class="g" href="#picnic-enigma-box"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Enigma Box</b><span>Star clock. Fewer tries.</span></a>
+<a class="g" href="#glacier-cipher"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Cipher</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#banner-password"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Password</b><span>Lamp. Nothing appears twice.</span></a>
+<a class="g" href="#foggy-detective"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Detective</b><span>Two in a row. Things can appear twice.</span></a>
+<a class="g" href="#downtown-safe-cracker"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Safe Cracker</b><span>Star clock. Five places.</span></a>
+<a class="g" href="#starry-combination"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Combination</b><span>Sprint. Fewer tries.</span></a>
+<a class="g" href="#sandy-vault-door"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Vault Door</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#marshmallow-safe-cracker"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Safe Cracker</b><span>Two in a row. Nothing appears twice.</span></a>
+<a class="g" href="#rover-combination"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Combination</b><span>Star clock. Things can appear twice.</span></a>
+<a class="g" href="#blizzard-vault-door"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Vault Door</b><span>Sprint. Five places.</span></a>
+<a class="g" href="#quantum-code"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Code</b><span>Classic. Fewer tries.</span></a>
+<a class="g" href="#maple-secret-row"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Secret Row</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#volcano-deduction"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Deduction</b><span>Star clock. Nothing appears twice.</span></a>
+<a class="g" href="#dewdrop-enigma-box"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Enigma Box</b><span>Sprint. Things can appear twice.</span></a>
+<a class="g" href="#trench-cipher"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Cipher</b><span>Classic. Five places.</span></a>
+<a class="g" href="#electric-password"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Password</b><span>Lamp. Fewer tries.</span></a>
+<a class="g" href="#rusty-detective"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Detective</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#oasis-cipher"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Cipher</b><span>Sprint. Nothing appears twice.</span></a>
+<a class="g" href="#button-password"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Password</b><span>Classic. Things can appear twice.</span></a>
+<a class="g" href="#acorn-detective"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Detective</b><span>Lamp. Five places.</span></a>
+<a class="g" href="#polar-safe-cracker"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Safe Cracker</b><span>Two in a row. Fewer tries.</span></a>
+<a class="g" href="#early-combination"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Combination</b><span>Star clock. Beat the clock.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#anchor-vault-door"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Vault Door</b><span>Classic. Nothing appears twice.</span></a>
+<a class="g" href="#backstreet-code"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Code</b><span>Lamp. Things can appear twice.</span></a>
+<a class="g" href="#comet-secret-row"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Secret Row</b><span>Two in a row. Five places.</span></a>
+<a class="g" href="#seaside-deduction"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Deduction</b><span>Star clock. Fewer tries.</span></a>
+<a class="g" href="#wooden-enigma-box"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Enigma Box</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#sunny-secret-row"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Secret Row</b><span>Lamp. Nothing appears twice.</span></a>
+<a class="g" href="#sledge-deduction"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Deduction</b><span>Two in a row. Things can appear twice.</span></a>
+<a class="g" href="#dungeon-enigma-box"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Enigma Box</b><span>Star clock. Five places.</span></a>
+<a class="g" href="#cider-cipher"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Cipher</b><span>Sprint. Fewer tries.</span></a>
+<a class="g" href="#rooftop-password"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Password</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#lantern-detective"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Detective</b><span>Two in a row. Nothing appears twice.</span></a>
+<a class="g" href="#submarine-safe-cracker"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Safe Cracker</b><span>Star clock. Things can appear twice.</span></a>
+<a class="g" href="#toffee-combination"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Combination</b><span>Sprint. Five places.</span></a>
+<a class="g" href="#canyon-vault-door"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Vault Door</b><span>Classic. Fewer tries.</span></a>
+<a class="g" href="#snowy-code"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Code</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#bubbling-combination"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Combination</b><span>Star clock. Nothing appears twice.</span></a>
+<a class="g" href="#firefly-vault-door"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Vault Door</b><span>Sprint. Things can appear twice.</span></a>
+<a class="g" href="#ember-code"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Code</b><span>Classic. Five places.</span></a>
+<a class="g" href="#golden-secret-row"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Secret Row</b><span>Lamp. Fewer tries.</span></a>
+<a class="g" href="#abyss-deduction"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Deduction</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#synth-enigma-box"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Enigma Box</b><span>Sprint. Nothing appears twice.</span></a>
+<a class="g" href="#galactic-cipher"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Cipher</b><span>Classic. Things can appear twice.</span></a>
+<a class="g" href="#cactus-password"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Password</b><span>Lamp. Five places.</span></a>
+<a class="g" href="#marble-detective"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Detective</b><span>Two in a row. Fewer tries.</span></a>
+<a class="g" href="#mossy-safe-cracker"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Safe Cracker</b><span>Star clock. Beat the clock.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#icicle-password"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Password</b><span>Classic. Nothing appears twice.</span></a>
+<a class="g" href="#turret-detective"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Detective</b><span>Lamp. Things can appear twice.</span></a>
+<a class="g" href="#lagoon-safe-cracker"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Safe Cracker</b><span>Two in a row. Five places.</span></a>
+<a class="g" href="#metro-combination"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Combination</b><span>Star clock. Fewer tries.</span></a>
+<a class="g" href="#nebula-vault-door"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Vault Door</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#surfing-code"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Code</b><span>Lamp. Nothing appears twice.</span></a>
+<a class="g" href="#jellybean-secret-row"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Secret Row</b><span>Two in a row. Things can appear twice.</span></a>
+<a class="g" href="#daisy-deduction"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Deduction</b><span>Star clock. Five places.</span></a>
+<a class="g" href="#avalanche-enigma-box"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Enigma Box</b><span>Sprint. Fewer tries.</span></a>
+<a class="g" href="#drawbridge-cipher"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Cipher</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#amber-deduction"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Deduction</b><span>Two in a row. Nothing appears twice.</span></a>
+<a class="g" href="#furnace-enigma-box"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Enigma Box</b><span>Star clock. Things can appear twice.</span></a>
+<a class="g" href="#midnight-cipher"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Cipher</b><span>Sprint. Five places.</span></a>
+<a class="g" href="#kelp-password"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Password</b><span>Classic. Fewer tries.</span></a>
+<a class="g" href="#sugar-detective"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Detective</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#red-dust-safe-cracker"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Safe Cracker</b><span>Star clock. Nothing appears twice.</span></a>
+<a class="g" href="#sandstorm-combination"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Combination</b><span>Sprint. Things can appear twice.</span></a>
+<a class="g" href="#gadget-vault-door"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Vault Door</b><span>Classic. Five places.</span></a>
+<a class="g" href="#pinewood-code"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Code</b><span>Lamp. Fewer tries.</span></a>
+<a class="g" href="#magma-secret-row"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Secret Row</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#sunrise-vault-door"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Vault Door</b><span>Sprint. Nothing appears twice.</span></a>
+<a class="g" href="#seahorse-code"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Code</b><span>Classic. Things can appear twice.</span></a>
+<a class="g" href="#laser-secret-row"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Secret Row</b><span>Lamp. Five places.</span></a>
+<a class="g" href="#cosmic-deduction"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Deduction</b><span>Two in a row. Fewer tries.</span></a>
+<a class="g" href="#dune-enigma-box"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Enigma Box</b><span>Star clock. Beat the clock.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#cardboard-cipher"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Cipher</b><span>Classic. Nothing appears twice.</span></a>
+<a class="g" href="#windmill-password"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Password</b><span>Lamp. Things can appear twice.</span></a>
+<a class="g" href="#frosty-detective"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Detective</b><span>Two in a row. Five places.</span></a>
+<a class="g" href="#torchlit-safe-cracker"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Safe Cracker</b><span>Star clock. Fewer tries.</span></a>
+<a class="g" href="#coral-combination"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Combination</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#skyline-detective"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Detective</b><span>Lamp. Nothing appears twice.</span></a>
+<a class="g" href="#sleepy-safe-cracker"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Safe Cracker</b><span>Two in a row. Things can appear twice.</span></a>
+<a class="g" href="#palm-combination"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Combination</b><span>Star clock. Five places.</span></a>
+<a class="g" href="#syrup-vault-door"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Vault Door</b><span>Sprint. Fewer tries.</span></a>
+<a class="g" href="#clover-code"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Code</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#alpine-secret-row"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Secret Row</b><span>Two in a row. Nothing appears twice.</span></a>
+<a class="g" href="#robot-deduction"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Deduction</b><span>Star clock. Things can appear twice.</span></a>
+<a class="g" href="#harvest-enigma-box"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Enigma Box</b><span>Sprint. Five places.</span></a>
+<a class="g" href="#ashen-cipher"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Cipher</b><span>Classic. Fewer tries.</span></a>
+<a class="g" href="#moonlit-password"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Password</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#sunken-enigma-box"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Enigma Box</b><span>Star clock. Nothing appears twice.</span></a>
+<a class="g" href="#midtown-cipher"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Cipher</b><span>Sprint. Things can appear twice.</span></a>
+<a class="g" href="#crater-password"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Password</b><span>Classic. Five places.</span></a>
+<a class="g" href="#mirage-detective"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Detective</b><span>Lamp. Fewer tries.</span></a>
+<a class="g" href="#static-safe-cracker"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Safe Cracker</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#fern-combination"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Combination</b><span>Sprint. Nothing appears twice.</span></a>
+<a class="g" href="#crystal-vault-door"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Vault Door</b><span>Classic. Things can appear twice.</span></a>
+<a class="g" href="#misty-code"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Code</b><span>Lamp. Five places.</span></a>
+<a class="g" href="#tidal-secret-row"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Secret Row</b><span>Two in a row. Fewer tries.</span></a>
+<a class="g" href="#neon-deduction"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Deduction</b><span>Star clock. Beat the clock.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../four/">Next: Four in a row</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Code breakers</a>
+<div id="game"></div>
+<script>window.GAMES=[["orbital-code","Orbital Code",0,0,0,"👾","🔋","🌑","space",0],["umbrella-secret-row","Umbrella Secret Row",1,0,1,"🐧","🍦","🌵","beach",0],["wind-up-deduction","Wind-Up Deduction",2,0,2,"🐵","🔑","🔨","toy",0],["picnic-enigma-box","Picnic Enigma Box",3,0,5,"🐻","🍓","🐜","meadow",90],["glacier-cipher","Glacier Cipher",4,0,6,"🦭","🐟","🧊","ice",55],["banner-password","Banner Password",0,0,1,"👸","👑","🗡️","castle",0],["foggy-detective","Foggy Detective",1,0,2,"🦡","🍐","🕸️","autumn",0],["downtown-safe-cracker","Downtown Safe Cracker",2,0,5,"🚕","💼","🚧","city",90],["starry-combination","Starry Combination",3,0,6,"🧑‍🚀","⭐","☄️","night",55],["sandy-vault-door","Sandy Vault Door",4,0,0,"🦀","🐚","🐦","beach",0],["marshmallow-safe-cracker","Marshmallow Safe Cracker",0,0,2,"🐰","🍩","🌶️","candy",0],["rover-combination","Rover Combination",1,0,5,"🚙","📡","🕳️","mars",90],["blizzard-vault-door","Blizzard Vault Door",2,0,6,"🐺","🍖","🌲","snow",55],["quantum-code","Quantum Code",3,0,0,"🐱","🔬","📦","lab",0],["maple-secret-row","Maple Secret Row",4,0,1,"🦊","🍁","🌵","autumn",0],["volcano-deduction","Volcano Deduction",0,0,5,"🦎","🔥","💧","lava",90],["dewdrop-enigma-box","Dewdrop Enigma Box",1,0,6,"🐞","🌷","🐸","dawn",55],["trench-cipher","Trench Cipher",2,0,0,"🦑","🔮","🪨","deep",0],["electric-password","Electric Password",3,0,1,"🐼","🍜","🔌","neon",0],["rusty-detective","Rusty Detective",4,0,2,"🤖","🔩","🌋","mars",0],["oasis-cipher","Oasis Cipher",0,0,6,"🦁","🍈","🌵","desert",55],["button-password","Button Password",1,0,0,"🐘","🧩","🪡","toy",0],["acorn-detective","Acorn Detective",2,0,1,"🐿️","🌰","🦅","forest",0],["polar-safe-cracker","Polar Safe Cracker",3,0,2,"🦌","🫐","🐺","ice",0],["early-combination","Early Combination",4,0,5,"🐓","🌽","🦊","dawn",90],["anchor-vault-door","Anchor Vault Door",0,1,0,"🧜","🐚","🦑","sea",0],["backstreet-code","Backstreet Code",1,1,1,"🦝","🍕","👮","city",0],["comet-secret-row","Comet Secret Row",2,1,2,"🛸","🌟","🛰️","space",0],["seaside-deduction","Seaside Deduction",3,1,5,"🐢","🍉","🪨","beach",115],["wooden-enigma-box","Wooden Enigma Box",4,1,6,"🧸","🎈","📌","toy",70],["sunny-secret-row","Sunny Secret Row",0,1,1,"🐮","🌻","🐍","meadow",0],["sledge-deduction","Sledge Deduction",1,1,2,"🐕","🦴","🌲","snow",0],["dungeon-enigma-box","Dungeon Enigma Box",2,1,5,"🧝","🗝️","🕷️","castle",115],["cider-cipher","Cider Cipher",3,1,6,"🐗","🍎","🐛","autumn",70],["rooftop-password","Rooftop Password",4,1,0,"🐱","🐟","🐕","city",0],["lantern-detective","Lantern Detective",0,1,2,"🧙","🕯️","👻","night",0],["submarine-safe-cracker","Submarine Safe Cracker",1,1,5,"🐋","💡","💣","deep",115],["toffee-combination","Toffee Combination",2,1,6,"🐻","🍭","🥦","candy",70],["canyon-vault-door","Canyon Vault Door",3,1,0,"🦎","💎","🦂","mars",0],["snowy-code","Snowy Code",4,1,1,"🐧","🐟","⛄","snow",0],["bubbling-combination","Bubbling Combination",0,1,5,"🐹","🧪","☣️","lab",115],["firefly-vault-door","Firefly Vault Door",1,1,6,"🦝","🍇","🦉","forest",70],["ember-code","Ember Code",2,1,0,"🦖","🥚","🌋","lava",0],["golden-secret-row","Golden Secret Row",3,1,1,"🦁","🥇","🐝","dawn",0],["abyss-deduction","Abyss Deduction",4,1,2,"🐙","💎","🦈","deep",0],["synth-enigma-box","Synth Enigma Box",0,1,6,"🕶️","🎵","🔇","neon",70],["galactic-cipher","Galactic Cipher",1,1,0,"👽","🌙","🪨","space",0],["cactus-password","Cactus Password",2,1,1,"🦎","🌺","🐍","desert",0],["marble-detective","Marble Detective",3,1,2,"🤡","🔵","🪨","toy",0],["mossy-safe-cracker","Mossy Safe Cracker",4,1,5,"🦔","🍄","🦡","forest",115],["icicle-password","Icicle Password",0,2,0,"🐧","💠","🪨","ice",0],["turret-detective","Turret Detective",1,2,1,"🐲","🪙","🏹","castle",0],["lagoon-safe-cracker","Lagoon Safe Cracker",2,2,2,"🐬","🐟","🪼","sea",0],["metro-combination","Metro Combination",3,2,5,"🐭","🧀","🐈","city",135],["nebula-vault-door","Nebula Vault Door",4,2,6,"🚀","🪐","☄️","space",85],["surfing-code","Surfing Code",0,2,1,"🏄","🍍","🦈","beach",0],["jellybean-secret-row","Jellybean Secret Row",1,2,2,"🐹","🍫","🍋","candy",0],["daisy-deduction","Daisy Deduction",2,2,5,"🐝","🌼","🕷️","meadow",135],["avalanche-enigma-box","Avalanche Enigma Box",3,2,6,"🦣","🌿","🏔️","snow",85],["drawbridge-cipher","Drawbridge Cipher",4,2,0,"🐴","🛡️","🐉","castle",0],["amber-deduction","Amber Deduction",0,2,2,"🐿️","🌰","🦝","autumn",0],["furnace-enigma-box","Furnace Enigma Box",1,2,5,"🐉","💰","🛡️","lava",135],["midnight-cipher","Midnight Cipher",2,2,6,"🐈‍⬛","🐟","🐕","night",85],["kelp-password","Kelp Password",3,2,0,"🦀","🐚","🐡","deep",0],["sugar-detective","Sugar Detective",4,2,1,"🦄","🍬","🧅","candy",0],["red-dust-safe-cracker","Red Dust Safe Cracker",0,2,5,"👽","🥔","☄️","mars",135],["sandstorm-combination","Sandstorm Combination",1,2,6,"🐎","💧","🪨","desert",85],["gadget-vault-door","Gadget Vault Door",2,2,0,"🤖","⚙️","🧲","lab",0],["pinewood-code","Pinewood Code",3,2,1,"🐻","🍯","🐝","forest",0],["magma-secret-row","Magma Secret Row",4,2,2,"🐲","🍗","🧊","lava",0],["sunrise-vault-door","Sunrise Vault Door",0,2,6,"🦩","🦐","🐆","dawn",85],["seahorse-code","Seahorse Code",1,2,0,"🐡","🌟","🦞","sea",0],["laser-secret-row","Laser Secret Row",2,2,1,"🦾","🔋","💣","neon",0],["cosmic-deduction","Cosmic Deduction",3,2,2,"🤖","💠","💥","space",0],["dune-enigma-box","Dune Enigma Box",4,2,5,"🐪","🌴","🦂","desert",135],["cardboard-cipher","Cardboard Cipher",0,3,0,"🐥","🎁","✂️","toy",0],["windmill-password","Windmill Password",1,3,1,"🐑","🌾","🐺","meadow",0],["frosty-detective","Frosty Detective",2,3,2,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-safe-cracker","Torchlit Safe Cracker",3,3,5,"🧛","🍷","🧄","castle",160],["coral-combination","Coral Combination",4,3,6,"🐠","🦐","🦈","sea",95],["skyline-detective","Skyline Detective",0,3,1,"🦸","🌟","⚡","city",0],["sleepy-safe-cracker","Sleepy Safe Cracker",1,3,2,"🐨","🌿","🔔","night",0],["palm-combination","Palm Combination",2,3,5,"🦜","🥥","🦂","beach",160],["syrup-vault-door","Syrup Vault Door",3,3,6,"🐝","🧁","🧂","candy",95],["clover-code","Clover Code",4,3,0,"🐰","🥕","🦊","meadow",0],["alpine-secret-row","Alpine Secret Row",0,3,2,"🐐","🧀","🪨","snow",0],["robot-deduction","Robot Deduction",1,3,5,"🦿","🔧","💧","lab",160],["harvest-enigma-box","Harvest Enigma Box",2,3,6,"🐴","🎃","🐦‍⬛","autumn",95],["ashen-cipher","Ashen Cipher",3,3,0,"😈","🌶️","🪨","lava",0],["moonlit-password","Moonlit Password",4,3,1,"🦉","🐭","🦇","night",0],["sunken-enigma-box","Sunken Enigma Box",0,3,5,"🤿","🏺","🪼","deep",160],["midtown-cipher","Midtown Cipher",1,3,6,"🛵","🍣","🚧","neon",95],["crater-password","Crater Password",2,3,0,"🧑‍🚀","🧊","🪨","mars",0],["mirage-detective","Mirage Detective",3,3,1,"🧞","🏺","🌪️","desert",0],["static-safe-cracker","Static Safe Cracker",4,3,2,"🧑‍🔬","💡","⚡","lab",0],["fern-combination","Fern Combination",0,3,6,"🦌","🍃","🐺","forest",95],["crystal-vault-door","Crystal Vault Door",1,3,0,"🧚","💎","❄️","ice",0],["misty-code","Misty Code",2,3,1,"🦢","🌸","🐊","dawn",0],["tidal-secret-row","Tidal Secret Row",3,3,2,"🐳","🫧","⚓","sea",0],["neon-deduction","Neon Deduction",4,3,5,"🤖","💾","⚡","neon",160]];window.KIND="code"</script>
+<script src="../core.js"></script>
+<script src="../g2.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

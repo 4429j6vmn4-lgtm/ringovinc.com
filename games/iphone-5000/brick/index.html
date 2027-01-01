@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brick breakers: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 brick breakers games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/brick/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Brick breakers: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 brick breakers games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/brick/">
+<meta property="og:image" content="https://ringovinc.com/games/arcade/img/ice-breaker-bay.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Brick breakers</h1>
+    <p>Move the paddle with your finger, the mouse or the arrow keys. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../flap/">Next: Flying</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#canyon-bricks"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Bricks</b><span>Classic. Break the wall.</span></a>
+<a class="g" href="#snowy-rebound"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Rebound</b><span>Lamp. Two balls are in play. You lose a heart only when both are gone.</span></a>
+<a class="g" href="#bubbling-wrecker"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Wrecker</b><span>Two in a row. Dark bricks need two hits.</span></a>
+<a class="g" href="#firefly-mortar"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Mortar</b><span>Fast. Catch what falls: it makes the paddle wider for a while.</span></a>
+<a class="g" href="#ember-demolition"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Demolition</b><span>One heart. The whole wall moves from side to side.</span></a>
+<a class="g" href="#golden-paddle"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Paddle</b><span>Lamp. Break the wall.</span></a>
+<a class="g" href="#abyss-ricochet"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Ricochet</b><span>Two in a row. Two balls are in play. You lose a heart only when both are gone.</span></a>
+<a class="g" href="#synth-wall-buster"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Wall Buster</b><span>Fast. Dark bricks need two hits.</span></a>
+<a class="g" href="#galactic-rubble"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Rubble</b><span>One heart. Catch what falls: it makes the paddle wider for a while.</span></a>
+<a class="g" href="#cactus-masonry"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Masonry</b><span>Classic. The whole wall moves from side to side.</span></a>
+<a class="g" href="#marble-wall-buster"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Wall Buster</b><span>Two in a row. Break the wall.</span></a>
+<a class="g" href="#mossy-rubble"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Rubble</b><span>Fast. Two balls are in play. You lose a heart only when both are gone.</span></a>
+<a class="g" href="#icicle-masonry"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Masonry</b><span>One heart. Dark bricks need two hits.</span></a>
+<a class="g" href="#turret-bricks"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Bricks</b><span>Classic. Catch what falls: it makes the paddle wider for a while.</span></a>
+<a class="g" href="#lagoon-rebound"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Rebound</b><span>Lamp. The whole wall moves from side to side.</span></a>
+<a class="g" href="#metro-wrecker"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Wrecker</b><span>Fast. Break the wall.</span></a>
+<a class="g" href="#nebula-mortar"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Mortar</b><span>One heart. Two balls are in play. You lose a heart only when both are gone.</span></a>
+<a class="g" href="#surfing-demolition"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Demolition</b><span>Classic. Dark bricks need two hits.</span></a>
+<a class="g" href="#jellybean-paddle"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Paddle</b><span>Lamp. Catch what falls: it makes the paddle wider for a while.</span></a>
+<a class="g" href="#daisy-ricochet"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Ricochet</b><span>Two in a row. The whole wall moves from side to side.</span></a>
+<a class="g" href="#avalanche-demolition"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Demolition</b><span>One heart. Break the wall.</span></a>
+<a class="g" href="#drawbridge-paddle"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Paddle</b><span>Classic. Two balls are in play. You lose a heart only when both are gone.</span></a>
+<a class="g" href="#amber-ricochet"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Ricochet</b><span>Lamp. Dark bricks need two hits.</span></a>
+<a class="g" href="#furnace-wall-buster"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Wall Buster</b><span>Two in a row. Catch what falls: it makes the paddle wider for a while.</span></a>
+<a class="g" href="#midnight-rubble"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Rubble</b><span>Fast. The whole wall moves from side to side.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#kelp-masonry"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Masonry</b><span>Classic. Break the wall.</span></a>
+<a class="g" href="#sugar-bricks"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Bricks</b><span>Lamp. Two balls are in play. You lose a heart only when both are gone.</span></a>
+<a class="g" href="#red-dust-rebound"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Rebound</b><span>Two in a row. Dark bricks need two hits.</span></a>
+<a class="g" href="#sandstorm-wrecker"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Wrecker</b><span>Fast. Catch what falls: it makes the paddle wider for a while.</span></a>
+<a class="g" href="#gadget-mortar"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Mortar</b><span>One heart. The whole wall moves from side to side.</span></a>
+<a class="g" href="#pinewood-rebound"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Rebound</b><span>Lamp. Break the wall.</span></a>
+<a class="g" href="#magma-wrecker"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Wrecker</b><span>Two in a row. Two balls are in play. You lose a heart only when both are gone.</span></a>
+<a class="g" href="#sunrise-mortar"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Mortar</b><span>Fast. Dark bricks need two hits.</span></a>
+<a class="g" href="#seahorse-demolition"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Demolition</b><span>One heart. Catch what falls: it makes the paddle wider for a while.</span></a>
+<a class="g" href="#laser-paddle"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Paddle</b><span>Classic. The whole wall moves from side to side.</span></a>
+<a class="g" href="#cosmic-ricochet"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Ricochet</b><span>Two in a row. Break the wall.</span></a>
+<a class="g" href="#dune-wall-buster"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Wall Buster</b><span>Fast. Two balls are in play. You lose a heart only when both are gone.</span></a>
+<a class="g" href="#cardboard-rubble"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Rubble</b><span>One heart. Dark bricks need two hits.</span></a>
+<a class="g" href="#windmill-masonry"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Masonry</b><span>Classic. Catch what falls: it makes the paddle wider for a while.</span></a>
+<a class="g" href="#frosty-bricks"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Bricks</b><span>Lamp. The whole wall moves from side to side.</span></a>
+<a class="g" href="#torchlit-rubble"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Rubble</b><span>Fast. Break the wall.</span></a>
+<a class="g" href="#coral-masonry"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Masonry</b><span>One heart. Two balls are in play. You lose a heart only when both are gone.</span></a>
+<a class="g" href="#skyline-bricks"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Bricks</b><span>Classic. Dark bricks need two hits.</span></a>
+<a class="g" href="#sleepy-rebound"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Rebound</b><span>Lamp. Catch what falls: it makes the paddle wider for a while.</span></a>
+<a class="g" href="#palm-wrecker"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Wrecker</b><span>Two in a row. The whole wall moves from side to side.</span></a>
+<a class="g" href="#syrup-mortar"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Mortar</b><span>One heart. Break the wall.</span></a>
+<a class="g" href="#clover-demolition"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Demolition</b><span>Classic. Two balls are in play. You lose a heart only when both are gone.</span></a>
+<a class="g" href="#alpine-paddle"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Paddle</b><span>Lamp. Dark bricks need two hits.</span></a>
+<a class="g" href="#robot-ricochet"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Ricochet</b><span>Two in a row. Catch what falls: it makes the paddle wider for a while.</span></a>
+<a class="g" href="#harvest-wall-buster"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Wall Buster</b><span>Fast. The whole wall moves from side to side.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#ashen-paddle"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Paddle</b><span>Classic. Break the wall.</span></a>
+<a class="g" href="#moonlit-ricochet"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Ricochet</b><span>Lamp. Two balls are in play. You lose a heart only when both are gone.</span></a>
+<a class="g" href="#sunken-wall-buster"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Wall Buster</b><span>Two in a row. Dark bricks need two hits.</span></a>
+<a class="g" href="#midtown-rubble"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Rubble</b><span>Fast. Catch what falls: it makes the paddle wider for a while.</span></a>
+<a class="g" href="#crater-masonry"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Masonry</b><span>One heart. The whole wall moves from side to side.</span></a>
+<a class="g" href="#mirage-bricks"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Bricks</b><span>Lamp. Break the wall.</span></a>
+<a class="g" href="#static-rebound"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Rebound</b><span>Two in a row. Two balls are in play. You lose a heart only when both are gone.</span></a>
+<a class="g" href="#fern-wrecker"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Wrecker</b><span>Fast. Dark bricks need two hits.</span></a>
+<a class="g" href="#crystal-mortar"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Mortar</b><span>One heart. Catch what falls: it makes the paddle wider for a while.</span></a>
+<a class="g" href="#misty-demolition"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Demolition</b><span>Classic. The whole wall moves from side to side.</span></a>
+<a class="g" href="#tidal-wrecker"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Wrecker</b><span>Two in a row. Break the wall.</span></a>
+<a class="g" href="#neon-mortar"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Mortar</b><span>Fast. Two balls are in play. You lose a heart only when both are gone.</span></a>
+<a class="g" href="#orbital-demolition"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Demolition</b><span>One heart. Dark bricks need two hits.</span></a>
+<a class="g" href="#umbrella-paddle"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Paddle</b><span>Classic. Catch what falls: it makes the paddle wider for a while.</span></a>
+<a class="g" href="#wind-up-ricochet"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Ricochet</b><span>Lamp. The whole wall moves from side to side.</span></a>
+<a class="g" href="#picnic-wall-buster"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Wall Buster</b><span>Fast. Break the wall.</span></a>
+<a class="g" href="#glacier-rubble"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Rubble</b><span>One heart. Two balls are in play. You lose a heart only when both are gone.</span></a>
+<a class="g" href="#banner-masonry"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Masonry</b><span>Classic. Dark bricks need two hits.</span></a>
+<a class="g" href="#foggy-bricks"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Bricks</b><span>Lamp. Catch what falls: it makes the paddle wider for a while.</span></a>
+<a class="g" href="#downtown-rebound"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Rebound</b><span>Two in a row. The whole wall moves from side to side.</span></a>
+<a class="g" href="#starry-masonry"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Masonry</b><span>One heart. Break the wall.</span></a>
+<a class="g" href="#sandy-bricks"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Bricks</b><span>Classic. Two balls are in play. You lose a heart only when both are gone.</span></a>
+<a class="g" href="#marshmallow-rebound"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Rebound</b><span>Lamp. Dark bricks need two hits.</span></a>
+<a class="g" href="#rover-wrecker"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Wrecker</b><span>Two in a row. Catch what falls: it makes the paddle wider for a while.</span></a>
+<a class="g" href="#blizzard-mortar"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Mortar</b><span>Fast. The whole wall moves from side to side.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#quantum-demolition"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Demolition</b><span>Classic. Break the wall.</span></a>
+<a class="g" href="#maple-paddle"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Paddle</b><span>Lamp. Two balls are in play. You lose a heart only when both are gone.</span></a>
+<a class="g" href="#volcano-ricochet"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Ricochet</b><span>Two in a row. Dark bricks need two hits.</span></a>
+<a class="g" href="#dewdrop-wall-buster"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Wall Buster</b><span>Fast. Catch what falls: it makes the paddle wider for a while.</span></a>
+<a class="g" href="#trench-rubble"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Rubble</b><span>One heart. The whole wall moves from side to side.</span></a>
+<a class="g" href="#electric-ricochet"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Ricochet</b><span>Lamp. Break the wall.</span></a>
+<a class="g" href="#rusty-wall-buster"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Wall Buster</b><span>Two in a row. Two balls are in play. You lose a heart only when both are gone.</span></a>
+<a class="g" href="#oasis-rubble"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Rubble</b><span>Fast. Dark bricks need two hits.</span></a>
+<a class="g" href="#button-masonry"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Masonry</b><span>One heart. Catch what falls: it makes the paddle wider for a while.</span></a>
+<a class="g" href="#acorn-bricks"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Bricks</b><span>Classic. The whole wall moves from side to side.</span></a>
+<a class="g" href="#polar-rebound"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Rebound</b><span>Two in a row. Break the wall.</span></a>
+<a class="g" href="#early-wrecker"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Wrecker</b><span>Fast. Two balls are in play. You lose a heart only when both are gone.</span></a>
+<a class="g" href="#anchor-mortar"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Mortar</b><span>One heart. Dark bricks need two hits.</span></a>
+<a class="g" href="#backstreet-demolition"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Demolition</b><span>Classic. Catch what falls: it makes the paddle wider for a while.</span></a>
+<a class="g" href="#comet-paddle"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Paddle</b><span>Lamp. The whole wall moves from side to side.</span></a>
+<a class="g" href="#seaside-mortar"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Mortar</b><span>Fast. Break the wall.</span></a>
+<a class="g" href="#wooden-demolition"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Demolition</b><span>One heart. Two balls are in play. You lose a heart only when both are gone.</span></a>
+<a class="g" href="#sunny-paddle"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Paddle</b><span>Classic. Dark bricks need two hits.</span></a>
+<a class="g" href="#sledge-ricochet"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Ricochet</b><span>Lamp. Catch what falls: it makes the paddle wider for a while.</span></a>
+<a class="g" href="#dungeon-wall-buster"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Wall Buster</b><span>Two in a row. The whole wall moves from side to side.</span></a>
+<a class="g" href="#cider-rubble"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Rubble</b><span>One heart. Break the wall.</span></a>
+<a class="g" href="#rooftop-masonry"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Masonry</b><span>Classic. Two balls are in play. You lose a heart only when both are gone.</span></a>
+<a class="g" href="#lantern-bricks"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Bricks</b><span>Lamp. Dark bricks need two hits.</span></a>
+<a class="g" href="#submarine-rebound"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Rebound</b><span>Two in a row. Catch what falls: it makes the paddle wider for a while.</span></a>
+<a class="g" href="#toffee-wrecker"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Wrecker</b><span>Fast. The whole wall moves from side to side.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../flap/">Next: Flying</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Brick breakers</a>
+<div id="game"></div>
+<script>window.GAMES=[["canyon-bricks","Canyon Bricks",0,0,0,"🦎","💎","🦂","mars",0],["snowy-rebound","Snowy Rebound",1,0,1,"🐧","🐟","⛄","snow",0],["bubbling-wrecker","Bubbling Wrecker",2,0,2,"🐹","🧪","☣️","lab",0],["firefly-mortar","Firefly Mortar",3,0,3,"🦝","🍇","🦉","forest",0],["ember-demolition","Ember Demolition",4,0,4,"🦖","🥚","🌋","lava",0],["golden-paddle","Golden Paddle",0,0,1,"🦁","🥇","🐝","dawn",0],["abyss-ricochet","Abyss Ricochet",1,0,2,"🐙","💎","🦈","deep",0],["synth-wall-buster","Synth Wall Buster",2,0,3,"🕶️","🎵","🔇","neon",0],["galactic-rubble","Galactic Rubble",3,0,4,"👽","🌙","🪨","space",0],["cactus-masonry","Cactus Masonry",4,0,0,"🦎","🌺","🐍","desert",0],["marble-wall-buster","Marble Wall Buster",0,0,2,"🤡","🔵","🪨","toy",0],["mossy-rubble","Mossy Rubble",1,0,3,"🦔","🍄","🦡","forest",0],["icicle-masonry","Icicle Masonry",2,0,4,"🐧","💠","🪨","ice",0],["turret-bricks","Turret Bricks",3,0,0,"🐲","🪙","🏹","castle",0],["lagoon-rebound","Lagoon Rebound",4,0,1,"🐬","🐟","🪼","sea",0],["metro-wrecker","Metro Wrecker",0,0,3,"🐭","🧀","🐈","city",0],["nebula-mortar","Nebula Mortar",1,0,4,"🚀","🪐","☄️","space",0],["surfing-demolition","Surfing Demolition",2,0,0,"🏄","🍍","🦈","beach",0],["jellybean-paddle","Jellybean Paddle",3,0,1,"🐹","🍫","🍋","candy",0],["daisy-ricochet","Daisy Ricochet",4,0,2,"🐝","🌼","🕷️","meadow",0],["avalanche-demolition","Avalanche Demolition",0,0,4,"🦣","🌿","🏔️","snow",0],["drawbridge-paddle","Drawbridge Paddle",1,0,0,"🐴","🛡️","🐉","castle",0],["amber-ricochet","Amber Ricochet",2,0,1,"🐿️","🌰","🦝","autumn",0],["furnace-wall-buster","Furnace Wall Buster",3,0,2,"🐉","💰","🛡️","lava",0],["midnight-rubble","Midnight Rubble",4,0,3,"🐈‍⬛","🐟","🐕","night",0],["kelp-masonry","Kelp Masonry",0,1,0,"🦀","🐚","🐡","deep",0],["sugar-bricks","Sugar Bricks",1,1,1,"🦄","🍬","🧅","candy",0],["red-dust-rebound","Red Dust Rebound",2,1,2,"👽","🥔","☄️","mars",0],["sandstorm-wrecker","Sandstorm Wrecker",3,1,3,"🐎","💧","🪨","desert",0],["gadget-mortar","Gadget Mortar",4,1,4,"🤖","⚙️","🧲","lab",0],["pinewood-rebound","Pinewood Rebound",0,1,1,"🐻","🍯","🐝","forest",0],["magma-wrecker","Magma Wrecker",1,1,2,"🐲","🍗","🧊","lava",0],["sunrise-mortar","Sunrise Mortar",2,1,3,"🦩","🦐","🐆","dawn",0],["seahorse-demolition","Seahorse Demolition",3,1,4,"🐡","🌟","🦞","sea",0],["laser-paddle","Laser Paddle",4,1,0,"🦾","🔋","💣","neon",0],["cosmic-ricochet","Cosmic Ricochet",0,1,2,"🤖","💠","💥","space",0],["dune-wall-buster","Dune Wall Buster",1,1,3,"🐪","🌴","🦂","desert",0],["cardboard-rubble","Cardboard Rubble",2,1,4,"🐥","🎁","✂️","toy",0],["windmill-masonry","Windmill Masonry",3,1,0,"🐑","🌾","🐺","meadow",0],["frosty-bricks","Frosty Bricks",4,1,1,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-rubble","Torchlit Rubble",0,1,3,"🧛","🍷","🧄","castle",0],["coral-masonry","Coral Masonry",1,1,4,"🐠","🦐","🦈","sea",0],["skyline-bricks","Skyline Bricks",2,1,0,"🦸","🌟","⚡","city",0],["sleepy-rebound","Sleepy Rebound",3,1,1,"🐨","🌿","🔔","night",0],["palm-wrecker","Palm Wrecker",4,1,2,"🦜","🥥","🦂","beach",0],["syrup-mortar","Syrup Mortar",0,1,4,"🐝","🧁","🧂","candy",0],["clover-demolition","Clover Demolition",1,1,0,"🐰","🥕","🦊","meadow",0],["alpine-paddle","Alpine Paddle",2,1,1,"🐐","🧀","🪨","snow",0],["robot-ricochet","Robot Ricochet",3,1,2,"🦿","🔧","💧","lab",0],["harvest-wall-buster","Harvest Wall Buster",4,1,3,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-paddle","Ashen Paddle",0,2,0,"😈","🌶️","🪨","lava",0],["moonlit-ricochet","Moonlit Ricochet",1,2,1,"🦉","🐭","🦇","night",0],["sunken-wall-buster","Sunken Wall Buster",2,2,2,"🤿","🏺","🪼","deep",0],["midtown-rubble","Midtown Rubble",3,2,3,"🛵","🍣","🚧","neon",0],["crater-masonry","Crater Masonry",4,2,4,"🧑‍🚀","🧊","🪨","mars",0],["mirage-bricks","Mirage Bricks",0,2,1,"🧞","🏺","🌪️","desert",0],["static-rebound","Static Rebound",1,2,2,"🧑‍🔬","💡","⚡","lab",0],["fern-wrecker","Fern Wrecker",2,2,3,"🦌","🍃","🐺","forest",0],["crystal-mortar","Crystal Mortar",3,2,4,"🧚","💎","❄️","ice",0],["misty-demolition","Misty Demolition",4,2,0,"🦢","🌸","🐊","dawn",0],["tidal-wrecker","Tidal Wrecker",0,2,2,"🐳","🫧","⚓","sea",0],["neon-mortar","Neon Mortar",1,2,3,"🤖","💾","⚡","neon",0],["orbital-demolition","Orbital Demolition",2,2,4,"👾","🔋","🌑","space",0],["umbrella-paddle","Umbrella Paddle",3,2,0,"🐧","🍦","🌵","beach",0],["wind-up-ricochet","Wind-Up Ricochet",4,2,1,"🐵","🔑","🔨","toy",0],["picnic-wall-buster","Picnic Wall Buster",0,2,3,"🐻","🍓","🐜","meadow",0],["glacier-rubble","Glacier Rubble",1,2,4,"🦭","🐟","🧊","ice",0],["banner-masonry","Banner Masonry",2,2,0,"👸","👑","🗡️","castle",0],["foggy-bricks","Foggy Bricks",3,2,1,"🦡","🍐","🕸️","autumn",0],["downtown-rebound","Downtown Rebound",4,2,2,"🚕","💼","🚧","city",0],["starry-masonry","Starry Masonry",0,2,4,"🧑‍🚀","⭐","☄️","night",0],["sandy-bricks","Sandy Bricks",1,2,0,"🦀","🐚","🐦","beach",0],["marshmallow-rebound","Marshmallow Rebound",2,2,1,"🐰","🍩","🌶️","candy",0],["rover-wrecker","Rover Wrecker",3,2,2,"🚙","📡","🕳️","mars",0],["blizzard-mortar","Blizzard Mortar",4,2,3,"🐺","🍖","🌲","snow",0],["quantum-demolition","Quantum Demolition",0,3,0,"🐱","🔬","📦","lab",0],["maple-paddle","Maple Paddle",1,3,1,"🦊","🍁","🌵","autumn",0],["volcano-ricochet","Volcano Ricochet",2,3,2,"🦎","🔥","💧","lava",0],["dewdrop-wall-buster","Dewdrop Wall Buster",3,3,3,"🐞","🌷","🐸","dawn",0],["trench-rubble","Trench Rubble",4,3,4,"🦑","🔮","🪨","deep",0],["electric-ricochet","Electric Ricochet",0,3,1,"🐼","🍜","🔌","neon",0],["rusty-wall-buster","Rusty Wall Buster",1,3,2,"🤖","🔩","🌋","mars",0],["oasis-rubble","Oasis Rubble",2,3,3,"🦁","🍈","🌵","desert",0],["button-masonry","Button Masonry",3,3,4,"🐘","🧩","🪡","toy",0],["acorn-bricks","Acorn Bricks",4,3,0,"🐿️","🌰","🦅","forest",0],["polar-rebound","Polar Rebound",0,3,2,"🦌","🫐","🐺","ice",0],["early-wrecker","Early Wrecker",1,3,3,"🐓","🌽","🦊","dawn",0],["anchor-mortar","Anchor Mortar",2,3,4,"🧜","🐚","🦑","sea",0],["backstreet-demolition","Backstreet Demolition",3,3,0,"🦝","🍕","👮","city",0],["comet-paddle","Comet Paddle",4,3,1,"🛸","🌟","🛰️","space",0],["seaside-mortar","Seaside Mortar",0,3,3,"🐢","🍉","🪨","beach",0],["wooden-demolition","Wooden Demolition",1,3,4,"🧸","🎈","📌","toy",0],["sunny-paddle","Sunny Paddle",2,3,0,"🐮","🌻","🐍","meadow",0],["sledge-ricochet","Sledge Ricochet",3,3,1,"🐕","🦴","🌲","snow",0],["dungeon-wall-buster","Dungeon Wall Buster",4,3,2,"🧝","🗝️","🕷️","castle",0],["cider-rubble","Cider Rubble",0,3,4,"🐗","🍎","🐛","autumn",0],["rooftop-masonry","Rooftop Masonry",1,3,0,"🐱","🐟","🐕","city",0],["lantern-bricks","Lantern Bricks",2,3,1,"🧙","🕯️","👻","night",0],["submarine-rebound","Submarine Rebound",3,3,2,"🐋","💡","💣","deep",0],["toffee-wrecker","Toffee Wrecker",4,3,3,"🐻","🍭","🥦","candy",0]];window.KIND="brick"</script>
+<script src="../core.js"></script>
+<script src="../action.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

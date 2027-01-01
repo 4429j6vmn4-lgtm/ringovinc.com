@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Connect the pipes: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 connect the pipes games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/pipes/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Connect the pipes: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 connect the pipes games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/pipes/">
+<meta property="og:image" content="https://ringovinc.com/games/arcade/img/cocoa-network.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Connect the pipes</h1>
+    <p>Tap a piece to turn it. Bring the flow to every end. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../lander/">Next: Soft landings</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#red-dust-pipes"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Pipes</b><span>Classic. Take your time and find the way.</span></a>
+<a class="g" href="#sandstorm-leak"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Leak</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#gadget-valves"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Valves</b><span>Two in a row. You have a fixed number of turns.</span></a>
+<a class="g" href="#pinewood-fountain"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Fountain</b><span>Star clock. Some pieces are stuck.</span></a>
+<a class="g" href="#magma-waterworks"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Waterworks</b><span>Sprint. The edges are open: a pipe can leave and come back.</span></a>
+<a class="g" href="#sunrise-aqueduct"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Aqueduct</b><span>Lamp. Take your time and find the way.</span></a>
+<a class="g" href="#seahorse-drain"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Drain</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#laser-plumber"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Plumber</b><span>Star clock. You have a fixed number of turns.</span></a>
+<a class="g" href="#cosmic-flow"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Flow</b><span>Sprint. Some pieces are stuck.</span></a>
+<a class="g" href="#dune-pipeline"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Pipeline</b><span>Classic. The edges are open: a pipe can leave and come back.</span></a>
+<a class="g" href="#cardboard-plumber"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Plumber</b><span>Two in a row. Take your time and find the way.</span></a>
+<a class="g" href="#windmill-flow"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Flow</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#frosty-pipeline"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Pipeline</b><span>Sprint. You have a fixed number of turns.</span></a>
+<a class="g" href="#torchlit-pipes"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Pipes</b><span>Classic. Some pieces are stuck.</span></a>
+<a class="g" href="#coral-leak"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Leak</b><span>Lamp. The edges are open: a pipe can leave and come back.</span></a>
+<a class="g" href="#skyline-valves"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Valves</b><span>Star clock. Take your time and find the way.</span></a>
+<a class="g" href="#sleepy-fountain"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Fountain</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#palm-waterworks"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Waterworks</b><span>Classic. You have a fixed number of turns.</span></a>
+<a class="g" href="#syrup-aqueduct"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Aqueduct</b><span>Lamp. Some pieces are stuck.</span></a>
+<a class="g" href="#clover-drain"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Drain</b><span>Two in a row. The edges are open: a pipe can leave and come back.</span></a>
+<a class="g" href="#alpine-waterworks"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Waterworks</b><span>Sprint. Take your time and find the way.</span></a>
+<a class="g" href="#robot-aqueduct"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Aqueduct</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#harvest-drain"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Drain</b><span>Lamp. You have a fixed number of turns.</span></a>
+<a class="g" href="#ashen-plumber"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Plumber</b><span>Two in a row. Some pieces are stuck.</span></a>
+<a class="g" href="#moonlit-flow"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Flow</b><span>Star clock. The edges are open: a pipe can leave and come back.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#sunken-pipeline"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Pipeline</b><span>Classic. Take your time and find the way.</span></a>
+<a class="g" href="#midtown-pipes"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Pipes</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#crater-leak"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Leak</b><span>Two in a row. You have a fixed number of turns.</span></a>
+<a class="g" href="#mirage-valves"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Valves</b><span>Star clock. Some pieces are stuck.</span></a>
+<a class="g" href="#static-fountain"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Fountain</b><span>Sprint. The edges are open: a pipe can leave and come back.</span></a>
+<a class="g" href="#fern-leak"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Leak</b><span>Lamp. Take your time and find the way.</span></a>
+<a class="g" href="#crystal-valves"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Valves</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#misty-fountain"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Fountain</b><span>Star clock. You have a fixed number of turns.</span></a>
+<a class="g" href="#tidal-waterworks"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Waterworks</b><span>Sprint. Some pieces are stuck.</span></a>
+<a class="g" href="#neon-aqueduct"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Aqueduct</b><span>Classic. The edges are open: a pipe can leave and come back.</span></a>
+<a class="g" href="#orbital-drain"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Drain</b><span>Two in a row. Take your time and find the way.</span></a>
+<a class="g" href="#umbrella-plumber"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Plumber</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#wind-up-flow"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Flow</b><span>Sprint. You have a fixed number of turns.</span></a>
+<a class="g" href="#picnic-pipeline"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Pipeline</b><span>Classic. Some pieces are stuck.</span></a>
+<a class="g" href="#glacier-pipes"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Pipes</b><span>Lamp. The edges are open: a pipe can leave and come back.</span></a>
+<a class="g" href="#banner-flow"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Flow</b><span>Star clock. Take your time and find the way.</span></a>
+<a class="g" href="#foggy-pipeline"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Pipeline</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#downtown-pipes"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Pipes</b><span>Classic. You have a fixed number of turns.</span></a>
+<a class="g" href="#starry-leak"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Leak</b><span>Lamp. Some pieces are stuck.</span></a>
+<a class="g" href="#sandy-valves"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Valves</b><span>Two in a row. The edges are open: a pipe can leave and come back.</span></a>
+<a class="g" href="#marshmallow-fountain"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Fountain</b><span>Sprint. Take your time and find the way.</span></a>
+<a class="g" href="#rover-waterworks"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Waterworks</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#blizzard-aqueduct"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Aqueduct</b><span>Lamp. You have a fixed number of turns.</span></a>
+<a class="g" href="#quantum-drain"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Drain</b><span>Two in a row. Some pieces are stuck.</span></a>
+<a class="g" href="#maple-plumber"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Plumber</b><span>Star clock. The edges are open: a pipe can leave and come back.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#volcano-aqueduct"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Aqueduct</b><span>Classic. Take your time and find the way.</span></a>
+<a class="g" href="#dewdrop-drain"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Drain</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#trench-plumber"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Plumber</b><span>Two in a row. You have a fixed number of turns.</span></a>
+<a class="g" href="#electric-flow"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Flow</b><span>Star clock. Some pieces are stuck.</span></a>
+<a class="g" href="#rusty-pipeline"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Pipeline</b><span>Sprint. The edges are open: a pipe can leave and come back.</span></a>
+<a class="g" href="#oasis-pipes"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Pipes</b><span>Lamp. Take your time and find the way.</span></a>
+<a class="g" href="#button-leak"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Leak</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#acorn-valves"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Valves</b><span>Star clock. You have a fixed number of turns.</span></a>
+<a class="g" href="#polar-fountain"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Fountain</b><span>Sprint. Some pieces are stuck.</span></a>
+<a class="g" href="#early-waterworks"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Waterworks</b><span>Classic. The edges are open: a pipe can leave and come back.</span></a>
+<a class="g" href="#anchor-valves"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Valves</b><span>Two in a row. Take your time and find the way.</span></a>
+<a class="g" href="#backstreet-fountain"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Fountain</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#comet-waterworks"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Waterworks</b><span>Sprint. You have a fixed number of turns.</span></a>
+<a class="g" href="#seaside-aqueduct"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Aqueduct</b><span>Classic. Some pieces are stuck.</span></a>
+<a class="g" href="#wooden-drain"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Drain</b><span>Lamp. The edges are open: a pipe can leave and come back.</span></a>
+<a class="g" href="#sunny-plumber"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Plumber</b><span>Star clock. Take your time and find the way.</span></a>
+<a class="g" href="#sledge-flow"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Flow</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#dungeon-pipeline"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Pipeline</b><span>Classic. You have a fixed number of turns.</span></a>
+<a class="g" href="#cider-pipes"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Pipes</b><span>Lamp. Some pieces are stuck.</span></a>
+<a class="g" href="#rooftop-leak"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Leak</b><span>Two in a row. The edges are open: a pipe can leave and come back.</span></a>
+<a class="g" href="#lantern-pipeline"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Pipeline</b><span>Sprint. Take your time and find the way.</span></a>
+<a class="g" href="#submarine-pipes"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Pipes</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#toffee-leak"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Leak</b><span>Lamp. You have a fixed number of turns.</span></a>
+<a class="g" href="#canyon-valves"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Valves</b><span>Two in a row. Some pieces are stuck.</span></a>
+<a class="g" href="#snowy-fountain"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Fountain</b><span>Star clock. The edges are open: a pipe can leave and come back.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#bubbling-waterworks"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Waterworks</b><span>Classic. Take your time and find the way.</span></a>
+<a class="g" href="#firefly-aqueduct"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Aqueduct</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#ember-drain"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Drain</b><span>Two in a row. You have a fixed number of turns.</span></a>
+<a class="g" href="#golden-plumber"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Plumber</b><span>Star clock. Some pieces are stuck.</span></a>
+<a class="g" href="#abyss-flow"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Flow</b><span>Sprint. The edges are open: a pipe can leave and come back.</span></a>
+<a class="g" href="#synth-drain"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Drain</b><span>Lamp. Take your time and find the way.</span></a>
+<a class="g" href="#galactic-plumber"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Plumber</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#cactus-flow"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Flow</b><span>Star clock. You have a fixed number of turns.</span></a>
+<a class="g" href="#marble-pipeline"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Pipeline</b><span>Sprint. Some pieces are stuck.</span></a>
+<a class="g" href="#mossy-pipes"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Pipes</b><span>Classic. The edges are open: a pipe can leave and come back.</span></a>
+<a class="g" href="#icicle-leak"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Leak</b><span>Two in a row. Take your time and find the way.</span></a>
+<a class="g" href="#turret-valves"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Valves</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#lagoon-fountain"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Fountain</b><span>Sprint. You have a fixed number of turns.</span></a>
+<a class="g" href="#metro-waterworks"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Waterworks</b><span>Classic. Some pieces are stuck.</span></a>
+<a class="g" href="#nebula-aqueduct"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Aqueduct</b><span>Lamp. The edges are open: a pipe can leave and come back.</span></a>
+<a class="g" href="#surfing-fountain"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Fountain</b><span>Star clock. Take your time and find the way.</span></a>
+<a class="g" href="#jellybean-waterworks"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Waterworks</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#daisy-aqueduct"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Aqueduct</b><span>Classic. You have a fixed number of turns.</span></a>
+<a class="g" href="#avalanche-drain"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Drain</b><span>Lamp. Some pieces are stuck.</span></a>
+<a class="g" href="#drawbridge-plumber"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Plumber</b><span>Two in a row. The edges are open: a pipe can leave and come back.</span></a>
+<a class="g" href="#amber-flow"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Flow</b><span>Sprint. Take your time and find the way.</span></a>
+<a class="g" href="#furnace-pipeline"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Pipeline</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#midnight-pipes"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Pipes</b><span>Lamp. You have a fixed number of turns.</span></a>
+<a class="g" href="#kelp-leak"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Leak</b><span>Two in a row. Some pieces are stuck.</span></a>
+<a class="g" href="#sugar-valves"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Valves</b><span>Star clock. The edges are open: a pipe can leave and come back.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../lander/">Next: Soft landings</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Connect the pipes</a>
+<div id="game"></div>
+<script>window.GAMES=[["red-dust-pipes","Red Dust Pipes",0,0,0,"👽","🥔","☄️","mars",0],["sandstorm-leak","Sandstorm Leak",1,0,1,"🐎","💧","🪨","desert",0],["gadget-valves","Gadget Valves",2,0,2,"🤖","⚙️","🧲","lab",0],["pinewood-fountain","Pinewood Fountain",3,0,5,"🐻","🍯","🐝","forest",75],["magma-waterworks","Magma Waterworks",4,0,6,"🐲","🍗","🧊","lava",45],["sunrise-aqueduct","Sunrise Aqueduct",0,0,1,"🦩","🦐","🐆","dawn",0],["seahorse-drain","Seahorse Drain",1,0,2,"🐡","🌟","🦞","sea",0],["laser-plumber","Laser Plumber",2,0,5,"🦾","🔋","💣","neon",75],["cosmic-flow","Cosmic Flow",3,0,6,"🤖","💠","💥","space",45],["dune-pipeline","Dune Pipeline",4,0,0,"🐪","🌴","🦂","desert",0],["cardboard-plumber","Cardboard Plumber",0,0,2,"🐥","🎁","✂️","toy",0],["windmill-flow","Windmill Flow",1,0,5,"🐑","🌾","🐺","meadow",75],["frosty-pipeline","Frosty Pipeline",2,0,6,"🐻‍❄️","🍧","🔥","ice",45],["torchlit-pipes","Torchlit Pipes",3,0,0,"🧛","🍷","🧄","castle",0],["coral-leak","Coral Leak",4,0,1,"🐠","🦐","🦈","sea",0],["skyline-valves","Skyline Valves",0,0,5,"🦸","🌟","⚡","city",75],["sleepy-fountain","Sleepy Fountain",1,0,6,"🐨","🌿","🔔","night",45],["palm-waterworks","Palm Waterworks",2,0,0,"🦜","🥥","🦂","beach",0],["syrup-aqueduct","Syrup Aqueduct",3,0,1,"🐝","🧁","🧂","candy",0],["clover-drain","Clover Drain",4,0,2,"🐰","🥕","🦊","meadow",0],["alpine-waterworks","Alpine Waterworks",0,0,6,"🐐","🧀","🪨","snow",45],["robot-aqueduct","Robot Aqueduct",1,0,0,"🦿","🔧","💧","lab",0],["harvest-drain","Harvest Drain",2,0,1,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-plumber","Ashen Plumber",3,0,2,"😈","🌶️","🪨","lava",0],["moonlit-flow","Moonlit Flow",4,0,5,"🦉","🐭","🦇","night",75],["sunken-pipeline","Sunken Pipeline",0,1,0,"🤿","🏺","🪼","deep",0],["midtown-pipes","Midtown Pipes",1,1,1,"🛵","🍣","🚧","neon",0],["crater-leak","Crater Leak",2,1,2,"🧑‍🚀","🧊","🪨","mars",0],["mirage-valves","Mirage Valves",3,1,5,"🧞","🏺","🌪️","desert",95],["static-fountain","Static Fountain",4,1,6,"🧑‍🔬","💡","⚡","lab",60],["fern-leak","Fern Leak",0,1,1,"🦌","🍃","🐺","forest",0],["crystal-valves","Crystal Valves",1,1,2,"🧚","💎","❄️","ice",0],["misty-fountain","Misty Fountain",2,1,5,"🦢","🌸","🐊","dawn",95],["tidal-waterworks","Tidal Waterworks",3,1,6,"🐳","🫧","⚓","sea",60],["neon-aqueduct","Neon Aqueduct",4,1,0,"🤖","💾","⚡","neon",0],["orbital-drain","Orbital Drain",0,1,2,"👾","🔋","🌑","space",0],["umbrella-plumber","Umbrella Plumber",1,1,5,"🐧","🍦","🌵","beach",95],["wind-up-flow","Wind-Up Flow",2,1,6,"🐵","🔑","🔨","toy",60],["picnic-pipeline","Picnic Pipeline",3,1,0,"🐻","🍓","🐜","meadow",0],["glacier-pipes","Glacier Pipes",4,1,1,"🦭","🐟","🧊","ice",0],["banner-flow","Banner Flow",0,1,5,"👸","👑","🗡️","castle",95],["foggy-pipeline","Foggy Pipeline",1,1,6,"🦡","🍐","🕸️","autumn",60],["downtown-pipes","Downtown Pipes",2,1,0,"🚕","💼","🚧","city",0],["starry-leak","Starry Leak",3,1,1,"🧑‍🚀","⭐","☄️","night",0],["sandy-valves","Sandy Valves",4,1,2,"🦀","🐚","🐦","beach",0],["marshmallow-fountain","Marshmallow Fountain",0,1,6,"🐰","🍩","🌶️","candy",60],["rover-waterworks","Rover Waterworks",1,1,0,"🚙","📡","🕳️","mars",0],["blizzard-aqueduct","Blizzard Aqueduct",2,1,1,"🐺","🍖","🌲","snow",0],["quantum-drain","Quantum Drain",3,1,2,"🐱","🔬","📦","lab",0],["maple-plumber","Maple Plumber",4,1,5,"🦊","🍁","🌵","autumn",95],["volcano-aqueduct","Volcano Aqueduct",0,2,0,"🦎","🔥","💧","lava",0],["dewdrop-drain","Dewdrop Drain",1,2,1,"🐞","🌷","🐸","dawn",0],["trench-plumber","Trench Plumber",2,2,2,"🦑","🔮","🪨","deep",0],["electric-flow","Electric Flow",3,2,5,"🐼","🍜","🔌","neon",115],["rusty-pipeline","Rusty Pipeline",4,2,6,"🤖","🔩","🌋","mars",70],["oasis-pipes","Oasis Pipes",0,2,1,"🦁","🍈","🌵","desert",0],["button-leak","Button Leak",1,2,2,"🐘","🧩","🪡","toy",0],["acorn-valves","Acorn Valves",2,2,5,"🐿️","🌰","🦅","forest",115],["polar-fountain","Polar Fountain",3,2,6,"🦌","🫐","🐺","ice",70],["early-waterworks","Early Waterworks",4,2,0,"🐓","🌽","🦊","dawn",0],["anchor-valves","Anchor Valves",0,2,2,"🧜","🐚","🦑","sea",0],["backstreet-fountain","Backstreet Fountain",1,2,5,"🦝","🍕","👮","city",115],["comet-waterworks","Comet Waterworks",2,2,6,"🛸","🌟","🛰️","space",70],["seaside-aqueduct","Seaside Aqueduct",3,2,0,"🐢","🍉","🪨","beach",0],["wooden-drain","Wooden Drain",4,2,1,"🧸","🎈","📌","toy",0],["sunny-plumber","Sunny Plumber",0,2,5,"🐮","🌻","🐍","meadow",115],["sledge-flow","Sledge Flow",1,2,6,"🐕","🦴","🌲","snow",70],["dungeon-pipeline","Dungeon Pipeline",2,2,0,"🧝","🗝️","🕷️","castle",0],["cider-pipes","Cider Pipes",3,2,1,"🐗","🍎","🐛","autumn",0],["rooftop-leak","Rooftop Leak",4,2,2,"🐱","🐟","🐕","city",0],["lantern-pipeline","Lantern Pipeline",0,2,6,"🧙","🕯️","👻","night",70],["submarine-pipes","Submarine Pipes",1,2,0,"🐋","💡","💣","deep",0],["toffee-leak","Toffee Leak",2,2,1,"🐻","🍭","🥦","candy",0],["canyon-valves","Canyon Valves",3,2,2,"🦎","💎","🦂","mars",0],["snowy-fountain","Snowy Fountain",4,2,5,"🐧","🐟","⛄","snow",115],["bubbling-waterworks","Bubbling Waterworks",0,3,0,"🐹","🧪","☣️","lab",0],["firefly-aqueduct","Firefly Aqueduct",1,3,1,"🦝","🍇","🦉","forest",0],["ember-drain","Ember Drain",2,3,2,"🦖","🥚","🌋","lava",0],["golden-plumber","Golden Plumber",3,3,5,"🦁","🥇","🐝","dawn",135],["abyss-flow","Abyss Flow",4,3,6,"🐙","💎","🦈","deep",80],["synth-drain","Synth Drain",0,3,1,"🕶️","🎵","🔇","neon",0],["galactic-plumber","Galactic Plumber",1,3,2,"👽","🌙","🪨","space",0],["cactus-flow","Cactus Flow",2,3,5,"🦎","🌺","🐍","desert",135],["marble-pipeline","Marble Pipeline",3,3,6,"🤡","🔵","🪨","toy",80],["mossy-pipes","Mossy Pipes",4,3,0,"🦔","🍄","🦡","forest",0],["icicle-leak","Icicle Leak",0,3,2,"🐧","💠","🪨","ice",0],["turret-valves","Turret Valves",1,3,5,"🐲","🪙","🏹","castle",135],["lagoon-fountain","Lagoon Fountain",2,3,6,"🐬","🐟","🪼","sea",80],["metro-waterworks","Metro Waterworks",3,3,0,"🐭","🧀","🐈","city",0],["nebula-aqueduct","Nebula Aqueduct",4,3,1,"🚀","🪐","☄️","space",0],["surfing-fountain","Surfing Fountain",0,3,5,"🏄","🍍","🦈","beach",135],["jellybean-waterworks","Jellybean Waterworks",1,3,6,"🐹","🍫","🍋","candy",80],["daisy-aqueduct","Daisy Aqueduct",2,3,0,"🐝","🌼","🕷️","meadow",0],["avalanche-drain","Avalanche Drain",3,3,1,"🦣","🌿","🏔️","snow",0],["drawbridge-plumber","Drawbridge Plumber",4,3,2,"🐴","🛡️","🐉","castle",0],["amber-flow","Amber Flow",0,3,6,"🐿️","🌰","🦝","autumn",80],["furnace-pipeline","Furnace Pipeline",1,3,0,"🐉","💰","🛡️","lava",0],["midnight-pipes","Midnight Pipes",2,3,1,"🐈‍⬛","🐟","🐕","night",0],["kelp-leak","Kelp Leak",3,3,2,"🦀","🐚","🐡","deep",0],["sugar-valves","Sugar Valves",4,3,5,"🦄","🍬","🧅","candy",135]];window.KIND="pipes"</script>
+<script src="../core.js"></script>
+<script src="../puzzle.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

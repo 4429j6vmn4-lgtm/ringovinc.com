@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Round and round: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 round and round games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/orbit/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Round and round: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 round and round games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/orbit/">
+<meta property="og:image" content="https://ringovinc.com/apps/img/shark-carousel.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Round and round</h1>
+    <p>You circle by yourself. Tap or press space to jump to the other ring. Take the prizes, avoid the rest. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../slice/">Next: Cut in the air</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#kelp-orbit"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Orbit</b><span>Classic. Two rings.</span></a>
+<a class="g" href="#sugar-satellite"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Satellite</b><span>Lamp. Three rings.</span></a>
+<a class="g" href="#red-dust-revolution"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Revolution</b><span>Two in a row. The dangers move too.</span></a>
+<a class="g" href="#sandstorm-pirouette"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Pirouette</b><span>Fast. Every prize turns you around.</span></a>
+<a class="g" href="#gadget-carousel"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Carousel</b><span>One heart. You get faster with every prize.</span></a>
+<a class="g" href="#pinewood-twin-rings"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Twin Rings</b><span>Lamp. Two rings.</span></a>
+<a class="g" href="#magma-whirl"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Whirl</b><span>Two in a row. Three rings.</span></a>
+<a class="g" href="#sunrise-ring-hop"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Ring Hop</b><span>Fast. The dangers move too.</span></a>
+<a class="g" href="#seahorse-merry-circle"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Merry Circle</b><span>One heart. Every prize turns you around.</span></a>
+<a class="g" href="#laser-round-trip"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Round Trip</b><span>Classic. You get faster with every prize.</span></a>
+<a class="g" href="#cosmic-ring-hop"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Ring Hop</b><span>Two in a row. Two rings.</span></a>
+<a class="g" href="#dune-merry-circle"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Merry Circle</b><span>Fast. Three rings.</span></a>
+<a class="g" href="#cardboard-round-trip"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Round Trip</b><span>One heart. The dangers move too.</span></a>
+<a class="g" href="#windmill-orbit"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Orbit</b><span>Classic. Every prize turns you around.</span></a>
+<a class="g" href="#frosty-satellite"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Satellite</b><span>Lamp. You get faster with every prize.</span></a>
+<a class="g" href="#torchlit-revolution"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Revolution</b><span>Fast. Two rings.</span></a>
+<a class="g" href="#coral-pirouette"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Pirouette</b><span>One heart. Three rings.</span></a>
+<a class="g" href="#skyline-carousel"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Carousel</b><span>Classic. The dangers move too.</span></a>
+<a class="g" href="#sleepy-twin-rings"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Twin Rings</b><span>Lamp. Every prize turns you around.</span></a>
+<a class="g" href="#palm-whirl"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Whirl</b><span>Two in a row. You get faster with every prize.</span></a>
+<a class="g" href="#syrup-carousel"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Carousel</b><span>One heart. Two rings.</span></a>
+<a class="g" href="#clover-twin-rings"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Twin Rings</b><span>Classic. Three rings.</span></a>
+<a class="g" href="#alpine-whirl"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Whirl</b><span>Lamp. The dangers move too.</span></a>
+<a class="g" href="#robot-ring-hop"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Ring Hop</b><span>Two in a row. Every prize turns you around.</span></a>
+<a class="g" href="#harvest-merry-circle"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Merry Circle</b><span>Fast. You get faster with every prize.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#ashen-round-trip"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Round Trip</b><span>Classic. Two rings.</span></a>
+<a class="g" href="#moonlit-orbit"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Orbit</b><span>Lamp. Three rings.</span></a>
+<a class="g" href="#sunken-satellite"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Satellite</b><span>Two in a row. The dangers move too.</span></a>
+<a class="g" href="#midtown-revolution"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Revolution</b><span>Fast. Every prize turns you around.</span></a>
+<a class="g" href="#crater-pirouette"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Pirouette</b><span>One heart. You get faster with every prize.</span></a>
+<a class="g" href="#mirage-satellite"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Satellite</b><span>Lamp. Two rings.</span></a>
+<a class="g" href="#static-revolution"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Revolution</b><span>Two in a row. Three rings.</span></a>
+<a class="g" href="#fern-pirouette"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Pirouette</b><span>Fast. The dangers move too.</span></a>
+<a class="g" href="#crystal-carousel"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Carousel</b><span>One heart. Every prize turns you around.</span></a>
+<a class="g" href="#misty-twin-rings"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Twin Rings</b><span>Classic. You get faster with every prize.</span></a>
+<a class="g" href="#tidal-whirl"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Whirl</b><span>Two in a row. Two rings.</span></a>
+<a class="g" href="#neon-ring-hop"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Ring Hop</b><span>Fast. Three rings.</span></a>
+<a class="g" href="#orbital-merry-circle"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Merry Circle</b><span>One heart. The dangers move too.</span></a>
+<a class="g" href="#umbrella-round-trip"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Round Trip</b><span>Classic. Every prize turns you around.</span></a>
+<a class="g" href="#wind-up-orbit"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Orbit</b><span>Lamp. You get faster with every prize.</span></a>
+<a class="g" href="#picnic-merry-circle"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Merry Circle</b><span>Fast. Two rings.</span></a>
+<a class="g" href="#glacier-round-trip"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Round Trip</b><span>One heart. Three rings.</span></a>
+<a class="g" href="#banner-orbit"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Orbit</b><span>Classic. The dangers move too.</span></a>
+<a class="g" href="#foggy-satellite"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Satellite</b><span>Lamp. Every prize turns you around.</span></a>
+<a class="g" href="#downtown-revolution"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Revolution</b><span>Two in a row. You get faster with every prize.</span></a>
+<a class="g" href="#starry-pirouette"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Pirouette</b><span>One heart. Two rings.</span></a>
+<a class="g" href="#sandy-carousel"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Carousel</b><span>Classic. Three rings.</span></a>
+<a class="g" href="#marshmallow-twin-rings"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Twin Rings</b><span>Lamp. The dangers move too.</span></a>
+<a class="g" href="#rover-whirl"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Whirl</b><span>Two in a row. Every prize turns you around.</span></a>
+<a class="g" href="#blizzard-ring-hop"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Ring Hop</b><span>Fast. You get faster with every prize.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#quantum-twin-rings"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Twin Rings</b><span>Classic. Two rings.</span></a>
+<a class="g" href="#maple-whirl"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Whirl</b><span>Lamp. Three rings.</span></a>
+<a class="g" href="#volcano-ring-hop"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Ring Hop</b><span>Two in a row. The dangers move too.</span></a>
+<a class="g" href="#dewdrop-merry-circle"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Merry Circle</b><span>Fast. Every prize turns you around.</span></a>
+<a class="g" href="#trench-round-trip"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Round Trip</b><span>One heart. You get faster with every prize.</span></a>
+<a class="g" href="#electric-orbit"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Orbit</b><span>Lamp. Two rings.</span></a>
+<a class="g" href="#rusty-satellite"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Satellite</b><span>Two in a row. Three rings.</span></a>
+<a class="g" href="#oasis-revolution"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Revolution</b><span>Fast. The dangers move too.</span></a>
+<a class="g" href="#button-pirouette"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Pirouette</b><span>One heart. Every prize turns you around.</span></a>
+<a class="g" href="#acorn-carousel"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Carousel</b><span>Classic. You get faster with every prize.</span></a>
+<a class="g" href="#polar-revolution"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Revolution</b><span>Two in a row. Two rings.</span></a>
+<a class="g" href="#early-pirouette"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Pirouette</b><span>Fast. Three rings.</span></a>
+<a class="g" href="#anchor-carousel"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Carousel</b><span>One heart. The dangers move too.</span></a>
+<a class="g" href="#backstreet-twin-rings"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Twin Rings</b><span>Classic. Every prize turns you around.</span></a>
+<a class="g" href="#comet-whirl"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Whirl</b><span>Lamp. You get faster with every prize.</span></a>
+<a class="g" href="#seaside-ring-hop"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Ring Hop</b><span>Fast. Two rings.</span></a>
+<a class="g" href="#wooden-merry-circle"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Merry Circle</b><span>One heart. Three rings.</span></a>
+<a class="g" href="#sunny-round-trip"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Round Trip</b><span>Classic. The dangers move too.</span></a>
+<a class="g" href="#sledge-orbit"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Orbit</b><span>Lamp. Every prize turns you around.</span></a>
+<a class="g" href="#dungeon-satellite"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Satellite</b><span>Two in a row. You get faster with every prize.</span></a>
+<a class="g" href="#cider-round-trip"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Round Trip</b><span>One heart. Two rings.</span></a>
+<a class="g" href="#rooftop-orbit"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Orbit</b><span>Classic. Three rings.</span></a>
+<a class="g" href="#lantern-satellite"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Satellite</b><span>Lamp. The dangers move too.</span></a>
+<a class="g" href="#submarine-revolution"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Revolution</b><span>Two in a row. Every prize turns you around.</span></a>
+<a class="g" href="#toffee-pirouette"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Pirouette</b><span>Fast. You get faster with every prize.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#canyon-carousel"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Carousel</b><span>Classic. Two rings.</span></a>
+<a class="g" href="#snowy-twin-rings"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Twin Rings</b><span>Lamp. Three rings.</span></a>
+<a class="g" href="#bubbling-whirl"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Whirl</b><span>Two in a row. The dangers move too.</span></a>
+<a class="g" href="#firefly-ring-hop"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Ring Hop</b><span>Fast. Every prize turns you around.</span></a>
+<a class="g" href="#ember-merry-circle"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Merry Circle</b><span>One heart. You get faster with every prize.</span></a>
+<a class="g" href="#golden-whirl"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Whirl</b><span>Lamp. Two rings.</span></a>
+<a class="g" href="#abyss-ring-hop"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Ring Hop</b><span>Two in a row. Three rings.</span></a>
+<a class="g" href="#synth-merry-circle"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Merry Circle</b><span>Fast. The dangers move too.</span></a>
+<a class="g" href="#galactic-round-trip"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Round Trip</b><span>One heart. Every prize turns you around.</span></a>
+<a class="g" href="#cactus-orbit"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Orbit</b><span>Classic. You get faster with every prize.</span></a>
+<a class="g" href="#marble-satellite"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Satellite</b><span>Two in a row. Two rings.</span></a>
+<a class="g" href="#mossy-revolution"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Revolution</b><span>Fast. Three rings.</span></a>
+<a class="g" href="#icicle-pirouette"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Pirouette</b><span>One heart. The dangers move too.</span></a>
+<a class="g" href="#turret-carousel"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Carousel</b><span>Classic. Every prize turns you around.</span></a>
+<a class="g" href="#lagoon-twin-rings"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Twin Rings</b><span>Lamp. You get faster with every prize.</span></a>
+<a class="g" href="#metro-pirouette"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Pirouette</b><span>Fast. Two rings.</span></a>
+<a class="g" href="#nebula-carousel"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Carousel</b><span>One heart. Three rings.</span></a>
+<a class="g" href="#surfing-twin-rings"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Twin Rings</b><span>Classic. The dangers move too.</span></a>
+<a class="g" href="#jellybean-whirl"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Whirl</b><span>Lamp. Every prize turns you around.</span></a>
+<a class="g" href="#daisy-ring-hop"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Ring Hop</b><span>Two in a row. You get faster with every prize.</span></a>
+<a class="g" href="#avalanche-merry-circle"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Merry Circle</b><span>One heart. Two rings.</span></a>
+<a class="g" href="#drawbridge-round-trip"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Round Trip</b><span>Classic. Three rings.</span></a>
+<a class="g" href="#amber-orbit"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Orbit</b><span>Lamp. The dangers move too.</span></a>
+<a class="g" href="#furnace-satellite"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Satellite</b><span>Two in a row. Every prize turns you around.</span></a>
+<a class="g" href="#midnight-revolution"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Revolution</b><span>Fast. You get faster with every prize.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../slice/">Next: Cut in the air</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Round and round</a>
+<div id="game"></div>
+<script>window.GAMES=[["kelp-orbit","Kelp Orbit",0,0,0,"🦀","🐚","🐡","deep",0],["sugar-satellite","Sugar Satellite",1,0,1,"🦄","🍬","🧅","candy",0],["red-dust-revolution","Red Dust Revolution",2,0,2,"👽","🥔","☄️","mars",0],["sandstorm-pirouette","Sandstorm Pirouette",3,0,3,"🐎","💧","🪨","desert",0],["gadget-carousel","Gadget Carousel",4,0,4,"🤖","⚙️","🧲","lab",0],["pinewood-twin-rings","Pinewood Twin Rings",0,0,1,"🐻","🍯","🐝","forest",0],["magma-whirl","Magma Whirl",1,0,2,"🐲","🍗","🧊","lava",0],["sunrise-ring-hop","Sunrise Ring Hop",2,0,3,"🦩","🦐","🐆","dawn",0],["seahorse-merry-circle","Seahorse Merry Circle",3,0,4,"🐡","🌟","🦞","sea",0],["laser-round-trip","Laser Round Trip",4,0,0,"🦾","🔋","💣","neon",0],["cosmic-ring-hop","Cosmic Ring Hop",0,0,2,"🤖","💠","💥","space",0],["dune-merry-circle","Dune Merry Circle",1,0,3,"🐪","🌴","🦂","desert",0],["cardboard-round-trip","Cardboard Round Trip",2,0,4,"🐥","🎁","✂️","toy",0],["windmill-orbit","Windmill Orbit",3,0,0,"🐑","🌾","🐺","meadow",0],["frosty-satellite","Frosty Satellite",4,0,1,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-revolution","Torchlit Revolution",0,0,3,"🧛","🍷","🧄","castle",0],["coral-pirouette","Coral Pirouette",1,0,4,"🐠","🦐","🦈","sea",0],["skyline-carousel","Skyline Carousel",2,0,0,"🦸","🌟","⚡","city",0],["sleepy-twin-rings","Sleepy Twin Rings",3,0,1,"🐨","🌿","🔔","night",0],["palm-whirl","Palm Whirl",4,0,2,"🦜","🥥","🦂","beach",0],["syrup-carousel","Syrup Carousel",0,0,4,"🐝","🧁","🧂","candy",0],["clover-twin-rings","Clover Twin Rings",1,0,0,"🐰","🥕","🦊","meadow",0],["alpine-whirl","Alpine Whirl",2,0,1,"🐐","🧀","🪨","snow",0],["robot-ring-hop","Robot Ring Hop",3,0,2,"🦿","🔧","💧","lab",0],["harvest-merry-circle","Harvest Merry Circle",4,0,3,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-round-trip","Ashen Round Trip",0,1,0,"😈","🌶️","🪨","lava",0],["moonlit-orbit","Moonlit Orbit",1,1,1,"🦉","🐭","🦇","night",0],["sunken-satellite","Sunken Satellite",2,1,2,"🤿","🏺","🪼","deep",0],["midtown-revolution","Midtown Revolution",3,1,3,"🛵","🍣","🚧","neon",0],["crater-pirouette","Crater Pirouette",4,1,4,"🧑‍🚀","🧊","🪨","mars",0],["mirage-satellite","Mirage Satellite",0,1,1,"🧞","🏺","🌪️","desert",0],["static-revolution","Static Revolution",1,1,2,"🧑‍🔬","💡","⚡","lab",0],["fern-pirouette","Fern Pirouette",2,1,3,"🦌","🍃","🐺","forest",0],["crystal-carousel","Crystal Carousel",3,1,4,"🧚","💎","❄️","ice",0],["misty-twin-rings","Misty Twin Rings",4,1,0,"🦢","🌸","🐊","dawn",0],["tidal-whirl","Tidal Whirl",0,1,2,"🐳","🫧","⚓","sea",0],["neon-ring-hop","Neon Ring Hop",1,1,3,"🤖","💾","⚡","neon",0],["orbital-merry-circle","Orbital Merry Circle",2,1,4,"👾","🔋","🌑","space",0],["umbrella-round-trip","Umbrella Round Trip",3,1,0,"🐧","🍦","🌵","beach",0],["wind-up-orbit","Wind-Up Orbit",4,1,1,"🐵","🔑","🔨","toy",0],["picnic-merry-circle","Picnic Merry Circle",0,1,3,"🐻","🍓","🐜","meadow",0],["glacier-round-trip","Glacier Round Trip",1,1,4,"🦭","🐟","🧊","ice",0],["banner-orbit","Banner Orbit",2,1,0,"👸","👑","🗡️","castle",0],["foggy-satellite","Foggy Satellite",3,1,1,"🦡","🍐","🕸️","autumn",0],["downtown-revolution","Downtown Revolution",4,1,2,"🚕","💼","🚧","city",0],["starry-pirouette","Starry Pirouette",0,1,4,"🧑‍🚀","⭐","☄️","night",0],["sandy-carousel","Sandy Carousel",1,1,0,"🦀","🐚","🐦","beach",0],["marshmallow-twin-rings","Marshmallow Twin Rings",2,1,1,"🐰","🍩","🌶️","candy",0],["rover-whirl","Rover Whirl",3,1,2,"🚙","📡","🕳️","mars",0],["blizzard-ring-hop","Blizzard Ring Hop",4,1,3,"🐺","🍖","🌲","snow",0],["quantum-twin-rings","Quantum Twin Rings",0,2,0,"🐱","🔬","📦","lab",0],["maple-whirl","Maple Whirl",1,2,1,"🦊","🍁","🌵","autumn",0],["volcano-ring-hop","Volcano Ring Hop",2,2,2,"🦎","🔥","💧","lava",0],["dewdrop-merry-circle","Dewdrop Merry Circle",3,2,3,"🐞","🌷","🐸","dawn",0],["trench-round-trip","Trench Round Trip",4,2,4,"🦑","🔮","🪨","deep",0],["electric-orbit","Electric Orbit",0,2,1,"🐼","🍜","🔌","neon",0],["rusty-satellite","Rusty Satellite",1,2,2,"🤖","🔩","🌋","mars",0],["oasis-revolution","Oasis Revolution",2,2,3,"🦁","🍈","🌵","desert",0],["button-pirouette","Button Pirouette",3,2,4,"🐘","🧩","🪡","toy",0],["acorn-carousel","Acorn Carousel",4,2,0,"🐿️","🌰","🦅","forest",0],["polar-revolution","Polar Revolution",0,2,2,"🦌","🫐","🐺","ice",0],["early-pirouette","Early Pirouette",1,2,3,"🐓","🌽","🦊","dawn",0],["anchor-carousel","Anchor Carousel",2,2,4,"🧜","🐚","🦑","sea",0],["backstreet-twin-rings","Backstreet Twin Rings",3,2,0,"🦝","🍕","👮","city",0],["comet-whirl","Comet Whirl",4,2,1,"🛸","🌟","🛰️","space",0],["seaside-ring-hop","Seaside Ring Hop",0,2,3,"🐢","🍉","🪨","beach",0],["wooden-merry-circle","Wooden Merry Circle",1,2,4,"🧸","🎈","📌","toy",0],["sunny-round-trip","Sunny Round Trip",2,2,0,"🐮","🌻","🐍","meadow",0],["sledge-orbit","Sledge Orbit",3,2,1,"🐕","🦴","🌲","snow",0],["dungeon-satellite","Dungeon Satellite",4,2,2,"🧝","🗝️","🕷️","castle",0],["cider-round-trip","Cider Round Trip",0,2,4,"🐗","🍎","🐛","autumn",0],["rooftop-orbit","Rooftop Orbit",1,2,0,"🐱","🐟","🐕","city",0],["lantern-satellite","Lantern Satellite",2,2,1,"🧙","🕯️","👻","night",0],["submarine-revolution","Submarine Revolution",3,2,2,"🐋","💡","💣","deep",0],["toffee-pirouette","Toffee Pirouette",4,2,3,"🐻","🍭","🥦","candy",0],["canyon-carousel","Canyon Carousel",0,3,0,"🦎","💎","🦂","mars",0],["snowy-twin-rings","Snowy Twin Rings",1,3,1,"🐧","🐟","⛄","snow",0],["bubbling-whirl","Bubbling Whirl",2,3,2,"🐹","🧪","☣️","lab",0],["firefly-ring-hop","Firefly Ring Hop",3,3,3,"🦝","🍇","🦉","forest",0],["ember-merry-circle","Ember Merry Circle",4,3,4,"🦖","🥚","🌋","lava",0],["golden-whirl","Golden Whirl",0,3,1,"🦁","🥇","🐝","dawn",0],["abyss-ring-hop","Abyss Ring Hop",1,3,2,"🐙","💎","🦈","deep",0],["synth-merry-circle","Synth Merry Circle",2,3,3,"🕶️","🎵","🔇","neon",0],["galactic-round-trip","Galactic Round Trip",3,3,4,"👽","🌙","🪨","space",0],["cactus-orbit","Cactus Orbit",4,3,0,"🦎","🌺","🐍","desert",0],["marble-satellite","Marble Satellite",0,3,2,"🤡","🔵","🪨","toy",0],["mossy-revolution","Mossy Revolution",1,3,3,"🦔","🍄","🦡","forest",0],["icicle-pirouette","Icicle Pirouette",2,3,4,"🐧","💠","🪨","ice",0],["turret-carousel","Turret Carousel",3,3,0,"🐲","🪙","🏹","castle",0],["lagoon-twin-rings","Lagoon Twin Rings",4,3,1,"🐬","🐟","🪼","sea",0],["metro-pirouette","Metro Pirouette",0,3,3,"🐭","🧀","🐈","city",0],["nebula-carousel","Nebula Carousel",1,3,4,"🚀","🪐","☄️","space",0],["surfing-twin-rings","Surfing Twin Rings",2,3,0,"🏄","🍍","🦈","beach",0],["jellybean-whirl","Jellybean Whirl",3,3,1,"🐹","🍫","🍋","candy",0],["daisy-ring-hop","Daisy Ring Hop",4,3,2,"🐝","🌼","🕷️","meadow",0],["avalanche-merry-circle","Avalanche Merry Circle",0,3,4,"🦣","🌿","🏔️","snow",0],["drawbridge-round-trip","Drawbridge Round Trip",1,3,0,"🐴","🛡️","🐉","castle",0],["amber-orbit","Amber Orbit",2,3,1,"🐿️","🌰","🦝","autumn",0],["furnace-satellite","Furnace Satellite",3,3,2,"🐉","💰","🛡️","lava",0],["midnight-revolution","Midnight Revolution",4,3,3,"🐈‍⬛","🐟","🐕","night",0]];window.KIND="orbit"</script>
+<script src="../core.js"></script>
+<script src="../g1.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

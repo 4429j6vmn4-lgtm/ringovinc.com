@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Runners: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 runners games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/run/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Runners: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 runners games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/run/">
+<meta property="og:image" content="https://ringovinc.com/games/arcade/img/moonwalk-rescue.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Runners</h1>
+    <p>Tap, click or press Space to jump. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../shoot/">Next: Sky shooters</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#submarine-sprint"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Sprint</b><span>Classic. Jump over everything in the way.</span></a>
+<a class="g" href="#toffee-getaway"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Getaway</b><span>Lamp. You can jump a second time in the air.</span></a>
+<a class="g" href="#canyon-long-chase"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Long Chase</b><span>Two in a row. Low gravity: long, slow jumps.</span></a>
+<a class="g" href="#snowy-steeplechase"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Steeplechase</b><span>Fast. A tap flips you to the ceiling and back.</span></a>
+<a class="g" href="#bubbling-dash"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Dash</b><span>One heart. Jump for the prizes. Each one counts as two.</span></a>
+<a class="g" href="#firefly-leap"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Leap</b><span>Lamp. Jump over everything in the way.</span></a>
+<a class="g" href="#ember-gallop"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Gallop</b><span>Two in a row. You can jump a second time in the air.</span></a>
+<a class="g" href="#golden-hurdles"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Hurdles</b><span>Fast. Low gravity: long, slow jumps.</span></a>
+<a class="g" href="#abyss-marathon"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Marathon</b><span>One heart. A tap flips you to the ceiling and back.</span></a>
+<a class="g" href="#synth-footrace"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Footrace</b><span>Classic. Jump for the prizes. Each one counts as two.</span></a>
+<a class="g" href="#galactic-hurdles"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Hurdles</b><span>Two in a row. Jump over everything in the way.</span></a>
+<a class="g" href="#cactus-marathon"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Marathon</b><span>Fast. You can jump a second time in the air.</span></a>
+<a class="g" href="#marble-footrace"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Footrace</b><span>One heart. Low gravity: long, slow jumps.</span></a>
+<a class="g" href="#mossy-sprint"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Sprint</b><span>Classic. A tap flips you to the ceiling and back.</span></a>
+<a class="g" href="#icicle-getaway"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Getaway</b><span>Lamp. Jump for the prizes. Each one counts as two.</span></a>
+<a class="g" href="#turret-long-chase"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Long Chase</b><span>Fast. Jump over everything in the way.</span></a>
+<a class="g" href="#lagoon-steeplechase"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Steeplechase</b><span>One heart. You can jump a second time in the air.</span></a>
+<a class="g" href="#metro-dash"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Dash</b><span>Classic. Low gravity: long, slow jumps.</span></a>
+<a class="g" href="#nebula-leap"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Leap</b><span>Lamp. A tap flips you to the ceiling and back.</span></a>
+<a class="g" href="#surfing-gallop"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Gallop</b><span>Two in a row. Jump for the prizes. Each one counts as two.</span></a>
+<a class="g" href="#jellybean-dash"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Dash</b><span>One heart. Jump over everything in the way.</span></a>
+<a class="g" href="#daisy-leap"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Leap</b><span>Classic. You can jump a second time in the air.</span></a>
+<a class="g" href="#avalanche-gallop"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Gallop</b><span>Lamp. Low gravity: long, slow jumps.</span></a>
+<a class="g" href="#drawbridge-hurdles"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Hurdles</b><span>Two in a row. A tap flips you to the ceiling and back.</span></a>
+<a class="g" href="#amber-marathon"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Marathon</b><span>Fast. Jump for the prizes. Each one counts as two.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#furnace-footrace"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Footrace</b><span>Classic. Jump over everything in the way.</span></a>
+<a class="g" href="#midnight-sprint"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Sprint</b><span>Lamp. You can jump a second time in the air.</span></a>
+<a class="g" href="#kelp-getaway"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Getaway</b><span>Two in a row. Low gravity: long, slow jumps.</span></a>
+<a class="g" href="#sugar-long-chase"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Long Chase</b><span>Fast. A tap flips you to the ceiling and back.</span></a>
+<a class="g" href="#red-dust-steeplechase"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Steeplechase</b><span>One heart. Jump for the prizes. Each one counts as two.</span></a>
+<a class="g" href="#sandstorm-getaway"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Getaway</b><span>Lamp. Jump over everything in the way.</span></a>
+<a class="g" href="#gadget-long-chase"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Long Chase</b><span>Two in a row. You can jump a second time in the air.</span></a>
+<a class="g" href="#pinewood-steeplechase"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Steeplechase</b><span>Fast. Low gravity: long, slow jumps.</span></a>
+<a class="g" href="#magma-dash"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Dash</b><span>One heart. A tap flips you to the ceiling and back.</span></a>
+<a class="g" href="#sunrise-leap"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Leap</b><span>Classic. Jump for the prizes. Each one counts as two.</span></a>
+<a class="g" href="#seahorse-gallop"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Gallop</b><span>Two in a row. Jump over everything in the way.</span></a>
+<a class="g" href="#laser-hurdles"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Hurdles</b><span>Fast. You can jump a second time in the air.</span></a>
+<a class="g" href="#cosmic-marathon"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Marathon</b><span>One heart. Low gravity: long, slow jumps.</span></a>
+<a class="g" href="#dune-footrace"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Footrace</b><span>Classic. A tap flips you to the ceiling and back.</span></a>
+<a class="g" href="#cardboard-sprint"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Sprint</b><span>Lamp. Jump for the prizes. Each one counts as two.</span></a>
+<a class="g" href="#windmill-marathon"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Marathon</b><span>Fast. Jump over everything in the way.</span></a>
+<a class="g" href="#frosty-footrace"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Footrace</b><span>One heart. You can jump a second time in the air.</span></a>
+<a class="g" href="#torchlit-sprint"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Sprint</b><span>Classic. Low gravity: long, slow jumps.</span></a>
+<a class="g" href="#coral-getaway"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Getaway</b><span>Lamp. A tap flips you to the ceiling and back.</span></a>
+<a class="g" href="#skyline-long-chase"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Long Chase</b><span>Two in a row. Jump for the prizes. Each one counts as two.</span></a>
+<a class="g" href="#sleepy-steeplechase"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Steeplechase</b><span>One heart. Jump over everything in the way.</span></a>
+<a class="g" href="#palm-dash"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Dash</b><span>Classic. You can jump a second time in the air.</span></a>
+<a class="g" href="#syrup-leap"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Leap</b><span>Lamp. Low gravity: long, slow jumps.</span></a>
+<a class="g" href="#clover-gallop"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Gallop</b><span>Two in a row. A tap flips you to the ceiling and back.</span></a>
+<a class="g" href="#alpine-hurdles"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Hurdles</b><span>Fast. Jump for the prizes. Each one counts as two.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#robot-leap"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Leap</b><span>Classic. Jump over everything in the way.</span></a>
+<a class="g" href="#harvest-gallop"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Gallop</b><span>Lamp. You can jump a second time in the air.</span></a>
+<a class="g" href="#ashen-hurdles"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Hurdles</b><span>Two in a row. Low gravity: long, slow jumps.</span></a>
+<a class="g" href="#moonlit-marathon"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Marathon</b><span>Fast. A tap flips you to the ceiling and back.</span></a>
+<a class="g" href="#sunken-footrace"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Footrace</b><span>One heart. Jump for the prizes. Each one counts as two.</span></a>
+<a class="g" href="#midtown-sprint"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Sprint</b><span>Lamp. Jump over everything in the way.</span></a>
+<a class="g" href="#crater-getaway"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Getaway</b><span>Two in a row. You can jump a second time in the air.</span></a>
+<a class="g" href="#mirage-long-chase"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Long Chase</b><span>Fast. Low gravity: long, slow jumps.</span></a>
+<a class="g" href="#static-steeplechase"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Steeplechase</b><span>One heart. A tap flips you to the ceiling and back.</span></a>
+<a class="g" href="#fern-dash"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Dash</b><span>Classic. Jump for the prizes. Each one counts as two.</span></a>
+<a class="g" href="#crystal-long-chase"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Long Chase</b><span>Two in a row. Jump over everything in the way.</span></a>
+<a class="g" href="#misty-steeplechase"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Steeplechase</b><span>Fast. You can jump a second time in the air.</span></a>
+<a class="g" href="#tidal-dash"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Dash</b><span>One heart. Low gravity: long, slow jumps.</span></a>
+<a class="g" href="#neon-leap"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Leap</b><span>Classic. A tap flips you to the ceiling and back.</span></a>
+<a class="g" href="#orbital-gallop"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Gallop</b><span>Lamp. Jump for the prizes. Each one counts as two.</span></a>
+<a class="g" href="#umbrella-hurdles"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Hurdles</b><span>Fast. Jump over everything in the way.</span></a>
+<a class="g" href="#wind-up-marathon"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Marathon</b><span>One heart. You can jump a second time in the air.</span></a>
+<a class="g" href="#picnic-footrace"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Footrace</b><span>Classic. Low gravity: long, slow jumps.</span></a>
+<a class="g" href="#glacier-sprint"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Sprint</b><span>Lamp. A tap flips you to the ceiling and back.</span></a>
+<a class="g" href="#banner-getaway"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Getaway</b><span>Two in a row. Jump for the prizes. Each one counts as two.</span></a>
+<a class="g" href="#foggy-footrace"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Footrace</b><span>One heart. Jump over everything in the way.</span></a>
+<a class="g" href="#downtown-sprint"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Sprint</b><span>Classic. You can jump a second time in the air.</span></a>
+<a class="g" href="#starry-getaway"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Getaway</b><span>Lamp. Low gravity: long, slow jumps.</span></a>
+<a class="g" href="#sandy-long-chase"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Long Chase</b><span>Two in a row. A tap flips you to the ceiling and back.</span></a>
+<a class="g" href="#marshmallow-steeplechase"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Steeplechase</b><span>Fast. Jump for the prizes. Each one counts as two.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#rover-dash"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Dash</b><span>Classic. Jump over everything in the way.</span></a>
+<a class="g" href="#blizzard-leap"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Leap</b><span>Lamp. You can jump a second time in the air.</span></a>
+<a class="g" href="#quantum-gallop"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Gallop</b><span>Two in a row. Low gravity: long, slow jumps.</span></a>
+<a class="g" href="#maple-hurdles"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Hurdles</b><span>Fast. A tap flips you to the ceiling and back.</span></a>
+<a class="g" href="#volcano-marathon"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Marathon</b><span>One heart. Jump for the prizes. Each one counts as two.</span></a>
+<a class="g" href="#dewdrop-gallop"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Gallop</b><span>Lamp. Jump over everything in the way.</span></a>
+<a class="g" href="#trench-hurdles"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Hurdles</b><span>Two in a row. You can jump a second time in the air.</span></a>
+<a class="g" href="#electric-marathon"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Marathon</b><span>Fast. Low gravity: long, slow jumps.</span></a>
+<a class="g" href="#rusty-footrace"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Footrace</b><span>One heart. A tap flips you to the ceiling and back.</span></a>
+<a class="g" href="#oasis-sprint"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Sprint</b><span>Classic. Jump for the prizes. Each one counts as two.</span></a>
+<a class="g" href="#button-getaway"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Getaway</b><span>Two in a row. Jump over everything in the way.</span></a>
+<a class="g" href="#acorn-long-chase"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Long Chase</b><span>Fast. You can jump a second time in the air.</span></a>
+<a class="g" href="#polar-steeplechase"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Steeplechase</b><span>One heart. Low gravity: long, slow jumps.</span></a>
+<a class="g" href="#early-dash"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Dash</b><span>Classic. A tap flips you to the ceiling and back.</span></a>
+<a class="g" href="#anchor-leap"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Leap</b><span>Lamp. Jump for the prizes. Each one counts as two.</span></a>
+<a class="g" href="#backstreet-steeplechase"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Steeplechase</b><span>Fast. Jump over everything in the way.</span></a>
+<a class="g" href="#comet-dash"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Dash</b><span>One heart. You can jump a second time in the air.</span></a>
+<a class="g" href="#seaside-leap"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Leap</b><span>Classic. Low gravity: long, slow jumps.</span></a>
+<a class="g" href="#wooden-gallop"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Gallop</b><span>Lamp. A tap flips you to the ceiling and back.</span></a>
+<a class="g" href="#sunny-hurdles"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Hurdles</b><span>Two in a row. Jump for the prizes. Each one counts as two.</span></a>
+<a class="g" href="#sledge-marathon"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Marathon</b><span>One heart. Jump over everything in the way.</span></a>
+<a class="g" href="#dungeon-footrace"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Footrace</b><span>Classic. You can jump a second time in the air.</span></a>
+<a class="g" href="#cider-sprint"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Sprint</b><span>Lamp. Low gravity: long, slow jumps.</span></a>
+<a class="g" href="#rooftop-getaway"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Getaway</b><span>Two in a row. A tap flips you to the ceiling and back.</span></a>
+<a class="g" href="#lantern-long-chase"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Long Chase</b><span>Fast. Jump for the prizes. Each one counts as two.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../shoot/">Next: Sky shooters</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Runners</a>
+<div id="game"></div>
+<script>window.GAMES=[["submarine-sprint","Submarine Sprint",0,0,0,"🐋","💡","💣","deep",0],["toffee-getaway","Toffee Getaway",1,0,1,"🐻","🍭","🥦","candy",0],["canyon-long-chase","Canyon Long Chase",2,0,2,"🦎","💎","🦂","mars",0],["snowy-steeplechase","Snowy Steeplechase",3,0,3,"🐧","🐟","⛄","snow",0],["bubbling-dash","Bubbling Dash",4,0,4,"🐹","🧪","☣️","lab",0],["firefly-leap","Firefly Leap",0,0,1,"🦝","🍇","🦉","forest",0],["ember-gallop","Ember Gallop",1,0,2,"🦖","🥚","🌋","lava",0],["golden-hurdles","Golden Hurdles",2,0,3,"🦁","🥇","🐝","dawn",0],["abyss-marathon","Abyss Marathon",3,0,4,"🐙","💎","🦈","deep",0],["synth-footrace","Synth Footrace",4,0,0,"🕶️","🎵","🔇","neon",0],["galactic-hurdles","Galactic Hurdles",0,0,2,"👽","🌙","🪨","space",0],["cactus-marathon","Cactus Marathon",1,0,3,"🦎","🌺","🐍","desert",0],["marble-footrace","Marble Footrace",2,0,4,"🤡","🔵","🪨","toy",0],["mossy-sprint","Mossy Sprint",3,0,0,"🦔","🍄","🦡","forest",0],["icicle-getaway","Icicle Getaway",4,0,1,"🐧","💠","🪨","ice",0],["turret-long-chase","Turret Long Chase",0,0,3,"🐲","🪙","🏹","castle",0],["lagoon-steeplechase","Lagoon Steeplechase",1,0,4,"🐬","🐟","🪼","sea",0],["metro-dash","Metro Dash",2,0,0,"🐭","🧀","🐈","city",0],["nebula-leap","Nebula Leap",3,0,1,"🚀","🪐","☄️","space",0],["surfing-gallop","Surfing Gallop",4,0,2,"🏄","🍍","🦈","beach",0],["jellybean-dash","Jellybean Dash",0,0,4,"🐹","🍫","🍋","candy",0],["daisy-leap","Daisy Leap",1,0,0,"🐝","🌼","🕷️","meadow",0],["avalanche-gallop","Avalanche Gallop",2,0,1,"🦣","🌿","🏔️","snow",0],["drawbridge-hurdles","Drawbridge Hurdles",3,0,2,"🐴","🛡️","🐉","castle",0],["amber-marathon","Amber Marathon",4,0,3,"🐿️","🌰","🦝","autumn",0],["furnace-footrace","Furnace Footrace",0,1,0,"🐉","💰","🛡️","lava",0],["midnight-sprint","Midnight Sprint",1,1,1,"🐈‍⬛","🐟","🐕","night",0],["kelp-getaway","Kelp Getaway",2,1,2,"🦀","🐚","🐡","deep",0],["sugar-long-chase","Sugar Long Chase",3,1,3,"🦄","🍬","🧅","candy",0],["red-dust-steeplechase","Red Dust Steeplechase",4,1,4,"👽","🥔","☄️","mars",0],["sandstorm-getaway","Sandstorm Getaway",0,1,1,"🐎","💧","🪨","desert",0],["gadget-long-chase","Gadget Long Chase",1,1,2,"🤖","⚙️","🧲","lab",0],["pinewood-steeplechase","Pinewood Steeplechase",2,1,3,"🐻","🍯","🐝","forest",0],["magma-dash","Magma Dash",3,1,4,"🐲","🍗","🧊","lava",0],["sunrise-leap","Sunrise Leap",4,1,0,"🦩","🦐","🐆","dawn",0],["seahorse-gallop","Seahorse Gallop",0,1,2,"🐡","🌟","🦞","sea",0],["laser-hurdles","Laser Hurdles",1,1,3,"🦾","🔋","💣","neon",0],["cosmic-marathon","Cosmic Marathon",2,1,4,"🤖","💠","💥","space",0],["dune-footrace","Dune Footrace",3,1,0,"🐪","🌴","🦂","desert",0],["cardboard-sprint","Cardboard Sprint",4,1,1,"🐥","🎁","✂️","toy",0],["windmill-marathon","Windmill Marathon",0,1,3,"🐑","🌾","🐺","meadow",0],["frosty-footrace","Frosty Footrace",1,1,4,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-sprint","Torchlit Sprint",2,1,0,"🧛","🍷","🧄","castle",0],["coral-getaway","Coral Getaway",3,1,1,"🐠","🦐","🦈","sea",0],["skyline-long-chase","Skyline Long Chase",4,1,2,"🦸","🌟","⚡","city",0],["sleepy-steeplechase","Sleepy Steeplechase",0,1,4,"🐨","🌿","🔔","night",0],["palm-dash","Palm Dash",1,1,0,"🦜","🥥","🦂","beach",0],["syrup-leap","Syrup Leap",2,1,1,"🐝","🧁","🧂","candy",0],["clover-gallop","Clover Gallop",3,1,2,"🐰","🥕","🦊","meadow",0],["alpine-hurdles","Alpine Hurdles",4,1,3,"🐐","🧀","🪨","snow",0],["robot-leap","Robot Leap",0,2,0,"🦿","🔧","💧","lab",0],["harvest-gallop","Harvest Gallop",1,2,1,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-hurdles","Ashen Hurdles",2,2,2,"😈","🌶️","🪨","lava",0],["moonlit-marathon","Moonlit Marathon",3,2,3,"🦉","🐭","🦇","night",0],["sunken-footrace","Sunken Footrace",4,2,4,"🤿","🏺","🪼","deep",0],["midtown-sprint","Midtown Sprint",0,2,1,"🛵","🍣","🚧","neon",0],["crater-getaway","Crater Getaway",1,2,2,"🧑‍🚀","🧊","🪨","mars",0],["mirage-long-chase","Mirage Long Chase",2,2,3,"🧞","🏺","🌪️","desert",0],["static-steeplechase","Static Steeplechase",3,2,4,"🧑‍🔬","💡","⚡","lab",0],["fern-dash","Fern Dash",4,2,0,"🦌","🍃","🐺","forest",0],["crystal-long-chase","Crystal Long Chase",0,2,2,"🧚","💎","❄️","ice",0],["misty-steeplechase","Misty Steeplechase",1,2,3,"🦢","🌸","🐊","dawn",0],["tidal-dash","Tidal Dash",2,2,4,"🐳","🫧","⚓","sea",0],["neon-leap","Neon Leap",3,2,0,"🤖","💾","⚡","neon",0],["orbital-gallop","Orbital Gallop",4,2,1,"👾","🔋","🌑","space",0],["umbrella-hurdles","Umbrella Hurdles",0,2,3,"🐧","🍦","🌵","beach",0],["wind-up-marathon","Wind-Up Marathon",1,2,4,"🐵","🔑","🔨","toy",0],["picnic-footrace","Picnic Footrace",2,2,0,"🐻","🍓","🐜","meadow",0],["glacier-sprint","Glacier Sprint",3,2,1,"🦭","🐟","🧊","ice",0],["banner-getaway","Banner Getaway",4,2,2,"👸","👑","🗡️","castle",0],["foggy-footrace","Foggy Footrace",0,2,4,"🦡","🍐","🕸️","autumn",0],["downtown-sprint","Downtown Sprint",1,2,0,"🚕","💼","🚧","city",0],["starry-getaway","Starry Getaway",2,2,1,"🧑‍🚀","⭐","☄️","night",0],["sandy-long-chase","Sandy Long Chase",3,2,2,"🦀","🐚","🐦","beach",0],["marshmallow-steeplechase","Marshmallow Steeplechase",4,2,3,"🐰","🍩","🌶️","candy",0],["rover-dash","Rover Dash",0,3,0,"🚙","📡","🕳️","mars",0],["blizzard-leap","Blizzard Leap",1,3,1,"🐺","🍖","🌲","snow",0],["quantum-gallop","Quantum Gallop",2,3,2,"🐱","🔬","📦","lab",0],["maple-hurdles","Maple Hurdles",3,3,3,"🦊","🍁","🌵","autumn",0],["volcano-marathon","Volcano Marathon",4,3,4,"🦎","🔥","💧","lava",0],["dewdrop-gallop","Dewdrop Gallop",0,3,1,"🐞","🌷","🐸","dawn",0],["trench-hurdles","Trench Hurdles",1,3,2,"🦑","🔮","🪨","deep",0],["electric-marathon","Electric Marathon",2,3,3,"🐼","🍜","🔌","neon",0],["rusty-footrace","Rusty Footrace",3,3,4,"🤖","🔩","🌋","mars",0],["oasis-sprint","Oasis Sprint",4,3,0,"🦁","🍈","🌵","desert",0],["button-getaway","Button Getaway",0,3,2,"🐘","🧩","🪡","toy",0],["acorn-long-chase","Acorn Long Chase",1,3,3,"🐿️","🌰","🦅","forest",0],["polar-steeplechase","Polar Steeplechase",2,3,4,"🦌","🫐","🐺","ice",0],["early-dash","Early Dash",3,3,0,"🐓","🌽","🦊","dawn",0],["anchor-leap","Anchor Leap",4,3,1,"🧜","🐚","🦑","sea",0],["backstreet-steeplechase","Backstreet Steeplechase",0,3,3,"🦝","🍕","👮","city",0],["comet-dash","Comet Dash",1,3,4,"🛸","🌟","🛰️","space",0],["seaside-leap","Seaside Leap",2,3,0,"🐢","🍉","🪨","beach",0],["wooden-gallop","Wooden Gallop",3,3,1,"🧸","🎈","📌","toy",0],["sunny-hurdles","Sunny Hurdles",4,3,2,"🐮","🌻","🐍","meadow",0],["sledge-marathon","Sledge Marathon",0,3,4,"🐕","🦴","🌲","snow",0],["dungeon-footrace","Dungeon Footrace",1,3,0,"🧝","🗝️","🕷️","castle",0],["cider-sprint","Cider Sprint",2,3,1,"🐗","🍎","🐛","autumn",0],["rooftop-getaway","Rooftop Getaway",3,3,2,"🐱","🐟","🐕","city",0],["lantern-long-chase","Lantern Long Chase",4,3,3,"🧙","🕯️","👻","night",0]];window.KIND="run"</script>
+<script src="../core.js"></script>
+<script src="../action.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

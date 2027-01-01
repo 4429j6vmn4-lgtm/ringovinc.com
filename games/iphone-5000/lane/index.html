@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lane driving: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 lane driving games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/lane/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Lane driving: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 lane driving games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/lane/">
+<meta property="og:image" content="https://ringovinc.com/games/arcade/img/swerve-school.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Lane driving</h1>
+    <p>Swipe, tap left or right, or use the arrow keys to change lanes. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../hop/">Next: Jumping up</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#dungeon-highway"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Highway</b><span>Classic. Three lanes, and traffic in all of them.</span></a>
+<a class="g" href="#cider-fast-lane"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Fast Lane</b><span>Lamp. Five lanes, and it is busy.</span></a>
+<a class="g" href="#rooftop-rush-hour"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Rush Hour</b><span>Two in a row. Some of them change lanes too.</span></a>
+<a class="g" href="#lantern-freeway"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Freeway</b><span>Fast. It is dark. You see only what is near.</span></a>
+<a class="g" href="#submarine-overtake"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Overtake</b><span>One heart. Collect the prizes: only they count.</span></a>
+<a class="g" href="#toffee-motorway"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Motorway</b><span>Lamp. Three lanes, and traffic in all of them.</span></a>
+<a class="g" href="#canyon-shortcut"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Shortcut</b><span>Two in a row. Five lanes, and it is busy.</span></a>
+<a class="g" href="#snowy-traffic"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Traffic</b><span>Fast. Some of them change lanes too.</span></a>
+<a class="g" href="#bubbling-detour"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Detour</b><span>One heart. It is dark. You see only what is near.</span></a>
+<a class="g" href="#firefly-commute"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Commute</b><span>Classic. Collect the prizes: only they count.</span></a>
+<a class="g" href="#ember-traffic"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Traffic</b><span>Two in a row. Three lanes, and traffic in all of them.</span></a>
+<a class="g" href="#golden-detour"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Detour</b><span>Fast. Five lanes, and it is busy.</span></a>
+<a class="g" href="#abyss-commute"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Commute</b><span>One heart. Some of them change lanes too.</span></a>
+<a class="g" href="#synth-highway"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Highway</b><span>Classic. It is dark. You see only what is near.</span></a>
+<a class="g" href="#galactic-fast-lane"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Fast Lane</b><span>Lamp. Collect the prizes: only they count.</span></a>
+<a class="g" href="#cactus-rush-hour"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Rush Hour</b><span>Fast. Three lanes, and traffic in all of them.</span></a>
+<a class="g" href="#marble-freeway"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Freeway</b><span>One heart. Five lanes, and it is busy.</span></a>
+<a class="g" href="#mossy-overtake"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Overtake</b><span>Classic. Some of them change lanes too.</span></a>
+<a class="g" href="#icicle-motorway"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Motorway</b><span>Lamp. It is dark. You see only what is near.</span></a>
+<a class="g" href="#turret-shortcut"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Shortcut</b><span>Two in a row. Collect the prizes: only they count.</span></a>
+<a class="g" href="#lagoon-overtake"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Overtake</b><span>One heart. Three lanes, and traffic in all of them.</span></a>
+<a class="g" href="#metro-motorway"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Motorway</b><span>Classic. Five lanes, and it is busy.</span></a>
+<a class="g" href="#nebula-shortcut"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Shortcut</b><span>Lamp. Some of them change lanes too.</span></a>
+<a class="g" href="#surfing-traffic"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Traffic</b><span>Two in a row. It is dark. You see only what is near.</span></a>
+<a class="g" href="#jellybean-detour"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Detour</b><span>Fast. Collect the prizes: only they count.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#daisy-commute"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Commute</b><span>Classic. Three lanes, and traffic in all of them.</span></a>
+<a class="g" href="#avalanche-highway"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Highway</b><span>Lamp. Five lanes, and it is busy.</span></a>
+<a class="g" href="#drawbridge-fast-lane"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Fast Lane</b><span>Two in a row. Some of them change lanes too.</span></a>
+<a class="g" href="#amber-rush-hour"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Rush Hour</b><span>Fast. It is dark. You see only what is near.</span></a>
+<a class="g" href="#furnace-freeway"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Freeway</b><span>One heart. Collect the prizes: only they count.</span></a>
+<a class="g" href="#midnight-fast-lane"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Fast Lane</b><span>Lamp. Three lanes, and traffic in all of them.</span></a>
+<a class="g" href="#kelp-rush-hour"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Rush Hour</b><span>Two in a row. Five lanes, and it is busy.</span></a>
+<a class="g" href="#sugar-freeway"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Freeway</b><span>Fast. Some of them change lanes too.</span></a>
+<a class="g" href="#red-dust-overtake"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Overtake</b><span>One heart. It is dark. You see only what is near.</span></a>
+<a class="g" href="#sandstorm-motorway"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Motorway</b><span>Classic. Collect the prizes: only they count.</span></a>
+<a class="g" href="#gadget-shortcut"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Shortcut</b><span>Two in a row. Three lanes, and traffic in all of them.</span></a>
+<a class="g" href="#pinewood-traffic"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Traffic</b><span>Fast. Five lanes, and it is busy.</span></a>
+<a class="g" href="#magma-detour"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Detour</b><span>One heart. Some of them change lanes too.</span></a>
+<a class="g" href="#sunrise-commute"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Commute</b><span>Classic. It is dark. You see only what is near.</span></a>
+<a class="g" href="#seahorse-highway"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Highway</b><span>Lamp. Collect the prizes: only they count.</span></a>
+<a class="g" href="#laser-detour"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Detour</b><span>Fast. Three lanes, and traffic in all of them.</span></a>
+<a class="g" href="#cosmic-commute"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Commute</b><span>One heart. Five lanes, and it is busy.</span></a>
+<a class="g" href="#dune-highway"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Highway</b><span>Classic. Some of them change lanes too.</span></a>
+<a class="g" href="#cardboard-fast-lane"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Fast Lane</b><span>Lamp. It is dark. You see only what is near.</span></a>
+<a class="g" href="#windmill-rush-hour"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Rush Hour</b><span>Two in a row. Collect the prizes: only they count.</span></a>
+<a class="g" href="#frosty-freeway"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Freeway</b><span>One heart. Three lanes, and traffic in all of them.</span></a>
+<a class="g" href="#torchlit-overtake"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Overtake</b><span>Classic. Five lanes, and it is busy.</span></a>
+<a class="g" href="#coral-motorway"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Motorway</b><span>Lamp. Some of them change lanes too.</span></a>
+<a class="g" href="#skyline-shortcut"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Shortcut</b><span>Two in a row. It is dark. You see only what is near.</span></a>
+<a class="g" href="#sleepy-traffic"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Traffic</b><span>Fast. Collect the prizes: only they count.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#palm-motorway"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Motorway</b><span>Classic. Three lanes, and traffic in all of them.</span></a>
+<a class="g" href="#syrup-shortcut"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Shortcut</b><span>Lamp. Five lanes, and it is busy.</span></a>
+<a class="g" href="#clover-traffic"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Traffic</b><span>Two in a row. Some of them change lanes too.</span></a>
+<a class="g" href="#alpine-detour"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Detour</b><span>Fast. It is dark. You see only what is near.</span></a>
+<a class="g" href="#robot-commute"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Commute</b><span>One heart. Collect the prizes: only they count.</span></a>
+<a class="g" href="#harvest-highway"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Highway</b><span>Lamp. Three lanes, and traffic in all of them.</span></a>
+<a class="g" href="#ashen-fast-lane"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Fast Lane</b><span>Two in a row. Five lanes, and it is busy.</span></a>
+<a class="g" href="#moonlit-rush-hour"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Rush Hour</b><span>Fast. Some of them change lanes too.</span></a>
+<a class="g" href="#sunken-freeway"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Freeway</b><span>One heart. It is dark. You see only what is near.</span></a>
+<a class="g" href="#midtown-overtake"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Overtake</b><span>Classic. Collect the prizes: only they count.</span></a>
+<a class="g" href="#crater-rush-hour"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Rush Hour</b><span>Two in a row. Three lanes, and traffic in all of them.</span></a>
+<a class="g" href="#mirage-freeway"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Freeway</b><span>Fast. Five lanes, and it is busy.</span></a>
+<a class="g" href="#static-overtake"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Overtake</b><span>One heart. Some of them change lanes too.</span></a>
+<a class="g" href="#fern-motorway"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Motorway</b><span>Classic. It is dark. You see only what is near.</span></a>
+<a class="g" href="#crystal-shortcut"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Shortcut</b><span>Lamp. Collect the prizes: only they count.</span></a>
+<a class="g" href="#misty-traffic"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Traffic</b><span>Fast. Three lanes, and traffic in all of them.</span></a>
+<a class="g" href="#tidal-detour"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Detour</b><span>One heart. Five lanes, and it is busy.</span></a>
+<a class="g" href="#neon-commute"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Commute</b><span>Classic. Some of them change lanes too.</span></a>
+<a class="g" href="#orbital-highway"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Highway</b><span>Lamp. It is dark. You see only what is near.</span></a>
+<a class="g" href="#umbrella-fast-lane"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Fast Lane</b><span>Two in a row. Collect the prizes: only they count.</span></a>
+<a class="g" href="#wind-up-commute"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Commute</b><span>One heart. Three lanes, and traffic in all of them.</span></a>
+<a class="g" href="#picnic-highway"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Highway</b><span>Classic. Five lanes, and it is busy.</span></a>
+<a class="g" href="#glacier-fast-lane"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Fast Lane</b><span>Lamp. Some of them change lanes too.</span></a>
+<a class="g" href="#banner-rush-hour"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Rush Hour</b><span>Two in a row. It is dark. You see only what is near.</span></a>
+<a class="g" href="#foggy-freeway"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Freeway</b><span>Fast. Collect the prizes: only they count.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#downtown-overtake"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Overtake</b><span>Classic. Three lanes, and traffic in all of them.</span></a>
+<a class="g" href="#starry-motorway"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Motorway</b><span>Lamp. Five lanes, and it is busy.</span></a>
+<a class="g" href="#sandy-shortcut"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Shortcut</b><span>Two in a row. Some of them change lanes too.</span></a>
+<a class="g" href="#marshmallow-traffic"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Traffic</b><span>Fast. It is dark. You see only what is near.</span></a>
+<a class="g" href="#rover-detour"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Detour</b><span>One heart. Collect the prizes: only they count.</span></a>
+<a class="g" href="#blizzard-shortcut"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Shortcut</b><span>Lamp. Three lanes, and traffic in all of them.</span></a>
+<a class="g" href="#quantum-traffic"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Traffic</b><span>Two in a row. Five lanes, and it is busy.</span></a>
+<a class="g" href="#maple-detour"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Detour</b><span>Fast. Some of them change lanes too.</span></a>
+<a class="g" href="#volcano-commute"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Commute</b><span>One heart. It is dark. You see only what is near.</span></a>
+<a class="g" href="#dewdrop-highway"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Highway</b><span>Classic. Collect the prizes: only they count.</span></a>
+<a class="g" href="#trench-fast-lane"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Fast Lane</b><span>Two in a row. Three lanes, and traffic in all of them.</span></a>
+<a class="g" href="#electric-rush-hour"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Rush Hour</b><span>Fast. Five lanes, and it is busy.</span></a>
+<a class="g" href="#rusty-freeway"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Freeway</b><span>One heart. Some of them change lanes too.</span></a>
+<a class="g" href="#oasis-overtake"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Overtake</b><span>Classic. It is dark. You see only what is near.</span></a>
+<a class="g" href="#button-motorway"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Motorway</b><span>Lamp. Collect the prizes: only they count.</span></a>
+<a class="g" href="#acorn-freeway"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Freeway</b><span>Fast. Three lanes, and traffic in all of them.</span></a>
+<a class="g" href="#polar-overtake"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Overtake</b><span>One heart. Five lanes, and it is busy.</span></a>
+<a class="g" href="#early-motorway"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Motorway</b><span>Classic. Some of them change lanes too.</span></a>
+<a class="g" href="#anchor-shortcut"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Shortcut</b><span>Lamp. It is dark. You see only what is near.</span></a>
+<a class="g" href="#backstreet-traffic"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Traffic</b><span>Two in a row. Collect the prizes: only they count.</span></a>
+<a class="g" href="#comet-detour"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Detour</b><span>One heart. Three lanes, and traffic in all of them.</span></a>
+<a class="g" href="#seaside-commute"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Commute</b><span>Classic. Five lanes, and it is busy.</span></a>
+<a class="g" href="#wooden-highway"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Highway</b><span>Lamp. Some of them change lanes too.</span></a>
+<a class="g" href="#sunny-fast-lane"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Fast Lane</b><span>Two in a row. It is dark. You see only what is near.</span></a>
+<a class="g" href="#sledge-rush-hour"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Rush Hour</b><span>Fast. Collect the prizes: only they count.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../hop/">Next: Jumping up</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Lane driving</a>
+<div id="game"></div>
+<script>window.GAMES=[["dungeon-highway","Dungeon Highway",0,0,0,"🧝","🗝️","🕷️","castle",0],["cider-fast-lane","Cider Fast Lane",1,0,1,"🐗","🍎","🐛","autumn",0],["rooftop-rush-hour","Rooftop Rush Hour",2,0,2,"🐱","🐟","🐕","city",0],["lantern-freeway","Lantern Freeway",3,0,3,"🧙","🕯️","👻","night",0],["submarine-overtake","Submarine Overtake",4,0,4,"🐋","💡","💣","deep",0],["toffee-motorway","Toffee Motorway",0,0,1,"🐻","🍭","🥦","candy",0],["canyon-shortcut","Canyon Shortcut",1,0,2,"🦎","💎","🦂","mars",0],["snowy-traffic","Snowy Traffic",2,0,3,"🐧","🐟","⛄","snow",0],["bubbling-detour","Bubbling Detour",3,0,4,"🐹","🧪","☣️","lab",0],["firefly-commute","Firefly Commute",4,0,0,"🦝","🍇","🦉","forest",0],["ember-traffic","Ember Traffic",0,0,2,"🦖","🥚","🌋","lava",0],["golden-detour","Golden Detour",1,0,3,"🦁","🥇","🐝","dawn",0],["abyss-commute","Abyss Commute",2,0,4,"🐙","💎","🦈","deep",0],["synth-highway","Synth Highway",3,0,0,"🕶️","🎵","🔇","neon",0],["galactic-fast-lane","Galactic Fast Lane",4,0,1,"👽","🌙","🪨","space",0],["cactus-rush-hour","Cactus Rush Hour",0,0,3,"🦎","🌺","🐍","desert",0],["marble-freeway","Marble Freeway",1,0,4,"🤡","🔵","🪨","toy",0],["mossy-overtake","Mossy Overtake",2,0,0,"🦔","🍄","🦡","forest",0],["icicle-motorway","Icicle Motorway",3,0,1,"🐧","💠","🪨","ice",0],["turret-shortcut","Turret Shortcut",4,0,2,"🐲","🪙","🏹","castle",0],["lagoon-overtake","Lagoon Overtake",0,0,4,"🐬","🐟","🪼","sea",0],["metro-motorway","Metro Motorway",1,0,0,"🐭","🧀","🐈","city",0],["nebula-shortcut","Nebula Shortcut",2,0,1,"🚀","🪐","☄️","space",0],["surfing-traffic","Surfing Traffic",3,0,2,"🏄","🍍","🦈","beach",0],["jellybean-detour","Jellybean Detour",4,0,3,"🐹","🍫","🍋","candy",0],["daisy-commute","Daisy Commute",0,1,0,"🐝","🌼","🕷️","meadow",0],["avalanche-highway","Avalanche Highway",1,1,1,"🦣","🌿","🏔️","snow",0],["drawbridge-fast-lane","Drawbridge Fast Lane",2,1,2,"🐴","🛡️","🐉","castle",0],["amber-rush-hour","Amber Rush Hour",3,1,3,"🐿️","🌰","🦝","autumn",0],["furnace-freeway","Furnace Freeway",4,1,4,"🐉","💰","🛡️","lava",0],["midnight-fast-lane","Midnight Fast Lane",0,1,1,"🐈‍⬛","🐟","🐕","night",0],["kelp-rush-hour","Kelp Rush Hour",1,1,2,"🦀","🐚","🐡","deep",0],["sugar-freeway","Sugar Freeway",2,1,3,"🦄","🍬","🧅","candy",0],["red-dust-overtake","Red Dust Overtake",3,1,4,"👽","🥔","☄️","mars",0],["sandstorm-motorway","Sandstorm Motorway",4,1,0,"🐎","💧","🪨","desert",0],["gadget-shortcut","Gadget Shortcut",0,1,2,"🤖","⚙️","🧲","lab",0],["pinewood-traffic","Pinewood Traffic",1,1,3,"🐻","🍯","🐝","forest",0],["magma-detour","Magma Detour",2,1,4,"🐲","🍗","🧊","lava",0],["sunrise-commute","Sunrise Commute",3,1,0,"🦩","🦐","🐆","dawn",0],["seahorse-highway","Seahorse Highway",4,1,1,"🐡","🌟","🦞","sea",0],["laser-detour","Laser Detour",0,1,3,"🦾","🔋","💣","neon",0],["cosmic-commute","Cosmic Commute",1,1,4,"🤖","💠","💥","space",0],["dune-highway","Dune Highway",2,1,0,"🐪","🌴","🦂","desert",0],["cardboard-fast-lane","Cardboard Fast Lane",3,1,1,"🐥","🎁","✂️","toy",0],["windmill-rush-hour","Windmill Rush Hour",4,1,2,"🐑","🌾","🐺","meadow",0],["frosty-freeway","Frosty Freeway",0,1,4,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-overtake","Torchlit Overtake",1,1,0,"🧛","🍷","🧄","castle",0],["coral-motorway","Coral Motorway",2,1,1,"🐠","🦐","🦈","sea",0],["skyline-shortcut","Skyline Shortcut",3,1,2,"🦸","🌟","⚡","city",0],["sleepy-traffic","Sleepy Traffic",4,1,3,"🐨","🌿","🔔","night",0],["palm-motorway","Palm Motorway",0,2,0,"🦜","🥥","🦂","beach",0],["syrup-shortcut","Syrup Shortcut",1,2,1,"🐝","🧁","🧂","candy",0],["clover-traffic","Clover Traffic",2,2,2,"🐰","🥕","🦊","meadow",0],["alpine-detour","Alpine Detour",3,2,3,"🐐","🧀","🪨","snow",0],["robot-commute","Robot Commute",4,2,4,"🦿","🔧","💧","lab",0],["harvest-highway","Harvest Highway",0,2,1,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-fast-lane","Ashen Fast Lane",1,2,2,"😈","🌶️","🪨","lava",0],["moonlit-rush-hour","Moonlit Rush Hour",2,2,3,"🦉","🐭","🦇","night",0],["sunken-freeway","Sunken Freeway",3,2,4,"🤿","🏺","🪼","deep",0],["midtown-overtake","Midtown Overtake",4,2,0,"🛵","🍣","🚧","neon",0],["crater-rush-hour","Crater Rush Hour",0,2,2,"🧑‍🚀","🧊","🪨","mars",0],["mirage-freeway","Mirage Freeway",1,2,3,"🧞","🏺","🌪️","desert",0],["static-overtake","Static Overtake",2,2,4,"🧑‍🔬","💡","⚡","lab",0],["fern-motorway","Fern Motorway",3,2,0,"🦌","🍃","🐺","forest",0],["crystal-shortcut","Crystal Shortcut",4,2,1,"🧚","💎","❄️","ice",0],["misty-traffic","Misty Traffic",0,2,3,"🦢","🌸","🐊","dawn",0],["tidal-detour","Tidal Detour",1,2,4,"🐳","🫧","⚓","sea",0],["neon-commute","Neon Commute",2,2,0,"🤖","💾","⚡","neon",0],["orbital-highway","Orbital Highway",3,2,1,"👾","🔋","🌑","space",0],["umbrella-fast-lane","Umbrella Fast Lane",4,2,2,"🐧","🍦","🌵","beach",0],["wind-up-commute","Wind-Up Commute",0,2,4,"🐵","🔑","🔨","toy",0],["picnic-highway","Picnic Highway",1,2,0,"🐻","🍓","🐜","meadow",0],["glacier-fast-lane","Glacier Fast Lane",2,2,1,"🦭","🐟","🧊","ice",0],["banner-rush-hour","Banner Rush Hour",3,2,2,"👸","👑","🗡️","castle",0],["foggy-freeway","Foggy Freeway",4,2,3,"🦡","🍐","🕸️","autumn",0],["downtown-overtake","Downtown Overtake",0,3,0,"🚕","💼","🚧","city",0],["starry-motorway","Starry Motorway",1,3,1,"🧑‍🚀","⭐","☄️","night",0],["sandy-shortcut","Sandy Shortcut",2,3,2,"🦀","🐚","🐦","beach",0],["marshmallow-traffic","Marshmallow Traffic",3,3,3,"🐰","🍩","🌶️","candy",0],["rover-detour","Rover Detour",4,3,4,"🚙","📡","🕳️","mars",0],["blizzard-shortcut","Blizzard Shortcut",0,3,1,"🐺","🍖","🌲","snow",0],["quantum-traffic","Quantum Traffic",1,3,2,"🐱","🔬","📦","lab",0],["maple-detour","Maple Detour",2,3,3,"🦊","🍁","🌵","autumn",0],["volcano-commute","Volcano Commute",3,3,4,"🦎","🔥","💧","lava",0],["dewdrop-highway","Dewdrop Highway",4,3,0,"🐞","🌷","🐸","dawn",0],["trench-fast-lane","Trench Fast Lane",0,3,2,"🦑","🔮","🪨","deep",0],["electric-rush-hour","Electric Rush Hour",1,3,3,"🐼","🍜","🔌","neon",0],["rusty-freeway","Rusty Freeway",2,3,4,"🤖","🔩","🌋","mars",0],["oasis-overtake","Oasis Overtake",3,3,0,"🦁","🍈","🌵","desert",0],["button-motorway","Button Motorway",4,3,1,"🐘","🧩","🪡","toy",0],["acorn-freeway","Acorn Freeway",0,3,3,"🐿️","🌰","🦅","forest",0],["polar-overtake","Polar Overtake",1,3,4,"🦌","🫐","🐺","ice",0],["early-motorway","Early Motorway",2,3,0,"🐓","🌽","🦊","dawn",0],["anchor-shortcut","Anchor Shortcut",3,3,1,"🧜","🐚","🦑","sea",0],["backstreet-traffic","Backstreet Traffic",4,3,2,"🦝","🍕","👮","city",0],["comet-detour","Comet Detour",0,3,4,"🛸","🌟","🛰️","space",0],["seaside-commute","Seaside Commute",1,3,0,"🐢","🍉","🪨","beach",0],["wooden-highway","Wooden Highway",2,3,1,"🧸","🎈","📌","toy",0],["sunny-fast-lane","Sunny Fast Lane",3,3,2,"🐮","🌻","🐍","meadow",0],["sledge-rush-hour","Sledge Rush Hour",4,3,3,"🐕","🦴","🌲","snow",0]];window.KIND="lane"</script>
+<script src="../core.js"></script>
+<script src="../action.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

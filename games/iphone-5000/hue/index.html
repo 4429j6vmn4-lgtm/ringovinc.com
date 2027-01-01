@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Colour gates: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 colour gates games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/hue/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Colour gates: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 colour gates games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/hue/">
+<meta property="og:image" content="https://ringovinc.com/apps/img/four-flavour-ice.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Colour gates</h1>
+    <p>Tap or press space to change your colour. You must have the colour of the gate when you go through it. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../twin/">Next: Steer two at once</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#starry-colour-gate"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Colour Gate</b><span>Classic. Two colours.</span></a>
+<a class="g" href="#sandy-paint-job"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Paint Job</b><span>Lamp. Three colours.</span></a>
+<a class="g" href="#marshmallow-spectrum"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Spectrum</b><span>Two in a row. Four colours.</span></a>
+<a class="g" href="#rover-dye-works"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Dye Works</b><span>Fast. The gates come at uneven distances.</span></a>
+<a class="g" href="#blizzard-prism"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Prism</b><span>One heart. Some gates change their colour once.</span></a>
+<a class="g" href="#quantum-tint"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Tint</b><span>Lamp. Two colours.</span></a>
+<a class="g" href="#maple-colour-shift"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Colour Shift</b><span>Two in a row. Three colours.</span></a>
+<a class="g" href="#volcano-chameleon"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Chameleon</b><span>Fast. Four colours.</span></a>
+<a class="g" href="#dewdrop-rainbow-road"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Rainbow Road</b><span>One heart. The gates come at uneven distances.</span></a>
+<a class="g" href="#trench-palette"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Palette</b><span>Classic. Some gates change their colour once.</span></a>
+<a class="g" href="#electric-chameleon"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Chameleon</b><span>Two in a row. Two colours.</span></a>
+<a class="g" href="#rusty-rainbow-road"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Rainbow Road</b><span>Fast. Three colours.</span></a>
+<a class="g" href="#oasis-palette"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Palette</b><span>One heart. Four colours.</span></a>
+<a class="g" href="#button-colour-gate"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Colour Gate</b><span>Classic. The gates come at uneven distances.</span></a>
+<a class="g" href="#acorn-paint-job"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Paint Job</b><span>Lamp. Some gates change their colour once.</span></a>
+<a class="g" href="#polar-spectrum"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Spectrum</b><span>Fast. Two colours.</span></a>
+<a class="g" href="#early-dye-works"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Dye Works</b><span>One heart. Three colours.</span></a>
+<a class="g" href="#anchor-prism"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Prism</b><span>Classic. Four colours.</span></a>
+<a class="g" href="#backstreet-tint"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Tint</b><span>Lamp. The gates come at uneven distances.</span></a>
+<a class="g" href="#comet-colour-shift"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Colour Shift</b><span>Two in a row. Some gates change their colour once.</span></a>
+<a class="g" href="#seaside-prism"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Prism</b><span>One heart. Two colours.</span></a>
+<a class="g" href="#wooden-tint"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Tint</b><span>Classic. Three colours.</span></a>
+<a class="g" href="#sunny-colour-shift"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Colour Shift</b><span>Lamp. Four colours.</span></a>
+<a class="g" href="#sledge-chameleon"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Chameleon</b><span>Two in a row. The gates come at uneven distances.</span></a>
+<a class="g" href="#dungeon-rainbow-road"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Rainbow Road</b><span>Fast. Some gates change their colour once.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#cider-palette"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Palette</b><span>Classic. Two colours.</span></a>
+<a class="g" href="#rooftop-colour-gate"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Colour Gate</b><span>Lamp. Three colours.</span></a>
+<a class="g" href="#lantern-paint-job"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Paint Job</b><span>Two in a row. Four colours.</span></a>
+<a class="g" href="#submarine-spectrum"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Spectrum</b><span>Fast. The gates come at uneven distances.</span></a>
+<a class="g" href="#toffee-dye-works"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Dye Works</b><span>One heart. Some gates change their colour once.</span></a>
+<a class="g" href="#canyon-paint-job"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Paint Job</b><span>Lamp. Two colours.</span></a>
+<a class="g" href="#snowy-spectrum"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Spectrum</b><span>Two in a row. Three colours.</span></a>
+<a class="g" href="#bubbling-dye-works"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Dye Works</b><span>Fast. Four colours.</span></a>
+<a class="g" href="#firefly-prism"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Prism</b><span>One heart. The gates come at uneven distances.</span></a>
+<a class="g" href="#ember-tint"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Tint</b><span>Classic. Some gates change their colour once.</span></a>
+<a class="g" href="#golden-colour-shift"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Colour Shift</b><span>Two in a row. Two colours.</span></a>
+<a class="g" href="#abyss-chameleon"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Chameleon</b><span>Fast. Three colours.</span></a>
+<a class="g" href="#synth-rainbow-road"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Rainbow Road</b><span>One heart. Four colours.</span></a>
+<a class="g" href="#galactic-palette"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Palette</b><span>Classic. The gates come at uneven distances.</span></a>
+<a class="g" href="#cactus-colour-gate"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Colour Gate</b><span>Lamp. Some gates change their colour once.</span></a>
+<a class="g" href="#marble-rainbow-road"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Rainbow Road</b><span>Fast. Two colours.</span></a>
+<a class="g" href="#mossy-palette"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Palette</b><span>One heart. Three colours.</span></a>
+<a class="g" href="#icicle-colour-gate"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Colour Gate</b><span>Classic. Four colours.</span></a>
+<a class="g" href="#turret-paint-job"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Paint Job</b><span>Lamp. The gates come at uneven distances.</span></a>
+<a class="g" href="#lagoon-spectrum"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Spectrum</b><span>Two in a row. Some gates change their colour once.</span></a>
+<a class="g" href="#metro-dye-works"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Dye Works</b><span>One heart. Two colours.</span></a>
+<a class="g" href="#nebula-prism"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Prism</b><span>Classic. Three colours.</span></a>
+<a class="g" href="#surfing-tint"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Tint</b><span>Lamp. Four colours.</span></a>
+<a class="g" href="#jellybean-colour-shift"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Colour Shift</b><span>Two in a row. The gates come at uneven distances.</span></a>
+<a class="g" href="#daisy-chameleon"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Chameleon</b><span>Fast. Some gates change their colour once.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#avalanche-tint"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Tint</b><span>Classic. Two colours.</span></a>
+<a class="g" href="#drawbridge-colour-shift"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Colour Shift</b><span>Lamp. Three colours.</span></a>
+<a class="g" href="#amber-chameleon"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Chameleon</b><span>Two in a row. Four colours.</span></a>
+<a class="g" href="#furnace-rainbow-road"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Rainbow Road</b><span>Fast. The gates come at uneven distances.</span></a>
+<a class="g" href="#midnight-palette"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Palette</b><span>One heart. Some gates change their colour once.</span></a>
+<a class="g" href="#kelp-colour-gate"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Colour Gate</b><span>Lamp. Two colours.</span></a>
+<a class="g" href="#sugar-paint-job"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Paint Job</b><span>Two in a row. Three colours.</span></a>
+<a class="g" href="#red-dust-spectrum"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Spectrum</b><span>Fast. Four colours.</span></a>
+<a class="g" href="#sandstorm-dye-works"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Dye Works</b><span>One heart. The gates come at uneven distances.</span></a>
+<a class="g" href="#gadget-prism"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Prism</b><span>Classic. Some gates change their colour once.</span></a>
+<a class="g" href="#pinewood-spectrum"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Spectrum</b><span>Two in a row. Two colours.</span></a>
+<a class="g" href="#magma-dye-works"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Dye Works</b><span>Fast. Three colours.</span></a>
+<a class="g" href="#sunrise-prism"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Prism</b><span>One heart. Four colours.</span></a>
+<a class="g" href="#seahorse-tint"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Tint</b><span>Classic. The gates come at uneven distances.</span></a>
+<a class="g" href="#laser-colour-shift"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Colour Shift</b><span>Lamp. Some gates change their colour once.</span></a>
+<a class="g" href="#cosmic-chameleon"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Chameleon</b><span>Fast. Two colours.</span></a>
+<a class="g" href="#dune-rainbow-road"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Rainbow Road</b><span>One heart. Three colours.</span></a>
+<a class="g" href="#cardboard-palette"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Palette</b><span>Classic. Four colours.</span></a>
+<a class="g" href="#windmill-colour-gate"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Colour Gate</b><span>Lamp. The gates come at uneven distances.</span></a>
+<a class="g" href="#frosty-paint-job"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Paint Job</b><span>Two in a row. Some gates change their colour once.</span></a>
+<a class="g" href="#torchlit-palette"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Palette</b><span>One heart. Two colours.</span></a>
+<a class="g" href="#coral-colour-gate"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Colour Gate</b><span>Classic. Three colours.</span></a>
+<a class="g" href="#skyline-paint-job"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Paint Job</b><span>Lamp. Four colours.</span></a>
+<a class="g" href="#sleepy-spectrum"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Spectrum</b><span>Two in a row. The gates come at uneven distances.</span></a>
+<a class="g" href="#palm-dye-works"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Dye Works</b><span>Fast. Some gates change their colour once.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#syrup-prism"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Prism</b><span>Classic. Two colours.</span></a>
+<a class="g" href="#clover-tint"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Tint</b><span>Lamp. Three colours.</span></a>
+<a class="g" href="#alpine-colour-shift"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Colour Shift</b><span>Two in a row. Four colours.</span></a>
+<a class="g" href="#robot-chameleon"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Chameleon</b><span>Fast. The gates come at uneven distances.</span></a>
+<a class="g" href="#harvest-rainbow-road"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Rainbow Road</b><span>One heart. Some gates change their colour once.</span></a>
+<a class="g" href="#ashen-colour-shift"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Colour Shift</b><span>Lamp. Two colours.</span></a>
+<a class="g" href="#moonlit-chameleon"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Chameleon</b><span>Two in a row. Three colours.</span></a>
+<a class="g" href="#sunken-rainbow-road"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Rainbow Road</b><span>Fast. Four colours.</span></a>
+<a class="g" href="#midtown-palette"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Palette</b><span>One heart. The gates come at uneven distances.</span></a>
+<a class="g" href="#crater-colour-gate"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Colour Gate</b><span>Classic. Some gates change their colour once.</span></a>
+<a class="g" href="#mirage-paint-job"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Paint Job</b><span>Two in a row. Two colours.</span></a>
+<a class="g" href="#static-spectrum"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Spectrum</b><span>Fast. Three colours.</span></a>
+<a class="g" href="#fern-dye-works"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Dye Works</b><span>One heart. Four colours.</span></a>
+<a class="g" href="#crystal-prism"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Prism</b><span>Classic. The gates come at uneven distances.</span></a>
+<a class="g" href="#misty-tint"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Tint</b><span>Lamp. Some gates change their colour once.</span></a>
+<a class="g" href="#tidal-dye-works"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Dye Works</b><span>Fast. Two colours.</span></a>
+<a class="g" href="#neon-prism"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Prism</b><span>One heart. Three colours.</span></a>
+<a class="g" href="#orbital-tint"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Tint</b><span>Classic. Four colours.</span></a>
+<a class="g" href="#umbrella-colour-shift"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Colour Shift</b><span>Lamp. The gates come at uneven distances.</span></a>
+<a class="g" href="#wind-up-chameleon"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Chameleon</b><span>Two in a row. Some gates change their colour once.</span></a>
+<a class="g" href="#picnic-rainbow-road"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Rainbow Road</b><span>One heart. Two colours.</span></a>
+<a class="g" href="#glacier-palette"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Palette</b><span>Classic. Three colours.</span></a>
+<a class="g" href="#banner-colour-gate"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Colour Gate</b><span>Lamp. Four colours.</span></a>
+<a class="g" href="#foggy-paint-job"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Paint Job</b><span>Two in a row. The gates come at uneven distances.</span></a>
+<a class="g" href="#downtown-spectrum"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Spectrum</b><span>Fast. Some gates change their colour once.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../twin/">Next: Steer two at once</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Colour gates</a>
+<div id="game"></div>
+<script>window.GAMES=[["starry-colour-gate","Starry Colour Gate",0,0,0,"🧑‍🚀","⭐","☄️","night",0],["sandy-paint-job","Sandy Paint Job",1,0,1,"🦀","🐚","🐦","beach",0],["marshmallow-spectrum","Marshmallow Spectrum",2,0,2,"🐰","🍩","🌶️","candy",0],["rover-dye-works","Rover Dye Works",3,0,3,"🚙","📡","🕳️","mars",0],["blizzard-prism","Blizzard Prism",4,0,4,"🐺","🍖","🌲","snow",0],["quantum-tint","Quantum Tint",0,0,1,"🐱","🔬","📦","lab",0],["maple-colour-shift","Maple Colour Shift",1,0,2,"🦊","🍁","🌵","autumn",0],["volcano-chameleon","Volcano Chameleon",2,0,3,"🦎","🔥","💧","lava",0],["dewdrop-rainbow-road","Dewdrop Rainbow Road",3,0,4,"🐞","🌷","🐸","dawn",0],["trench-palette","Trench Palette",4,0,0,"🦑","🔮","🪨","deep",0],["electric-chameleon","Electric Chameleon",0,0,2,"🐼","🍜","🔌","neon",0],["rusty-rainbow-road","Rusty Rainbow Road",1,0,3,"🤖","🔩","🌋","mars",0],["oasis-palette","Oasis Palette",2,0,4,"🦁","🍈","🌵","desert",0],["button-colour-gate","Button Colour Gate",3,0,0,"🐘","🧩","🪡","toy",0],["acorn-paint-job","Acorn Paint Job",4,0,1,"🐿️","🌰","🦅","forest",0],["polar-spectrum","Polar Spectrum",0,0,3,"🦌","🫐","🐺","ice",0],["early-dye-works","Early Dye Works",1,0,4,"🐓","🌽","🦊","dawn",0],["anchor-prism","Anchor Prism",2,0,0,"🧜","🐚","🦑","sea",0],["backstreet-tint","Backstreet Tint",3,0,1,"🦝","🍕","👮","city",0],["comet-colour-shift","Comet Colour Shift",4,0,2,"🛸","🌟","🛰️","space",0],["seaside-prism","Seaside Prism",0,0,4,"🐢","🍉","🪨","beach",0],["wooden-tint","Wooden Tint",1,0,0,"🧸","🎈","📌","toy",0],["sunny-colour-shift","Sunny Colour Shift",2,0,1,"🐮","🌻","🐍","meadow",0],["sledge-chameleon","Sledge Chameleon",3,0,2,"🐕","🦴","🌲","snow",0],["dungeon-rainbow-road","Dungeon Rainbow Road",4,0,3,"🧝","🗝️","🕷️","castle",0],["cider-palette","Cider Palette",0,1,0,"🐗","🍎","🐛","autumn",0],["rooftop-colour-gate","Rooftop Colour Gate",1,1,1,"🐱","🐟","🐕","city",0],["lantern-paint-job","Lantern Paint Job",2,1,2,"🧙","🕯️","👻","night",0],["submarine-spectrum","Submarine Spectrum",3,1,3,"🐋","💡","💣","deep",0],["toffee-dye-works","Toffee Dye Works",4,1,4,"🐻","🍭","🥦","candy",0],["canyon-paint-job","Canyon Paint Job",0,1,1,"🦎","💎","🦂","mars",0],["snowy-spectrum","Snowy Spectrum",1,1,2,"🐧","🐟","⛄","snow",0],["bubbling-dye-works","Bubbling Dye Works",2,1,3,"🐹","🧪","☣️","lab",0],["firefly-prism","Firefly Prism",3,1,4,"🦝","🍇","🦉","forest",0],["ember-tint","Ember Tint",4,1,0,"🦖","🥚","🌋","lava",0],["golden-colour-shift","Golden Colour Shift",0,1,2,"🦁","🥇","🐝","dawn",0],["abyss-chameleon","Abyss Chameleon",1,1,3,"🐙","💎","🦈","deep",0],["synth-rainbow-road","Synth Rainbow Road",2,1,4,"🕶️","🎵","🔇","neon",0],["galactic-palette","Galactic Palette",3,1,0,"👽","🌙","🪨","space",0],["cactus-colour-gate","Cactus Colour Gate",4,1,1,"🦎","🌺","🐍","desert",0],["marble-rainbow-road","Marble Rainbow Road",0,1,3,"🤡","🔵","🪨","toy",0],["mossy-palette","Mossy Palette",1,1,4,"🦔","🍄","🦡","forest",0],["icicle-colour-gate","Icicle Colour Gate",2,1,0,"🐧","💠","🪨","ice",0],["turret-paint-job","Turret Paint Job",3,1,1,"🐲","🪙","🏹","castle",0],["lagoon-spectrum","Lagoon Spectrum",4,1,2,"🐬","🐟","🪼","sea",0],["metro-dye-works","Metro Dye Works",0,1,4,"🐭","🧀","🐈","city",0],["nebula-prism","Nebula Prism",1,1,0,"🚀","🪐","☄️","space",0],["surfing-tint","Surfing Tint",2,1,1,"🏄","🍍","🦈","beach",0],["jellybean-colour-shift","Jellybean Colour Shift",3,1,2,"🐹","🍫","🍋","candy",0],["daisy-chameleon","Daisy Chameleon",4,1,3,"🐝","🌼","🕷️","meadow",0],["avalanche-tint","Avalanche Tint",0,2,0,"🦣","🌿","🏔️","snow",0],["drawbridge-colour-shift","Drawbridge Colour Shift",1,2,1,"🐴","🛡️","🐉","castle",0],["amber-chameleon","Amber Chameleon",2,2,2,"🐿️","🌰","🦝","autumn",0],["furnace-rainbow-road","Furnace Rainbow Road",3,2,3,"🐉","💰","🛡️","lava",0],["midnight-palette","Midnight Palette",4,2,4,"🐈‍⬛","🐟","🐕","night",0],["kelp-colour-gate","Kelp Colour Gate",0,2,1,"🦀","🐚","🐡","deep",0],["sugar-paint-job","Sugar Paint Job",1,2,2,"🦄","🍬","🧅","candy",0],["red-dust-spectrum","Red Dust Spectrum",2,2,3,"👽","🥔","☄️","mars",0],["sandstorm-dye-works","Sandstorm Dye Works",3,2,4,"🐎","💧","🪨","desert",0],["gadget-prism","Gadget Prism",4,2,0,"🤖","⚙️","🧲","lab",0],["pinewood-spectrum","Pinewood Spectrum",0,2,2,"🐻","🍯","🐝","forest",0],["magma-dye-works","Magma Dye Works",1,2,3,"🐲","🍗","🧊","lava",0],["sunrise-prism","Sunrise Prism",2,2,4,"🦩","🦐","🐆","dawn",0],["seahorse-tint","Seahorse Tint",3,2,0,"🐡","🌟","🦞","sea",0],["laser-colour-shift","Laser Colour Shift",4,2,1,"🦾","🔋","💣","neon",0],["cosmic-chameleon","Cosmic Chameleon",0,2,3,"🤖","💠","💥","space",0],["dune-rainbow-road","Dune Rainbow Road",1,2,4,"🐪","🌴","🦂","desert",0],["cardboard-palette","Cardboard Palette",2,2,0,"🐥","🎁","✂️","toy",0],["windmill-colour-gate","Windmill Colour Gate",3,2,1,"🐑","🌾","🐺","meadow",0],["frosty-paint-job","Frosty Paint Job",4,2,2,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-palette","Torchlit Palette",0,2,4,"🧛","🍷","🧄","castle",0],["coral-colour-gate","Coral Colour Gate",1,2,0,"🐠","🦐","🦈","sea",0],["skyline-paint-job","Skyline Paint Job",2,2,1,"🦸","🌟","⚡","city",0],["sleepy-spectrum","Sleepy Spectrum",3,2,2,"🐨","🌿","🔔","night",0],["palm-dye-works","Palm Dye Works",4,2,3,"🦜","🥥","🦂","beach",0],["syrup-prism","Syrup Prism",0,3,0,"🐝","🧁","🧂","candy",0],["clover-tint","Clover Tint",1,3,1,"🐰","🥕","🦊","meadow",0],["alpine-colour-shift","Alpine Colour Shift",2,3,2,"🐐","🧀","🪨","snow",0],["robot-chameleon","Robot Chameleon",3,3,3,"🦿","🔧","💧","lab",0],["harvest-rainbow-road","Harvest Rainbow Road",4,3,4,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-colour-shift","Ashen Colour Shift",0,3,1,"😈","🌶️","🪨","lava",0],["moonlit-chameleon","Moonlit Chameleon",1,3,2,"🦉","🐭","🦇","night",0],["sunken-rainbow-road","Sunken Rainbow Road",2,3,3,"🤿","🏺","🪼","deep",0],["midtown-palette","Midtown Palette",3,3,4,"🛵","🍣","🚧","neon",0],["crater-colour-gate","Crater Colour Gate",4,3,0,"🧑‍🚀","🧊","🪨","mars",0],["mirage-paint-job","Mirage Paint Job",0,3,2,"🧞","🏺","🌪️","desert",0],["static-spectrum","Static Spectrum",1,3,3,"🧑‍🔬","💡","⚡","lab",0],["fern-dye-works","Fern Dye Works",2,3,4,"🦌","🍃","🐺","forest",0],["crystal-prism","Crystal Prism",3,3,0,"🧚","💎","❄️","ice",0],["misty-tint","Misty Tint",4,3,1,"🦢","🌸","🐊","dawn",0],["tidal-dye-works","Tidal Dye Works",0,3,3,"🐳","🫧","⚓","sea",0],["neon-prism","Neon Prism",1,3,4,"🤖","💾","⚡","neon",0],["orbital-tint","Orbital Tint",2,3,0,"👾","🔋","🌑","space",0],["umbrella-colour-shift","Umbrella Colour Shift",3,3,1,"🐧","🍦","🌵","beach",0],["wind-up-chameleon","Wind-Up Chameleon",4,3,2,"🐵","🔑","🔨","toy",0],["picnic-rainbow-road","Picnic Rainbow Road",0,3,4,"🐻","🍓","🐜","meadow",0],["glacier-palette","Glacier Palette",1,3,0,"🦭","🐟","🧊","ice",0],["banner-colour-gate","Banner Colour Gate",2,3,1,"👸","👑","🗡️","castle",0],["foggy-paint-job","Foggy Paint Job",3,3,2,"🦡","🍐","🕸️","autumn",0],["downtown-spectrum","Downtown Spectrum",4,3,3,"🚕","💼","🚧","city",0]];window.KIND="hue"</script>
+<script src="../core.js"></script>
+<script src="../g1.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

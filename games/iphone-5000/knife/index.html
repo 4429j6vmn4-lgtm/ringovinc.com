@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Turning wheels: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 turning wheels games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/knife/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Turning wheels: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 turning wheels games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/knife/">
+<meta property="og:image" content="https://ringovinc.com/apps/img/porcupine-practice.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Turning wheels</h1>
+    <p>Tap or press space to throw a pin into the turning wheel. Do not hit another pin. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../push/">Next: Push the boxes</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#metro-pin-wheel"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Pin Wheel</b><span>Classic. The wheel turns evenly.</span></a>
+<a class="g" href="#nebula-spinner"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Spinner</b><span>Lamp. The wheel changes direction.</span></a>
+<a class="g" href="#surfing-roundel"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Roundel</b><span>Two in a row. Some pins are already in the wheel.</span></a>
+<a class="g" href="#jellybean-spokes"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Spokes</b><span>Fast. The wheel speeds up and slows down.</span></a>
+<a class="g" href="#daisy-dartboard"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Dartboard</b><span>One heart. Hit the prizes on the wheel for extra points.</span></a>
+<a class="g" href="#avalanche-pincushion"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Pincushion</b><span>Lamp. The wheel turns evenly.</span></a>
+<a class="g" href="#drawbridge-bullring"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Bullring</b><span>Two in a row. The wheel changes direction.</span></a>
+<a class="g" href="#amber-needles"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Needles</b><span>Fast. Some pins are already in the wheel.</span></a>
+<a class="g" href="#furnace-hedgehog-wheel"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Hedgehog Wheel</b><span>One heart. The wheel speeds up and slows down.</span></a>
+<a class="g" href="#midnight-gyro"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Gyro</b><span>Classic. Hit the prizes on the wheel for extra points.</span></a>
+<a class="g" href="#kelp-needles"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Needles</b><span>Two in a row. The wheel turns evenly.</span></a>
+<a class="g" href="#sugar-hedgehog-wheel"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Hedgehog Wheel</b><span>Fast. The wheel changes direction.</span></a>
+<a class="g" href="#red-dust-gyro"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Gyro</b><span>One heart. Some pins are already in the wheel.</span></a>
+<a class="g" href="#sandstorm-pin-wheel"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Pin Wheel</b><span>Classic. The wheel speeds up and slows down.</span></a>
+<a class="g" href="#gadget-spinner"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Spinner</b><span>Lamp. Hit the prizes on the wheel for extra points.</span></a>
+<a class="g" href="#pinewood-roundel"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Roundel</b><span>Fast. The wheel turns evenly.</span></a>
+<a class="g" href="#magma-spokes"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Spokes</b><span>One heart. The wheel changes direction.</span></a>
+<a class="g" href="#sunrise-dartboard"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Dartboard</b><span>Classic. Some pins are already in the wheel.</span></a>
+<a class="g" href="#seahorse-pincushion"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Pincushion</b><span>Lamp. The wheel speeds up and slows down.</span></a>
+<a class="g" href="#laser-bullring"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Bullring</b><span>Two in a row. Hit the prizes on the wheel for extra points.</span></a>
+<a class="g" href="#cosmic-dartboard"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Dartboard</b><span>One heart. The wheel turns evenly.</span></a>
+<a class="g" href="#dune-pincushion"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Pincushion</b><span>Classic. The wheel changes direction.</span></a>
+<a class="g" href="#cardboard-bullring"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Bullring</b><span>Lamp. Some pins are already in the wheel.</span></a>
+<a class="g" href="#windmill-needles"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Needles</b><span>Two in a row. The wheel speeds up and slows down.</span></a>
+<a class="g" href="#frosty-hedgehog-wheel"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Hedgehog Wheel</b><span>Fast. Hit the prizes on the wheel for extra points.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#torchlit-gyro"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Gyro</b><span>Classic. The wheel turns evenly.</span></a>
+<a class="g" href="#coral-pin-wheel"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Pin Wheel</b><span>Lamp. The wheel changes direction.</span></a>
+<a class="g" href="#skyline-spinner"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Spinner</b><span>Two in a row. Some pins are already in the wheel.</span></a>
+<a class="g" href="#sleepy-roundel"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Roundel</b><span>Fast. The wheel speeds up and slows down.</span></a>
+<a class="g" href="#palm-spokes"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Spokes</b><span>One heart. Hit the prizes on the wheel for extra points.</span></a>
+<a class="g" href="#syrup-spinner"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Spinner</b><span>Lamp. The wheel turns evenly.</span></a>
+<a class="g" href="#clover-roundel"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Roundel</b><span>Two in a row. The wheel changes direction.</span></a>
+<a class="g" href="#alpine-spokes"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Spokes</b><span>Fast. Some pins are already in the wheel.</span></a>
+<a class="g" href="#robot-dartboard"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Dartboard</b><span>One heart. The wheel speeds up and slows down.</span></a>
+<a class="g" href="#harvest-pincushion"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Pincushion</b><span>Classic. Hit the prizes on the wheel for extra points.</span></a>
+<a class="g" href="#ashen-bullring"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Bullring</b><span>Two in a row. The wheel turns evenly.</span></a>
+<a class="g" href="#moonlit-needles"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Needles</b><span>Fast. The wheel changes direction.</span></a>
+<a class="g" href="#sunken-hedgehog-wheel"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Hedgehog Wheel</b><span>One heart. Some pins are already in the wheel.</span></a>
+<a class="g" href="#midtown-gyro"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Gyro</b><span>Classic. The wheel speeds up and slows down.</span></a>
+<a class="g" href="#crater-pin-wheel"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Pin Wheel</b><span>Lamp. Hit the prizes on the wheel for extra points.</span></a>
+<a class="g" href="#mirage-hedgehog-wheel"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Hedgehog Wheel</b><span>Fast. The wheel turns evenly.</span></a>
+<a class="g" href="#static-gyro"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Gyro</b><span>One heart. The wheel changes direction.</span></a>
+<a class="g" href="#fern-pin-wheel"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Pin Wheel</b><span>Classic. Some pins are already in the wheel.</span></a>
+<a class="g" href="#crystal-spinner"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Spinner</b><span>Lamp. The wheel speeds up and slows down.</span></a>
+<a class="g" href="#misty-roundel"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Roundel</b><span>Two in a row. Hit the prizes on the wheel for extra points.</span></a>
+<a class="g" href="#tidal-spokes"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Spokes</b><span>One heart. The wheel turns evenly.</span></a>
+<a class="g" href="#neon-dartboard"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Dartboard</b><span>Classic. The wheel changes direction.</span></a>
+<a class="g" href="#orbital-pincushion"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Pincushion</b><span>Lamp. Some pins are already in the wheel.</span></a>
+<a class="g" href="#umbrella-bullring"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Bullring</b><span>Two in a row. The wheel speeds up and slows down.</span></a>
+<a class="g" href="#wind-up-needles"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Needles</b><span>Fast. Hit the prizes on the wheel for extra points.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#picnic-pincushion"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Pincushion</b><span>Classic. The wheel turns evenly.</span></a>
+<a class="g" href="#glacier-bullring"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Bullring</b><span>Lamp. The wheel changes direction.</span></a>
+<a class="g" href="#banner-needles"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Needles</b><span>Two in a row. Some pins are already in the wheel.</span></a>
+<a class="g" href="#foggy-hedgehog-wheel"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Hedgehog Wheel</b><span>Fast. The wheel speeds up and slows down.</span></a>
+<a class="g" href="#downtown-gyro"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Gyro</b><span>One heart. Hit the prizes on the wheel for extra points.</span></a>
+<a class="g" href="#starry-pin-wheel"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Pin Wheel</b><span>Lamp. The wheel turns evenly.</span></a>
+<a class="g" href="#sandy-spinner"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Spinner</b><span>Two in a row. The wheel changes direction.</span></a>
+<a class="g" href="#marshmallow-roundel"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Roundel</b><span>Fast. Some pins are already in the wheel.</span></a>
+<a class="g" href="#rover-spokes"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Spokes</b><span>One heart. The wheel speeds up and slows down.</span></a>
+<a class="g" href="#blizzard-dartboard"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Dartboard</b><span>Classic. Hit the prizes on the wheel for extra points.</span></a>
+<a class="g" href="#quantum-roundel"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Roundel</b><span>Two in a row. The wheel turns evenly.</span></a>
+<a class="g" href="#maple-spokes"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Spokes</b><span>Fast. The wheel changes direction.</span></a>
+<a class="g" href="#volcano-dartboard"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Dartboard</b><span>One heart. Some pins are already in the wheel.</span></a>
+<a class="g" href="#dewdrop-pincushion"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Pincushion</b><span>Classic. The wheel speeds up and slows down.</span></a>
+<a class="g" href="#trench-bullring"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Bullring</b><span>Lamp. Hit the prizes on the wheel for extra points.</span></a>
+<a class="g" href="#electric-needles"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Needles</b><span>Fast. The wheel turns evenly.</span></a>
+<a class="g" href="#rusty-hedgehog-wheel"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Hedgehog Wheel</b><span>One heart. The wheel changes direction.</span></a>
+<a class="g" href="#oasis-gyro"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Gyro</b><span>Classic. Some pins are already in the wheel.</span></a>
+<a class="g" href="#button-pin-wheel"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Pin Wheel</b><span>Lamp. The wheel speeds up and slows down.</span></a>
+<a class="g" href="#acorn-spinner"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Spinner</b><span>Two in a row. Hit the prizes on the wheel for extra points.</span></a>
+<a class="g" href="#polar-gyro"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Gyro</b><span>One heart. The wheel turns evenly.</span></a>
+<a class="g" href="#early-pin-wheel"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Pin Wheel</b><span>Classic. The wheel changes direction.</span></a>
+<a class="g" href="#anchor-spinner"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Spinner</b><span>Lamp. Some pins are already in the wheel.</span></a>
+<a class="g" href="#backstreet-roundel"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Roundel</b><span>Two in a row. The wheel speeds up and slows down.</span></a>
+<a class="g" href="#comet-spokes"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Spokes</b><span>Fast. Hit the prizes on the wheel for extra points.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#seaside-dartboard"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Dartboard</b><span>Classic. The wheel turns evenly.</span></a>
+<a class="g" href="#wooden-pincushion"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Pincushion</b><span>Lamp. The wheel changes direction.</span></a>
+<a class="g" href="#sunny-bullring"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Bullring</b><span>Two in a row. Some pins are already in the wheel.</span></a>
+<a class="g" href="#sledge-needles"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Needles</b><span>Fast. The wheel speeds up and slows down.</span></a>
+<a class="g" href="#dungeon-hedgehog-wheel"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Hedgehog Wheel</b><span>One heart. Hit the prizes on the wheel for extra points.</span></a>
+<a class="g" href="#cider-bullring"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Bullring</b><span>Lamp. The wheel turns evenly.</span></a>
+<a class="g" href="#rooftop-needles"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Needles</b><span>Two in a row. The wheel changes direction.</span></a>
+<a class="g" href="#lantern-hedgehog-wheel"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Hedgehog Wheel</b><span>Fast. Some pins are already in the wheel.</span></a>
+<a class="g" href="#submarine-gyro"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Gyro</b><span>One heart. The wheel speeds up and slows down.</span></a>
+<a class="g" href="#toffee-pin-wheel"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Pin Wheel</b><span>Classic. Hit the prizes on the wheel for extra points.</span></a>
+<a class="g" href="#canyon-spinner"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Spinner</b><span>Two in a row. The wheel turns evenly.</span></a>
+<a class="g" href="#snowy-roundel"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Roundel</b><span>Fast. The wheel changes direction.</span></a>
+<a class="g" href="#bubbling-spokes"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Spokes</b><span>One heart. Some pins are already in the wheel.</span></a>
+<a class="g" href="#firefly-dartboard"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Dartboard</b><span>Classic. The wheel speeds up and slows down.</span></a>
+<a class="g" href="#ember-pincushion"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Pincushion</b><span>Lamp. Hit the prizes on the wheel for extra points.</span></a>
+<a class="g" href="#golden-spokes"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Spokes</b><span>Fast. The wheel turns evenly.</span></a>
+<a class="g" href="#abyss-dartboard"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Dartboard</b><span>One heart. The wheel changes direction.</span></a>
+<a class="g" href="#synth-pincushion"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Pincushion</b><span>Classic. Some pins are already in the wheel.</span></a>
+<a class="g" href="#galactic-bullring"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Bullring</b><span>Lamp. The wheel speeds up and slows down.</span></a>
+<a class="g" href="#cactus-needles"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Needles</b><span>Two in a row. Hit the prizes on the wheel for extra points.</span></a>
+<a class="g" href="#marble-hedgehog-wheel"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Hedgehog Wheel</b><span>One heart. The wheel turns evenly.</span></a>
+<a class="g" href="#mossy-gyro"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Gyro</b><span>Classic. The wheel changes direction.</span></a>
+<a class="g" href="#icicle-pin-wheel"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Pin Wheel</b><span>Lamp. Some pins are already in the wheel.</span></a>
+<a class="g" href="#turret-spinner"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Spinner</b><span>Two in a row. The wheel speeds up and slows down.</span></a>
+<a class="g" href="#lagoon-roundel"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Roundel</b><span>Fast. Hit the prizes on the wheel for extra points.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../push/">Next: Push the boxes</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Turning wheels</a>
+<div id="game"></div>
+<script>window.GAMES=[["metro-pin-wheel","Metro Pin Wheel",0,0,0,"🐭","🧀","🐈","city",0],["nebula-spinner","Nebula Spinner",1,0,1,"🚀","🪐","☄️","space",0],["surfing-roundel","Surfing Roundel",2,0,2,"🏄","🍍","🦈","beach",0],["jellybean-spokes","Jellybean Spokes",3,0,3,"🐹","🍫","🍋","candy",0],["daisy-dartboard","Daisy Dartboard",4,0,4,"🐝","🌼","🕷️","meadow",0],["avalanche-pincushion","Avalanche Pincushion",0,0,1,"🦣","🌿","🏔️","snow",0],["drawbridge-bullring","Drawbridge Bullring",1,0,2,"🐴","🛡️","🐉","castle",0],["amber-needles","Amber Needles",2,0,3,"🐿️","🌰","🦝","autumn",0],["furnace-hedgehog-wheel","Furnace Hedgehog Wheel",3,0,4,"🐉","💰","🛡️","lava",0],["midnight-gyro","Midnight Gyro",4,0,0,"🐈‍⬛","🐟","🐕","night",0],["kelp-needles","Kelp Needles",0,0,2,"🦀","🐚","🐡","deep",0],["sugar-hedgehog-wheel","Sugar Hedgehog Wheel",1,0,3,"🦄","🍬","🧅","candy",0],["red-dust-gyro","Red Dust Gyro",2,0,4,"👽","🥔","☄️","mars",0],["sandstorm-pin-wheel","Sandstorm Pin Wheel",3,0,0,"🐎","💧","🪨","desert",0],["gadget-spinner","Gadget Spinner",4,0,1,"🤖","⚙️","🧲","lab",0],["pinewood-roundel","Pinewood Roundel",0,0,3,"🐻","🍯","🐝","forest",0],["magma-spokes","Magma Spokes",1,0,4,"🐲","🍗","🧊","lava",0],["sunrise-dartboard","Sunrise Dartboard",2,0,0,"🦩","🦐","🐆","dawn",0],["seahorse-pincushion","Seahorse Pincushion",3,0,1,"🐡","🌟","🦞","sea",0],["laser-bullring","Laser Bullring",4,0,2,"🦾","🔋","💣","neon",0],["cosmic-dartboard","Cosmic Dartboard",0,0,4,"🤖","💠","💥","space",0],["dune-pincushion","Dune Pincushion",1,0,0,"🐪","🌴","🦂","desert",0],["cardboard-bullring","Cardboard Bullring",2,0,1,"🐥","🎁","✂️","toy",0],["windmill-needles","Windmill Needles",3,0,2,"🐑","🌾","🐺","meadow",0],["frosty-hedgehog-wheel","Frosty Hedgehog Wheel",4,0,3,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-gyro","Torchlit Gyro",0,1,0,"🧛","🍷","🧄","castle",0],["coral-pin-wheel","Coral Pin Wheel",1,1,1,"🐠","🦐","🦈","sea",0],["skyline-spinner","Skyline Spinner",2,1,2,"🦸","🌟","⚡","city",0],["sleepy-roundel","Sleepy Roundel",3,1,3,"🐨","🌿","🔔","night",0],["palm-spokes","Palm Spokes",4,1,4,"🦜","🥥","🦂","beach",0],["syrup-spinner","Syrup Spinner",0,1,1,"🐝","🧁","🧂","candy",0],["clover-roundel","Clover Roundel",1,1,2,"🐰","🥕","🦊","meadow",0],["alpine-spokes","Alpine Spokes",2,1,3,"🐐","🧀","🪨","snow",0],["robot-dartboard","Robot Dartboard",3,1,4,"🦿","🔧","💧","lab",0],["harvest-pincushion","Harvest Pincushion",4,1,0,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-bullring","Ashen Bullring",0,1,2,"😈","🌶️","🪨","lava",0],["moonlit-needles","Moonlit Needles",1,1,3,"🦉","🐭","🦇","night",0],["sunken-hedgehog-wheel","Sunken Hedgehog Wheel",2,1,4,"🤿","🏺","🪼","deep",0],["midtown-gyro","Midtown Gyro",3,1,0,"🛵","🍣","🚧","neon",0],["crater-pin-wheel","Crater Pin Wheel",4,1,1,"🧑‍🚀","🧊","🪨","mars",0],["mirage-hedgehog-wheel","Mirage Hedgehog Wheel",0,1,3,"🧞","🏺","🌪️","desert",0],["static-gyro","Static Gyro",1,1,4,"🧑‍🔬","💡","⚡","lab",0],["fern-pin-wheel","Fern Pin Wheel",2,1,0,"🦌","🍃","🐺","forest",0],["crystal-spinner","Crystal Spinner",3,1,1,"🧚","💎","❄️","ice",0],["misty-roundel","Misty Roundel",4,1,2,"🦢","🌸","🐊","dawn",0],["tidal-spokes","Tidal Spokes",0,1,4,"🐳","🫧","⚓","sea",0],["neon-dartboard","Neon Dartboard",1,1,0,"🤖","💾","⚡","neon",0],["orbital-pincushion","Orbital Pincushion",2,1,1,"👾","🔋","🌑","space",0],["umbrella-bullring","Umbrella Bullring",3,1,2,"🐧","🍦","🌵","beach",0],["wind-up-needles","Wind-Up Needles",4,1,3,"🐵","🔑","🔨","toy",0],["picnic-pincushion","Picnic Pincushion",0,2,0,"🐻","🍓","🐜","meadow",0],["glacier-bullring","Glacier Bullring",1,2,1,"🦭","🐟","🧊","ice",0],["banner-needles","Banner Needles",2,2,2,"👸","👑","🗡️","castle",0],["foggy-hedgehog-wheel","Foggy Hedgehog Wheel",3,2,3,"🦡","🍐","🕸️","autumn",0],["downtown-gyro","Downtown Gyro",4,2,4,"🚕","💼","🚧","city",0],["starry-pin-wheel","Starry Pin Wheel",0,2,1,"🧑‍🚀","⭐","☄️","night",0],["sandy-spinner","Sandy Spinner",1,2,2,"🦀","🐚","🐦","beach",0],["marshmallow-roundel","Marshmallow Roundel",2,2,3,"🐰","🍩","🌶️","candy",0],["rover-spokes","Rover Spokes",3,2,4,"🚙","📡","🕳️","mars",0],["blizzard-dartboard","Blizzard Dartboard",4,2,0,"🐺","🍖","🌲","snow",0],["quantum-roundel","Quantum Roundel",0,2,2,"🐱","🔬","📦","lab",0],["maple-spokes","Maple Spokes",1,2,3,"🦊","🍁","🌵","autumn",0],["volcano-dartboard","Volcano Dartboard",2,2,4,"🦎","🔥","💧","lava",0],["dewdrop-pincushion","Dewdrop Pincushion",3,2,0,"🐞","🌷","🐸","dawn",0],["trench-bullring","Trench Bullring",4,2,1,"🦑","🔮","🪨","deep",0],["electric-needles","Electric Needles",0,2,3,"🐼","🍜","🔌","neon",0],["rusty-hedgehog-wheel","Rusty Hedgehog Wheel",1,2,4,"🤖","🔩","🌋","mars",0],["oasis-gyro","Oasis Gyro",2,2,0,"🦁","🍈","🌵","desert",0],["button-pin-wheel","Button Pin Wheel",3,2,1,"🐘","🧩","🪡","toy",0],["acorn-spinner","Acorn Spinner",4,2,2,"🐿️","🌰","🦅","forest",0],["polar-gyro","Polar Gyro",0,2,4,"🦌","🫐","🐺","ice",0],["early-pin-wheel","Early Pin Wheel",1,2,0,"🐓","🌽","🦊","dawn",0],["anchor-spinner","Anchor Spinner",2,2,1,"🧜","🐚","🦑","sea",0],["backstreet-roundel","Backstreet Roundel",3,2,2,"🦝","🍕","👮","city",0],["comet-spokes","Comet Spokes",4,2,3,"🛸","🌟","🛰️","space",0],["seaside-dartboard","Seaside Dartboard",0,3,0,"🐢","🍉","🪨","beach",0],["wooden-pincushion","Wooden Pincushion",1,3,1,"🧸","🎈","📌","toy",0],["sunny-bullring","Sunny Bullring",2,3,2,"🐮","🌻","🐍","meadow",0],["sledge-needles","Sledge Needles",3,3,3,"🐕","🦴","🌲","snow",0],["dungeon-hedgehog-wheel","Dungeon Hedgehog Wheel",4,3,4,"🧝","🗝️","🕷️","castle",0],["cider-bullring","Cider Bullring",0,3,1,"🐗","🍎","🐛","autumn",0],["rooftop-needles","Rooftop Needles",1,3,2,"🐱","🐟","🐕","city",0],["lantern-hedgehog-wheel","Lantern Hedgehog Wheel",2,3,3,"🧙","🕯️","👻","night",0],["submarine-gyro","Submarine Gyro",3,3,4,"🐋","💡","💣","deep",0],["toffee-pin-wheel","Toffee Pin Wheel",4,3,0,"🐻","🍭","🥦","candy",0],["canyon-spinner","Canyon Spinner",0,3,2,"🦎","💎","🦂","mars",0],["snowy-roundel","Snowy Roundel",1,3,3,"🐧","🐟","⛄","snow",0],["bubbling-spokes","Bubbling Spokes",2,3,4,"🐹","🧪","☣️","lab",0],["firefly-dartboard","Firefly Dartboard",3,3,0,"🦝","🍇","🦉","forest",0],["ember-pincushion","Ember Pincushion",4,3,1,"🦖","🥚","🌋","lava",0],["golden-spokes","Golden Spokes",0,3,3,"🦁","🥇","🐝","dawn",0],["abyss-dartboard","Abyss Dartboard",1,3,4,"🐙","💎","🦈","deep",0],["synth-pincushion","Synth Pincushion",2,3,0,"🕶️","🎵","🔇","neon",0],["galactic-bullring","Galactic Bullring",3,3,1,"👽","🌙","🪨","space",0],["cactus-needles","Cactus Needles",4,3,2,"🦎","🌺","🐍","desert",0],["marble-hedgehog-wheel","Marble Hedgehog Wheel",0,3,4,"🤡","🔵","🪨","toy",0],["mossy-gyro","Mossy Gyro",1,3,0,"🦔","🍄","🦡","forest",0],["icicle-pin-wheel","Icicle Pin Wheel",2,3,1,"🐧","💠","🪨","ice",0],["turret-spinner","Turret Spinner",3,3,2,"🐲","🪙","🏹","castle",0],["lagoon-roundel","Lagoon Roundel",4,3,3,"🐬","🐟","🪼","sea",0]];window.KIND="knife"</script>
+<script src="../core.js"></script>
+<script src="../g1.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

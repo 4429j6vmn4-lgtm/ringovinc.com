@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hoops: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 hoops games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/hoop/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Hoops: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 hoops games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/hoop/">
+<meta property="og:image" content="https://ringovinc.com/apps/img/over-the-goalkeeper.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Hoops</h1>
+    <p>You move from side to side. Tap or press space to throw up into the hoop. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../fish/">Next: Hook and line</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#marshmallow-hoops"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Hoops</b><span>Classic. The hoop stands still.</span></a>
+<a class="g" href="#rover-rebounder"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Rebounder</b><span>Lamp. The hoop moves.</span></a>
+<a class="g" href="#blizzard-swish"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Swish</b><span>Two in a row. A guard walks in front of the hoop.</span></a>
+<a class="g" href="#quantum-jump-shot"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Jump Shot</b><span>Fast. The hoop gets smaller with every hit.</span></a>
+<a class="g" href="#maple-slam-dunk"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Slam Dunk</b><span>One heart. Beat the clock. Misses cost nothing but time.</span></a>
+<a class="g" href="#volcano-backboard"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Backboard</b><span>Lamp. The hoop stands still.</span></a>
+<a class="g" href="#dewdrop-court"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Court</b><span>Two in a row. The hoop moves.</span></a>
+<a class="g" href="#trench-free-throw"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Free Throw</b><span>Fast. A guard walks in front of the hoop.</span></a>
+<a class="g" href="#electric-three-pointer"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Three Pointer</b><span>One heart. The hoop gets smaller with every hit.</span></a>
+<a class="g" href="#rusty-buzzer-beater"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Buzzer Beater</b><span>Classic. Beat the clock. Misses cost nothing but time.</span></a>
+<a class="g" href="#oasis-free-throw"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Free Throw</b><span>Two in a row. The hoop stands still.</span></a>
+<a class="g" href="#button-three-pointer"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Three Pointer</b><span>Fast. The hoop moves.</span></a>
+<a class="g" href="#acorn-buzzer-beater"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Buzzer Beater</b><span>One heart. A guard walks in front of the hoop.</span></a>
+<a class="g" href="#polar-hoops"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Hoops</b><span>Classic. The hoop gets smaller with every hit.</span></a>
+<a class="g" href="#early-rebounder"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Rebounder</b><span>Lamp. Beat the clock. Misses cost nothing but time.</span></a>
+<a class="g" href="#anchor-swish"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Swish</b><span>Fast. The hoop stands still.</span></a>
+<a class="g" href="#backstreet-jump-shot"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Jump Shot</b><span>One heart. The hoop moves.</span></a>
+<a class="g" href="#comet-slam-dunk"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Slam Dunk</b><span>Classic. A guard walks in front of the hoop.</span></a>
+<a class="g" href="#seaside-backboard"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Backboard</b><span>Lamp. The hoop gets smaller with every hit.</span></a>
+<a class="g" href="#wooden-court"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Court</b><span>Two in a row. Beat the clock. Misses cost nothing but time.</span></a>
+<a class="g" href="#sunny-slam-dunk"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Slam Dunk</b><span>One heart. The hoop stands still.</span></a>
+<a class="g" href="#sledge-backboard"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Backboard</b><span>Classic. The hoop moves.</span></a>
+<a class="g" href="#dungeon-court"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Court</b><span>Lamp. A guard walks in front of the hoop.</span></a>
+<a class="g" href="#cider-free-throw"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Free Throw</b><span>Two in a row. The hoop gets smaller with every hit.</span></a>
+<a class="g" href="#rooftop-three-pointer"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Three Pointer</b><span>Fast. Beat the clock. Misses cost nothing but time.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#lantern-buzzer-beater"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Buzzer Beater</b><span>Classic. The hoop stands still.</span></a>
+<a class="g" href="#submarine-hoops"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Hoops</b><span>Lamp. The hoop moves.</span></a>
+<a class="g" href="#toffee-rebounder"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Rebounder</b><span>Two in a row. A guard walks in front of the hoop.</span></a>
+<a class="g" href="#canyon-swish"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Swish</b><span>Fast. The hoop gets smaller with every hit.</span></a>
+<a class="g" href="#snowy-jump-shot"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Jump Shot</b><span>One heart. Beat the clock. Misses cost nothing but time.</span></a>
+<a class="g" href="#bubbling-rebounder"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Rebounder</b><span>Lamp. The hoop stands still.</span></a>
+<a class="g" href="#firefly-swish"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Swish</b><span>Two in a row. The hoop moves.</span></a>
+<a class="g" href="#ember-jump-shot"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Jump Shot</b><span>Fast. A guard walks in front of the hoop.</span></a>
+<a class="g" href="#golden-slam-dunk"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Slam Dunk</b><span>One heart. The hoop gets smaller with every hit.</span></a>
+<a class="g" href="#abyss-backboard"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Backboard</b><span>Classic. Beat the clock. Misses cost nothing but time.</span></a>
+<a class="g" href="#synth-court"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Court</b><span>Two in a row. The hoop stands still.</span></a>
+<a class="g" href="#galactic-free-throw"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Free Throw</b><span>Fast. The hoop moves.</span></a>
+<a class="g" href="#cactus-three-pointer"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Three Pointer</b><span>One heart. A guard walks in front of the hoop.</span></a>
+<a class="g" href="#marble-buzzer-beater"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Buzzer Beater</b><span>Classic. The hoop gets smaller with every hit.</span></a>
+<a class="g" href="#mossy-hoops"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Hoops</b><span>Lamp. Beat the clock. Misses cost nothing but time.</span></a>
+<a class="g" href="#icicle-three-pointer"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Three Pointer</b><span>Fast. The hoop stands still.</span></a>
+<a class="g" href="#turret-buzzer-beater"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Buzzer Beater</b><span>One heart. The hoop moves.</span></a>
+<a class="g" href="#lagoon-hoops"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Hoops</b><span>Classic. A guard walks in front of the hoop.</span></a>
+<a class="g" href="#metro-rebounder"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Rebounder</b><span>Lamp. The hoop gets smaller with every hit.</span></a>
+<a class="g" href="#nebula-swish"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Swish</b><span>Two in a row. Beat the clock. Misses cost nothing but time.</span></a>
+<a class="g" href="#surfing-jump-shot"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Jump Shot</b><span>One heart. The hoop stands still.</span></a>
+<a class="g" href="#jellybean-slam-dunk"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Slam Dunk</b><span>Classic. The hoop moves.</span></a>
+<a class="g" href="#daisy-backboard"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Backboard</b><span>Lamp. A guard walks in front of the hoop.</span></a>
+<a class="g" href="#avalanche-court"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Court</b><span>Two in a row. The hoop gets smaller with every hit.</span></a>
+<a class="g" href="#drawbridge-free-throw"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Free Throw</b><span>Fast. Beat the clock. Misses cost nothing but time.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#amber-backboard"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Backboard</b><span>Classic. The hoop stands still.</span></a>
+<a class="g" href="#furnace-court"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Court</b><span>Lamp. The hoop moves.</span></a>
+<a class="g" href="#midnight-free-throw"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Free Throw</b><span>Two in a row. A guard walks in front of the hoop.</span></a>
+<a class="g" href="#kelp-three-pointer"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Three Pointer</b><span>Fast. The hoop gets smaller with every hit.</span></a>
+<a class="g" href="#sugar-buzzer-beater"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Buzzer Beater</b><span>One heart. Beat the clock. Misses cost nothing but time.</span></a>
+<a class="g" href="#red-dust-hoops"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Hoops</b><span>Lamp. The hoop stands still.</span></a>
+<a class="g" href="#sandstorm-rebounder"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Rebounder</b><span>Two in a row. The hoop moves.</span></a>
+<a class="g" href="#gadget-swish"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Swish</b><span>Fast. A guard walks in front of the hoop.</span></a>
+<a class="g" href="#pinewood-jump-shot"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Jump Shot</b><span>One heart. The hoop gets smaller with every hit.</span></a>
+<a class="g" href="#magma-slam-dunk"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Slam Dunk</b><span>Classic. Beat the clock. Misses cost nothing but time.</span></a>
+<a class="g" href="#sunrise-swish"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Swish</b><span>Two in a row. The hoop stands still.</span></a>
+<a class="g" href="#seahorse-jump-shot"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Jump Shot</b><span>Fast. The hoop moves.</span></a>
+<a class="g" href="#laser-slam-dunk"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Slam Dunk</b><span>One heart. A guard walks in front of the hoop.</span></a>
+<a class="g" href="#cosmic-backboard"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Backboard</b><span>Classic. The hoop gets smaller with every hit.</span></a>
+<a class="g" href="#dune-court"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Court</b><span>Lamp. Beat the clock. Misses cost nothing but time.</span></a>
+<a class="g" href="#cardboard-free-throw"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Free Throw</b><span>Fast. The hoop stands still.</span></a>
+<a class="g" href="#windmill-three-pointer"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Three Pointer</b><span>One heart. The hoop moves.</span></a>
+<a class="g" href="#frosty-buzzer-beater"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Buzzer Beater</b><span>Classic. A guard walks in front of the hoop.</span></a>
+<a class="g" href="#torchlit-hoops"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Hoops</b><span>Lamp. The hoop gets smaller with every hit.</span></a>
+<a class="g" href="#coral-rebounder"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Rebounder</b><span>Two in a row. Beat the clock. Misses cost nothing but time.</span></a>
+<a class="g" href="#skyline-buzzer-beater"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Buzzer Beater</b><span>One heart. The hoop stands still.</span></a>
+<a class="g" href="#sleepy-hoops"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Hoops</b><span>Classic. The hoop moves.</span></a>
+<a class="g" href="#palm-rebounder"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Rebounder</b><span>Lamp. A guard walks in front of the hoop.</span></a>
+<a class="g" href="#syrup-swish"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Swish</b><span>Two in a row. The hoop gets smaller with every hit.</span></a>
+<a class="g" href="#clover-jump-shot"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Jump Shot</b><span>Fast. Beat the clock. Misses cost nothing but time.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#alpine-slam-dunk"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Slam Dunk</b><span>Classic. The hoop stands still.</span></a>
+<a class="g" href="#robot-backboard"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Backboard</b><span>Lamp. The hoop moves.</span></a>
+<a class="g" href="#harvest-court"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Court</b><span>Two in a row. A guard walks in front of the hoop.</span></a>
+<a class="g" href="#ashen-free-throw"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Free Throw</b><span>Fast. The hoop gets smaller with every hit.</span></a>
+<a class="g" href="#moonlit-three-pointer"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Three Pointer</b><span>One heart. Beat the clock. Misses cost nothing but time.</span></a>
+<a class="g" href="#sunken-court"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Court</b><span>Lamp. The hoop stands still.</span></a>
+<a class="g" href="#midtown-free-throw"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Free Throw</b><span>Two in a row. The hoop moves.</span></a>
+<a class="g" href="#crater-three-pointer"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Three Pointer</b><span>Fast. A guard walks in front of the hoop.</span></a>
+<a class="g" href="#mirage-buzzer-beater"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Buzzer Beater</b><span>One heart. The hoop gets smaller with every hit.</span></a>
+<a class="g" href="#static-hoops"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Hoops</b><span>Classic. Beat the clock. Misses cost nothing but time.</span></a>
+<a class="g" href="#fern-rebounder"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Rebounder</b><span>Two in a row. The hoop stands still.</span></a>
+<a class="g" href="#crystal-swish"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Swish</b><span>Fast. The hoop moves.</span></a>
+<a class="g" href="#misty-jump-shot"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Jump Shot</b><span>One heart. A guard walks in front of the hoop.</span></a>
+<a class="g" href="#tidal-slam-dunk"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Slam Dunk</b><span>Classic. The hoop gets smaller with every hit.</span></a>
+<a class="g" href="#neon-backboard"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Backboard</b><span>Lamp. Beat the clock. Misses cost nothing but time.</span></a>
+<a class="g" href="#orbital-jump-shot"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Jump Shot</b><span>Fast. The hoop stands still.</span></a>
+<a class="g" href="#umbrella-slam-dunk"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Slam Dunk</b><span>One heart. The hoop moves.</span></a>
+<a class="g" href="#wind-up-backboard"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Backboard</b><span>Classic. A guard walks in front of the hoop.</span></a>
+<a class="g" href="#picnic-court"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Court</b><span>Lamp. The hoop gets smaller with every hit.</span></a>
+<a class="g" href="#glacier-free-throw"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Free Throw</b><span>Two in a row. Beat the clock. Misses cost nothing but time.</span></a>
+<a class="g" href="#banner-three-pointer"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Three Pointer</b><span>One heart. The hoop stands still.</span></a>
+<a class="g" href="#foggy-buzzer-beater"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Buzzer Beater</b><span>Classic. The hoop moves.</span></a>
+<a class="g" href="#downtown-hoops"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Hoops</b><span>Lamp. A guard walks in front of the hoop.</span></a>
+<a class="g" href="#starry-rebounder"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Rebounder</b><span>Two in a row. The hoop gets smaller with every hit.</span></a>
+<a class="g" href="#sandy-swish"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Swish</b><span>Fast. Beat the clock. Misses cost nothing but time.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../fish/">Next: Hook and line</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Hoops</a>
+<div id="game"></div>
+<script>window.GAMES=[["marshmallow-hoops","Marshmallow Hoops",0,0,0,"🐰","🍩","🌶️","candy",0],["rover-rebounder","Rover Rebounder",1,0,1,"🚙","📡","🕳️","mars",0],["blizzard-swish","Blizzard Swish",2,0,2,"🐺","🍖","🌲","snow",0],["quantum-jump-shot","Quantum Jump Shot",3,0,3,"🐱","🔬","📦","lab",0],["maple-slam-dunk","Maple Slam Dunk",4,0,4,"🦊","🍁","🌵","autumn",0],["volcano-backboard","Volcano Backboard",0,0,1,"🦎","🔥","💧","lava",0],["dewdrop-court","Dewdrop Court",1,0,2,"🐞","🌷","🐸","dawn",0],["trench-free-throw","Trench Free Throw",2,0,3,"🦑","🔮","🪨","deep",0],["electric-three-pointer","Electric Three Pointer",3,0,4,"🐼","🍜","🔌","neon",0],["rusty-buzzer-beater","Rusty Buzzer Beater",4,0,0,"🤖","🔩","🌋","mars",0],["oasis-free-throw","Oasis Free Throw",0,0,2,"🦁","🍈","🌵","desert",0],["button-three-pointer","Button Three Pointer",1,0,3,"🐘","🧩","🪡","toy",0],["acorn-buzzer-beater","Acorn Buzzer Beater",2,0,4,"🐿️","🌰","🦅","forest",0],["polar-hoops","Polar Hoops",3,0,0,"🦌","🫐","🐺","ice",0],["early-rebounder","Early Rebounder",4,0,1,"🐓","🌽","🦊","dawn",0],["anchor-swish","Anchor Swish",0,0,3,"🧜","🐚","🦑","sea",0],["backstreet-jump-shot","Backstreet Jump Shot",1,0,4,"🦝","🍕","👮","city",0],["comet-slam-dunk","Comet Slam Dunk",2,0,0,"🛸","🌟","🛰️","space",0],["seaside-backboard","Seaside Backboard",3,0,1,"🐢","🍉","🪨","beach",0],["wooden-court","Wooden Court",4,0,2,"🧸","🎈","📌","toy",0],["sunny-slam-dunk","Sunny Slam Dunk",0,0,4,"🐮","🌻","🐍","meadow",0],["sledge-backboard","Sledge Backboard",1,0,0,"🐕","🦴","🌲","snow",0],["dungeon-court","Dungeon Court",2,0,1,"🧝","🗝️","🕷️","castle",0],["cider-free-throw","Cider Free Throw",3,0,2,"🐗","🍎","🐛","autumn",0],["rooftop-three-pointer","Rooftop Three Pointer",4,0,3,"🐱","🐟","🐕","city",0],["lantern-buzzer-beater","Lantern Buzzer Beater",0,1,0,"🧙","🕯️","👻","night",0],["submarine-hoops","Submarine Hoops",1,1,1,"🐋","💡","💣","deep",0],["toffee-rebounder","Toffee Rebounder",2,1,2,"🐻","🍭","🥦","candy",0],["canyon-swish","Canyon Swish",3,1,3,"🦎","💎","🦂","mars",0],["snowy-jump-shot","Snowy Jump Shot",4,1,4,"🐧","🐟","⛄","snow",0],["bubbling-rebounder","Bubbling Rebounder",0,1,1,"🐹","🧪","☣️","lab",0],["firefly-swish","Firefly Swish",1,1,2,"🦝","🍇","🦉","forest",0],["ember-jump-shot","Ember Jump Shot",2,1,3,"🦖","🥚","🌋","lava",0],["golden-slam-dunk","Golden Slam Dunk",3,1,4,"🦁","🥇","🐝","dawn",0],["abyss-backboard","Abyss Backboard",4,1,0,"🐙","💎","🦈","deep",0],["synth-court","Synth Court",0,1,2,"🕶️","🎵","🔇","neon",0],["galactic-free-throw","Galactic Free Throw",1,1,3,"👽","🌙","🪨","space",0],["cactus-three-pointer","Cactus Three Pointer",2,1,4,"🦎","🌺","🐍","desert",0],["marble-buzzer-beater","Marble Buzzer Beater",3,1,0,"🤡","🔵","🪨","toy",0],["mossy-hoops","Mossy Hoops",4,1,1,"🦔","🍄","🦡","forest",0],["icicle-three-pointer","Icicle Three Pointer",0,1,3,"🐧","💠","🪨","ice",0],["turret-buzzer-beater","Turret Buzzer Beater",1,1,4,"🐲","🪙","🏹","castle",0],["lagoon-hoops","Lagoon Hoops",2,1,0,"🐬","🐟","🪼","sea",0],["metro-rebounder","Metro Rebounder",3,1,1,"🐭","🧀","🐈","city",0],["nebula-swish","Nebula Swish",4,1,2,"🚀","🪐","☄️","space",0],["surfing-jump-shot","Surfing Jump Shot",0,1,4,"🏄","🍍","🦈","beach",0],["jellybean-slam-dunk","Jellybean Slam Dunk",1,1,0,"🐹","🍫","🍋","candy",0],["daisy-backboard","Daisy Backboard",2,1,1,"🐝","🌼","🕷️","meadow",0],["avalanche-court","Avalanche Court",3,1,2,"🦣","🌿","🏔️","snow",0],["drawbridge-free-throw","Drawbridge Free Throw",4,1,3,"🐴","🛡️","🐉","castle",0],["amber-backboard","Amber Backboard",0,2,0,"🐿️","🌰","🦝","autumn",0],["furnace-court","Furnace Court",1,2,1,"🐉","💰","🛡️","lava",0],["midnight-free-throw","Midnight Free Throw",2,2,2,"🐈‍⬛","🐟","🐕","night",0],["kelp-three-pointer","Kelp Three Pointer",3,2,3,"🦀","🐚","🐡","deep",0],["sugar-buzzer-beater","Sugar Buzzer Beater",4,2,4,"🦄","🍬","🧅","candy",0],["red-dust-hoops","Red Dust Hoops",0,2,1,"👽","🥔","☄️","mars",0],["sandstorm-rebounder","Sandstorm Rebounder",1,2,2,"🐎","💧","🪨","desert",0],["gadget-swish","Gadget Swish",2,2,3,"🤖","⚙️","🧲","lab",0],["pinewood-jump-shot","Pinewood Jump Shot",3,2,4,"🐻","🍯","🐝","forest",0],["magma-slam-dunk","Magma Slam Dunk",4,2,0,"🐲","🍗","🧊","lava",0],["sunrise-swish","Sunrise Swish",0,2,2,"🦩","🦐","🐆","dawn",0],["seahorse-jump-shot","Seahorse Jump Shot",1,2,3,"🐡","🌟","🦞","sea",0],["laser-slam-dunk","Laser Slam Dunk",2,2,4,"🦾","🔋","💣","neon",0],["cosmic-backboard","Cosmic Backboard",3,2,0,"🤖","💠","💥","space",0],["dune-court","Dune Court",4,2,1,"🐪","🌴","🦂","desert",0],["cardboard-free-throw","Cardboard Free Throw",0,2,3,"🐥","🎁","✂️","toy",0],["windmill-three-pointer","Windmill Three Pointer",1,2,4,"🐑","🌾","🐺","meadow",0],["frosty-buzzer-beater","Frosty Buzzer Beater",2,2,0,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-hoops","Torchlit Hoops",3,2,1,"🧛","🍷","🧄","castle",0],["coral-rebounder","Coral Rebounder",4,2,2,"🐠","🦐","🦈","sea",0],["skyline-buzzer-beater","Skyline Buzzer Beater",0,2,4,"🦸","🌟","⚡","city",0],["sleepy-hoops","Sleepy Hoops",1,2,0,"🐨","🌿","🔔","night",0],["palm-rebounder","Palm Rebounder",2,2,1,"🦜","🥥","🦂","beach",0],["syrup-swish","Syrup Swish",3,2,2,"🐝","🧁","🧂","candy",0],["clover-jump-shot","Clover Jump Shot",4,2,3,"🐰","🥕","🦊","meadow",0],["alpine-slam-dunk","Alpine Slam Dunk",0,3,0,"🐐","🧀","🪨","snow",0],["robot-backboard","Robot Backboard",1,3,1,"🦿","🔧","💧","lab",0],["harvest-court","Harvest Court",2,3,2,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-free-throw","Ashen Free Throw",3,3,3,"😈","🌶️","🪨","lava",0],["moonlit-three-pointer","Moonlit Three Pointer",4,3,4,"🦉","🐭","🦇","night",0],["sunken-court","Sunken Court",0,3,1,"🤿","🏺","🪼","deep",0],["midtown-free-throw","Midtown Free Throw",1,3,2,"🛵","🍣","🚧","neon",0],["crater-three-pointer","Crater Three Pointer",2,3,3,"🧑‍🚀","🧊","🪨","mars",0],["mirage-buzzer-beater","Mirage Buzzer Beater",3,3,4,"🧞","🏺","🌪️","desert",0],["static-hoops","Static Hoops",4,3,0,"🧑‍🔬","💡","⚡","lab",0],["fern-rebounder","Fern Rebounder",0,3,2,"🦌","🍃","🐺","forest",0],["crystal-swish","Crystal Swish",1,3,3,"🧚","💎","❄️","ice",0],["misty-jump-shot","Misty Jump Shot",2,3,4,"🦢","🌸","🐊","dawn",0],["tidal-slam-dunk","Tidal Slam Dunk",3,3,0,"🐳","🫧","⚓","sea",0],["neon-backboard","Neon Backboard",4,3,1,"🤖","💾","⚡","neon",0],["orbital-jump-shot","Orbital Jump Shot",0,3,3,"👾","🔋","🌑","space",0],["umbrella-slam-dunk","Umbrella Slam Dunk",1,3,4,"🐧","🍦","🌵","beach",0],["wind-up-backboard","Wind-Up Backboard",2,3,0,"🐵","🔑","🔨","toy",0],["picnic-court","Picnic Court",3,3,1,"🐻","🍓","🐜","meadow",0],["glacier-free-throw","Glacier Free Throw",4,3,2,"🦭","🐟","🧊","ice",0],["banner-three-pointer","Banner Three Pointer",0,3,4,"👸","👑","🗡️","castle",0],["foggy-buzzer-beater","Foggy Buzzer Beater",1,3,0,"🦡","🍐","🕸️","autumn",0],["downtown-hoops","Downtown Hoops",2,3,1,"🚕","💼","🚧","city",0],["starry-rebounder","Starry Rebounder",3,3,2,"🧑‍🚀","⭐","☄️","night",0],["sandy-swish","Sandy Swish",4,3,3,"🦀","🐚","🐦","beach",0]];window.KIND="hoop"</script>
+<script src="../core.js"></script>
+<script src="../g1.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Three in a row: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 three in a row games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/match/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Three in a row: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 three in a row games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/match/">
+<meta property="og:image" content="https://ringovinc.com/games/arcade/img/only-the-oysters.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Three in a row</h1>
+    <p>Swap two neighbours to put three or more in a row. Tap one, then the other. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../pairs/">Next: Find the pairs</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#backstreet-trio"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Trio</b><span>Classic. You have a fixed number of moves.</span></a>
+<a class="g" href="#comet-cascade"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Cascade</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#seaside-medley"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Medley</b><span>Two in a row. Only the kind shown at the top counts.</span></a>
+<a class="g" href="#wooden-assortment"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Assortment</b><span>Star clock. Break the ice by matching on it.</span></a>
+<a class="g" href="#sunny-three-of-a-kind"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Three of a Kind</b><span>Sprint. A big board with more kinds.</span></a>
+<a class="g" href="#sledge-cluster"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Cluster</b><span>Lamp. You have a fixed number of moves.</span></a>
+<a class="g" href="#dungeon-triplets"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Triplets</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#cider-swap"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Swap</b><span>Star clock. Only the kind shown at the top counts.</span></a>
+<a class="g" href="#rooftop-sorting-day"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Sorting Day</b><span>Sprint. Break the ice by matching on it.</span></a>
+<a class="g" href="#lantern-switcheroo"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Switcheroo</b><span>Classic. A big board with more kinds.</span></a>
+<a class="g" href="#submarine-swap"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Swap</b><span>Two in a row. You have a fixed number of moves.</span></a>
+<a class="g" href="#toffee-sorting-day"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Sorting Day</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#canyon-switcheroo"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Switcheroo</b><span>Sprint. Only the kind shown at the top counts.</span></a>
+<a class="g" href="#snowy-trio"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Trio</b><span>Classic. Break the ice by matching on it.</span></a>
+<a class="g" href="#bubbling-cascade"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Cascade</b><span>Lamp. A big board with more kinds.</span></a>
+<a class="g" href="#firefly-medley"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Medley</b><span>Star clock. You have a fixed number of moves.</span></a>
+<a class="g" href="#ember-assortment"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Assortment</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#golden-three-of-a-kind"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Three of a Kind</b><span>Classic. Only the kind shown at the top counts.</span></a>
+<a class="g" href="#abyss-cluster"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Cluster</b><span>Lamp. Break the ice by matching on it.</span></a>
+<a class="g" href="#synth-triplets"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Triplets</b><span>Two in a row. A big board with more kinds.</span></a>
+<a class="g" href="#galactic-three-of-a-kind"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Three of a Kind</b><span>Sprint. You have a fixed number of moves.</span></a>
+<a class="g" href="#cactus-cluster"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Cluster</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#marble-triplets"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Triplets</b><span>Lamp. Only the kind shown at the top counts.</span></a>
+<a class="g" href="#mossy-swap"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Swap</b><span>Two in a row. Break the ice by matching on it.</span></a>
+<a class="g" href="#icicle-sorting-day"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Sorting Day</b><span>Star clock. A big board with more kinds.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#turret-switcheroo"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Switcheroo</b><span>Classic. You have a fixed number of moves.</span></a>
+<a class="g" href="#lagoon-trio"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Trio</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#metro-cascade"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Cascade</b><span>Two in a row. Only the kind shown at the top counts.</span></a>
+<a class="g" href="#nebula-medley"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Medley</b><span>Star clock. Break the ice by matching on it.</span></a>
+<a class="g" href="#surfing-assortment"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Assortment</b><span>Sprint. A big board with more kinds.</span></a>
+<a class="g" href="#jellybean-cascade"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Cascade</b><span>Lamp. You have a fixed number of moves.</span></a>
+<a class="g" href="#daisy-medley"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Medley</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#avalanche-assortment"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Assortment</b><span>Star clock. Only the kind shown at the top counts.</span></a>
+<a class="g" href="#drawbridge-three-of-a-kind"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Three of a Kind</b><span>Sprint. Break the ice by matching on it.</span></a>
+<a class="g" href="#amber-cluster"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Cluster</b><span>Classic. A big board with more kinds.</span></a>
+<a class="g" href="#furnace-triplets"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Triplets</b><span>Two in a row. You have a fixed number of moves.</span></a>
+<a class="g" href="#midnight-swap"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Swap</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#kelp-sorting-day"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Sorting Day</b><span>Sprint. Only the kind shown at the top counts.</span></a>
+<a class="g" href="#sugar-switcheroo"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Switcheroo</b><span>Classic. Break the ice by matching on it.</span></a>
+<a class="g" href="#red-dust-trio"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Trio</b><span>Lamp. A big board with more kinds.</span></a>
+<a class="g" href="#sandstorm-sorting-day"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Sorting Day</b><span>Star clock. You have a fixed number of moves.</span></a>
+<a class="g" href="#gadget-switcheroo"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Switcheroo</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#pinewood-trio"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Trio</b><span>Classic. Only the kind shown at the top counts.</span></a>
+<a class="g" href="#magma-cascade"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Cascade</b><span>Lamp. Break the ice by matching on it.</span></a>
+<a class="g" href="#sunrise-medley"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Medley</b><span>Two in a row. A big board with more kinds.</span></a>
+<a class="g" href="#seahorse-assortment"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Assortment</b><span>Sprint. You have a fixed number of moves.</span></a>
+<a class="g" href="#laser-three-of-a-kind"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Three of a Kind</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#cosmic-cluster"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Cluster</b><span>Lamp. Only the kind shown at the top counts.</span></a>
+<a class="g" href="#dune-triplets"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Triplets</b><span>Two in a row. Break the ice by matching on it.</span></a>
+<a class="g" href="#cardboard-swap"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Swap</b><span>Star clock. A big board with more kinds.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#windmill-cluster"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Cluster</b><span>Classic. You have a fixed number of moves.</span></a>
+<a class="g" href="#frosty-triplets"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Triplets</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#torchlit-swap"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Swap</b><span>Two in a row. Only the kind shown at the top counts.</span></a>
+<a class="g" href="#coral-sorting-day"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Sorting Day</b><span>Star clock. Break the ice by matching on it.</span></a>
+<a class="g" href="#skyline-switcheroo"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Switcheroo</b><span>Sprint. A big board with more kinds.</span></a>
+<a class="g" href="#sleepy-trio"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Trio</b><span>Lamp. You have a fixed number of moves.</span></a>
+<a class="g" href="#palm-cascade"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Cascade</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#syrup-medley"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Medley</b><span>Star clock. Only the kind shown at the top counts.</span></a>
+<a class="g" href="#clover-assortment"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Assortment</b><span>Sprint. Break the ice by matching on it.</span></a>
+<a class="g" href="#alpine-three-of-a-kind"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Three of a Kind</b><span>Classic. A big board with more kinds.</span></a>
+<a class="g" href="#robot-medley"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Medley</b><span>Two in a row. You have a fixed number of moves.</span></a>
+<a class="g" href="#harvest-assortment"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Assortment</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#ashen-three-of-a-kind"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Three of a Kind</b><span>Sprint. Only the kind shown at the top counts.</span></a>
+<a class="g" href="#moonlit-cluster"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Cluster</b><span>Classic. Break the ice by matching on it.</span></a>
+<a class="g" href="#sunken-triplets"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Triplets</b><span>Lamp. A big board with more kinds.</span></a>
+<a class="g" href="#midtown-swap"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Swap</b><span>Star clock. You have a fixed number of moves.</span></a>
+<a class="g" href="#crater-sorting-day"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Sorting Day</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#mirage-switcheroo"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Switcheroo</b><span>Classic. Only the kind shown at the top counts.</span></a>
+<a class="g" href="#static-trio"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Trio</b><span>Lamp. Break the ice by matching on it.</span></a>
+<a class="g" href="#fern-cascade"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Cascade</b><span>Two in a row. A big board with more kinds.</span></a>
+<a class="g" href="#crystal-switcheroo"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Switcheroo</b><span>Sprint. You have a fixed number of moves.</span></a>
+<a class="g" href="#misty-trio"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Trio</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#tidal-cascade"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Cascade</b><span>Lamp. Only the kind shown at the top counts.</span></a>
+<a class="g" href="#neon-medley"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Medley</b><span>Two in a row. Break the ice by matching on it.</span></a>
+<a class="g" href="#orbital-assortment"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Assortment</b><span>Star clock. A big board with more kinds.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#umbrella-three-of-a-kind"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Three of a Kind</b><span>Classic. You have a fixed number of moves.</span></a>
+<a class="g" href="#wind-up-cluster"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Cluster</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#picnic-triplets"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Triplets</b><span>Two in a row. Only the kind shown at the top counts.</span></a>
+<a class="g" href="#glacier-swap"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Swap</b><span>Star clock. Break the ice by matching on it.</span></a>
+<a class="g" href="#banner-sorting-day"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Sorting Day</b><span>Sprint. A big board with more kinds.</span></a>
+<a class="g" href="#foggy-triplets"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Triplets</b><span>Lamp. You have a fixed number of moves.</span></a>
+<a class="g" href="#downtown-swap"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Swap</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#starry-sorting-day"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Sorting Day</b><span>Star clock. Only the kind shown at the top counts.</span></a>
+<a class="g" href="#sandy-switcheroo"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Switcheroo</b><span>Sprint. Break the ice by matching on it.</span></a>
+<a class="g" href="#marshmallow-trio"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Trio</b><span>Classic. A big board with more kinds.</span></a>
+<a class="g" href="#rover-cascade"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Cascade</b><span>Two in a row. You have a fixed number of moves.</span></a>
+<a class="g" href="#blizzard-medley"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Medley</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#quantum-assortment"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Assortment</b><span>Sprint. Only the kind shown at the top counts.</span></a>
+<a class="g" href="#maple-three-of-a-kind"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Three of a Kind</b><span>Classic. Break the ice by matching on it.</span></a>
+<a class="g" href="#volcano-cluster"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Cluster</b><span>Lamp. A big board with more kinds.</span></a>
+<a class="g" href="#dewdrop-assortment"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Assortment</b><span>Star clock. You have a fixed number of moves.</span></a>
+<a class="g" href="#trench-three-of-a-kind"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Three of a Kind</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#electric-cluster"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Cluster</b><span>Classic. Only the kind shown at the top counts.</span></a>
+<a class="g" href="#rusty-triplets"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Triplets</b><span>Lamp. Break the ice by matching on it.</span></a>
+<a class="g" href="#oasis-swap"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Swap</b><span>Two in a row. A big board with more kinds.</span></a>
+<a class="g" href="#button-sorting-day"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Sorting Day</b><span>Sprint. You have a fixed number of moves.</span></a>
+<a class="g" href="#acorn-switcheroo"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Switcheroo</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#polar-trio"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Trio</b><span>Lamp. Only the kind shown at the top counts.</span></a>
+<a class="g" href="#early-cascade"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Cascade</b><span>Two in a row. Break the ice by matching on it.</span></a>
+<a class="g" href="#anchor-medley"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Medley</b><span>Star clock. A big board with more kinds.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../pairs/">Next: Find the pairs</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Three in a row</a>
+<div id="game"></div>
+<script>window.GAMES=[["backstreet-trio","Backstreet Trio",0,0,0,"🦝","🍕","👮","city",0],["comet-cascade","Comet Cascade",1,0,1,"🛸","🌟","🛰️","space",0],["seaside-medley","Seaside Medley",2,0,2,"🐢","🍉","🪨","beach",0],["wooden-assortment","Wooden Assortment",3,0,5,"🧸","🎈","📌","toy",60],["sunny-three-of-a-kind","Sunny Three of a Kind",4,0,6,"🐮","🌻","🐍","meadow",40],["sledge-cluster","Sledge Cluster",0,0,1,"🐕","🦴","🌲","snow",0],["dungeon-triplets","Dungeon Triplets",1,0,2,"🧝","🗝️","🕷️","castle",0],["cider-swap","Cider Swap",2,0,5,"🐗","🍎","🐛","autumn",60],["rooftop-sorting-day","Rooftop Sorting Day",3,0,6,"🐱","🐟","🐕","city",40],["lantern-switcheroo","Lantern Switcheroo",4,0,0,"🧙","🕯️","👻","night",0],["submarine-swap","Submarine Swap",0,0,2,"🐋","💡","💣","deep",0],["toffee-sorting-day","Toffee Sorting Day",1,0,5,"🐻","🍭","🥦","candy",60],["canyon-switcheroo","Canyon Switcheroo",2,0,6,"🦎","💎","🦂","mars",40],["snowy-trio","Snowy Trio",3,0,0,"🐧","🐟","⛄","snow",0],["bubbling-cascade","Bubbling Cascade",4,0,1,"🐹","🧪","☣️","lab",0],["firefly-medley","Firefly Medley",0,0,5,"🦝","🍇","🦉","forest",60],["ember-assortment","Ember Assortment",1,0,6,"🦖","🥚","🌋","lava",40],["golden-three-of-a-kind","Golden Three of a Kind",2,0,0,"🦁","🥇","🐝","dawn",0],["abyss-cluster","Abyss Cluster",3,0,1,"🐙","💎","🦈","deep",0],["synth-triplets","Synth Triplets",4,0,2,"🕶️","🎵","🔇","neon",0],["galactic-three-of-a-kind","Galactic Three of a Kind",0,0,6,"👽","🌙","🪨","space",40],["cactus-cluster","Cactus Cluster",1,0,0,"🦎","🌺","🐍","desert",0],["marble-triplets","Marble Triplets",2,0,1,"🤡","🔵","🪨","toy",0],["mossy-swap","Mossy Swap",3,0,2,"🦔","🍄","🦡","forest",0],["icicle-sorting-day","Icicle Sorting Day",4,0,5,"🐧","💠","🪨","ice",60],["turret-switcheroo","Turret Switcheroo",0,1,0,"🐲","🪙","🏹","castle",0],["lagoon-trio","Lagoon Trio",1,1,1,"🐬","🐟","🪼","sea",0],["metro-cascade","Metro Cascade",2,1,2,"🐭","🧀","🐈","city",0],["nebula-medley","Nebula Medley",3,1,5,"🚀","🪐","☄️","space",75],["surfing-assortment","Surfing Assortment",4,1,6,"🏄","🍍","🦈","beach",45],["jellybean-cascade","Jellybean Cascade",0,1,1,"🐹","🍫","🍋","candy",0],["daisy-medley","Daisy Medley",1,1,2,"🐝","🌼","🕷️","meadow",0],["avalanche-assortment","Avalanche Assortment",2,1,5,"🦣","🌿","🏔️","snow",75],["drawbridge-three-of-a-kind","Drawbridge Three of a Kind",3,1,6,"🐴","🛡️","🐉","castle",45],["amber-cluster","Amber Cluster",4,1,0,"🐿️","🌰","🦝","autumn",0],["furnace-triplets","Furnace Triplets",0,1,2,"🐉","💰","🛡️","lava",0],["midnight-swap","Midnight Swap",1,1,5,"🐈‍⬛","🐟","🐕","night",75],["kelp-sorting-day","Kelp Sorting Day",2,1,6,"🦀","🐚","🐡","deep",45],["sugar-switcheroo","Sugar Switcheroo",3,1,0,"🦄","🍬","🧅","candy",0],["red-dust-trio","Red Dust Trio",4,1,1,"👽","🥔","☄️","mars",0],["sandstorm-sorting-day","Sandstorm Sorting Day",0,1,5,"🐎","💧","🪨","desert",75],["gadget-switcheroo","Gadget Switcheroo",1,1,6,"🤖","⚙️","🧲","lab",45],["pinewood-trio","Pinewood Trio",2,1,0,"🐻","🍯","🐝","forest",0],["magma-cascade","Magma Cascade",3,1,1,"🐲","🍗","🧊","lava",0],["sunrise-medley","Sunrise Medley",4,1,2,"🦩","🦐","🐆","dawn",0],["seahorse-assortment","Seahorse Assortment",0,1,6,"🐡","🌟","🦞","sea",45],["laser-three-of-a-kind","Laser Three of a Kind",1,1,0,"🦾","🔋","💣","neon",0],["cosmic-cluster","Cosmic Cluster",2,1,1,"🤖","💠","💥","space",0],["dune-triplets","Dune Triplets",3,1,2,"🐪","🌴","🦂","desert",0],["cardboard-swap","Cardboard Swap",4,1,5,"🐥","🎁","✂️","toy",75],["windmill-cluster","Windmill Cluster",0,2,0,"🐑","🌾","🐺","meadow",0],["frosty-triplets","Frosty Triplets",1,2,1,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-swap","Torchlit Swap",2,2,2,"🧛","🍷","🧄","castle",0],["coral-sorting-day","Coral Sorting Day",3,2,5,"🐠","🦐","🦈","sea",90],["skyline-switcheroo","Skyline Switcheroo",4,2,6,"🦸","🌟","⚡","city",55],["sleepy-trio","Sleepy Trio",0,2,1,"🐨","🌿","🔔","night",0],["palm-cascade","Palm Cascade",1,2,2,"🦜","🥥","🦂","beach",0],["syrup-medley","Syrup Medley",2,2,5,"🐝","🧁","🧂","candy",90],["clover-assortment","Clover Assortment",3,2,6,"🐰","🥕","🦊","meadow",55],["alpine-three-of-a-kind","Alpine Three of a Kind",4,2,0,"🐐","🧀","🪨","snow",0],["robot-medley","Robot Medley",0,2,2,"🦿","🔧","💧","lab",0],["harvest-assortment","Harvest Assortment",1,2,5,"🐴","🎃","🐦‍⬛","autumn",90],["ashen-three-of-a-kind","Ashen Three of a Kind",2,2,6,"😈","🌶️","🪨","lava",55],["moonlit-cluster","Moonlit Cluster",3,2,0,"🦉","🐭","🦇","night",0],["sunken-triplets","Sunken Triplets",4,2,1,"🤿","🏺","🪼","deep",0],["midtown-swap","Midtown Swap",0,2,5,"🛵","🍣","🚧","neon",90],["crater-sorting-day","Crater Sorting Day",1,2,6,"🧑‍🚀","🧊","🪨","mars",55],["mirage-switcheroo","Mirage Switcheroo",2,2,0,"🧞","🏺","🌪️","desert",0],["static-trio","Static Trio",3,2,1,"🧑‍🔬","💡","⚡","lab",0],["fern-cascade","Fern Cascade",4,2,2,"🦌","🍃","🐺","forest",0],["crystal-switcheroo","Crystal Switcheroo",0,2,6,"🧚","💎","❄️","ice",55],["misty-trio","Misty Trio",1,2,0,"🦢","🌸","🐊","dawn",0],["tidal-cascade","Tidal Cascade",2,2,1,"🐳","🫧","⚓","sea",0],["neon-medley","Neon Medley",3,2,2,"🤖","💾","⚡","neon",0],["orbital-assortment","Orbital Assortment",4,2,5,"👾","🔋","🌑","space",90],["umbrella-three-of-a-kind","Umbrella Three of a Kind",0,3,0,"🐧","🍦","🌵","beach",0],["wind-up-cluster","Wind-Up Cluster",1,3,1,"🐵","🔑","🔨","toy",0],["picnic-triplets","Picnic Triplets",2,3,2,"🐻","🍓","🐜","meadow",0],["glacier-swap","Glacier Swap",3,3,5,"🦭","🐟","🧊","ice",105],["banner-sorting-day","Banner Sorting Day",4,3,6,"👸","👑","🗡️","castle",65],["foggy-triplets","Foggy Triplets",0,3,1,"🦡","🍐","🕸️","autumn",0],["downtown-swap","Downtown Swap",1,3,2,"🚕","💼","🚧","city",0],["starry-sorting-day","Starry Sorting Day",2,3,5,"🧑‍🚀","⭐","☄️","night",105],["sandy-switcheroo","Sandy Switcheroo",3,3,6,"🦀","🐚","🐦","beach",65],["marshmallow-trio","Marshmallow Trio",4,3,0,"🐰","🍩","🌶️","candy",0],["rover-cascade","Rover Cascade",0,3,2,"🚙","📡","🕳️","mars",0],["blizzard-medley","Blizzard Medley",1,3,5,"🐺","🍖","🌲","snow",105],["quantum-assortment","Quantum Assortment",2,3,6,"🐱","🔬","📦","lab",65],["maple-three-of-a-kind","Maple Three of a Kind",3,3,0,"🦊","🍁","🌵","autumn",0],["volcano-cluster","Volcano Cluster",4,3,1,"🦎","🔥","💧","lava",0],["dewdrop-assortment","Dewdrop Assortment",0,3,5,"🐞","🌷","🐸","dawn",105],["trench-three-of-a-kind","Trench Three of a Kind",1,3,6,"🦑","🔮","🪨","deep",65],["electric-cluster","Electric Cluster",2,3,0,"🐼","🍜","🔌","neon",0],["rusty-triplets","Rusty Triplets",3,3,1,"🤖","🔩","🌋","mars",0],["oasis-swap","Oasis Swap",4,3,2,"🦁","🍈","🌵","desert",0],["button-sorting-day","Button Sorting Day",0,3,6,"🐘","🧩","🪡","toy",65],["acorn-switcheroo","Acorn Switcheroo",1,3,0,"🐿️","🌰","🦅","forest",0],["polar-trio","Polar Trio",2,3,1,"🦌","🫐","🐺","ice",0],["early-cascade","Early Cascade",3,3,2,"🐓","🌽","🦊","dawn",0],["anchor-medley","Anchor Medley",4,3,5,"🧜","🐚","🦑","sea",105]];window.KIND="match"</script>
+<script src="../core.js"></script>
+<script src="../puzzle.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

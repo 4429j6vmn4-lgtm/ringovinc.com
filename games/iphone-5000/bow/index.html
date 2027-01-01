@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bow and arrow: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 bow and arrow games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/bow/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Bow and arrow: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 bow and arrow games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/bow/">
+<meta property="og:image" content="https://ringovinc.com/apps/img/windy-cliff-archer.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Bow and arrow</h1>
+    <p>Point where you want to shoot, then let go. Further away means stronger. Keys: arrows to aim, space to shoot. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../hoop/">Next: Hoops</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#furnace-archer"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Archer</b><span>Classic. The target stands still.</span></a>
+<a class="g" href="#midnight-longbow"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Longbow</b><span>Lamp. The target goes up and down.</span></a>
+<a class="g" href="#kelp-target-day"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Target Day</b><span>Two in a row. Watch the wind.</span></a>
+<a class="g" href="#sugar-fletcher"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Fletcher</b><span>Star clock. A wall stands in the middle.</span></a>
+<a class="g" href="#red-dust-bullseye"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Bullseye</b><span>Sprint. The target gets smaller with every hit.</span></a>
+<a class="g" href="#sandstorm-marksman"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Marksman</b><span>Lamp. The target stands still.</span></a>
+<a class="g" href="#gadget-sharpshooter"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Sharpshooter</b><span>Two in a row. The target goes up and down.</span></a>
+<a class="g" href="#pinewood-arrow"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Arrow</b><span>Star clock. Watch the wind.</span></a>
+<a class="g" href="#magma-quiver"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Quiver</b><span>Sprint. A wall stands in the middle.</span></a>
+<a class="g" href="#sunrise-bowstring"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Bowstring</b><span>Classic. The target gets smaller with every hit.</span></a>
+<a class="g" href="#seahorse-arrow"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Arrow</b><span>Two in a row. The target stands still.</span></a>
+<a class="g" href="#laser-quiver"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Quiver</b><span>Star clock. The target goes up and down.</span></a>
+<a class="g" href="#cosmic-bowstring"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Bowstring</b><span>Sprint. Watch the wind.</span></a>
+<a class="g" href="#dune-archer"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Archer</b><span>Classic. A wall stands in the middle.</span></a>
+<a class="g" href="#cardboard-longbow"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Longbow</b><span>Lamp. The target gets smaller with every hit.</span></a>
+<a class="g" href="#windmill-target-day"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Target Day</b><span>Star clock. The target stands still.</span></a>
+<a class="g" href="#frosty-fletcher"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Fletcher</b><span>Sprint. The target goes up and down.</span></a>
+<a class="g" href="#torchlit-bullseye"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Bullseye</b><span>Classic. Watch the wind.</span></a>
+<a class="g" href="#coral-marksman"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Marksman</b><span>Lamp. A wall stands in the middle.</span></a>
+<a class="g" href="#skyline-sharpshooter"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Sharpshooter</b><span>Two in a row. The target gets smaller with every hit.</span></a>
+<a class="g" href="#sleepy-bullseye"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Bullseye</b><span>Sprint. The target stands still.</span></a>
+<a class="g" href="#palm-marksman"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Marksman</b><span>Classic. The target goes up and down.</span></a>
+<a class="g" href="#syrup-sharpshooter"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Sharpshooter</b><span>Lamp. Watch the wind.</span></a>
+<a class="g" href="#clover-arrow"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Arrow</b><span>Two in a row. A wall stands in the middle.</span></a>
+<a class="g" href="#alpine-quiver"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Quiver</b><span>Star clock. The target gets smaller with every hit.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#robot-bowstring"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Bowstring</b><span>Classic. The target stands still.</span></a>
+<a class="g" href="#harvest-archer"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Archer</b><span>Lamp. The target goes up and down.</span></a>
+<a class="g" href="#ashen-longbow"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Longbow</b><span>Two in a row. Watch the wind.</span></a>
+<a class="g" href="#moonlit-target-day"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Target Day</b><span>Star clock. A wall stands in the middle.</span></a>
+<a class="g" href="#sunken-fletcher"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Fletcher</b><span>Sprint. The target gets smaller with every hit.</span></a>
+<a class="g" href="#midtown-longbow"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Longbow</b><span>Lamp. The target stands still.</span></a>
+<a class="g" href="#crater-target-day"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Target Day</b><span>Two in a row. The target goes up and down.</span></a>
+<a class="g" href="#mirage-fletcher"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Fletcher</b><span>Star clock. Watch the wind.</span></a>
+<a class="g" href="#static-bullseye"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Bullseye</b><span>Sprint. A wall stands in the middle.</span></a>
+<a class="g" href="#fern-marksman"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Marksman</b><span>Classic. The target gets smaller with every hit.</span></a>
+<a class="g" href="#crystal-sharpshooter"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Sharpshooter</b><span>Two in a row. The target stands still.</span></a>
+<a class="g" href="#misty-arrow"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Arrow</b><span>Star clock. The target goes up and down.</span></a>
+<a class="g" href="#tidal-quiver"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Quiver</b><span>Sprint. Watch the wind.</span></a>
+<a class="g" href="#neon-bowstring"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Bowstring</b><span>Classic. A wall stands in the middle.</span></a>
+<a class="g" href="#orbital-archer"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Archer</b><span>Lamp. The target gets smaller with every hit.</span></a>
+<a class="g" href="#umbrella-quiver"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Quiver</b><span>Star clock. The target stands still.</span></a>
+<a class="g" href="#wind-up-bowstring"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Bowstring</b><span>Sprint. The target goes up and down.</span></a>
+<a class="g" href="#picnic-archer"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Archer</b><span>Classic. Watch the wind.</span></a>
+<a class="g" href="#glacier-longbow"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Longbow</b><span>Lamp. A wall stands in the middle.</span></a>
+<a class="g" href="#banner-target-day"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Target Day</b><span>Two in a row. The target gets smaller with every hit.</span></a>
+<a class="g" href="#foggy-fletcher"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Fletcher</b><span>Sprint. The target stands still.</span></a>
+<a class="g" href="#downtown-bullseye"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Bullseye</b><span>Classic. The target goes up and down.</span></a>
+<a class="g" href="#starry-marksman"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Marksman</b><span>Lamp. Watch the wind.</span></a>
+<a class="g" href="#sandy-sharpshooter"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Sharpshooter</b><span>Two in a row. A wall stands in the middle.</span></a>
+<a class="g" href="#marshmallow-arrow"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Arrow</b><span>Star clock. The target gets smaller with every hit.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#rover-marksman"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Marksman</b><span>Classic. The target stands still.</span></a>
+<a class="g" href="#blizzard-sharpshooter"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Sharpshooter</b><span>Lamp. The target goes up and down.</span></a>
+<a class="g" href="#quantum-arrow"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Arrow</b><span>Two in a row. Watch the wind.</span></a>
+<a class="g" href="#maple-quiver"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Quiver</b><span>Star clock. A wall stands in the middle.</span></a>
+<a class="g" href="#volcano-bowstring"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Bowstring</b><span>Sprint. The target gets smaller with every hit.</span></a>
+<a class="g" href="#dewdrop-archer"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Archer</b><span>Lamp. The target stands still.</span></a>
+<a class="g" href="#trench-longbow"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Longbow</b><span>Two in a row. The target goes up and down.</span></a>
+<a class="g" href="#electric-target-day"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Target Day</b><span>Star clock. Watch the wind.</span></a>
+<a class="g" href="#rusty-fletcher"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Fletcher</b><span>Sprint. A wall stands in the middle.</span></a>
+<a class="g" href="#oasis-bullseye"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Bullseye</b><span>Classic. The target gets smaller with every hit.</span></a>
+<a class="g" href="#button-target-day"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Target Day</b><span>Two in a row. The target stands still.</span></a>
+<a class="g" href="#acorn-fletcher"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Fletcher</b><span>Star clock. The target goes up and down.</span></a>
+<a class="g" href="#polar-bullseye"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Bullseye</b><span>Sprint. Watch the wind.</span></a>
+<a class="g" href="#early-marksman"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Marksman</b><span>Classic. A wall stands in the middle.</span></a>
+<a class="g" href="#anchor-sharpshooter"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Sharpshooter</b><span>Lamp. The target gets smaller with every hit.</span></a>
+<a class="g" href="#backstreet-arrow"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Arrow</b><span>Star clock. The target stands still.</span></a>
+<a class="g" href="#comet-quiver"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Quiver</b><span>Sprint. The target goes up and down.</span></a>
+<a class="g" href="#seaside-bowstring"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Bowstring</b><span>Classic. Watch the wind.</span></a>
+<a class="g" href="#wooden-archer"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Archer</b><span>Lamp. A wall stands in the middle.</span></a>
+<a class="g" href="#sunny-longbow"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Longbow</b><span>Two in a row. The target gets smaller with every hit.</span></a>
+<a class="g" href="#sledge-bowstring"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Bowstring</b><span>Sprint. The target stands still.</span></a>
+<a class="g" href="#dungeon-archer"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Archer</b><span>Classic. The target goes up and down.</span></a>
+<a class="g" href="#cider-longbow"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Longbow</b><span>Lamp. Watch the wind.</span></a>
+<a class="g" href="#rooftop-target-day"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Target Day</b><span>Two in a row. A wall stands in the middle.</span></a>
+<a class="g" href="#lantern-fletcher"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Fletcher</b><span>Star clock. The target gets smaller with every hit.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#submarine-bullseye"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Bullseye</b><span>Classic. The target stands still.</span></a>
+<a class="g" href="#toffee-marksman"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Marksman</b><span>Lamp. The target goes up and down.</span></a>
+<a class="g" href="#canyon-sharpshooter"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Sharpshooter</b><span>Two in a row. Watch the wind.</span></a>
+<a class="g" href="#snowy-arrow"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Arrow</b><span>Star clock. A wall stands in the middle.</span></a>
+<a class="g" href="#bubbling-quiver"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Quiver</b><span>Sprint. The target gets smaller with every hit.</span></a>
+<a class="g" href="#firefly-sharpshooter"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Sharpshooter</b><span>Lamp. The target stands still.</span></a>
+<a class="g" href="#ember-arrow"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Arrow</b><span>Two in a row. The target goes up and down.</span></a>
+<a class="g" href="#golden-quiver"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Quiver</b><span>Star clock. Watch the wind.</span></a>
+<a class="g" href="#abyss-bowstring"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Bowstring</b><span>Sprint. A wall stands in the middle.</span></a>
+<a class="g" href="#synth-archer"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Archer</b><span>Classic. The target gets smaller with every hit.</span></a>
+<a class="g" href="#galactic-longbow"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Longbow</b><span>Two in a row. The target stands still.</span></a>
+<a class="g" href="#cactus-target-day"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Target Day</b><span>Star clock. The target goes up and down.</span></a>
+<a class="g" href="#marble-fletcher"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Fletcher</b><span>Sprint. Watch the wind.</span></a>
+<a class="g" href="#mossy-bullseye"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Bullseye</b><span>Classic. A wall stands in the middle.</span></a>
+<a class="g" href="#icicle-marksman"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Marksman</b><span>Lamp. The target gets smaller with every hit.</span></a>
+<a class="g" href="#turret-fletcher"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Fletcher</b><span>Star clock. The target stands still.</span></a>
+<a class="g" href="#lagoon-bullseye"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Bullseye</b><span>Sprint. The target goes up and down.</span></a>
+<a class="g" href="#metro-marksman"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Marksman</b><span>Classic. Watch the wind.</span></a>
+<a class="g" href="#nebula-sharpshooter"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Sharpshooter</b><span>Lamp. A wall stands in the middle.</span></a>
+<a class="g" href="#surfing-arrow"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Arrow</b><span>Two in a row. The target gets smaller with every hit.</span></a>
+<a class="g" href="#jellybean-quiver"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Quiver</b><span>Sprint. The target stands still.</span></a>
+<a class="g" href="#daisy-bowstring"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Bowstring</b><span>Classic. The target goes up and down.</span></a>
+<a class="g" href="#avalanche-archer"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Archer</b><span>Lamp. Watch the wind.</span></a>
+<a class="g" href="#drawbridge-longbow"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Longbow</b><span>Two in a row. A wall stands in the middle.</span></a>
+<a class="g" href="#amber-target-day"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Target Day</b><span>Star clock. The target gets smaller with every hit.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../hoop/">Next: Hoops</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Bow and arrow</a>
+<div id="game"></div>
+<script>window.GAMES=[["furnace-archer","Furnace Archer",0,0,0,"🐉","💰","🛡️","lava",0],["midnight-longbow","Midnight Longbow",1,0,1,"🐈‍⬛","🐟","🐕","night",0],["kelp-target-day","Kelp Target Day",2,0,2,"🦀","🐚","🐡","deep",0],["sugar-fletcher","Sugar Fletcher",3,0,5,"🦄","🍬","🧅","candy",45],["red-dust-bullseye","Red Dust Bullseye",4,0,6,"👽","🥔","☄️","mars",30],["sandstorm-marksman","Sandstorm Marksman",0,0,1,"🐎","💧","🪨","desert",0],["gadget-sharpshooter","Gadget Sharpshooter",1,0,2,"🤖","⚙️","🧲","lab",0],["pinewood-arrow","Pinewood Arrow",2,0,5,"🐻","🍯","🐝","forest",45],["magma-quiver","Magma Quiver",3,0,6,"🐲","🍗","🧊","lava",30],["sunrise-bowstring","Sunrise Bowstring",4,0,0,"🦩","🦐","🐆","dawn",0],["seahorse-arrow","Seahorse Arrow",0,0,2,"🐡","🌟","🦞","sea",0],["laser-quiver","Laser Quiver",1,0,5,"🦾","🔋","💣","neon",45],["cosmic-bowstring","Cosmic Bowstring",2,0,6,"🤖","💠","💥","space",30],["dune-archer","Dune Archer",3,0,0,"🐪","🌴","🦂","desert",0],["cardboard-longbow","Cardboard Longbow",4,0,1,"🐥","🎁","✂️","toy",0],["windmill-target-day","Windmill Target Day",0,0,5,"🐑","🌾","🐺","meadow",45],["frosty-fletcher","Frosty Fletcher",1,0,6,"🐻‍❄️","🍧","🔥","ice",30],["torchlit-bullseye","Torchlit Bullseye",2,0,0,"🧛","🍷","🧄","castle",0],["coral-marksman","Coral Marksman",3,0,1,"🐠","🦐","🦈","sea",0],["skyline-sharpshooter","Skyline Sharpshooter",4,0,2,"🦸","🌟","⚡","city",0],["sleepy-bullseye","Sleepy Bullseye",0,0,6,"🐨","🌿","🔔","night",30],["palm-marksman","Palm Marksman",1,0,0,"🦜","🥥","🦂","beach",0],["syrup-sharpshooter","Syrup Sharpshooter",2,0,1,"🐝","🧁","🧂","candy",0],["clover-arrow","Clover Arrow",3,0,2,"🐰","🥕","🦊","meadow",0],["alpine-quiver","Alpine Quiver",4,0,5,"🐐","🧀","🪨","snow",45],["robot-bowstring","Robot Bowstring",0,1,0,"🦿","🔧","💧","lab",0],["harvest-archer","Harvest Archer",1,1,1,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-longbow","Ashen Longbow",2,1,2,"😈","🌶️","🪨","lava",0],["moonlit-target-day","Moonlit Target Day",3,1,5,"🦉","🐭","🦇","night",60],["sunken-fletcher","Sunken Fletcher",4,1,6,"🤿","🏺","🪼","deep",35],["midtown-longbow","Midtown Longbow",0,1,1,"🛵","🍣","🚧","neon",0],["crater-target-day","Crater Target Day",1,1,2,"🧑‍🚀","🧊","🪨","mars",0],["mirage-fletcher","Mirage Fletcher",2,1,5,"🧞","🏺","🌪️","desert",60],["static-bullseye","Static Bullseye",3,1,6,"🧑‍🔬","💡","⚡","lab",35],["fern-marksman","Fern Marksman",4,1,0,"🦌","🍃","🐺","forest",0],["crystal-sharpshooter","Crystal Sharpshooter",0,1,2,"🧚","💎","❄️","ice",0],["misty-arrow","Misty Arrow",1,1,5,"🦢","🌸","🐊","dawn",60],["tidal-quiver","Tidal Quiver",2,1,6,"🐳","🫧","⚓","sea",35],["neon-bowstring","Neon Bowstring",3,1,0,"🤖","💾","⚡","neon",0],["orbital-archer","Orbital Archer",4,1,1,"👾","🔋","🌑","space",0],["umbrella-quiver","Umbrella Quiver",0,1,5,"🐧","🍦","🌵","beach",60],["wind-up-bowstring","Wind-Up Bowstring",1,1,6,"🐵","🔑","🔨","toy",35],["picnic-archer","Picnic Archer",2,1,0,"🐻","🍓","🐜","meadow",0],["glacier-longbow","Glacier Longbow",3,1,1,"🦭","🐟","🧊","ice",0],["banner-target-day","Banner Target Day",4,1,2,"👸","👑","🗡️","castle",0],["foggy-fletcher","Foggy Fletcher",0,1,6,"🦡","🍐","🕸️","autumn",35],["downtown-bullseye","Downtown Bullseye",1,1,0,"🚕","💼","🚧","city",0],["starry-marksman","Starry Marksman",2,1,1,"🧑‍🚀","⭐","☄️","night",0],["sandy-sharpshooter","Sandy Sharpshooter",3,1,2,"🦀","🐚","🐦","beach",0],["marshmallow-arrow","Marshmallow Arrow",4,1,5,"🐰","🍩","🌶️","candy",60],["rover-marksman","Rover Marksman",0,2,0,"🚙","📡","🕳️","mars",0],["blizzard-sharpshooter","Blizzard Sharpshooter",1,2,1,"🐺","🍖","🌲","snow",0],["quantum-arrow","Quantum Arrow",2,2,2,"🐱","🔬","📦","lab",0],["maple-quiver","Maple Quiver",3,2,5,"🦊","🍁","🌵","autumn",70],["volcano-bowstring","Volcano Bowstring",4,2,6,"🦎","🔥","💧","lava",45],["dewdrop-archer","Dewdrop Archer",0,2,1,"🐞","🌷","🐸","dawn",0],["trench-longbow","Trench Longbow",1,2,2,"🦑","🔮","🪨","deep",0],["electric-target-day","Electric Target Day",2,2,5,"🐼","🍜","🔌","neon",70],["rusty-fletcher","Rusty Fletcher",3,2,6,"🤖","🔩","🌋","mars",45],["oasis-bullseye","Oasis Bullseye",4,2,0,"🦁","🍈","🌵","desert",0],["button-target-day","Button Target Day",0,2,2,"🐘","🧩","🪡","toy",0],["acorn-fletcher","Acorn Fletcher",1,2,5,"🐿️","🌰","🦅","forest",70],["polar-bullseye","Polar Bullseye",2,2,6,"🦌","🫐","🐺","ice",45],["early-marksman","Early Marksman",3,2,0,"🐓","🌽","🦊","dawn",0],["anchor-sharpshooter","Anchor Sharpshooter",4,2,1,"🧜","🐚","🦑","sea",0],["backstreet-arrow","Backstreet Arrow",0,2,5,"🦝","🍕","👮","city",70],["comet-quiver","Comet Quiver",1,2,6,"🛸","🌟","🛰️","space",45],["seaside-bowstring","Seaside Bowstring",2,2,0,"🐢","🍉","🪨","beach",0],["wooden-archer","Wooden Archer",3,2,1,"🧸","🎈","📌","toy",0],["sunny-longbow","Sunny Longbow",4,2,2,"🐮","🌻","🐍","meadow",0],["sledge-bowstring","Sledge Bowstring",0,2,6,"🐕","🦴","🌲","snow",45],["dungeon-archer","Dungeon Archer",1,2,0,"🧝","🗝️","🕷️","castle",0],["cider-longbow","Cider Longbow",2,2,1,"🐗","🍎","🐛","autumn",0],["rooftop-target-day","Rooftop Target Day",3,2,2,"🐱","🐟","🐕","city",0],["lantern-fletcher","Lantern Fletcher",4,2,5,"🧙","🕯️","👻","night",70],["submarine-bullseye","Submarine Bullseye",0,3,0,"🐋","💡","💣","deep",0],["toffee-marksman","Toffee Marksman",1,3,1,"🐻","🍭","🥦","candy",0],["canyon-sharpshooter","Canyon Sharpshooter",2,3,2,"🦎","💎","🦂","mars",0],["snowy-arrow","Snowy Arrow",3,3,5,"🐧","🐟","⛄","snow",80],["bubbling-quiver","Bubbling Quiver",4,3,6,"🐹","🧪","☣️","lab",50],["firefly-sharpshooter","Firefly Sharpshooter",0,3,1,"🦝","🍇","🦉","forest",0],["ember-arrow","Ember Arrow",1,3,2,"🦖","🥚","🌋","lava",0],["golden-quiver","Golden Quiver",2,3,5,"🦁","🥇","🐝","dawn",80],["abyss-bowstring","Abyss Bowstring",3,3,6,"🐙","💎","🦈","deep",50],["synth-archer","Synth Archer",4,3,0,"🕶️","🎵","🔇","neon",0],["galactic-longbow","Galactic Longbow",0,3,2,"👽","🌙","🪨","space",0],["cactus-target-day","Cactus Target Day",1,3,5,"🦎","🌺","🐍","desert",80],["marble-fletcher","Marble Fletcher",2,3,6,"🤡","🔵","🪨","toy",50],["mossy-bullseye","Mossy Bullseye",3,3,0,"🦔","🍄","🦡","forest",0],["icicle-marksman","Icicle Marksman",4,3,1,"🐧","💠","🪨","ice",0],["turret-fletcher","Turret Fletcher",0,3,5,"🐲","🪙","🏹","castle",80],["lagoon-bullseye","Lagoon Bullseye",1,3,6,"🐬","🐟","🪼","sea",50],["metro-marksman","Metro Marksman",2,3,0,"🐭","🧀","🐈","city",0],["nebula-sharpshooter","Nebula Sharpshooter",3,3,1,"🚀","🪐","☄️","space",0],["surfing-arrow","Surfing Arrow",4,3,2,"🏄","🍍","🦈","beach",0],["jellybean-quiver","Jellybean Quiver",0,3,6,"🐹","🍫","🍋","candy",50],["daisy-bowstring","Daisy Bowstring",1,3,0,"🐝","🌼","🕷️","meadow",0],["avalanche-archer","Avalanche Archer",2,3,1,"🦣","🌿","🏔️","snow",0],["drawbridge-longbow","Drawbridge Longbow",3,3,2,"🐴","🛡️","🐉","castle",0],["amber-target-day","Amber Target Day",4,3,5,"🐿️","🌰","🦝","autumn",80]];window.KIND="bow"</script>
+<script src="../core.js"></script>
+<script src="../g1.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

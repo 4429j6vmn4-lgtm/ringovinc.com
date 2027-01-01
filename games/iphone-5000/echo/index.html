@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Repeat the tune: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 repeat the tune games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/echo/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Repeat the tune: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 repeat the tune games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/echo/">
+<meta property="og:image" content="https://ringovinc.com/games/arcade/img/six-string-sea.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Repeat the tune</h1>
+    <p>Watch and listen, then tap the same order. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../lights/">Next: Lights on</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#electric-echo"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Echo</b><span>Classic. Four fields.</span></a>
+<a class="g" href="#rusty-chorus"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Chorus</b><span>Lamp. Repeat it backwards.</span></a>
+<a class="g" href="#oasis-refrain"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Refrain</b><span>Two in a row. Six fields.</span></a>
+<a class="g" href="#button-playback"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Playback</b><span>Fast. It gets faster with every step.</span></a>
+<a class="g" href="#acorn-repeat-after-me"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Repeat After Me</b><span>One heart. Nine fields, all in one colour.</span></a>
+<a class="g" href="#polar-parrot-talk"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Parrot Talk</b><span>Lamp. Four fields.</span></a>
+<a class="g" href="#early-chimes"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Chimes</b><span>Two in a row. Repeat it backwards.</span></a>
+<a class="g" href="#anchor-encore"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Encore</b><span>Fast. Six fields.</span></a>
+<a class="g" href="#backstreet-melody"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Melody</b><span>One heart. It gets faster with every step.</span></a>
+<a class="g" href="#comet-call-and-answer"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Call and Answer</b><span>Classic. Nine fields, all in one colour.</span></a>
+<a class="g" href="#seaside-encore"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Encore</b><span>Two in a row. Four fields.</span></a>
+<a class="g" href="#wooden-melody"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Melody</b><span>Fast. Repeat it backwards.</span></a>
+<a class="g" href="#sunny-call-and-answer"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Call and Answer</b><span>One heart. Six fields.</span></a>
+<a class="g" href="#sledge-echo"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Echo</b><span>Classic. It gets faster with every step.</span></a>
+<a class="g" href="#dungeon-chorus"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Chorus</b><span>Lamp. Nine fields, all in one colour.</span></a>
+<a class="g" href="#cider-refrain"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Refrain</b><span>Fast. Four fields.</span></a>
+<a class="g" href="#rooftop-playback"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Playback</b><span>One heart. Repeat it backwards.</span></a>
+<a class="g" href="#lantern-repeat-after-me"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Repeat After Me</b><span>Classic. Six fields.</span></a>
+<a class="g" href="#submarine-parrot-talk"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Parrot Talk</b><span>Lamp. It gets faster with every step.</span></a>
+<a class="g" href="#toffee-chimes"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Chimes</b><span>Two in a row. Nine fields, all in one colour.</span></a>
+<a class="g" href="#canyon-repeat-after-me"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Repeat After Me</b><span>One heart. Four fields.</span></a>
+<a class="g" href="#snowy-parrot-talk"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Parrot Talk</b><span>Classic. Repeat it backwards.</span></a>
+<a class="g" href="#bubbling-chimes"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Chimes</b><span>Lamp. Six fields.</span></a>
+<a class="g" href="#firefly-encore"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Encore</b><span>Two in a row. It gets faster with every step.</span></a>
+<a class="g" href="#ember-melody"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Melody</b><span>Fast. Nine fields, all in one colour.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#golden-call-and-answer"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Call and Answer</b><span>Classic. Four fields.</span></a>
+<a class="g" href="#abyss-echo"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Echo</b><span>Lamp. Repeat it backwards.</span></a>
+<a class="g" href="#synth-chorus"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Chorus</b><span>Two in a row. Six fields.</span></a>
+<a class="g" href="#galactic-refrain"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Refrain</b><span>Fast. It gets faster with every step.</span></a>
+<a class="g" href="#cactus-playback"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Playback</b><span>One heart. Nine fields, all in one colour.</span></a>
+<a class="g" href="#marble-chorus"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Chorus</b><span>Lamp. Four fields.</span></a>
+<a class="g" href="#mossy-refrain"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Refrain</b><span>Two in a row. Repeat it backwards.</span></a>
+<a class="g" href="#icicle-playback"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Playback</b><span>Fast. Six fields.</span></a>
+<a class="g" href="#turret-repeat-after-me"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Repeat After Me</b><span>One heart. It gets faster with every step.</span></a>
+<a class="g" href="#lagoon-parrot-talk"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Parrot Talk</b><span>Classic. Nine fields, all in one colour.</span></a>
+<a class="g" href="#metro-chimes"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Chimes</b><span>Two in a row. Four fields.</span></a>
+<a class="g" href="#nebula-encore"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Encore</b><span>Fast. Repeat it backwards.</span></a>
+<a class="g" href="#surfing-melody"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Melody</b><span>One heart. Six fields.</span></a>
+<a class="g" href="#jellybean-call-and-answer"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Call and Answer</b><span>Classic. It gets faster with every step.</span></a>
+<a class="g" href="#daisy-echo"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Echo</b><span>Lamp. Nine fields, all in one colour.</span></a>
+<a class="g" href="#avalanche-melody"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Melody</b><span>Fast. Four fields.</span></a>
+<a class="g" href="#drawbridge-call-and-answer"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Call and Answer</b><span>One heart. Repeat it backwards.</span></a>
+<a class="g" href="#amber-echo"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Echo</b><span>Classic. Six fields.</span></a>
+<a class="g" href="#furnace-chorus"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Chorus</b><span>Lamp. It gets faster with every step.</span></a>
+<a class="g" href="#midnight-refrain"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Refrain</b><span>Two in a row. Nine fields, all in one colour.</span></a>
+<a class="g" href="#kelp-playback"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Playback</b><span>One heart. Four fields.</span></a>
+<a class="g" href="#sugar-repeat-after-me"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Repeat After Me</b><span>Classic. Repeat it backwards.</span></a>
+<a class="g" href="#red-dust-parrot-talk"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Parrot Talk</b><span>Lamp. Six fields.</span></a>
+<a class="g" href="#sandstorm-chimes"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Chimes</b><span>Two in a row. It gets faster with every step.</span></a>
+<a class="g" href="#gadget-encore"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Encore</b><span>Fast. Nine fields, all in one colour.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#pinewood-parrot-talk"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Parrot Talk</b><span>Classic. Four fields.</span></a>
+<a class="g" href="#magma-chimes"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Chimes</b><span>Lamp. Repeat it backwards.</span></a>
+<a class="g" href="#sunrise-encore"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Encore</b><span>Two in a row. Six fields.</span></a>
+<a class="g" href="#seahorse-melody"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Melody</b><span>Fast. It gets faster with every step.</span></a>
+<a class="g" href="#laser-call-and-answer"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Call and Answer</b><span>One heart. Nine fields, all in one colour.</span></a>
+<a class="g" href="#cosmic-echo"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Echo</b><span>Lamp. Four fields.</span></a>
+<a class="g" href="#dune-chorus"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Chorus</b><span>Two in a row. Repeat it backwards.</span></a>
+<a class="g" href="#cardboard-refrain"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Refrain</b><span>Fast. Six fields.</span></a>
+<a class="g" href="#windmill-playback"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Playback</b><span>One heart. It gets faster with every step.</span></a>
+<a class="g" href="#frosty-repeat-after-me"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Repeat After Me</b><span>Classic. Nine fields, all in one colour.</span></a>
+<a class="g" href="#torchlit-refrain"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Refrain</b><span>Two in a row. Four fields.</span></a>
+<a class="g" href="#coral-playback"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Playback</b><span>Fast. Repeat it backwards.</span></a>
+<a class="g" href="#skyline-repeat-after-me"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Repeat After Me</b><span>One heart. Six fields.</span></a>
+<a class="g" href="#sleepy-parrot-talk"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Parrot Talk</b><span>Classic. It gets faster with every step.</span></a>
+<a class="g" href="#palm-chimes"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Chimes</b><span>Lamp. Nine fields, all in one colour.</span></a>
+<a class="g" href="#syrup-encore"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Encore</b><span>Fast. Four fields.</span></a>
+<a class="g" href="#clover-melody"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Melody</b><span>One heart. Repeat it backwards.</span></a>
+<a class="g" href="#alpine-call-and-answer"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Call and Answer</b><span>Classic. Six fields.</span></a>
+<a class="g" href="#robot-echo"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Echo</b><span>Lamp. It gets faster with every step.</span></a>
+<a class="g" href="#harvest-chorus"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Chorus</b><span>Two in a row. Nine fields, all in one colour.</span></a>
+<a class="g" href="#ashen-call-and-answer"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Call and Answer</b><span>One heart. Four fields.</span></a>
+<a class="g" href="#moonlit-echo"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Echo</b><span>Classic. Repeat it backwards.</span></a>
+<a class="g" href="#sunken-chorus"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Chorus</b><span>Lamp. Six fields.</span></a>
+<a class="g" href="#midtown-refrain"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Refrain</b><span>Two in a row. It gets faster with every step.</span></a>
+<a class="g" href="#crater-playback"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Playback</b><span>Fast. Nine fields, all in one colour.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#mirage-repeat-after-me"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Repeat After Me</b><span>Classic. Four fields.</span></a>
+<a class="g" href="#static-parrot-talk"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Parrot Talk</b><span>Lamp. Repeat it backwards.</span></a>
+<a class="g" href="#fern-chimes"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Chimes</b><span>Two in a row. Six fields.</span></a>
+<a class="g" href="#crystal-encore"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Encore</b><span>Fast. It gets faster with every step.</span></a>
+<a class="g" href="#misty-melody"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Melody</b><span>One heart. Nine fields, all in one colour.</span></a>
+<a class="g" href="#tidal-chimes"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Chimes</b><span>Lamp. Four fields.</span></a>
+<a class="g" href="#neon-encore"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Encore</b><span>Two in a row. Repeat it backwards.</span></a>
+<a class="g" href="#orbital-melody"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Melody</b><span>Fast. Six fields.</span></a>
+<a class="g" href="#umbrella-call-and-answer"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Call and Answer</b><span>One heart. It gets faster with every step.</span></a>
+<a class="g" href="#wind-up-echo"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Echo</b><span>Classic. Nine fields, all in one colour.</span></a>
+<a class="g" href="#picnic-chorus"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Chorus</b><span>Two in a row. Four fields.</span></a>
+<a class="g" href="#glacier-refrain"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Refrain</b><span>Fast. Repeat it backwards.</span></a>
+<a class="g" href="#banner-playback"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Playback</b><span>One heart. Six fields.</span></a>
+<a class="g" href="#foggy-repeat-after-me"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Repeat After Me</b><span>Classic. It gets faster with every step.</span></a>
+<a class="g" href="#downtown-parrot-talk"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Parrot Talk</b><span>Lamp. Nine fields, all in one colour.</span></a>
+<a class="g" href="#starry-playback"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Playback</b><span>Fast. Four fields.</span></a>
+<a class="g" href="#sandy-repeat-after-me"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Repeat After Me</b><span>One heart. Repeat it backwards.</span></a>
+<a class="g" href="#marshmallow-parrot-talk"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Parrot Talk</b><span>Classic. Six fields.</span></a>
+<a class="g" href="#rover-chimes"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Chimes</b><span>Lamp. It gets faster with every step.</span></a>
+<a class="g" href="#blizzard-encore"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Encore</b><span>Two in a row. Nine fields, all in one colour.</span></a>
+<a class="g" href="#quantum-melody"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Melody</b><span>One heart. Four fields.</span></a>
+<a class="g" href="#maple-call-and-answer"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Call and Answer</b><span>Classic. Repeat it backwards.</span></a>
+<a class="g" href="#volcano-echo"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Echo</b><span>Lamp. Six fields.</span></a>
+<a class="g" href="#dewdrop-chorus"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Chorus</b><span>Two in a row. It gets faster with every step.</span></a>
+<a class="g" href="#trench-refrain"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Refrain</b><span>Fast. Nine fields, all in one colour.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../lights/">Next: Lights on</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Repeat the tune</a>
+<div id="game"></div>
+<script>window.GAMES=[["electric-echo","Electric Echo",0,0,0,"🐼","🍜","🔌","neon",0],["rusty-chorus","Rusty Chorus",1,0,1,"🤖","🔩","🌋","mars",0],["oasis-refrain","Oasis Refrain",2,0,2,"🦁","🍈","🌵","desert",0],["button-playback","Button Playback",3,0,3,"🐘","🧩","🪡","toy",0],["acorn-repeat-after-me","Acorn Repeat After Me",4,0,4,"🐿️","🌰","🦅","forest",0],["polar-parrot-talk","Polar Parrot Talk",0,0,1,"🦌","🫐","🐺","ice",0],["early-chimes","Early Chimes",1,0,2,"🐓","🌽","🦊","dawn",0],["anchor-encore","Anchor Encore",2,0,3,"🧜","🐚","🦑","sea",0],["backstreet-melody","Backstreet Melody",3,0,4,"🦝","🍕","👮","city",0],["comet-call-and-answer","Comet Call and Answer",4,0,0,"🛸","🌟","🛰️","space",0],["seaside-encore","Seaside Encore",0,0,2,"🐢","🍉","🪨","beach",0],["wooden-melody","Wooden Melody",1,0,3,"🧸","🎈","📌","toy",0],["sunny-call-and-answer","Sunny Call and Answer",2,0,4,"🐮","🌻","🐍","meadow",0],["sledge-echo","Sledge Echo",3,0,0,"🐕","🦴","🌲","snow",0],["dungeon-chorus","Dungeon Chorus",4,0,1,"🧝","🗝️","🕷️","castle",0],["cider-refrain","Cider Refrain",0,0,3,"🐗","🍎","🐛","autumn",0],["rooftop-playback","Rooftop Playback",1,0,4,"🐱","🐟","🐕","city",0],["lantern-repeat-after-me","Lantern Repeat After Me",2,0,0,"🧙","🕯️","👻","night",0],["submarine-parrot-talk","Submarine Parrot Talk",3,0,1,"🐋","💡","💣","deep",0],["toffee-chimes","Toffee Chimes",4,0,2,"🐻","🍭","🥦","candy",0],["canyon-repeat-after-me","Canyon Repeat After Me",0,0,4,"🦎","💎","🦂","mars",0],["snowy-parrot-talk","Snowy Parrot Talk",1,0,0,"🐧","🐟","⛄","snow",0],["bubbling-chimes","Bubbling Chimes",2,0,1,"🐹","🧪","☣️","lab",0],["firefly-encore","Firefly Encore",3,0,2,"🦝","🍇","🦉","forest",0],["ember-melody","Ember Melody",4,0,3,"🦖","🥚","🌋","lava",0],["golden-call-and-answer","Golden Call and Answer",0,1,0,"🦁","🥇","🐝","dawn",0],["abyss-echo","Abyss Echo",1,1,1,"🐙","💎","🦈","deep",0],["synth-chorus","Synth Chorus",2,1,2,"🕶️","🎵","🔇","neon",0],["galactic-refrain","Galactic Refrain",3,1,3,"👽","🌙","🪨","space",0],["cactus-playback","Cactus Playback",4,1,4,"🦎","🌺","🐍","desert",0],["marble-chorus","Marble Chorus",0,1,1,"🤡","🔵","🪨","toy",0],["mossy-refrain","Mossy Refrain",1,1,2,"🦔","🍄","🦡","forest",0],["icicle-playback","Icicle Playback",2,1,3,"🐧","💠","🪨","ice",0],["turret-repeat-after-me","Turret Repeat After Me",3,1,4,"🐲","🪙","🏹","castle",0],["lagoon-parrot-talk","Lagoon Parrot Talk",4,1,0,"🐬","🐟","🪼","sea",0],["metro-chimes","Metro Chimes",0,1,2,"🐭","🧀","🐈","city",0],["nebula-encore","Nebula Encore",1,1,3,"🚀","🪐","☄️","space",0],["surfing-melody","Surfing Melody",2,1,4,"🏄","🍍","🦈","beach",0],["jellybean-call-and-answer","Jellybean Call and Answer",3,1,0,"🐹","🍫","🍋","candy",0],["daisy-echo","Daisy Echo",4,1,1,"🐝","🌼","🕷️","meadow",0],["avalanche-melody","Avalanche Melody",0,1,3,"🦣","🌿","🏔️","snow",0],["drawbridge-call-and-answer","Drawbridge Call and Answer",1,1,4,"🐴","🛡️","🐉","castle",0],["amber-echo","Amber Echo",2,1,0,"🐿️","🌰","🦝","autumn",0],["furnace-chorus","Furnace Chorus",3,1,1,"🐉","💰","🛡️","lava",0],["midnight-refrain","Midnight Refrain",4,1,2,"🐈‍⬛","🐟","🐕","night",0],["kelp-playback","Kelp Playback",0,1,4,"🦀","🐚","🐡","deep",0],["sugar-repeat-after-me","Sugar Repeat After Me",1,1,0,"🦄","🍬","🧅","candy",0],["red-dust-parrot-talk","Red Dust Parrot Talk",2,1,1,"👽","🥔","☄️","mars",0],["sandstorm-chimes","Sandstorm Chimes",3,1,2,"🐎","💧","🪨","desert",0],["gadget-encore","Gadget Encore",4,1,3,"🤖","⚙️","🧲","lab",0],["pinewood-parrot-talk","Pinewood Parrot Talk",0,2,0,"🐻","🍯","🐝","forest",0],["magma-chimes","Magma Chimes",1,2,1,"🐲","🍗","🧊","lava",0],["sunrise-encore","Sunrise Encore",2,2,2,"🦩","🦐","🐆","dawn",0],["seahorse-melody","Seahorse Melody",3,2,3,"🐡","🌟","🦞","sea",0],["laser-call-and-answer","Laser Call and Answer",4,2,4,"🦾","🔋","💣","neon",0],["cosmic-echo","Cosmic Echo",0,2,1,"🤖","💠","💥","space",0],["dune-chorus","Dune Chorus",1,2,2,"🐪","🌴","🦂","desert",0],["cardboard-refrain","Cardboard Refrain",2,2,3,"🐥","🎁","✂️","toy",0],["windmill-playback","Windmill Playback",3,2,4,"🐑","🌾","🐺","meadow",0],["frosty-repeat-after-me","Frosty Repeat After Me",4,2,0,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-refrain","Torchlit Refrain",0,2,2,"🧛","🍷","🧄","castle",0],["coral-playback","Coral Playback",1,2,3,"🐠","🦐","🦈","sea",0],["skyline-repeat-after-me","Skyline Repeat After Me",2,2,4,"🦸","🌟","⚡","city",0],["sleepy-parrot-talk","Sleepy Parrot Talk",3,2,0,"🐨","🌿","🔔","night",0],["palm-chimes","Palm Chimes",4,2,1,"🦜","🥥","🦂","beach",0],["syrup-encore","Syrup Encore",0,2,3,"🐝","🧁","🧂","candy",0],["clover-melody","Clover Melody",1,2,4,"🐰","🥕","🦊","meadow",0],["alpine-call-and-answer","Alpine Call and Answer",2,2,0,"🐐","🧀","🪨","snow",0],["robot-echo","Robot Echo",3,2,1,"🦿","🔧","💧","lab",0],["harvest-chorus","Harvest Chorus",4,2,2,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-call-and-answer","Ashen Call and Answer",0,2,4,"😈","🌶️","🪨","lava",0],["moonlit-echo","Moonlit Echo",1,2,0,"🦉","🐭","🦇","night",0],["sunken-chorus","Sunken Chorus",2,2,1,"🤿","🏺","🪼","deep",0],["midtown-refrain","Midtown Refrain",3,2,2,"🛵","🍣","🚧","neon",0],["crater-playback","Crater Playback",4,2,3,"🧑‍🚀","🧊","🪨","mars",0],["mirage-repeat-after-me","Mirage Repeat After Me",0,3,0,"🧞","🏺","🌪️","desert",0],["static-parrot-talk","Static Parrot Talk",1,3,1,"🧑‍🔬","💡","⚡","lab",0],["fern-chimes","Fern Chimes",2,3,2,"🦌","🍃","🐺","forest",0],["crystal-encore","Crystal Encore",3,3,3,"🧚","💎","❄️","ice",0],["misty-melody","Misty Melody",4,3,4,"🦢","🌸","🐊","dawn",0],["tidal-chimes","Tidal Chimes",0,3,1,"🐳","🫧","⚓","sea",0],["neon-encore","Neon Encore",1,3,2,"🤖","💾","⚡","neon",0],["orbital-melody","Orbital Melody",2,3,3,"👾","🔋","🌑","space",0],["umbrella-call-and-answer","Umbrella Call and Answer",3,3,4,"🐧","🍦","🌵","beach",0],["wind-up-echo","Wind-Up Echo",4,3,0,"🐵","🔑","🔨","toy",0],["picnic-chorus","Picnic Chorus",0,3,2,"🐻","🍓","🐜","meadow",0],["glacier-refrain","Glacier Refrain",1,3,3,"🦭","🐟","🧊","ice",0],["banner-playback","Banner Playback",2,3,4,"👸","👑","🗡️","castle",0],["foggy-repeat-after-me","Foggy Repeat After Me",3,3,0,"🦡","🍐","🕸️","autumn",0],["downtown-parrot-talk","Downtown Parrot Talk",4,3,1,"🚕","💼","🚧","city",0],["starry-playback","Starry Playback",0,3,3,"🧑‍🚀","⭐","☄️","night",0],["sandy-repeat-after-me","Sandy Repeat After Me",1,3,4,"🦀","🐚","🐦","beach",0],["marshmallow-parrot-talk","Marshmallow Parrot Talk",2,3,0,"🐰","🍩","🌶️","candy",0],["rover-chimes","Rover Chimes",3,3,1,"🚙","📡","🕳️","mars",0],["blizzard-encore","Blizzard Encore",4,3,2,"🐺","🍖","🌲","snow",0],["quantum-melody","Quantum Melody",0,3,4,"🐱","🔬","📦","lab",0],["maple-call-and-answer","Maple Call and Answer",1,3,0,"🦊","🍁","🌵","autumn",0],["volcano-echo","Volcano Echo",2,3,1,"🦎","🔥","💧","lava",0],["dewdrop-chorus","Dewdrop Chorus",3,3,2,"🐞","🌷","🐸","dawn",0],["trench-refrain","Trench Refrain",4,3,3,"🦑","🔮","🪨","deep",0]];window.KIND="echo"</script>
+<script src="../core.js"></script>
+<script src="../puzzle.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

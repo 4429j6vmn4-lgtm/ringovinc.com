@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Catching: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 catching games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/grab/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Catching: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 catching games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/grab/">
+<meta property="og:image" content="https://ringovinc.com/games/arcade/img/two-scoop-rush.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Catching</h1>
+    <p>Move with your finger, the mouse or the arrow keys. Catch the good things. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../lane/">Next: Lane driving</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#syrup-catch"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Catch</b><span>Classic. Let the bad things fall.</span></a>
+<a class="g" href="#clover-gather"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Gather</b><span>Lamp. The wind blows everything sideways.</span></a>
+<a class="g" href="#alpine-collector"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Collector</b><span>Two in a row. Two kinds of prizes fall. Catch only the kind shown above you.</span></a>
+<a class="g" href="#robot-bounty"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Bounty</b><span>Fast. Nothing good may touch the ground.</span></a>
+<a class="g" href="#harvest-downpour"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Downpour</b><span>One heart. Things bounce once before they are gone.</span></a>
+<a class="g" href="#ashen-scoop"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Scoop</b><span>Lamp. Let the bad things fall.</span></a>
+<a class="g" href="#moonlit-windfall"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Windfall</b><span>Two in a row. The wind blows everything sideways.</span></a>
+<a class="g" href="#sunken-basket"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Basket</b><span>Fast. Two kinds of prizes fall. Catch only the kind shown above you.</span></a>
+<a class="g" href="#midtown-falling-feast"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Falling Feast</b><span>One heart. Nothing good may touch the ground.</span></a>
+<a class="g" href="#crater-grab-bag"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Grab Bag</b><span>Classic. Things bounce once before they are gone.</span></a>
+<a class="g" href="#mirage-basket"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Basket</b><span>Two in a row. Let the bad things fall.</span></a>
+<a class="g" href="#static-falling-feast"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Falling Feast</b><span>Fast. The wind blows everything sideways.</span></a>
+<a class="g" href="#fern-grab-bag"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Grab Bag</b><span>One heart. Two kinds of prizes fall. Catch only the kind shown above you.</span></a>
+<a class="g" href="#crystal-catch"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Catch</b><span>Classic. Nothing good may touch the ground.</span></a>
+<a class="g" href="#misty-gather"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Gather</b><span>Lamp. Things bounce once before they are gone.</span></a>
+<a class="g" href="#tidal-collector"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Collector</b><span>Fast. Let the bad things fall.</span></a>
+<a class="g" href="#neon-bounty"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Bounty</b><span>One heart. The wind blows everything sideways.</span></a>
+<a class="g" href="#orbital-downpour"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Downpour</b><span>Classic. Two kinds of prizes fall. Catch only the kind shown above you.</span></a>
+<a class="g" href="#umbrella-scoop"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Scoop</b><span>Lamp. Nothing good may touch the ground.</span></a>
+<a class="g" href="#wind-up-windfall"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Windfall</b><span>Two in a row. Things bounce once before they are gone.</span></a>
+<a class="g" href="#picnic-downpour"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Downpour</b><span>One heart. Let the bad things fall.</span></a>
+<a class="g" href="#glacier-scoop"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Scoop</b><span>Classic. The wind blows everything sideways.</span></a>
+<a class="g" href="#banner-windfall"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Windfall</b><span>Lamp. Two kinds of prizes fall. Catch only the kind shown above you.</span></a>
+<a class="g" href="#foggy-basket"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Basket</b><span>Two in a row. Nothing good may touch the ground.</span></a>
+<a class="g" href="#downtown-falling-feast"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Falling Feast</b><span>Fast. Things bounce once before they are gone.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#starry-grab-bag"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Grab Bag</b><span>Classic. Let the bad things fall.</span></a>
+<a class="g" href="#sandy-catch"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Catch</b><span>Lamp. The wind blows everything sideways.</span></a>
+<a class="g" href="#marshmallow-gather"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Gather</b><span>Two in a row. Two kinds of prizes fall. Catch only the kind shown above you.</span></a>
+<a class="g" href="#rover-collector"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Collector</b><span>Fast. Nothing good may touch the ground.</span></a>
+<a class="g" href="#blizzard-bounty"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Bounty</b><span>One heart. Things bounce once before they are gone.</span></a>
+<a class="g" href="#quantum-gather"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Gather</b><span>Lamp. Let the bad things fall.</span></a>
+<a class="g" href="#maple-collector"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Collector</b><span>Two in a row. The wind blows everything sideways.</span></a>
+<a class="g" href="#volcano-bounty"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Bounty</b><span>Fast. Two kinds of prizes fall. Catch only the kind shown above you.</span></a>
+<a class="g" href="#dewdrop-downpour"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Downpour</b><span>One heart. Nothing good may touch the ground.</span></a>
+<a class="g" href="#trench-scoop"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Scoop</b><span>Classic. Things bounce once before they are gone.</span></a>
+<a class="g" href="#electric-windfall"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Windfall</b><span>Two in a row. Let the bad things fall.</span></a>
+<a class="g" href="#rusty-basket"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Basket</b><span>Fast. The wind blows everything sideways.</span></a>
+<a class="g" href="#oasis-falling-feast"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Falling Feast</b><span>One heart. Two kinds of prizes fall. Catch only the kind shown above you.</span></a>
+<a class="g" href="#button-grab-bag"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Grab Bag</b><span>Classic. Nothing good may touch the ground.</span></a>
+<a class="g" href="#acorn-catch"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Catch</b><span>Lamp. Things bounce once before they are gone.</span></a>
+<a class="g" href="#polar-falling-feast"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Falling Feast</b><span>Fast. Let the bad things fall.</span></a>
+<a class="g" href="#early-grab-bag"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Grab Bag</b><span>One heart. The wind blows everything sideways.</span></a>
+<a class="g" href="#anchor-catch"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Catch</b><span>Classic. Two kinds of prizes fall. Catch only the kind shown above you.</span></a>
+<a class="g" href="#backstreet-gather"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Gather</b><span>Lamp. Nothing good may touch the ground.</span></a>
+<a class="g" href="#comet-collector"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Collector</b><span>Two in a row. Things bounce once before they are gone.</span></a>
+<a class="g" href="#seaside-bounty"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Bounty</b><span>One heart. Let the bad things fall.</span></a>
+<a class="g" href="#wooden-downpour"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Downpour</b><span>Classic. The wind blows everything sideways.</span></a>
+<a class="g" href="#sunny-scoop"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Scoop</b><span>Lamp. Two kinds of prizes fall. Catch only the kind shown above you.</span></a>
+<a class="g" href="#sledge-windfall"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Windfall</b><span>Two in a row. Nothing good may touch the ground.</span></a>
+<a class="g" href="#dungeon-basket"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Basket</b><span>Fast. Things bounce once before they are gone.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#cider-scoop"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Scoop</b><span>Classic. Let the bad things fall.</span></a>
+<a class="g" href="#rooftop-windfall"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Windfall</b><span>Lamp. The wind blows everything sideways.</span></a>
+<a class="g" href="#lantern-basket"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Basket</b><span>Two in a row. Two kinds of prizes fall. Catch only the kind shown above you.</span></a>
+<a class="g" href="#submarine-falling-feast"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Falling Feast</b><span>Fast. Nothing good may touch the ground.</span></a>
+<a class="g" href="#toffee-grab-bag"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Grab Bag</b><span>One heart. Things bounce once before they are gone.</span></a>
+<a class="g" href="#canyon-catch"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Catch</b><span>Lamp. Let the bad things fall.</span></a>
+<a class="g" href="#snowy-gather"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Gather</b><span>Two in a row. The wind blows everything sideways.</span></a>
+<a class="g" href="#bubbling-collector"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Collector</b><span>Fast. Two kinds of prizes fall. Catch only the kind shown above you.</span></a>
+<a class="g" href="#firefly-bounty"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Bounty</b><span>One heart. Nothing good may touch the ground.</span></a>
+<a class="g" href="#ember-downpour"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Downpour</b><span>Classic. Things bounce once before they are gone.</span></a>
+<a class="g" href="#golden-collector"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Collector</b><span>Two in a row. Let the bad things fall.</span></a>
+<a class="g" href="#abyss-bounty"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Bounty</b><span>Fast. The wind blows everything sideways.</span></a>
+<a class="g" href="#synth-downpour"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Downpour</b><span>One heart. Two kinds of prizes fall. Catch only the kind shown above you.</span></a>
+<a class="g" href="#galactic-scoop"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Scoop</b><span>Classic. Nothing good may touch the ground.</span></a>
+<a class="g" href="#cactus-windfall"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Windfall</b><span>Lamp. Things bounce once before they are gone.</span></a>
+<a class="g" href="#marble-basket"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Basket</b><span>Fast. Let the bad things fall.</span></a>
+<a class="g" href="#mossy-falling-feast"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Falling Feast</b><span>One heart. The wind blows everything sideways.</span></a>
+<a class="g" href="#icicle-grab-bag"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Grab Bag</b><span>Classic. Two kinds of prizes fall. Catch only the kind shown above you.</span></a>
+<a class="g" href="#turret-catch"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Catch</b><span>Lamp. Nothing good may touch the ground.</span></a>
+<a class="g" href="#lagoon-gather"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Gather</b><span>Two in a row. Things bounce once before they are gone.</span></a>
+<a class="g" href="#metro-grab-bag"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Grab Bag</b><span>One heart. Let the bad things fall.</span></a>
+<a class="g" href="#nebula-catch"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Catch</b><span>Classic. The wind blows everything sideways.</span></a>
+<a class="g" href="#surfing-gather"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Gather</b><span>Lamp. Two kinds of prizes fall. Catch only the kind shown above you.</span></a>
+<a class="g" href="#jellybean-collector"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Collector</b><span>Two in a row. Nothing good may touch the ground.</span></a>
+<a class="g" href="#daisy-bounty"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Bounty</b><span>Fast. Things bounce once before they are gone.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#avalanche-downpour"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Downpour</b><span>Classic. Let the bad things fall.</span></a>
+<a class="g" href="#drawbridge-scoop"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Scoop</b><span>Lamp. The wind blows everything sideways.</span></a>
+<a class="g" href="#amber-windfall"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Windfall</b><span>Two in a row. Two kinds of prizes fall. Catch only the kind shown above you.</span></a>
+<a class="g" href="#furnace-basket"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Basket</b><span>Fast. Nothing good may touch the ground.</span></a>
+<a class="g" href="#midnight-falling-feast"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Falling Feast</b><span>One heart. Things bounce once before they are gone.</span></a>
+<a class="g" href="#kelp-windfall"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Windfall</b><span>Lamp. Let the bad things fall.</span></a>
+<a class="g" href="#sugar-basket"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Basket</b><span>Two in a row. The wind blows everything sideways.</span></a>
+<a class="g" href="#red-dust-falling-feast"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Falling Feast</b><span>Fast. Two kinds of prizes fall. Catch only the kind shown above you.</span></a>
+<a class="g" href="#sandstorm-grab-bag"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Grab Bag</b><span>One heart. Nothing good may touch the ground.</span></a>
+<a class="g" href="#gadget-catch"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Catch</b><span>Classic. Things bounce once before they are gone.</span></a>
+<a class="g" href="#pinewood-gather"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Gather</b><span>Two in a row. Let the bad things fall.</span></a>
+<a class="g" href="#magma-collector"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Collector</b><span>Fast. The wind blows everything sideways.</span></a>
+<a class="g" href="#sunrise-bounty"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Bounty</b><span>One heart. Two kinds of prizes fall. Catch only the kind shown above you.</span></a>
+<a class="g" href="#seahorse-downpour"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Downpour</b><span>Classic. Nothing good may touch the ground.</span></a>
+<a class="g" href="#laser-scoop"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Scoop</b><span>Lamp. Things bounce once before they are gone.</span></a>
+<a class="g" href="#cosmic-bounty"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Bounty</b><span>Fast. Let the bad things fall.</span></a>
+<a class="g" href="#dune-downpour"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Downpour</b><span>One heart. The wind blows everything sideways.</span></a>
+<a class="g" href="#cardboard-scoop"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Scoop</b><span>Classic. Two kinds of prizes fall. Catch only the kind shown above you.</span></a>
+<a class="g" href="#windmill-windfall"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Windfall</b><span>Lamp. Nothing good may touch the ground.</span></a>
+<a class="g" href="#frosty-basket"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Basket</b><span>Two in a row. Things bounce once before they are gone.</span></a>
+<a class="g" href="#torchlit-falling-feast"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Falling Feast</b><span>One heart. Let the bad things fall.</span></a>
+<a class="g" href="#coral-grab-bag"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Grab Bag</b><span>Classic. The wind blows everything sideways.</span></a>
+<a class="g" href="#skyline-catch"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Catch</b><span>Lamp. Two kinds of prizes fall. Catch only the kind shown above you.</span></a>
+<a class="g" href="#sleepy-gather"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Gather</b><span>Two in a row. Nothing good may touch the ground.</span></a>
+<a class="g" href="#palm-collector"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Collector</b><span>Fast. Things bounce once before they are gone.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../lane/">Next: Lane driving</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Catching</a>
+<div id="game"></div>
+<script>window.GAMES=[["syrup-catch","Syrup Catch",0,0,0,"🐝","🧁","🧂","candy",0],["clover-gather","Clover Gather",1,0,1,"🐰","🥕","🦊","meadow",0],["alpine-collector","Alpine Collector",2,0,2,"🐐","🧀","🪨","snow",0],["robot-bounty","Robot Bounty",3,0,3,"🦿","🔧","💧","lab",0],["harvest-downpour","Harvest Downpour",4,0,4,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-scoop","Ashen Scoop",0,0,1,"😈","🌶️","🪨","lava",0],["moonlit-windfall","Moonlit Windfall",1,0,2,"🦉","🐭","🦇","night",0],["sunken-basket","Sunken Basket",2,0,3,"🤿","🏺","🪼","deep",0],["midtown-falling-feast","Midtown Falling Feast",3,0,4,"🛵","🍣","🚧","neon",0],["crater-grab-bag","Crater Grab Bag",4,0,0,"🧑‍🚀","🧊","🪨","mars",0],["mirage-basket","Mirage Basket",0,0,2,"🧞","🏺","🌪️","desert",0],["static-falling-feast","Static Falling Feast",1,0,3,"🧑‍🔬","💡","⚡","lab",0],["fern-grab-bag","Fern Grab Bag",2,0,4,"🦌","🍃","🐺","forest",0],["crystal-catch","Crystal Catch",3,0,0,"🧚","💎","❄️","ice",0],["misty-gather","Misty Gather",4,0,1,"🦢","🌸","🐊","dawn",0],["tidal-collector","Tidal Collector",0,0,3,"🐳","🫧","⚓","sea",0],["neon-bounty","Neon Bounty",1,0,4,"🤖","💾","⚡","neon",0],["orbital-downpour","Orbital Downpour",2,0,0,"👾","🔋","🌑","space",0],["umbrella-scoop","Umbrella Scoop",3,0,1,"🐧","🍦","🌵","beach",0],["wind-up-windfall","Wind-Up Windfall",4,0,2,"🐵","🔑","🔨","toy",0],["picnic-downpour","Picnic Downpour",0,0,4,"🐻","🍓","🐜","meadow",0],["glacier-scoop","Glacier Scoop",1,0,0,"🦭","🐟","🧊","ice",0],["banner-windfall","Banner Windfall",2,0,1,"👸","👑","🗡️","castle",0],["foggy-basket","Foggy Basket",3,0,2,"🦡","🍐","🕸️","autumn",0],["downtown-falling-feast","Downtown Falling Feast",4,0,3,"🚕","💼","🚧","city",0],["starry-grab-bag","Starry Grab Bag",0,1,0,"🧑‍🚀","⭐","☄️","night",0],["sandy-catch","Sandy Catch",1,1,1,"🦀","🐚","🐦","beach",0],["marshmallow-gather","Marshmallow Gather",2,1,2,"🐰","🍩","🌶️","candy",0],["rover-collector","Rover Collector",3,1,3,"🚙","📡","🕳️","mars",0],["blizzard-bounty","Blizzard Bounty",4,1,4,"🐺","🍖","🌲","snow",0],["quantum-gather","Quantum Gather",0,1,1,"🐱","🔬","📦","lab",0],["maple-collector","Maple Collector",1,1,2,"🦊","🍁","🌵","autumn",0],["volcano-bounty","Volcano Bounty",2,1,3,"🦎","🔥","💧","lava",0],["dewdrop-downpour","Dewdrop Downpour",3,1,4,"🐞","🌷","🐸","dawn",0],["trench-scoop","Trench Scoop",4,1,0,"🦑","🔮","🪨","deep",0],["electric-windfall","Electric Windfall",0,1,2,"🐼","🍜","🔌","neon",0],["rusty-basket","Rusty Basket",1,1,3,"🤖","🔩","🌋","mars",0],["oasis-falling-feast","Oasis Falling Feast",2,1,4,"🦁","🍈","🌵","desert",0],["button-grab-bag","Button Grab Bag",3,1,0,"🐘","🧩","🪡","toy",0],["acorn-catch","Acorn Catch",4,1,1,"🐿️","🌰","🦅","forest",0],["polar-falling-feast","Polar Falling Feast",0,1,3,"🦌","🫐","🐺","ice",0],["early-grab-bag","Early Grab Bag",1,1,4,"🐓","🌽","🦊","dawn",0],["anchor-catch","Anchor Catch",2,1,0,"🧜","🐚","🦑","sea",0],["backstreet-gather","Backstreet Gather",3,1,1,"🦝","🍕","👮","city",0],["comet-collector","Comet Collector",4,1,2,"🛸","🌟","🛰️","space",0],["seaside-bounty","Seaside Bounty",0,1,4,"🐢","🍉","🪨","beach",0],["wooden-downpour","Wooden Downpour",1,1,0,"🧸","🎈","📌","toy",0],["sunny-scoop","Sunny Scoop",2,1,1,"🐮","🌻","🐍","meadow",0],["sledge-windfall","Sledge Windfall",3,1,2,"🐕","🦴","🌲","snow",0],["dungeon-basket","Dungeon Basket",4,1,3,"🧝","🗝️","🕷️","castle",0],["cider-scoop","Cider Scoop",0,2,0,"🐗","🍎","🐛","autumn",0],["rooftop-windfall","Rooftop Windfall",1,2,1,"🐱","🐟","🐕","city",0],["lantern-basket","Lantern Basket",2,2,2,"🧙","🕯️","👻","night",0],["submarine-falling-feast","Submarine Falling Feast",3,2,3,"🐋","💡","💣","deep",0],["toffee-grab-bag","Toffee Grab Bag",4,2,4,"🐻","🍭","🥦","candy",0],["canyon-catch","Canyon Catch",0,2,1,"🦎","💎","🦂","mars",0],["snowy-gather","Snowy Gather",1,2,2,"🐧","🐟","⛄","snow",0],["bubbling-collector","Bubbling Collector",2,2,3,"🐹","🧪","☣️","lab",0],["firefly-bounty","Firefly Bounty",3,2,4,"🦝","🍇","🦉","forest",0],["ember-downpour","Ember Downpour",4,2,0,"🦖","🥚","🌋","lava",0],["golden-collector","Golden Collector",0,2,2,"🦁","🥇","🐝","dawn",0],["abyss-bounty","Abyss Bounty",1,2,3,"🐙","💎","🦈","deep",0],["synth-downpour","Synth Downpour",2,2,4,"🕶️","🎵","🔇","neon",0],["galactic-scoop","Galactic Scoop",3,2,0,"👽","🌙","🪨","space",0],["cactus-windfall","Cactus Windfall",4,2,1,"🦎","🌺","🐍","desert",0],["marble-basket","Marble Basket",0,2,3,"🤡","🔵","🪨","toy",0],["mossy-falling-feast","Mossy Falling Feast",1,2,4,"🦔","🍄","🦡","forest",0],["icicle-grab-bag","Icicle Grab Bag",2,2,0,"🐧","💠","🪨","ice",0],["turret-catch","Turret Catch",3,2,1,"🐲","🪙","🏹","castle",0],["lagoon-gather","Lagoon Gather",4,2,2,"🐬","🐟","🪼","sea",0],["metro-grab-bag","Metro Grab Bag",0,2,4,"🐭","🧀","🐈","city",0],["nebula-catch","Nebula Catch",1,2,0,"🚀","🪐","☄️","space",0],["surfing-gather","Surfing Gather",2,2,1,"🏄","🍍","🦈","beach",0],["jellybean-collector","Jellybean Collector",3,2,2,"🐹","🍫","🍋","candy",0],["daisy-bounty","Daisy Bounty",4,2,3,"🐝","🌼","🕷️","meadow",0],["avalanche-downpour","Avalanche Downpour",0,3,0,"🦣","🌿","🏔️","snow",0],["drawbridge-scoop","Drawbridge Scoop",1,3,1,"🐴","🛡️","🐉","castle",0],["amber-windfall","Amber Windfall",2,3,2,"🐿️","🌰","🦝","autumn",0],["furnace-basket","Furnace Basket",3,3,3,"🐉","💰","🛡️","lava",0],["midnight-falling-feast","Midnight Falling Feast",4,3,4,"🐈‍⬛","🐟","🐕","night",0],["kelp-windfall","Kelp Windfall",0,3,1,"🦀","🐚","🐡","deep",0],["sugar-basket","Sugar Basket",1,3,2,"🦄","🍬","🧅","candy",0],["red-dust-falling-feast","Red Dust Falling Feast",2,3,3,"👽","🥔","☄️","mars",0],["sandstorm-grab-bag","Sandstorm Grab Bag",3,3,4,"🐎","💧","🪨","desert",0],["gadget-catch","Gadget Catch",4,3,0,"🤖","⚙️","🧲","lab",0],["pinewood-gather","Pinewood Gather",0,3,2,"🐻","🍯","🐝","forest",0],["magma-collector","Magma Collector",1,3,3,"🐲","🍗","🧊","lava",0],["sunrise-bounty","Sunrise Bounty",2,3,4,"🦩","🦐","🐆","dawn",0],["seahorse-downpour","Seahorse Downpour",3,3,0,"🐡","🌟","🦞","sea",0],["laser-scoop","Laser Scoop",4,3,1,"🦾","🔋","💣","neon",0],["cosmic-bounty","Cosmic Bounty",0,3,3,"🤖","💠","💥","space",0],["dune-downpour","Dune Downpour",1,3,4,"🐪","🌴","🦂","desert",0],["cardboard-scoop","Cardboard Scoop",2,3,0,"🐥","🎁","✂️","toy",0],["windmill-windfall","Windmill Windfall",3,3,1,"🐑","🌾","🐺","meadow",0],["frosty-basket","Frosty Basket",4,3,2,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-falling-feast","Torchlit Falling Feast",0,3,4,"🧛","🍷","🧄","castle",0],["coral-grab-bag","Coral Grab Bag",1,3,0,"🐠","🦐","🦈","sea",0],["skyline-catch","Skyline Catch",2,3,1,"🦸","🌟","⚡","city",0],["sleepy-gather","Sleepy Gather",3,3,2,"🐨","🌿","🔔","night",0],["palm-collector","Palm Collector",4,3,3,"🦜","🥥","🦂","beach",0]];window.KIND="grab"</script>
+<script src="../core.js"></script>
+<script src="../action.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

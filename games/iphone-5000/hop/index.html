@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jumping up: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 jumping up games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/hop/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Jumping up: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 jumping up games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/hop/">
+<meta property="og:image" content="https://ringovinc.com/games/arcade/img/crumbly-castle.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Jumping up</h1>
+    <p>You jump by yourself. Steer left and right with your finger, the mouse or the arrow keys. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../stack/">Next: Tower building</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#sleepy-hopper"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Hopper</b><span>Classic. Climb as high as you can.</span></a>
+<a class="g" href="#palm-bounce"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Bounce</b><span>Lamp. Many of the steps move.</span></a>
+<a class="g" href="#syrup-ascent"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Ascent</b><span>Two in a row. Cracked steps break under you.</span></a>
+<a class="g" href="#clover-summit"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Summit</b><span>Fast. Watch out for what lives up there.</span></a>
+<a class="g" href="#alpine-climb"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Climb</b><span>One heart. Springs throw you very high.</span></a>
+<a class="g" href="#robot-steps"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Steps</b><span>Lamp. Climb as high as you can.</span></a>
+<a class="g" href="#harvest-vault"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Vault</b><span>Two in a row. Many of the steps move.</span></a>
+<a class="g" href="#ashen-skyward"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Skyward</b><span>Fast. Cracked steps break under you.</span></a>
+<a class="g" href="#moonlit-ladder"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Ladder</b><span>One heart. Watch out for what lives up there.</span></a>
+<a class="g" href="#sunken-springboard"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Springboard</b><span>Classic. Springs throw you very high.</span></a>
+<a class="g" href="#midtown-skyward"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Skyward</b><span>Two in a row. Climb as high as you can.</span></a>
+<a class="g" href="#crater-ladder"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Ladder</b><span>Fast. Many of the steps move.</span></a>
+<a class="g" href="#mirage-springboard"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Springboard</b><span>One heart. Cracked steps break under you.</span></a>
+<a class="g" href="#static-hopper"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Hopper</b><span>Classic. Watch out for what lives up there.</span></a>
+<a class="g" href="#fern-bounce"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Bounce</b><span>Lamp. Springs throw you very high.</span></a>
+<a class="g" href="#crystal-ascent"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Ascent</b><span>Fast. Climb as high as you can.</span></a>
+<a class="g" href="#misty-summit"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Summit</b><span>One heart. Many of the steps move.</span></a>
+<a class="g" href="#tidal-climb"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Climb</b><span>Classic. Cracked steps break under you.</span></a>
+<a class="g" href="#neon-steps"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Steps</b><span>Lamp. Watch out for what lives up there.</span></a>
+<a class="g" href="#orbital-vault"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Vault</b><span>Two in a row. Springs throw you very high.</span></a>
+<a class="g" href="#umbrella-climb"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Climb</b><span>One heart. Climb as high as you can.</span></a>
+<a class="g" href="#wind-up-steps"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Steps</b><span>Classic. Many of the steps move.</span></a>
+<a class="g" href="#picnic-vault"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Vault</b><span>Lamp. Cracked steps break under you.</span></a>
+<a class="g" href="#glacier-skyward"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Skyward</b><span>Two in a row. Watch out for what lives up there.</span></a>
+<a class="g" href="#banner-ladder"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Ladder</b><span>Fast. Springs throw you very high.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#foggy-springboard"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Springboard</b><span>Classic. Climb as high as you can.</span></a>
+<a class="g" href="#downtown-hopper"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Hopper</b><span>Lamp. Many of the steps move.</span></a>
+<a class="g" href="#starry-bounce"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Bounce</b><span>Two in a row. Cracked steps break under you.</span></a>
+<a class="g" href="#sandy-ascent"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Ascent</b><span>Fast. Watch out for what lives up there.</span></a>
+<a class="g" href="#marshmallow-summit"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Summit</b><span>One heart. Springs throw you very high.</span></a>
+<a class="g" href="#rover-bounce"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Bounce</b><span>Lamp. Climb as high as you can.</span></a>
+<a class="g" href="#blizzard-ascent"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Ascent</b><span>Two in a row. Many of the steps move.</span></a>
+<a class="g" href="#quantum-summit"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Summit</b><span>Fast. Cracked steps break under you.</span></a>
+<a class="g" href="#maple-climb"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Climb</b><span>One heart. Watch out for what lives up there.</span></a>
+<a class="g" href="#volcano-steps"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Steps</b><span>Classic. Springs throw you very high.</span></a>
+<a class="g" href="#dewdrop-vault"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Vault</b><span>Two in a row. Climb as high as you can.</span></a>
+<a class="g" href="#trench-skyward"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Skyward</b><span>Fast. Many of the steps move.</span></a>
+<a class="g" href="#electric-ladder"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Ladder</b><span>One heart. Cracked steps break under you.</span></a>
+<a class="g" href="#rusty-springboard"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Springboard</b><span>Classic. Watch out for what lives up there.</span></a>
+<a class="g" href="#oasis-hopper"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Hopper</b><span>Lamp. Springs throw you very high.</span></a>
+<a class="g" href="#button-ladder"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Ladder</b><span>Fast. Climb as high as you can.</span></a>
+<a class="g" href="#acorn-springboard"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Springboard</b><span>One heart. Many of the steps move.</span></a>
+<a class="g" href="#polar-hopper"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Hopper</b><span>Classic. Cracked steps break under you.</span></a>
+<a class="g" href="#early-bounce"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Bounce</b><span>Lamp. Watch out for what lives up there.</span></a>
+<a class="g" href="#anchor-ascent"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Ascent</b><span>Two in a row. Springs throw you very high.</span></a>
+<a class="g" href="#backstreet-summit"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Summit</b><span>One heart. Climb as high as you can.</span></a>
+<a class="g" href="#comet-climb"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Climb</b><span>Classic. Many of the steps move.</span></a>
+<a class="g" href="#seaside-steps"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Steps</b><span>Lamp. Cracked steps break under you.</span></a>
+<a class="g" href="#wooden-vault"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Vault</b><span>Two in a row. Watch out for what lives up there.</span></a>
+<a class="g" href="#sunny-skyward"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Skyward</b><span>Fast. Springs throw you very high.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#sledge-steps"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Steps</b><span>Classic. Climb as high as you can.</span></a>
+<a class="g" href="#dungeon-vault"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Vault</b><span>Lamp. Many of the steps move.</span></a>
+<a class="g" href="#cider-skyward"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Skyward</b><span>Two in a row. Cracked steps break under you.</span></a>
+<a class="g" href="#rooftop-ladder"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Ladder</b><span>Fast. Watch out for what lives up there.</span></a>
+<a class="g" href="#lantern-springboard"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Springboard</b><span>One heart. Springs throw you very high.</span></a>
+<a class="g" href="#submarine-hopper"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Hopper</b><span>Lamp. Climb as high as you can.</span></a>
+<a class="g" href="#toffee-bounce"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Bounce</b><span>Two in a row. Many of the steps move.</span></a>
+<a class="g" href="#canyon-ascent"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Ascent</b><span>Fast. Cracked steps break under you.</span></a>
+<a class="g" href="#snowy-summit"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Summit</b><span>One heart. Watch out for what lives up there.</span></a>
+<a class="g" href="#bubbling-climb"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Climb</b><span>Classic. Springs throw you very high.</span></a>
+<a class="g" href="#firefly-ascent"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Ascent</b><span>Two in a row. Climb as high as you can.</span></a>
+<a class="g" href="#ember-summit"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Summit</b><span>Fast. Many of the steps move.</span></a>
+<a class="g" href="#golden-climb"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Climb</b><span>One heart. Cracked steps break under you.</span></a>
+<a class="g" href="#abyss-steps"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Steps</b><span>Classic. Watch out for what lives up there.</span></a>
+<a class="g" href="#synth-vault"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Vault</b><span>Lamp. Springs throw you very high.</span></a>
+<a class="g" href="#galactic-skyward"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Skyward</b><span>Fast. Climb as high as you can.</span></a>
+<a class="g" href="#cactus-ladder"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Ladder</b><span>One heart. Many of the steps move.</span></a>
+<a class="g" href="#marble-springboard"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Springboard</b><span>Classic. Cracked steps break under you.</span></a>
+<a class="g" href="#mossy-hopper"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Hopper</b><span>Lamp. Watch out for what lives up there.</span></a>
+<a class="g" href="#icicle-bounce"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Bounce</b><span>Two in a row. Springs throw you very high.</span></a>
+<a class="g" href="#turret-springboard"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Springboard</b><span>One heart. Climb as high as you can.</span></a>
+<a class="g" href="#lagoon-hopper"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Hopper</b><span>Classic. Many of the steps move.</span></a>
+<a class="g" href="#metro-bounce"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Bounce</b><span>Lamp. Cracked steps break under you.</span></a>
+<a class="g" href="#nebula-ascent"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Ascent</b><span>Two in a row. Watch out for what lives up there.</span></a>
+<a class="g" href="#surfing-summit"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Summit</b><span>Fast. Springs throw you very high.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#jellybean-climb"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Climb</b><span>Classic. Climb as high as you can.</span></a>
+<a class="g" href="#daisy-steps"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Steps</b><span>Lamp. Many of the steps move.</span></a>
+<a class="g" href="#avalanche-vault"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Vault</b><span>Two in a row. Cracked steps break under you.</span></a>
+<a class="g" href="#drawbridge-skyward"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Skyward</b><span>Fast. Watch out for what lives up there.</span></a>
+<a class="g" href="#amber-ladder"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Ladder</b><span>One heart. Springs throw you very high.</span></a>
+<a class="g" href="#furnace-vault"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Vault</b><span>Lamp. Climb as high as you can.</span></a>
+<a class="g" href="#midnight-skyward"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Skyward</b><span>Two in a row. Many of the steps move.</span></a>
+<a class="g" href="#kelp-ladder"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Ladder</b><span>Fast. Cracked steps break under you.</span></a>
+<a class="g" href="#sugar-springboard"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Springboard</b><span>One heart. Watch out for what lives up there.</span></a>
+<a class="g" href="#red-dust-hopper"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Hopper</b><span>Classic. Springs throw you very high.</span></a>
+<a class="g" href="#sandstorm-bounce"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Bounce</b><span>Two in a row. Climb as high as you can.</span></a>
+<a class="g" href="#gadget-ascent"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Ascent</b><span>Fast. Many of the steps move.</span></a>
+<a class="g" href="#pinewood-summit"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Summit</b><span>One heart. Cracked steps break under you.</span></a>
+<a class="g" href="#magma-climb"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Climb</b><span>Classic. Watch out for what lives up there.</span></a>
+<a class="g" href="#sunrise-steps"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Steps</b><span>Lamp. Springs throw you very high.</span></a>
+<a class="g" href="#seahorse-summit"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Summit</b><span>Fast. Climb as high as you can.</span></a>
+<a class="g" href="#laser-climb"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Climb</b><span>One heart. Many of the steps move.</span></a>
+<a class="g" href="#cosmic-steps"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Steps</b><span>Classic. Cracked steps break under you.</span></a>
+<a class="g" href="#dune-vault"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Vault</b><span>Lamp. Watch out for what lives up there.</span></a>
+<a class="g" href="#cardboard-skyward"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Skyward</b><span>Two in a row. Springs throw you very high.</span></a>
+<a class="g" href="#windmill-ladder"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Ladder</b><span>One heart. Climb as high as you can.</span></a>
+<a class="g" href="#frosty-springboard"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Springboard</b><span>Classic. Many of the steps move.</span></a>
+<a class="g" href="#torchlit-hopper"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Hopper</b><span>Lamp. Cracked steps break under you.</span></a>
+<a class="g" href="#coral-bounce"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Bounce</b><span>Two in a row. Watch out for what lives up there.</span></a>
+<a class="g" href="#skyline-ascent"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Ascent</b><span>Fast. Springs throw you very high.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../stack/">Next: Tower building</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Jumping up</a>
+<div id="game"></div>
+<script>window.GAMES=[["sleepy-hopper","Sleepy Hopper",0,0,0,"🐨","🌿","🔔","night",0],["palm-bounce","Palm Bounce",1,0,1,"🦜","🥥","🦂","beach",0],["syrup-ascent","Syrup Ascent",2,0,2,"🐝","🧁","🧂","candy",0],["clover-summit","Clover Summit",3,0,3,"🐰","🥕","🦊","meadow",0],["alpine-climb","Alpine Climb",4,0,4,"🐐","🧀","🪨","snow",0],["robot-steps","Robot Steps",0,0,1,"🦿","🔧","💧","lab",0],["harvest-vault","Harvest Vault",1,0,2,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-skyward","Ashen Skyward",2,0,3,"😈","🌶️","🪨","lava",0],["moonlit-ladder","Moonlit Ladder",3,0,4,"🦉","🐭","🦇","night",0],["sunken-springboard","Sunken Springboard",4,0,0,"🤿","🏺","🪼","deep",0],["midtown-skyward","Midtown Skyward",0,0,2,"🛵","🍣","🚧","neon",0],["crater-ladder","Crater Ladder",1,0,3,"🧑‍🚀","🧊","🪨","mars",0],["mirage-springboard","Mirage Springboard",2,0,4,"🧞","🏺","🌪️","desert",0],["static-hopper","Static Hopper",3,0,0,"🧑‍🔬","💡","⚡","lab",0],["fern-bounce","Fern Bounce",4,0,1,"🦌","🍃","🐺","forest",0],["crystal-ascent","Crystal Ascent",0,0,3,"🧚","💎","❄️","ice",0],["misty-summit","Misty Summit",1,0,4,"🦢","🌸","🐊","dawn",0],["tidal-climb","Tidal Climb",2,0,0,"🐳","🫧","⚓","sea",0],["neon-steps","Neon Steps",3,0,1,"🤖","💾","⚡","neon",0],["orbital-vault","Orbital Vault",4,0,2,"👾","🔋","🌑","space",0],["umbrella-climb","Umbrella Climb",0,0,4,"🐧","🍦","🌵","beach",0],["wind-up-steps","Wind-Up Steps",1,0,0,"🐵","🔑","🔨","toy",0],["picnic-vault","Picnic Vault",2,0,1,"🐻","🍓","🐜","meadow",0],["glacier-skyward","Glacier Skyward",3,0,2,"🦭","🐟","🧊","ice",0],["banner-ladder","Banner Ladder",4,0,3,"👸","👑","🗡️","castle",0],["foggy-springboard","Foggy Springboard",0,1,0,"🦡","🍐","🕸️","autumn",0],["downtown-hopper","Downtown Hopper",1,1,1,"🚕","💼","🚧","city",0],["starry-bounce","Starry Bounce",2,1,2,"🧑‍🚀","⭐","☄️","night",0],["sandy-ascent","Sandy Ascent",3,1,3,"🦀","🐚","🐦","beach",0],["marshmallow-summit","Marshmallow Summit",4,1,4,"🐰","🍩","🌶️","candy",0],["rover-bounce","Rover Bounce",0,1,1,"🚙","📡","🕳️","mars",0],["blizzard-ascent","Blizzard Ascent",1,1,2,"🐺","🍖","🌲","snow",0],["quantum-summit","Quantum Summit",2,1,3,"🐱","🔬","📦","lab",0],["maple-climb","Maple Climb",3,1,4,"🦊","🍁","🌵","autumn",0],["volcano-steps","Volcano Steps",4,1,0,"🦎","🔥","💧","lava",0],["dewdrop-vault","Dewdrop Vault",0,1,2,"🐞","🌷","🐸","dawn",0],["trench-skyward","Trench Skyward",1,1,3,"🦑","🔮","🪨","deep",0],["electric-ladder","Electric Ladder",2,1,4,"🐼","🍜","🔌","neon",0],["rusty-springboard","Rusty Springboard",3,1,0,"🤖","🔩","🌋","mars",0],["oasis-hopper","Oasis Hopper",4,1,1,"🦁","🍈","🌵","desert",0],["button-ladder","Button Ladder",0,1,3,"🐘","🧩","🪡","toy",0],["acorn-springboard","Acorn Springboard",1,1,4,"🐿️","🌰","🦅","forest",0],["polar-hopper","Polar Hopper",2,1,0,"🦌","🫐","🐺","ice",0],["early-bounce","Early Bounce",3,1,1,"🐓","🌽","🦊","dawn",0],["anchor-ascent","Anchor Ascent",4,1,2,"🧜","🐚","🦑","sea",0],["backstreet-summit","Backstreet Summit",0,1,4,"🦝","🍕","👮","city",0],["comet-climb","Comet Climb",1,1,0,"🛸","🌟","🛰️","space",0],["seaside-steps","Seaside Steps",2,1,1,"🐢","🍉","🪨","beach",0],["wooden-vault","Wooden Vault",3,1,2,"🧸","🎈","📌","toy",0],["sunny-skyward","Sunny Skyward",4,1,3,"🐮","🌻","🐍","meadow",0],["sledge-steps","Sledge Steps",0,2,0,"🐕","🦴","🌲","snow",0],["dungeon-vault","Dungeon Vault",1,2,1,"🧝","🗝️","🕷️","castle",0],["cider-skyward","Cider Skyward",2,2,2,"🐗","🍎","🐛","autumn",0],["rooftop-ladder","Rooftop Ladder",3,2,3,"🐱","🐟","🐕","city",0],["lantern-springboard","Lantern Springboard",4,2,4,"🧙","🕯️","👻","night",0],["submarine-hopper","Submarine Hopper",0,2,1,"🐋","💡","💣","deep",0],["toffee-bounce","Toffee Bounce",1,2,2,"🐻","🍭","🥦","candy",0],["canyon-ascent","Canyon Ascent",2,2,3,"🦎","💎","🦂","mars",0],["snowy-summit","Snowy Summit",3,2,4,"🐧","🐟","⛄","snow",0],["bubbling-climb","Bubbling Climb",4,2,0,"🐹","🧪","☣️","lab",0],["firefly-ascent","Firefly Ascent",0,2,2,"🦝","🍇","🦉","forest",0],["ember-summit","Ember Summit",1,2,3,"🦖","🥚","🌋","lava",0],["golden-climb","Golden Climb",2,2,4,"🦁","🥇","🐝","dawn",0],["abyss-steps","Abyss Steps",3,2,0,"🐙","💎","🦈","deep",0],["synth-vault","Synth Vault",4,2,1,"🕶️","🎵","🔇","neon",0],["galactic-skyward","Galactic Skyward",0,2,3,"👽","🌙","🪨","space",0],["cactus-ladder","Cactus Ladder",1,2,4,"🦎","🌺","🐍","desert",0],["marble-springboard","Marble Springboard",2,2,0,"🤡","🔵","🪨","toy",0],["mossy-hopper","Mossy Hopper",3,2,1,"🦔","🍄","🦡","forest",0],["icicle-bounce","Icicle Bounce",4,2,2,"🐧","💠","🪨","ice",0],["turret-springboard","Turret Springboard",0,2,4,"🐲","🪙","🏹","castle",0],["lagoon-hopper","Lagoon Hopper",1,2,0,"🐬","🐟","🪼","sea",0],["metro-bounce","Metro Bounce",2,2,1,"🐭","🧀","🐈","city",0],["nebula-ascent","Nebula Ascent",3,2,2,"🚀","🪐","☄️","space",0],["surfing-summit","Surfing Summit",4,2,3,"🏄","🍍","🦈","beach",0],["jellybean-climb","Jellybean Climb",0,3,0,"🐹","🍫","🍋","candy",0],["daisy-steps","Daisy Steps",1,3,1,"🐝","🌼","🕷️","meadow",0],["avalanche-vault","Avalanche Vault",2,3,2,"🦣","🌿","🏔️","snow",0],["drawbridge-skyward","Drawbridge Skyward",3,3,3,"🐴","🛡️","🐉","castle",0],["amber-ladder","Amber Ladder",4,3,4,"🐿️","🌰","🦝","autumn",0],["furnace-vault","Furnace Vault",0,3,1,"🐉","💰","🛡️","lava",0],["midnight-skyward","Midnight Skyward",1,3,2,"🐈‍⬛","🐟","🐕","night",0],["kelp-ladder","Kelp Ladder",2,3,3,"🦀","🐚","🐡","deep",0],["sugar-springboard","Sugar Springboard",3,3,4,"🦄","🍬","🧅","candy",0],["red-dust-hopper","Red Dust Hopper",4,3,0,"👽","🥔","☄️","mars",0],["sandstorm-bounce","Sandstorm Bounce",0,3,2,"🐎","💧","🪨","desert",0],["gadget-ascent","Gadget Ascent",1,3,3,"🤖","⚙️","🧲","lab",0],["pinewood-summit","Pinewood Summit",2,3,4,"🐻","🍯","🐝","forest",0],["magma-climb","Magma Climb",3,3,0,"🐲","🍗","🧊","lava",0],["sunrise-steps","Sunrise Steps",4,3,1,"🦩","🦐","🐆","dawn",0],["seahorse-summit","Seahorse Summit",0,3,3,"🐡","🌟","🦞","sea",0],["laser-climb","Laser Climb",1,3,4,"🦾","🔋","💣","neon",0],["cosmic-steps","Cosmic Steps",2,3,0,"🤖","💠","💥","space",0],["dune-vault","Dune Vault",3,3,1,"🐪","🌴","🦂","desert",0],["cardboard-skyward","Cardboard Skyward",4,3,2,"🐥","🎁","✂️","toy",0],["windmill-ladder","Windmill Ladder",0,3,4,"🐑","🌾","🐺","meadow",0],["frosty-springboard","Frosty Springboard",1,3,0,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-hopper","Torchlit Hopper",2,3,1,"🧛","🍷","🧄","castle",0],["coral-bounce","Coral Bounce",3,3,2,"🐠","🦐","🦈","sea",0],["skyline-ascent","Skyline Ascent",4,3,3,"🦸","🌟","⚡","city",0]];window.KIND="hop"</script>
+<script src="../core.js"></script>
+<script src="../action.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

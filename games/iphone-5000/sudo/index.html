@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Number squares: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 number squares games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/sudo/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Number squares: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 number squares games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/sudo/">
+<meta property="og:image" content="https://ringovinc.com/apps/img/six-by-breakfast.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Number squares</h1>
+    <p>Every row, column and block has each sign once. Choose a sign below, then tap the field. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../word/">Next: Word builders</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#crystal-sudoku"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Sudoku</b><span>Classic. Numbers, four by four.</span></a>
+<a class="g" href="#misty-nine-lives-grid"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Nine Lives Grid</b><span>Lamp. Pictures, four by four.</span></a>
+<a class="g" href="#tidal-small-sudoku"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Small Sudoku</b><span>Two in a row. Numbers, six by six.</span></a>
+<a class="g" href="#neon-order"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Order</b><span>Star clock. Pictures, six by six.</span></a>
+<a class="g" href="#orbital-logic-grid"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Logic Grid</b><span>Sprint. Six by six against the clock.</span></a>
+<a class="g" href="#umbrella-digits"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Digits</b><span>Lamp. Numbers, four by four.</span></a>
+<a class="g" href="#wind-up-thinking-square"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Thinking Square</b><span>Two in a row. Pictures, four by four.</span></a>
+<a class="g" href="#picnic-number-square"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Number Square</b><span>Star clock. Numbers, six by six.</span></a>
+<a class="g" href="#glacier-row-and-column"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Row and Column</b><span>Sprint. Pictures, six by six.</span></a>
+<a class="g" href="#banner-number-garden"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Number Garden</b><span>Classic. Six by six against the clock.</span></a>
+<a class="g" href="#foggy-number-square"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Number Square</b><span>Two in a row. Numbers, four by four.</span></a>
+<a class="g" href="#downtown-row-and-column"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Row and Column</b><span>Star clock. Pictures, four by four.</span></a>
+<a class="g" href="#starry-number-garden"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Number Garden</b><span>Sprint. Numbers, six by six.</span></a>
+<a class="g" href="#sandy-sudoku"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Sudoku</b><span>Classic. Pictures, six by six.</span></a>
+<a class="g" href="#marshmallow-nine-lives-grid"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Nine Lives Grid</b><span>Lamp. Six by six against the clock.</span></a>
+<a class="g" href="#rover-small-sudoku"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Small Sudoku</b><span>Star clock. Numbers, four by four.</span></a>
+<a class="g" href="#blizzard-order"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Order</b><span>Sprint. Pictures, four by four.</span></a>
+<a class="g" href="#quantum-logic-grid"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Logic Grid</b><span>Classic. Numbers, six by six.</span></a>
+<a class="g" href="#maple-digits"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Digits</b><span>Lamp. Pictures, six by six.</span></a>
+<a class="g" href="#volcano-thinking-square"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Thinking Square</b><span>Two in a row. Six by six against the clock.</span></a>
+<a class="g" href="#dewdrop-logic-grid"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Logic Grid</b><span>Sprint. Numbers, four by four.</span></a>
+<a class="g" href="#trench-digits"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Digits</b><span>Classic. Pictures, four by four.</span></a>
+<a class="g" href="#electric-thinking-square"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Thinking Square</b><span>Lamp. Numbers, six by six.</span></a>
+<a class="g" href="#rusty-number-square"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Number Square</b><span>Two in a row. Pictures, six by six.</span></a>
+<a class="g" href="#oasis-row-and-column"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Row and Column</b><span>Star clock. Six by six against the clock.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#button-number-garden"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Number Garden</b><span>Classic. Numbers, four by four.</span></a>
+<a class="g" href="#acorn-sudoku"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Sudoku</b><span>Lamp. Pictures, four by four.</span></a>
+<a class="g" href="#polar-nine-lives-grid"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Nine Lives Grid</b><span>Two in a row. Numbers, six by six.</span></a>
+<a class="g" href="#early-small-sudoku"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Small Sudoku</b><span>Star clock. Pictures, six by six.</span></a>
+<a class="g" href="#anchor-order"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Order</b><span>Sprint. Six by six against the clock.</span></a>
+<a class="g" href="#backstreet-nine-lives-grid"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Nine Lives Grid</b><span>Lamp. Numbers, four by four.</span></a>
+<a class="g" href="#comet-small-sudoku"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Small Sudoku</b><span>Two in a row. Pictures, four by four.</span></a>
+<a class="g" href="#seaside-order"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Order</b><span>Star clock. Numbers, six by six.</span></a>
+<a class="g" href="#wooden-logic-grid"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Logic Grid</b><span>Sprint. Pictures, six by six.</span></a>
+<a class="g" href="#sunny-digits"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Digits</b><span>Classic. Six by six against the clock.</span></a>
+<a class="g" href="#sledge-thinking-square"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Thinking Square</b><span>Two in a row. Numbers, four by four.</span></a>
+<a class="g" href="#dungeon-number-square"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Number Square</b><span>Star clock. Pictures, four by four.</span></a>
+<a class="g" href="#cider-row-and-column"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Row and Column</b><span>Sprint. Numbers, six by six.</span></a>
+<a class="g" href="#rooftop-number-garden"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Number Garden</b><span>Classic. Pictures, six by six.</span></a>
+<a class="g" href="#lantern-sudoku"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Sudoku</b><span>Lamp. Six by six against the clock.</span></a>
+<a class="g" href="#submarine-row-and-column"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Row and Column</b><span>Star clock. Numbers, four by four.</span></a>
+<a class="g" href="#toffee-number-garden"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Number Garden</b><span>Sprint. Pictures, four by four.</span></a>
+<a class="g" href="#canyon-sudoku"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Sudoku</b><span>Classic. Numbers, six by six.</span></a>
+<a class="g" href="#snowy-nine-lives-grid"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Nine Lives Grid</b><span>Lamp. Pictures, six by six.</span></a>
+<a class="g" href="#bubbling-small-sudoku"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Small Sudoku</b><span>Two in a row. Six by six against the clock.</span></a>
+<a class="g" href="#firefly-order"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Order</b><span>Sprint. Numbers, four by four.</span></a>
+<a class="g" href="#ember-logic-grid"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Logic Grid</b><span>Classic. Pictures, four by four.</span></a>
+<a class="g" href="#golden-digits"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Digits</b><span>Lamp. Numbers, six by six.</span></a>
+<a class="g" href="#abyss-thinking-square"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Thinking Square</b><span>Two in a row. Pictures, six by six.</span></a>
+<a class="g" href="#synth-number-square"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Number Square</b><span>Star clock. Six by six against the clock.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#galactic-digits"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Digits</b><span>Classic. Numbers, four by four.</span></a>
+<a class="g" href="#cactus-thinking-square"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Thinking Square</b><span>Lamp. Pictures, four by four.</span></a>
+<a class="g" href="#marble-number-square"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Number Square</b><span>Two in a row. Numbers, six by six.</span></a>
+<a class="g" href="#mossy-row-and-column"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Row and Column</b><span>Star clock. Pictures, six by six.</span></a>
+<a class="g" href="#icicle-number-garden"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Number Garden</b><span>Sprint. Six by six against the clock.</span></a>
+<a class="g" href="#turret-sudoku"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Sudoku</b><span>Lamp. Numbers, four by four.</span></a>
+<a class="g" href="#lagoon-nine-lives-grid"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Nine Lives Grid</b><span>Two in a row. Pictures, four by four.</span></a>
+<a class="g" href="#metro-small-sudoku"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Small Sudoku</b><span>Star clock. Numbers, six by six.</span></a>
+<a class="g" href="#nebula-order"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Order</b><span>Sprint. Pictures, six by six.</span></a>
+<a class="g" href="#surfing-logic-grid"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Logic Grid</b><span>Classic. Six by six against the clock.</span></a>
+<a class="g" href="#jellybean-small-sudoku"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Small Sudoku</b><span>Two in a row. Numbers, four by four.</span></a>
+<a class="g" href="#daisy-order"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Order</b><span>Star clock. Pictures, four by four.</span></a>
+<a class="g" href="#avalanche-logic-grid"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Logic Grid</b><span>Sprint. Numbers, six by six.</span></a>
+<a class="g" href="#drawbridge-digits"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Digits</b><span>Classic. Pictures, six by six.</span></a>
+<a class="g" href="#amber-thinking-square"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Thinking Square</b><span>Lamp. Six by six against the clock.</span></a>
+<a class="g" href="#furnace-number-square"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Number Square</b><span>Star clock. Numbers, four by four.</span></a>
+<a class="g" href="#midnight-row-and-column"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Row and Column</b><span>Sprint. Pictures, four by four.</span></a>
+<a class="g" href="#kelp-number-garden"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Number Garden</b><span>Classic. Numbers, six by six.</span></a>
+<a class="g" href="#sugar-sudoku"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Sudoku</b><span>Lamp. Pictures, six by six.</span></a>
+<a class="g" href="#red-dust-nine-lives-grid"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Nine Lives Grid</b><span>Two in a row. Six by six against the clock.</span></a>
+<a class="g" href="#sandstorm-number-garden"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Number Garden</b><span>Sprint. Numbers, four by four.</span></a>
+<a class="g" href="#gadget-sudoku"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Sudoku</b><span>Classic. Pictures, four by four.</span></a>
+<a class="g" href="#pinewood-nine-lives-grid"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Nine Lives Grid</b><span>Lamp. Numbers, six by six.</span></a>
+<a class="g" href="#magma-small-sudoku"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Small Sudoku</b><span>Two in a row. Pictures, six by six.</span></a>
+<a class="g" href="#sunrise-order"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Order</b><span>Star clock. Six by six against the clock.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#seahorse-logic-grid"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Logic Grid</b><span>Classic. Numbers, four by four.</span></a>
+<a class="g" href="#laser-digits"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Digits</b><span>Lamp. Pictures, four by four.</span></a>
+<a class="g" href="#cosmic-thinking-square"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Thinking Square</b><span>Two in a row. Numbers, six by six.</span></a>
+<a class="g" href="#dune-number-square"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Number Square</b><span>Star clock. Pictures, six by six.</span></a>
+<a class="g" href="#cardboard-row-and-column"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Row and Column</b><span>Sprint. Six by six against the clock.</span></a>
+<a class="g" href="#windmill-thinking-square"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Thinking Square</b><span>Lamp. Numbers, four by four.</span></a>
+<a class="g" href="#frosty-number-square"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Number Square</b><span>Two in a row. Pictures, four by four.</span></a>
+<a class="g" href="#torchlit-row-and-column"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Row and Column</b><span>Star clock. Numbers, six by six.</span></a>
+<a class="g" href="#coral-number-garden"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Number Garden</b><span>Sprint. Pictures, six by six.</span></a>
+<a class="g" href="#skyline-sudoku"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Sudoku</b><span>Classic. Six by six against the clock.</span></a>
+<a class="g" href="#sleepy-nine-lives-grid"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Nine Lives Grid</b><span>Two in a row. Numbers, four by four.</span></a>
+<a class="g" href="#palm-small-sudoku"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Small Sudoku</b><span>Star clock. Pictures, four by four.</span></a>
+<a class="g" href="#syrup-order"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Order</b><span>Sprint. Numbers, six by six.</span></a>
+<a class="g" href="#clover-logic-grid"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Logic Grid</b><span>Classic. Pictures, six by six.</span></a>
+<a class="g" href="#alpine-digits"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Digits</b><span>Lamp. Six by six against the clock.</span></a>
+<a class="g" href="#robot-order"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Order</b><span>Star clock. Numbers, four by four.</span></a>
+<a class="g" href="#harvest-logic-grid"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Logic Grid</b><span>Sprint. Pictures, four by four.</span></a>
+<a class="g" href="#ashen-digits"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Digits</b><span>Classic. Numbers, six by six.</span></a>
+<a class="g" href="#moonlit-thinking-square"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Thinking Square</b><span>Lamp. Pictures, six by six.</span></a>
+<a class="g" href="#sunken-number-square"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Number Square</b><span>Two in a row. Six by six against the clock.</span></a>
+<a class="g" href="#midtown-row-and-column"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Row and Column</b><span>Sprint. Numbers, four by four.</span></a>
+<a class="g" href="#crater-number-garden"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Number Garden</b><span>Classic. Pictures, four by four.</span></a>
+<a class="g" href="#mirage-sudoku"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Sudoku</b><span>Lamp. Numbers, six by six.</span></a>
+<a class="g" href="#static-nine-lives-grid"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Nine Lives Grid</b><span>Two in a row. Pictures, six by six.</span></a>
+<a class="g" href="#fern-small-sudoku"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Small Sudoku</b><span>Star clock. Six by six against the clock.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../word/">Next: Word builders</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Number squares</a>
+<div id="game"></div>
+<script>window.GAMES=[["crystal-sudoku","Crystal Sudoku",0,0,0,"🧚","💎","❄️","ice",0],["misty-nine-lives-grid","Misty Nine Lives Grid",1,0,1,"🦢","🌸","🐊","dawn",0],["tidal-small-sudoku","Tidal Small Sudoku",2,0,2,"🐳","🫧","⚓","sea",0],["neon-order","Neon Order",3,0,5,"🤖","💾","⚡","neon",150],["orbital-logic-grid","Orbital Logic Grid",4,0,6,"👾","🔋","🌑","space",90],["umbrella-digits","Umbrella Digits",0,0,1,"🐧","🍦","🌵","beach",0],["wind-up-thinking-square","Wind-Up Thinking Square",1,0,2,"🐵","🔑","🔨","toy",0],["picnic-number-square","Picnic Number Square",2,0,5,"🐻","🍓","🐜","meadow",150],["glacier-row-and-column","Glacier Row and Column",3,0,6,"🦭","🐟","🧊","ice",90],["banner-number-garden","Banner Number Garden",4,0,0,"👸","👑","🗡️","castle",0],["foggy-number-square","Foggy Number Square",0,0,2,"🦡","🍐","🕸️","autumn",0],["downtown-row-and-column","Downtown Row and Column",1,0,5,"🚕","💼","🚧","city",150],["starry-number-garden","Starry Number Garden",2,0,6,"🧑‍🚀","⭐","☄️","night",90],["sandy-sudoku","Sandy Sudoku",3,0,0,"🦀","🐚","🐦","beach",0],["marshmallow-nine-lives-grid","Marshmallow Nine Lives Grid",4,0,1,"🐰","🍩","🌶️","candy",0],["rover-small-sudoku","Rover Small Sudoku",0,0,5,"🚙","📡","🕳️","mars",150],["blizzard-order","Blizzard Order",1,0,6,"🐺","🍖","🌲","snow",90],["quantum-logic-grid","Quantum Logic Grid",2,0,0,"🐱","🔬","📦","lab",0],["maple-digits","Maple Digits",3,0,1,"🦊","🍁","🌵","autumn",0],["volcano-thinking-square","Volcano Thinking Square",4,0,2,"🦎","🔥","💧","lava",0],["dewdrop-logic-grid","Dewdrop Logic Grid",0,0,6,"🐞","🌷","🐸","dawn",90],["trench-digits","Trench Digits",1,0,0,"🦑","🔮","🪨","deep",0],["electric-thinking-square","Electric Thinking Square",2,0,1,"🐼","🍜","🔌","neon",0],["rusty-number-square","Rusty Number Square",3,0,2,"🤖","🔩","🌋","mars",0],["oasis-row-and-column","Oasis Row and Column",4,0,5,"🦁","🍈","🌵","desert",150],["button-number-garden","Button Number Garden",0,1,0,"🐘","🧩","🪡","toy",0],["acorn-sudoku","Acorn Sudoku",1,1,1,"🐿️","🌰","🦅","forest",0],["polar-nine-lives-grid","Polar Nine Lives Grid",2,1,2,"🦌","🫐","🐺","ice",0],["early-small-sudoku","Early Small Sudoku",3,1,5,"🐓","🌽","🦊","dawn",190],["anchor-order","Anchor Order",4,1,6,"🧜","🐚","🦑","sea",115],["backstreet-nine-lives-grid","Backstreet Nine Lives Grid",0,1,1,"🦝","🍕","👮","city",0],["comet-small-sudoku","Comet Small Sudoku",1,1,2,"🛸","🌟","🛰️","space",0],["seaside-order","Seaside Order",2,1,5,"🐢","🍉","🪨","beach",190],["wooden-logic-grid","Wooden Logic Grid",3,1,6,"🧸","🎈","📌","toy",115],["sunny-digits","Sunny Digits",4,1,0,"🐮","🌻","🐍","meadow",0],["sledge-thinking-square","Sledge Thinking Square",0,1,2,"🐕","🦴","🌲","snow",0],["dungeon-number-square","Dungeon Number Square",1,1,5,"🧝","🗝️","🕷️","castle",190],["cider-row-and-column","Cider Row and Column",2,1,6,"🐗","🍎","🐛","autumn",115],["rooftop-number-garden","Rooftop Number Garden",3,1,0,"🐱","🐟","🐕","city",0],["lantern-sudoku","Lantern Sudoku",4,1,1,"🧙","🕯️","👻","night",0],["submarine-row-and-column","Submarine Row and Column",0,1,5,"🐋","💡","💣","deep",190],["toffee-number-garden","Toffee Number Garden",1,1,6,"🐻","🍭","🥦","candy",115],["canyon-sudoku","Canyon Sudoku",2,1,0,"🦎","💎","🦂","mars",0],["snowy-nine-lives-grid","Snowy Nine Lives Grid",3,1,1,"🐧","🐟","⛄","snow",0],["bubbling-small-sudoku","Bubbling Small Sudoku",4,1,2,"🐹","🧪","☣️","lab",0],["firefly-order","Firefly Order",0,1,6,"🦝","🍇","🦉","forest",115],["ember-logic-grid","Ember Logic Grid",1,1,0,"🦖","🥚","🌋","lava",0],["golden-digits","Golden Digits",2,1,1,"🦁","🥇","🐝","dawn",0],["abyss-thinking-square","Abyss Thinking Square",3,1,2,"🐙","💎","🦈","deep",0],["synth-number-square","Synth Number Square",4,1,5,"🕶️","🎵","🔇","neon",190],["galactic-digits","Galactic Digits",0,2,0,"👽","🌙","🪨","space",0],["cactus-thinking-square","Cactus Thinking Square",1,2,1,"🦎","🌺","🐍","desert",0],["marble-number-square","Marble Number Square",2,2,2,"🤡","🔵","🪨","toy",0],["mossy-row-and-column","Mossy Row and Column",3,2,5,"🦔","🍄","🦡","forest",225],["icicle-number-garden","Icicle Number Garden",4,2,6,"🐧","💠","🪨","ice",135],["turret-sudoku","Turret Sudoku",0,2,1,"🐲","🪙","🏹","castle",0],["lagoon-nine-lives-grid","Lagoon Nine Lives Grid",1,2,2,"🐬","🐟","🪼","sea",0],["metro-small-sudoku","Metro Small Sudoku",2,2,5,"🐭","🧀","🐈","city",225],["nebula-order","Nebula Order",3,2,6,"🚀","🪐","☄️","space",135],["surfing-logic-grid","Surfing Logic Grid",4,2,0,"🏄","🍍","🦈","beach",0],["jellybean-small-sudoku","Jellybean Small Sudoku",0,2,2,"🐹","🍫","🍋","candy",0],["daisy-order","Daisy Order",1,2,5,"🐝","🌼","🕷️","meadow",225],["avalanche-logic-grid","Avalanche Logic Grid",2,2,6,"🦣","🌿","🏔️","snow",135],["drawbridge-digits","Drawbridge Digits",3,2,0,"🐴","🛡️","🐉","castle",0],["amber-thinking-square","Amber Thinking Square",4,2,1,"🐿️","🌰","🦝","autumn",0],["furnace-number-square","Furnace Number Square",0,2,5,"🐉","💰","🛡️","lava",225],["midnight-row-and-column","Midnight Row and Column",1,2,6,"🐈‍⬛","🐟","🐕","night",135],["kelp-number-garden","Kelp Number Garden",2,2,0,"🦀","🐚","🐡","deep",0],["sugar-sudoku","Sugar Sudoku",3,2,1,"🦄","🍬","🧅","candy",0],["red-dust-nine-lives-grid","Red Dust Nine Lives Grid",4,2,2,"👽","🥔","☄️","mars",0],["sandstorm-number-garden","Sandstorm Number Garden",0,2,6,"🐎","💧","🪨","desert",135],["gadget-sudoku","Gadget Sudoku",1,2,0,"🤖","⚙️","🧲","lab",0],["pinewood-nine-lives-grid","Pinewood Nine Lives Grid",2,2,1,"🐻","🍯","🐝","forest",0],["magma-small-sudoku","Magma Small Sudoku",3,2,2,"🐲","🍗","🧊","lava",0],["sunrise-order","Sunrise Order",4,2,5,"🦩","🦐","🐆","dawn",225],["seahorse-logic-grid","Seahorse Logic Grid",0,3,0,"🐡","🌟","🦞","sea",0],["laser-digits","Laser Digits",1,3,1,"🦾","🔋","💣","neon",0],["cosmic-thinking-square","Cosmic Thinking Square",2,3,2,"🤖","💠","💥","space",0],["dune-number-square","Dune Number Square",3,3,5,"🐪","🌴","🦂","desert",265],["cardboard-row-and-column","Cardboard Row and Column",4,3,6,"🐥","🎁","✂️","toy",160],["windmill-thinking-square","Windmill Thinking Square",0,3,1,"🐑","🌾","🐺","meadow",0],["frosty-number-square","Frosty Number Square",1,3,2,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-row-and-column","Torchlit Row and Column",2,3,5,"🧛","🍷","🧄","castle",265],["coral-number-garden","Coral Number Garden",3,3,6,"🐠","🦐","🦈","sea",160],["skyline-sudoku","Skyline Sudoku",4,3,0,"🦸","🌟","⚡","city",0],["sleepy-nine-lives-grid","Sleepy Nine Lives Grid",0,3,2,"🐨","🌿","🔔","night",0],["palm-small-sudoku","Palm Small Sudoku",1,3,5,"🦜","🥥","🦂","beach",265],["syrup-order","Syrup Order",2,3,6,"🐝","🧁","🧂","candy",160],["clover-logic-grid","Clover Logic Grid",3,3,0,"🐰","🥕","🦊","meadow",0],["alpine-digits","Alpine Digits",4,3,1,"🐐","🧀","🪨","snow",0],["robot-order","Robot Order",0,3,5,"🦿","🔧","💧","lab",265],["harvest-logic-grid","Harvest Logic Grid",1,3,6,"🐴","🎃","🐦‍⬛","autumn",160],["ashen-digits","Ashen Digits",2,3,0,"😈","🌶️","🪨","lava",0],["moonlit-thinking-square","Moonlit Thinking Square",3,3,1,"🦉","🐭","🦇","night",0],["sunken-number-square","Sunken Number Square",4,3,2,"🤿","🏺","🪼","deep",0],["midtown-row-and-column","Midtown Row and Column",0,3,6,"🛵","🍣","🚧","neon",160],["crater-number-garden","Crater Number Garden",1,3,0,"🧑‍🚀","🧊","🪨","mars",0],["mirage-sudoku","Mirage Sudoku",2,3,1,"🧞","🏺","🌪️","desert",0],["static-nine-lives-grid","Static Nine Lives Grid",3,3,2,"🧑‍🔬","💡","⚡","lab",0],["fern-small-sudoku","Fern Small Sudoku",4,3,5,"🦌","🍃","🐺","forest",265]];window.KIND="sudo"</script>
+<script src="../core.js"></script>
+<script src="../g2.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

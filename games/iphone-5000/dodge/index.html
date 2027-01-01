@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dodging: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 dodging games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/dodge/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Dodging: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 dodging games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/dodge/">
+<meta property="og:image" content="https://ringovinc.com/games/arcade/img/ghost-magnet.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Dodging</h1>
+    <p>Move with your finger, the mouse or the arrow keys. Pick up the prizes, touch nothing else. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../grab/">Next: Catching</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#rooftop-dodge"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Dodge</b><span>Classic. They fall from above.</span></a>
+<a class="g" href="#lantern-evasion"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Evasion</b><span>Lamp. They come from all sides.</span></a>
+<a class="g" href="#submarine-danger-zone"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Danger Zone</b><span>Two in a row. They follow you, slowly.</span></a>
+<a class="g" href="#toffee-safe-spot"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Safe Spot</b><span>Fast. A cannon in the middle fires rings.</span></a>
+<a class="g" href="#canyon-sidestep"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Sidestep</b><span>One heart. The safe circle gets smaller. Stay inside.</span></a>
+<a class="g" href="#snowy-slip-away"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Slip Away</b><span>Lamp. They fall from above.</span></a>
+<a class="g" href="#bubbling-untouched"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Untouched</b><span>Two in a row. They come from all sides.</span></a>
+<a class="g" href="#firefly-close-call"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Close Call</b><span>Fast. They follow you, slowly.</span></a>
+<a class="g" href="#ember-near-miss"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Near Miss</b><span>One heart. A cannon in the middle fires rings.</span></a>
+<a class="g" href="#golden-narrow-gap"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Narrow Gap</b><span>Classic. The safe circle gets smaller. Stay inside.</span></a>
+<a class="g" href="#abyss-close-call"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Close Call</b><span>Two in a row. They fall from above.</span></a>
+<a class="g" href="#synth-near-miss"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Near Miss</b><span>Fast. They come from all sides.</span></a>
+<a class="g" href="#galactic-narrow-gap"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Narrow Gap</b><span>One heart. They follow you, slowly.</span></a>
+<a class="g" href="#cactus-dodge"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Dodge</b><span>Classic. A cannon in the middle fires rings.</span></a>
+<a class="g" href="#marble-evasion"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Evasion</b><span>Lamp. The safe circle gets smaller. Stay inside.</span></a>
+<a class="g" href="#mossy-danger-zone"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Danger Zone</b><span>Fast. They fall from above.</span></a>
+<a class="g" href="#icicle-safe-spot"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Safe Spot</b><span>One heart. They come from all sides.</span></a>
+<a class="g" href="#turret-sidestep"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Sidestep</b><span>Classic. They follow you, slowly.</span></a>
+<a class="g" href="#lagoon-slip-away"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Slip Away</b><span>Lamp. A cannon in the middle fires rings.</span></a>
+<a class="g" href="#metro-untouched"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Untouched</b><span>Two in a row. The safe circle gets smaller. Stay inside.</span></a>
+<a class="g" href="#nebula-sidestep"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Sidestep</b><span>One heart. They fall from above.</span></a>
+<a class="g" href="#surfing-slip-away"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Slip Away</b><span>Classic. They come from all sides.</span></a>
+<a class="g" href="#jellybean-untouched"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Untouched</b><span>Lamp. They follow you, slowly.</span></a>
+<a class="g" href="#daisy-close-call"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Close Call</b><span>Two in a row. A cannon in the middle fires rings.</span></a>
+<a class="g" href="#avalanche-near-miss"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Near Miss</b><span>Fast. The safe circle gets smaller. Stay inside.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#drawbridge-narrow-gap"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Narrow Gap</b><span>Classic. They fall from above.</span></a>
+<a class="g" href="#amber-dodge"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Dodge</b><span>Lamp. They come from all sides.</span></a>
+<a class="g" href="#furnace-evasion"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Evasion</b><span>Two in a row. They follow you, slowly.</span></a>
+<a class="g" href="#midnight-danger-zone"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Danger Zone</b><span>Fast. A cannon in the middle fires rings.</span></a>
+<a class="g" href="#kelp-safe-spot"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Safe Spot</b><span>One heart. The safe circle gets smaller. Stay inside.</span></a>
+<a class="g" href="#sugar-evasion"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Evasion</b><span>Lamp. They fall from above.</span></a>
+<a class="g" href="#red-dust-danger-zone"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Danger Zone</b><span>Two in a row. They come from all sides.</span></a>
+<a class="g" href="#sandstorm-safe-spot"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Safe Spot</b><span>Fast. They follow you, slowly.</span></a>
+<a class="g" href="#gadget-sidestep"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Sidestep</b><span>One heart. A cannon in the middle fires rings.</span></a>
+<a class="g" href="#pinewood-slip-away"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Slip Away</b><span>Classic. The safe circle gets smaller. Stay inside.</span></a>
+<a class="g" href="#magma-untouched"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Untouched</b><span>Two in a row. They fall from above.</span></a>
+<a class="g" href="#sunrise-close-call"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Close Call</b><span>Fast. They come from all sides.</span></a>
+<a class="g" href="#seahorse-near-miss"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Near Miss</b><span>One heart. They follow you, slowly.</span></a>
+<a class="g" href="#laser-narrow-gap"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Narrow Gap</b><span>Classic. A cannon in the middle fires rings.</span></a>
+<a class="g" href="#cosmic-dodge"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Dodge</b><span>Lamp. The safe circle gets smaller. Stay inside.</span></a>
+<a class="g" href="#dune-near-miss"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Near Miss</b><span>Fast. They fall from above.</span></a>
+<a class="g" href="#cardboard-narrow-gap"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Narrow Gap</b><span>One heart. They come from all sides.</span></a>
+<a class="g" href="#windmill-dodge"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Dodge</b><span>Classic. They follow you, slowly.</span></a>
+<a class="g" href="#frosty-evasion"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Evasion</b><span>Lamp. A cannon in the middle fires rings.</span></a>
+<a class="g" href="#torchlit-danger-zone"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Danger Zone</b><span>Two in a row. The safe circle gets smaller. Stay inside.</span></a>
+<a class="g" href="#coral-safe-spot"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Safe Spot</b><span>One heart. They fall from above.</span></a>
+<a class="g" href="#skyline-sidestep"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Sidestep</b><span>Classic. They come from all sides.</span></a>
+<a class="g" href="#sleepy-slip-away"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Slip Away</b><span>Lamp. They follow you, slowly.</span></a>
+<a class="g" href="#palm-untouched"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Untouched</b><span>Two in a row. A cannon in the middle fires rings.</span></a>
+<a class="g" href="#syrup-close-call"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Close Call</b><span>Fast. The safe circle gets smaller. Stay inside.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#clover-slip-away"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Slip Away</b><span>Classic. They fall from above.</span></a>
+<a class="g" href="#alpine-untouched"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Untouched</b><span>Lamp. They come from all sides.</span></a>
+<a class="g" href="#robot-close-call"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Close Call</b><span>Two in a row. They follow you, slowly.</span></a>
+<a class="g" href="#harvest-near-miss"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Near Miss</b><span>Fast. A cannon in the middle fires rings.</span></a>
+<a class="g" href="#ashen-narrow-gap"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Narrow Gap</b><span>One heart. The safe circle gets smaller. Stay inside.</span></a>
+<a class="g" href="#moonlit-dodge"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Dodge</b><span>Lamp. They fall from above.</span></a>
+<a class="g" href="#sunken-evasion"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Evasion</b><span>Two in a row. They come from all sides.</span></a>
+<a class="g" href="#midtown-danger-zone"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Danger Zone</b><span>Fast. They follow you, slowly.</span></a>
+<a class="g" href="#crater-safe-spot"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Safe Spot</b><span>One heart. A cannon in the middle fires rings.</span></a>
+<a class="g" href="#mirage-sidestep"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Sidestep</b><span>Classic. The safe circle gets smaller. Stay inside.</span></a>
+<a class="g" href="#static-danger-zone"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Danger Zone</b><span>Two in a row. They fall from above.</span></a>
+<a class="g" href="#fern-safe-spot"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Safe Spot</b><span>Fast. They come from all sides.</span></a>
+<a class="g" href="#crystal-sidestep"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Sidestep</b><span>One heart. They follow you, slowly.</span></a>
+<a class="g" href="#misty-slip-away"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Slip Away</b><span>Classic. A cannon in the middle fires rings.</span></a>
+<a class="g" href="#tidal-untouched"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Untouched</b><span>Lamp. The safe circle gets smaller. Stay inside.</span></a>
+<a class="g" href="#neon-close-call"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Close Call</b><span>Fast. They fall from above.</span></a>
+<a class="g" href="#orbital-near-miss"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Near Miss</b><span>One heart. They come from all sides.</span></a>
+<a class="g" href="#umbrella-narrow-gap"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Narrow Gap</b><span>Classic. They follow you, slowly.</span></a>
+<a class="g" href="#wind-up-dodge"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Dodge</b><span>Lamp. A cannon in the middle fires rings.</span></a>
+<a class="g" href="#picnic-evasion"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Evasion</b><span>Two in a row. The safe circle gets smaller. Stay inside.</span></a>
+<a class="g" href="#glacier-narrow-gap"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Narrow Gap</b><span>One heart. They fall from above.</span></a>
+<a class="g" href="#banner-dodge"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Dodge</b><span>Classic. They come from all sides.</span></a>
+<a class="g" href="#foggy-evasion"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Evasion</b><span>Lamp. They follow you, slowly.</span></a>
+<a class="g" href="#downtown-danger-zone"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Danger Zone</b><span>Two in a row. A cannon in the middle fires rings.</span></a>
+<a class="g" href="#starry-safe-spot"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Safe Spot</b><span>Fast. The safe circle gets smaller. Stay inside.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#sandy-sidestep"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Sidestep</b><span>Classic. They fall from above.</span></a>
+<a class="g" href="#marshmallow-slip-away"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Slip Away</b><span>Lamp. They come from all sides.</span></a>
+<a class="g" href="#rover-untouched"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Untouched</b><span>Two in a row. They follow you, slowly.</span></a>
+<a class="g" href="#blizzard-close-call"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Close Call</b><span>Fast. A cannon in the middle fires rings.</span></a>
+<a class="g" href="#quantum-near-miss"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Near Miss</b><span>One heart. The safe circle gets smaller. Stay inside.</span></a>
+<a class="g" href="#maple-untouched"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Untouched</b><span>Lamp. They fall from above.</span></a>
+<a class="g" href="#volcano-close-call"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Close Call</b><span>Two in a row. They come from all sides.</span></a>
+<a class="g" href="#dewdrop-near-miss"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Near Miss</b><span>Fast. They follow you, slowly.</span></a>
+<a class="g" href="#trench-narrow-gap"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Narrow Gap</b><span>One heart. A cannon in the middle fires rings.</span></a>
+<a class="g" href="#electric-dodge"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Dodge</b><span>Classic. The safe circle gets smaller. Stay inside.</span></a>
+<a class="g" href="#rusty-evasion"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Evasion</b><span>Two in a row. They fall from above.</span></a>
+<a class="g" href="#oasis-danger-zone"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Danger Zone</b><span>Fast. They come from all sides.</span></a>
+<a class="g" href="#button-safe-spot"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Safe Spot</b><span>One heart. They follow you, slowly.</span></a>
+<a class="g" href="#acorn-sidestep"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Sidestep</b><span>Classic. A cannon in the middle fires rings.</span></a>
+<a class="g" href="#polar-slip-away"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Slip Away</b><span>Lamp. The safe circle gets smaller. Stay inside.</span></a>
+<a class="g" href="#early-safe-spot"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Safe Spot</b><span>Fast. They fall from above.</span></a>
+<a class="g" href="#anchor-sidestep"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Sidestep</b><span>One heart. They come from all sides.</span></a>
+<a class="g" href="#backstreet-slip-away"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Slip Away</b><span>Classic. They follow you, slowly.</span></a>
+<a class="g" href="#comet-untouched"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Untouched</b><span>Lamp. A cannon in the middle fires rings.</span></a>
+<a class="g" href="#seaside-close-call"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Close Call</b><span>Two in a row. The safe circle gets smaller. Stay inside.</span></a>
+<a class="g" href="#wooden-near-miss"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Near Miss</b><span>One heart. They fall from above.</span></a>
+<a class="g" href="#sunny-narrow-gap"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Narrow Gap</b><span>Classic. They come from all sides.</span></a>
+<a class="g" href="#sledge-dodge"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Dodge</b><span>Lamp. They follow you, slowly.</span></a>
+<a class="g" href="#dungeon-evasion"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Evasion</b><span>Two in a row. A cannon in the middle fires rings.</span></a>
+<a class="g" href="#cider-danger-zone"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Danger Zone</b><span>Fast. The safe circle gets smaller. Stay inside.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../grab/">Next: Catching</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Dodging</a>
+<div id="game"></div>
+<script>window.GAMES=[["rooftop-dodge","Rooftop Dodge",0,0,0,"🐱","🐟","🐕","city",0],["lantern-evasion","Lantern Evasion",1,0,1,"🧙","🕯️","👻","night",0],["submarine-danger-zone","Submarine Danger Zone",2,0,2,"🐋","💡","💣","deep",0],["toffee-safe-spot","Toffee Safe Spot",3,0,3,"🐻","🍭","🥦","candy",0],["canyon-sidestep","Canyon Sidestep",4,0,4,"🦎","💎","🦂","mars",0],["snowy-slip-away","Snowy Slip Away",0,0,1,"🐧","🐟","⛄","snow",0],["bubbling-untouched","Bubbling Untouched",1,0,2,"🐹","🧪","☣️","lab",0],["firefly-close-call","Firefly Close Call",2,0,3,"🦝","🍇","🦉","forest",0],["ember-near-miss","Ember Near Miss",3,0,4,"🦖","🥚","🌋","lava",0],["golden-narrow-gap","Golden Narrow Gap",4,0,0,"🦁","🥇","🐝","dawn",0],["abyss-close-call","Abyss Close Call",0,0,2,"🐙","💎","🦈","deep",0],["synth-near-miss","Synth Near Miss",1,0,3,"🕶️","🎵","🔇","neon",0],["galactic-narrow-gap","Galactic Narrow Gap",2,0,4,"👽","🌙","🪨","space",0],["cactus-dodge","Cactus Dodge",3,0,0,"🦎","🌺","🐍","desert",0],["marble-evasion","Marble Evasion",4,0,1,"🤡","🔵","🪨","toy",0],["mossy-danger-zone","Mossy Danger Zone",0,0,3,"🦔","🍄","🦡","forest",0],["icicle-safe-spot","Icicle Safe Spot",1,0,4,"🐧","💠","🪨","ice",0],["turret-sidestep","Turret Sidestep",2,0,0,"🐲","🪙","🏹","castle",0],["lagoon-slip-away","Lagoon Slip Away",3,0,1,"🐬","🐟","🪼","sea",0],["metro-untouched","Metro Untouched",4,0,2,"🐭","🧀","🐈","city",0],["nebula-sidestep","Nebula Sidestep",0,0,4,"🚀","🪐","☄️","space",0],["surfing-slip-away","Surfing Slip Away",1,0,0,"🏄","🍍","🦈","beach",0],["jellybean-untouched","Jellybean Untouched",2,0,1,"🐹","🍫","🍋","candy",0],["daisy-close-call","Daisy Close Call",3,0,2,"🐝","🌼","🕷️","meadow",0],["avalanche-near-miss","Avalanche Near Miss",4,0,3,"🦣","🌿","🏔️","snow",0],["drawbridge-narrow-gap","Drawbridge Narrow Gap",0,1,0,"🐴","🛡️","🐉","castle",0],["amber-dodge","Amber Dodge",1,1,1,"🐿️","🌰","🦝","autumn",0],["furnace-evasion","Furnace Evasion",2,1,2,"🐉","💰","🛡️","lava",0],["midnight-danger-zone","Midnight Danger Zone",3,1,3,"🐈‍⬛","🐟","🐕","night",0],["kelp-safe-spot","Kelp Safe Spot",4,1,4,"🦀","🐚","🐡","deep",0],["sugar-evasion","Sugar Evasion",0,1,1,"🦄","🍬","🧅","candy",0],["red-dust-danger-zone","Red Dust Danger Zone",1,1,2,"👽","🥔","☄️","mars",0],["sandstorm-safe-spot","Sandstorm Safe Spot",2,1,3,"🐎","💧","🪨","desert",0],["gadget-sidestep","Gadget Sidestep",3,1,4,"🤖","⚙️","🧲","lab",0],["pinewood-slip-away","Pinewood Slip Away",4,1,0,"🐻","🍯","🐝","forest",0],["magma-untouched","Magma Untouched",0,1,2,"🐲","🍗","🧊","lava",0],["sunrise-close-call","Sunrise Close Call",1,1,3,"🦩","🦐","🐆","dawn",0],["seahorse-near-miss","Seahorse Near Miss",2,1,4,"🐡","🌟","🦞","sea",0],["laser-narrow-gap","Laser Narrow Gap",3,1,0,"🦾","🔋","💣","neon",0],["cosmic-dodge","Cosmic Dodge",4,1,1,"🤖","💠","💥","space",0],["dune-near-miss","Dune Near Miss",0,1,3,"🐪","🌴","🦂","desert",0],["cardboard-narrow-gap","Cardboard Narrow Gap",1,1,4,"🐥","🎁","✂️","toy",0],["windmill-dodge","Windmill Dodge",2,1,0,"🐑","🌾","🐺","meadow",0],["frosty-evasion","Frosty Evasion",3,1,1,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-danger-zone","Torchlit Danger Zone",4,1,2,"🧛","🍷","🧄","castle",0],["coral-safe-spot","Coral Safe Spot",0,1,4,"🐠","🦐","🦈","sea",0],["skyline-sidestep","Skyline Sidestep",1,1,0,"🦸","🌟","⚡","city",0],["sleepy-slip-away","Sleepy Slip Away",2,1,1,"🐨","🌿","🔔","night",0],["palm-untouched","Palm Untouched",3,1,2,"🦜","🥥","🦂","beach",0],["syrup-close-call","Syrup Close Call",4,1,3,"🐝","🧁","🧂","candy",0],["clover-slip-away","Clover Slip Away",0,2,0,"🐰","🥕","🦊","meadow",0],["alpine-untouched","Alpine Untouched",1,2,1,"🐐","🧀","🪨","snow",0],["robot-close-call","Robot Close Call",2,2,2,"🦿","🔧","💧","lab",0],["harvest-near-miss","Harvest Near Miss",3,2,3,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-narrow-gap","Ashen Narrow Gap",4,2,4,"😈","🌶️","🪨","lava",0],["moonlit-dodge","Moonlit Dodge",0,2,1,"🦉","🐭","🦇","night",0],["sunken-evasion","Sunken Evasion",1,2,2,"🤿","🏺","🪼","deep",0],["midtown-danger-zone","Midtown Danger Zone",2,2,3,"🛵","🍣","🚧","neon",0],["crater-safe-spot","Crater Safe Spot",3,2,4,"🧑‍🚀","🧊","🪨","mars",0],["mirage-sidestep","Mirage Sidestep",4,2,0,"🧞","🏺","🌪️","desert",0],["static-danger-zone","Static Danger Zone",0,2,2,"🧑‍🔬","💡","⚡","lab",0],["fern-safe-spot","Fern Safe Spot",1,2,3,"🦌","🍃","🐺","forest",0],["crystal-sidestep","Crystal Sidestep",2,2,4,"🧚","💎","❄️","ice",0],["misty-slip-away","Misty Slip Away",3,2,0,"🦢","🌸","🐊","dawn",0],["tidal-untouched","Tidal Untouched",4,2,1,"🐳","🫧","⚓","sea",0],["neon-close-call","Neon Close Call",0,2,3,"🤖","💾","⚡","neon",0],["orbital-near-miss","Orbital Near Miss",1,2,4,"👾","🔋","🌑","space",0],["umbrella-narrow-gap","Umbrella Narrow Gap",2,2,0,"🐧","🍦","🌵","beach",0],["wind-up-dodge","Wind-Up Dodge",3,2,1,"🐵","🔑","🔨","toy",0],["picnic-evasion","Picnic Evasion",4,2,2,"🐻","🍓","🐜","meadow",0],["glacier-narrow-gap","Glacier Narrow Gap",0,2,4,"🦭","🐟","🧊","ice",0],["banner-dodge","Banner Dodge",1,2,0,"👸","👑","🗡️","castle",0],["foggy-evasion","Foggy Evasion",2,2,1,"🦡","🍐","🕸️","autumn",0],["downtown-danger-zone","Downtown Danger Zone",3,2,2,"🚕","💼","🚧","city",0],["starry-safe-spot","Starry Safe Spot",4,2,3,"🧑‍🚀","⭐","☄️","night",0],["sandy-sidestep","Sandy Sidestep",0,3,0,"🦀","🐚","🐦","beach",0],["marshmallow-slip-away","Marshmallow Slip Away",1,3,1,"🐰","🍩","🌶️","candy",0],["rover-untouched","Rover Untouched",2,3,2,"🚙","📡","🕳️","mars",0],["blizzard-close-call","Blizzard Close Call",3,3,3,"🐺","🍖","🌲","snow",0],["quantum-near-miss","Quantum Near Miss",4,3,4,"🐱","🔬","📦","lab",0],["maple-untouched","Maple Untouched",0,3,1,"🦊","🍁","🌵","autumn",0],["volcano-close-call","Volcano Close Call",1,3,2,"🦎","🔥","💧","lava",0],["dewdrop-near-miss","Dewdrop Near Miss",2,3,3,"🐞","🌷","🐸","dawn",0],["trench-narrow-gap","Trench Narrow Gap",3,3,4,"🦑","🔮","🪨","deep",0],["electric-dodge","Electric Dodge",4,3,0,"🐼","🍜","🔌","neon",0],["rusty-evasion","Rusty Evasion",0,3,2,"🤖","🔩","🌋","mars",0],["oasis-danger-zone","Oasis Danger Zone",1,3,3,"🦁","🍈","🌵","desert",0],["button-safe-spot","Button Safe Spot",2,3,4,"🐘","🧩","🪡","toy",0],["acorn-sidestep","Acorn Sidestep",3,3,0,"🐿️","🌰","🦅","forest",0],["polar-slip-away","Polar Slip Away",4,3,1,"🦌","🫐","🐺","ice",0],["early-safe-spot","Early Safe Spot",0,3,3,"🐓","🌽","🦊","dawn",0],["anchor-sidestep","Anchor Sidestep",1,3,4,"🧜","🐚","🦑","sea",0],["backstreet-slip-away","Backstreet Slip Away",2,3,0,"🦝","🍕","👮","city",0],["comet-untouched","Comet Untouched",3,3,1,"🛸","🌟","🛰️","space",0],["seaside-close-call","Seaside Close Call",4,3,2,"🐢","🍉","🪨","beach",0],["wooden-near-miss","Wooden Near Miss",0,3,4,"🧸","🎈","📌","toy",0],["sunny-narrow-gap","Sunny Narrow Gap",1,3,0,"🐮","🌻","🐍","meadow",0],["sledge-dodge","Sledge Dodge",2,3,1,"🐕","🦴","🌲","snow",0],["dungeon-evasion","Dungeon Evasion",3,3,2,"🧝","🗝️","🕷️","castle",0],["cider-danger-zone","Cider Danger Zone",4,3,3,"🐗","🍎","🐛","autumn",0]];window.KIND="dodge"</script>
+<script src="../core.js"></script>
+<script src="../action.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

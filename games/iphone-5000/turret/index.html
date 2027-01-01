@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Defend the middle: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 defend the middle games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/turret/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Defend the middle: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 defend the middle games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/turret/">
+<meta property="og:image" content="https://ringovinc.com/games/arcade/img/turtle-fortress.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Defend the middle</h1>
+    <p>Aim with your finger, the mouse or the left and right arrow keys. You fire by yourself. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../pong/">Next: Table tennis</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#seaside-outpost"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Outpost</b><span>Classic. They come from all sides.</span></a>
+<a class="g" href="#wooden-encircled"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Encircled</b><span>Lamp. Small and fast.</span></a>
+<a class="g" href="#sunny-stronghold"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Stronghold</b><span>Two in a row. They have armour: two hits each.</span></a>
+<a class="g" href="#sledge-lookout"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Lookout</b><span>Fast. They circle in closer and closer.</span></a>
+<a class="g" href="#dungeon-bastion"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Bastion</b><span>One heart. Do not shoot friends: each one takes two points away.</span></a>
+<a class="g" href="#cider-siege"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Siege</b><span>Lamp. They come from all sides.</span></a>
+<a class="g" href="#rooftop-perimeter"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Perimeter</b><span>Two in a row. Small and fast.</span></a>
+<a class="g" href="#lantern-last-stand"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Last Stand</b><span>Fast. They have armour: two hits each.</span></a>
+<a class="g" href="#submarine-watchtower"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Watchtower</b><span>One heart. They circle in closer and closer.</span></a>
+<a class="g" href="#toffee-core-guard"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Core Guard</b><span>Classic. Do not shoot friends: each one takes two points away.</span></a>
+<a class="g" href="#canyon-last-stand"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Last Stand</b><span>Two in a row. They come from all sides.</span></a>
+<a class="g" href="#snowy-watchtower"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Watchtower</b><span>Fast. Small and fast.</span></a>
+<a class="g" href="#bubbling-core-guard"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Core Guard</b><span>One heart. They have armour: two hits each.</span></a>
+<a class="g" href="#firefly-outpost"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Outpost</b><span>Classic. They circle in closer and closer.</span></a>
+<a class="g" href="#ember-encircled"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Encircled</b><span>Lamp. Do not shoot friends: each one takes two points away.</span></a>
+<a class="g" href="#golden-stronghold"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Stronghold</b><span>Fast. They come from all sides.</span></a>
+<a class="g" href="#abyss-lookout"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Lookout</b><span>One heart. Small and fast.</span></a>
+<a class="g" href="#synth-bastion"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Bastion</b><span>Classic. They have armour: two hits each.</span></a>
+<a class="g" href="#galactic-siege"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Siege</b><span>Lamp. They circle in closer and closer.</span></a>
+<a class="g" href="#cactus-perimeter"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Perimeter</b><span>Two in a row. Do not shoot friends: each one takes two points away.</span></a>
+<a class="g" href="#marble-bastion"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Bastion</b><span>One heart. They come from all sides.</span></a>
+<a class="g" href="#mossy-siege"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Siege</b><span>Classic. Small and fast.</span></a>
+<a class="g" href="#icicle-perimeter"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Perimeter</b><span>Lamp. They have armour: two hits each.</span></a>
+<a class="g" href="#turret-last-stand"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Last Stand</b><span>Two in a row. They circle in closer and closer.</span></a>
+<a class="g" href="#lagoon-watchtower"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Watchtower</b><span>Fast. Do not shoot friends: each one takes two points away.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#metro-core-guard"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Core Guard</b><span>Classic. They come from all sides.</span></a>
+<a class="g" href="#nebula-outpost"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Outpost</b><span>Lamp. Small and fast.</span></a>
+<a class="g" href="#surfing-encircled"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Encircled</b><span>Two in a row. They have armour: two hits each.</span></a>
+<a class="g" href="#jellybean-stronghold"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Stronghold</b><span>Fast. They circle in closer and closer.</span></a>
+<a class="g" href="#daisy-lookout"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Lookout</b><span>One heart. Do not shoot friends: each one takes two points away.</span></a>
+<a class="g" href="#avalanche-encircled"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Encircled</b><span>Lamp. They come from all sides.</span></a>
+<a class="g" href="#drawbridge-stronghold"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Stronghold</b><span>Two in a row. Small and fast.</span></a>
+<a class="g" href="#amber-lookout"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Lookout</b><span>Fast. They have armour: two hits each.</span></a>
+<a class="g" href="#furnace-bastion"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Bastion</b><span>One heart. They circle in closer and closer.</span></a>
+<a class="g" href="#midnight-siege"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Siege</b><span>Classic. Do not shoot friends: each one takes two points away.</span></a>
+<a class="g" href="#kelp-perimeter"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Perimeter</b><span>Two in a row. They come from all sides.</span></a>
+<a class="g" href="#sugar-last-stand"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Last Stand</b><span>Fast. Small and fast.</span></a>
+<a class="g" href="#red-dust-watchtower"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Watchtower</b><span>One heart. They have armour: two hits each.</span></a>
+<a class="g" href="#sandstorm-core-guard"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Core Guard</b><span>Classic. They circle in closer and closer.</span></a>
+<a class="g" href="#gadget-outpost"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Outpost</b><span>Lamp. Do not shoot friends: each one takes two points away.</span></a>
+<a class="g" href="#pinewood-watchtower"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Watchtower</b><span>Fast. They come from all sides.</span></a>
+<a class="g" href="#magma-core-guard"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Core Guard</b><span>One heart. Small and fast.</span></a>
+<a class="g" href="#sunrise-outpost"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Outpost</b><span>Classic. They have armour: two hits each.</span></a>
+<a class="g" href="#seahorse-encircled"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Encircled</b><span>Lamp. They circle in closer and closer.</span></a>
+<a class="g" href="#laser-stronghold"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Stronghold</b><span>Two in a row. Do not shoot friends: each one takes two points away.</span></a>
+<a class="g" href="#cosmic-lookout"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Lookout</b><span>One heart. They come from all sides.</span></a>
+<a class="g" href="#dune-bastion"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Bastion</b><span>Classic. Small and fast.</span></a>
+<a class="g" href="#cardboard-siege"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Siege</b><span>Lamp. They have armour: two hits each.</span></a>
+<a class="g" href="#windmill-perimeter"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Perimeter</b><span>Two in a row. They circle in closer and closer.</span></a>
+<a class="g" href="#frosty-last-stand"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Last Stand</b><span>Fast. Do not shoot friends: each one takes two points away.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#torchlit-siege"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Siege</b><span>Classic. They come from all sides.</span></a>
+<a class="g" href="#coral-perimeter"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Perimeter</b><span>Lamp. Small and fast.</span></a>
+<a class="g" href="#skyline-last-stand"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Last Stand</b><span>Two in a row. They have armour: two hits each.</span></a>
+<a class="g" href="#sleepy-watchtower"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Watchtower</b><span>Fast. They circle in closer and closer.</span></a>
+<a class="g" href="#palm-core-guard"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Core Guard</b><span>One heart. Do not shoot friends: each one takes two points away.</span></a>
+<a class="g" href="#syrup-outpost"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Outpost</b><span>Lamp. They come from all sides.</span></a>
+<a class="g" href="#clover-encircled"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Encircled</b><span>Two in a row. Small and fast.</span></a>
+<a class="g" href="#alpine-stronghold"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Stronghold</b><span>Fast. They have armour: two hits each.</span></a>
+<a class="g" href="#robot-lookout"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Lookout</b><span>One heart. They circle in closer and closer.</span></a>
+<a class="g" href="#harvest-bastion"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Bastion</b><span>Classic. Do not shoot friends: each one takes two points away.</span></a>
+<a class="g" href="#ashen-stronghold"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Stronghold</b><span>Two in a row. They come from all sides.</span></a>
+<a class="g" href="#moonlit-lookout"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Lookout</b><span>Fast. Small and fast.</span></a>
+<a class="g" href="#sunken-bastion"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Bastion</b><span>One heart. They have armour: two hits each.</span></a>
+<a class="g" href="#midtown-siege"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Siege</b><span>Classic. They circle in closer and closer.</span></a>
+<a class="g" href="#crater-perimeter"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Perimeter</b><span>Lamp. Do not shoot friends: each one takes two points away.</span></a>
+<a class="g" href="#mirage-last-stand"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Last Stand</b><span>Fast. They come from all sides.</span></a>
+<a class="g" href="#static-watchtower"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Watchtower</b><span>One heart. Small and fast.</span></a>
+<a class="g" href="#fern-core-guard"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Core Guard</b><span>Classic. They have armour: two hits each.</span></a>
+<a class="g" href="#crystal-outpost"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Outpost</b><span>Lamp. They circle in closer and closer.</span></a>
+<a class="g" href="#misty-encircled"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Encircled</b><span>Two in a row. Do not shoot friends: each one takes two points away.</span></a>
+<a class="g" href="#tidal-core-guard"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Core Guard</b><span>One heart. They come from all sides.</span></a>
+<a class="g" href="#neon-outpost"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Outpost</b><span>Classic. Small and fast.</span></a>
+<a class="g" href="#orbital-encircled"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Encircled</b><span>Lamp. They have armour: two hits each.</span></a>
+<a class="g" href="#umbrella-stronghold"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Stronghold</b><span>Two in a row. They circle in closer and closer.</span></a>
+<a class="g" href="#wind-up-lookout"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Lookout</b><span>Fast. Do not shoot friends: each one takes two points away.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#picnic-bastion"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Bastion</b><span>Classic. They come from all sides.</span></a>
+<a class="g" href="#glacier-siege"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Siege</b><span>Lamp. Small and fast.</span></a>
+<a class="g" href="#banner-perimeter"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Perimeter</b><span>Two in a row. They have armour: two hits each.</span></a>
+<a class="g" href="#foggy-last-stand"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Last Stand</b><span>Fast. They circle in closer and closer.</span></a>
+<a class="g" href="#downtown-watchtower"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Watchtower</b><span>One heart. Do not shoot friends: each one takes two points away.</span></a>
+<a class="g" href="#starry-perimeter"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Perimeter</b><span>Lamp. They come from all sides.</span></a>
+<a class="g" href="#sandy-last-stand"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Last Stand</b><span>Two in a row. Small and fast.</span></a>
+<a class="g" href="#marshmallow-watchtower"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Watchtower</b><span>Fast. They have armour: two hits each.</span></a>
+<a class="g" href="#rover-core-guard"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Core Guard</b><span>One heart. They circle in closer and closer.</span></a>
+<a class="g" href="#blizzard-outpost"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Outpost</b><span>Classic. Do not shoot friends: each one takes two points away.</span></a>
+<a class="g" href="#quantum-encircled"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Encircled</b><span>Two in a row. They come from all sides.</span></a>
+<a class="g" href="#maple-stronghold"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Stronghold</b><span>Fast. Small and fast.</span></a>
+<a class="g" href="#volcano-lookout"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Lookout</b><span>One heart. They have armour: two hits each.</span></a>
+<a class="g" href="#dewdrop-bastion"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Bastion</b><span>Classic. They circle in closer and closer.</span></a>
+<a class="g" href="#trench-siege"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Siege</b><span>Lamp. Do not shoot friends: each one takes two points away.</span></a>
+<a class="g" href="#electric-lookout"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Lookout</b><span>Fast. They come from all sides.</span></a>
+<a class="g" href="#rusty-bastion"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Bastion</b><span>One heart. Small and fast.</span></a>
+<a class="g" href="#oasis-siege"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Siege</b><span>Classic. They have armour: two hits each.</span></a>
+<a class="g" href="#button-perimeter"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Perimeter</b><span>Lamp. They circle in closer and closer.</span></a>
+<a class="g" href="#acorn-last-stand"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Last Stand</b><span>Two in a row. Do not shoot friends: each one takes two points away.</span></a>
+<a class="g" href="#polar-watchtower"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Watchtower</b><span>One heart. They come from all sides.</span></a>
+<a class="g" href="#early-core-guard"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Core Guard</b><span>Classic. Small and fast.</span></a>
+<a class="g" href="#anchor-outpost"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Outpost</b><span>Lamp. They have armour: two hits each.</span></a>
+<a class="g" href="#backstreet-encircled"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Encircled</b><span>Two in a row. They circle in closer and closer.</span></a>
+<a class="g" href="#comet-stronghold"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Stronghold</b><span>Fast. Do not shoot friends: each one takes two points away.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../pong/">Next: Table tennis</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Defend the middle</a>
+<div id="game"></div>
+<script>window.GAMES=[["seaside-outpost","Seaside Outpost",0,0,0,"🐢","🍉","🪨","beach",0],["wooden-encircled","Wooden Encircled",1,0,1,"🧸","🎈","📌","toy",0],["sunny-stronghold","Sunny Stronghold",2,0,2,"🐮","🌻","🐍","meadow",0],["sledge-lookout","Sledge Lookout",3,0,3,"🐕","🦴","🌲","snow",0],["dungeon-bastion","Dungeon Bastion",4,0,4,"🧝","🗝️","🕷️","castle",0],["cider-siege","Cider Siege",0,0,1,"🐗","🍎","🐛","autumn",0],["rooftop-perimeter","Rooftop Perimeter",1,0,2,"🐱","🐟","🐕","city",0],["lantern-last-stand","Lantern Last Stand",2,0,3,"🧙","🕯️","👻","night",0],["submarine-watchtower","Submarine Watchtower",3,0,4,"🐋","💡","💣","deep",0],["toffee-core-guard","Toffee Core Guard",4,0,0,"🐻","🍭","🥦","candy",0],["canyon-last-stand","Canyon Last Stand",0,0,2,"🦎","💎","🦂","mars",0],["snowy-watchtower","Snowy Watchtower",1,0,3,"🐧","🐟","⛄","snow",0],["bubbling-core-guard","Bubbling Core Guard",2,0,4,"🐹","🧪","☣️","lab",0],["firefly-outpost","Firefly Outpost",3,0,0,"🦝","🍇","🦉","forest",0],["ember-encircled","Ember Encircled",4,0,1,"🦖","🥚","🌋","lava",0],["golden-stronghold","Golden Stronghold",0,0,3,"🦁","🥇","🐝","dawn",0],["abyss-lookout","Abyss Lookout",1,0,4,"🐙","💎","🦈","deep",0],["synth-bastion","Synth Bastion",2,0,0,"🕶️","🎵","🔇","neon",0],["galactic-siege","Galactic Siege",3,0,1,"👽","🌙","🪨","space",0],["cactus-perimeter","Cactus Perimeter",4,0,2,"🦎","🌺","🐍","desert",0],["marble-bastion","Marble Bastion",0,0,4,"🤡","🔵","🪨","toy",0],["mossy-siege","Mossy Siege",1,0,0,"🦔","🍄","🦡","forest",0],["icicle-perimeter","Icicle Perimeter",2,0,1,"🐧","💠","🪨","ice",0],["turret-last-stand","Turret Last Stand",3,0,2,"🐲","🪙","🏹","castle",0],["lagoon-watchtower","Lagoon Watchtower",4,0,3,"🐬","🐟","🪼","sea",0],["metro-core-guard","Metro Core Guard",0,1,0,"🐭","🧀","🐈","city",0],["nebula-outpost","Nebula Outpost",1,1,1,"🚀","🪐","☄️","space",0],["surfing-encircled","Surfing Encircled",2,1,2,"🏄","🍍","🦈","beach",0],["jellybean-stronghold","Jellybean Stronghold",3,1,3,"🐹","🍫","🍋","candy",0],["daisy-lookout","Daisy Lookout",4,1,4,"🐝","🌼","🕷️","meadow",0],["avalanche-encircled","Avalanche Encircled",0,1,1,"🦣","🌿","🏔️","snow",0],["drawbridge-stronghold","Drawbridge Stronghold",1,1,2,"🐴","🛡️","🐉","castle",0],["amber-lookout","Amber Lookout",2,1,3,"🐿️","🌰","🦝","autumn",0],["furnace-bastion","Furnace Bastion",3,1,4,"🐉","💰","🛡️","lava",0],["midnight-siege","Midnight Siege",4,1,0,"🐈‍⬛","🐟","🐕","night",0],["kelp-perimeter","Kelp Perimeter",0,1,2,"🦀","🐚","🐡","deep",0],["sugar-last-stand","Sugar Last Stand",1,1,3,"🦄","🍬","🧅","candy",0],["red-dust-watchtower","Red Dust Watchtower",2,1,4,"👽","🥔","☄️","mars",0],["sandstorm-core-guard","Sandstorm Core Guard",3,1,0,"🐎","💧","🪨","desert",0],["gadget-outpost","Gadget Outpost",4,1,1,"🤖","⚙️","🧲","lab",0],["pinewood-watchtower","Pinewood Watchtower",0,1,3,"🐻","🍯","🐝","forest",0],["magma-core-guard","Magma Core Guard",1,1,4,"🐲","🍗","🧊","lava",0],["sunrise-outpost","Sunrise Outpost",2,1,0,"🦩","🦐","🐆","dawn",0],["seahorse-encircled","Seahorse Encircled",3,1,1,"🐡","🌟","🦞","sea",0],["laser-stronghold","Laser Stronghold",4,1,2,"🦾","🔋","💣","neon",0],["cosmic-lookout","Cosmic Lookout",0,1,4,"🤖","💠","💥","space",0],["dune-bastion","Dune Bastion",1,1,0,"🐪","🌴","🦂","desert",0],["cardboard-siege","Cardboard Siege",2,1,1,"🐥","🎁","✂️","toy",0],["windmill-perimeter","Windmill Perimeter",3,1,2,"🐑","🌾","🐺","meadow",0],["frosty-last-stand","Frosty Last Stand",4,1,3,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-siege","Torchlit Siege",0,2,0,"🧛","🍷","🧄","castle",0],["coral-perimeter","Coral Perimeter",1,2,1,"🐠","🦐","🦈","sea",0],["skyline-last-stand","Skyline Last Stand",2,2,2,"🦸","🌟","⚡","city",0],["sleepy-watchtower","Sleepy Watchtower",3,2,3,"🐨","🌿","🔔","night",0],["palm-core-guard","Palm Core Guard",4,2,4,"🦜","🥥","🦂","beach",0],["syrup-outpost","Syrup Outpost",0,2,1,"🐝","🧁","🧂","candy",0],["clover-encircled","Clover Encircled",1,2,2,"🐰","🥕","🦊","meadow",0],["alpine-stronghold","Alpine Stronghold",2,2,3,"🐐","🧀","🪨","snow",0],["robot-lookout","Robot Lookout",3,2,4,"🦿","🔧","💧","lab",0],["harvest-bastion","Harvest Bastion",4,2,0,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-stronghold","Ashen Stronghold",0,2,2,"😈","🌶️","🪨","lava",0],["moonlit-lookout","Moonlit Lookout",1,2,3,"🦉","🐭","🦇","night",0],["sunken-bastion","Sunken Bastion",2,2,4,"🤿","🏺","🪼","deep",0],["midtown-siege","Midtown Siege",3,2,0,"🛵","🍣","🚧","neon",0],["crater-perimeter","Crater Perimeter",4,2,1,"🧑‍🚀","🧊","🪨","mars",0],["mirage-last-stand","Mirage Last Stand",0,2,3,"🧞","🏺","🌪️","desert",0],["static-watchtower","Static Watchtower",1,2,4,"🧑‍🔬","💡","⚡","lab",0],["fern-core-guard","Fern Core Guard",2,2,0,"🦌","🍃","🐺","forest",0],["crystal-outpost","Crystal Outpost",3,2,1,"🧚","💎","❄️","ice",0],["misty-encircled","Misty Encircled",4,2,2,"🦢","🌸","🐊","dawn",0],["tidal-core-guard","Tidal Core Guard",0,2,4,"🐳","🫧","⚓","sea",0],["neon-outpost","Neon Outpost",1,2,0,"🤖","💾","⚡","neon",0],["orbital-encircled","Orbital Encircled",2,2,1,"👾","🔋","🌑","space",0],["umbrella-stronghold","Umbrella Stronghold",3,2,2,"🐧","🍦","🌵","beach",0],["wind-up-lookout","Wind-Up Lookout",4,2,3,"🐵","🔑","🔨","toy",0],["picnic-bastion","Picnic Bastion",0,3,0,"🐻","🍓","🐜","meadow",0],["glacier-siege","Glacier Siege",1,3,1,"🦭","🐟","🧊","ice",0],["banner-perimeter","Banner Perimeter",2,3,2,"👸","👑","🗡️","castle",0],["foggy-last-stand","Foggy Last Stand",3,3,3,"🦡","🍐","🕸️","autumn",0],["downtown-watchtower","Downtown Watchtower",4,3,4,"🚕","💼","🚧","city",0],["starry-perimeter","Starry Perimeter",0,3,1,"🧑‍🚀","⭐","☄️","night",0],["sandy-last-stand","Sandy Last Stand",1,3,2,"🦀","🐚","🐦","beach",0],["marshmallow-watchtower","Marshmallow Watchtower",2,3,3,"🐰","🍩","🌶️","candy",0],["rover-core-guard","Rover Core Guard",3,3,4,"🚙","📡","🕳️","mars",0],["blizzard-outpost","Blizzard Outpost",4,3,0,"🐺","🍖","🌲","snow",0],["quantum-encircled","Quantum Encircled",0,3,2,"🐱","🔬","📦","lab",0],["maple-stronghold","Maple Stronghold",1,3,3,"🦊","🍁","🌵","autumn",0],["volcano-lookout","Volcano Lookout",2,3,4,"🦎","🔥","💧","lava",0],["dewdrop-bastion","Dewdrop Bastion",3,3,0,"🐞","🌷","🐸","dawn",0],["trench-siege","Trench Siege",4,3,1,"🦑","🔮","🪨","deep",0],["electric-lookout","Electric Lookout",0,3,3,"🐼","🍜","🔌","neon",0],["rusty-bastion","Rusty Bastion",1,3,4,"🤖","🔩","🌋","mars",0],["oasis-siege","Oasis Siege",2,3,0,"🦁","🍈","🌵","desert",0],["button-perimeter","Button Perimeter",3,3,1,"🐘","🧩","🪡","toy",0],["acorn-last-stand","Acorn Last Stand",4,3,2,"🐿️","🌰","🦅","forest",0],["polar-watchtower","Polar Watchtower",0,3,4,"🦌","🫐","🐺","ice",0],["early-core-guard","Early Core Guard",1,3,0,"🐓","🌽","🦊","dawn",0],["anchor-outpost","Anchor Outpost",2,3,1,"🧜","🐚","🦑","sea",0],["backstreet-encircled","Backstreet Encircled",3,3,2,"🦝","🍕","👮","city",0],["comet-stronghold","Comet Stronghold",4,3,3,"🛸","🌟","🛰️","space",0]];window.KIND="turret"</script>
+<script src="../core.js"></script>
+<script src="../action.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

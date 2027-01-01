@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sliding on ice: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 sliding on ice games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/ice/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Sliding on ice: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 sliding on ice games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/ice/">
+<meta property="og:image" content="https://ringovinc.com/apps/img/thin-ice-warning.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Sliding on ice</h1>
+    <p>You slide until something stops you. Reach the flag. Swipe or use the arrow keys. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../tubes/">Next: Sort the tubes</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#golden-skater"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Skater</b><span>Classic. Only rocks and ice.</span></a>
+<a class="g" href="#abyss-rink"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Rink</b><span>Lamp. Collect both prizes first.</span></a>
+<a class="g" href="#synth-no-brakes"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth No Brakes</b><span>Two in a row. There are holes in the ice.</span></a>
+<a class="g" href="#galactic-black-ice"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Black Ice</b><span>Fast. You have a limited number of moves.</span></a>
+<a class="g" href="#cactus-glissade"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Glissade</b><span>One heart. Beat the clock.</span></a>
+<a class="g" href="#marble-curling"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Curling</b><span>Lamp. Only rocks and ice.</span></a>
+<a class="g" href="#mossy-frozen-floor"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Frozen Floor</b><span>Two in a row. Collect both prizes first.</span></a>
+<a class="g" href="#icicle-ice-slide"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Ice Slide</b><span>Fast. There are holes in the ice.</span></a>
+<a class="g" href="#turret-slippery-path"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Slippery Path</b><span>One heart. You have a limited number of moves.</span></a>
+<a class="g" href="#lagoon-skid"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Skid</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#metro-ice-slide"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Ice Slide</b><span>Two in a row. Only rocks and ice.</span></a>
+<a class="g" href="#nebula-slippery-path"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Slippery Path</b><span>Fast. Collect both prizes first.</span></a>
+<a class="g" href="#surfing-skid"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Skid</b><span>One heart. There are holes in the ice.</span></a>
+<a class="g" href="#jellybean-skater"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Skater</b><span>Classic. You have a limited number of moves.</span></a>
+<a class="g" href="#daisy-rink"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Rink</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#avalanche-no-brakes"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche No Brakes</b><span>Fast. Only rocks and ice.</span></a>
+<a class="g" href="#drawbridge-black-ice"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Black Ice</b><span>One heart. Collect both prizes first.</span></a>
+<a class="g" href="#amber-glissade"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Glissade</b><span>Classic. There are holes in the ice.</span></a>
+<a class="g" href="#furnace-curling"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Curling</b><span>Lamp. You have a limited number of moves.</span></a>
+<a class="g" href="#midnight-frozen-floor"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Frozen Floor</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#kelp-glissade"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Glissade</b><span>One heart. Only rocks and ice.</span></a>
+<a class="g" href="#sugar-curling"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Curling</b><span>Classic. Collect both prizes first.</span></a>
+<a class="g" href="#red-dust-frozen-floor"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Frozen Floor</b><span>Lamp. There are holes in the ice.</span></a>
+<a class="g" href="#sandstorm-ice-slide"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Ice Slide</b><span>Two in a row. You have a limited number of moves.</span></a>
+<a class="g" href="#gadget-slippery-path"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Slippery Path</b><span>Fast. Beat the clock.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#pinewood-skid"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Skid</b><span>Classic. Only rocks and ice.</span></a>
+<a class="g" href="#magma-skater"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Skater</b><span>Lamp. Collect both prizes first.</span></a>
+<a class="g" href="#sunrise-rink"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Rink</b><span>Two in a row. There are holes in the ice.</span></a>
+<a class="g" href="#seahorse-no-brakes"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse No Brakes</b><span>Fast. You have a limited number of moves.</span></a>
+<a class="g" href="#laser-black-ice"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Black Ice</b><span>One heart. Beat the clock.</span></a>
+<a class="g" href="#cosmic-rink"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Rink</b><span>Lamp. Only rocks and ice.</span></a>
+<a class="g" href="#dune-no-brakes"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune No Brakes</b><span>Two in a row. Collect both prizes first.</span></a>
+<a class="g" href="#cardboard-black-ice"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Black Ice</b><span>Fast. There are holes in the ice.</span></a>
+<a class="g" href="#windmill-glissade"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Glissade</b><span>One heart. You have a limited number of moves.</span></a>
+<a class="g" href="#frosty-curling"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Curling</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#torchlit-frozen-floor"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Frozen Floor</b><span>Two in a row. Only rocks and ice.</span></a>
+<a class="g" href="#coral-ice-slide"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Ice Slide</b><span>Fast. Collect both prizes first.</span></a>
+<a class="g" href="#skyline-slippery-path"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Slippery Path</b><span>One heart. There are holes in the ice.</span></a>
+<a class="g" href="#sleepy-skid"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Skid</b><span>Classic. You have a limited number of moves.</span></a>
+<a class="g" href="#palm-skater"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Skater</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#syrup-slippery-path"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Slippery Path</b><span>Fast. Only rocks and ice.</span></a>
+<a class="g" href="#clover-skid"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Skid</b><span>One heart. Collect both prizes first.</span></a>
+<a class="g" href="#alpine-skater"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Skater</b><span>Classic. There are holes in the ice.</span></a>
+<a class="g" href="#robot-rink"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Rink</b><span>Lamp. You have a limited number of moves.</span></a>
+<a class="g" href="#harvest-no-brakes"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest No Brakes</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#ashen-black-ice"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Black Ice</b><span>One heart. Only rocks and ice.</span></a>
+<a class="g" href="#moonlit-glissade"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Glissade</b><span>Classic. Collect both prizes first.</span></a>
+<a class="g" href="#sunken-curling"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Curling</b><span>Lamp. There are holes in the ice.</span></a>
+<a class="g" href="#midtown-frozen-floor"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Frozen Floor</b><span>Two in a row. You have a limited number of moves.</span></a>
+<a class="g" href="#crater-ice-slide"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Ice Slide</b><span>Fast. Beat the clock.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#mirage-curling"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Curling</b><span>Classic. Only rocks and ice.</span></a>
+<a class="g" href="#static-frozen-floor"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Frozen Floor</b><span>Lamp. Collect both prizes first.</span></a>
+<a class="g" href="#fern-ice-slide"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Ice Slide</b><span>Two in a row. There are holes in the ice.</span></a>
+<a class="g" href="#crystal-slippery-path"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Slippery Path</b><span>Fast. You have a limited number of moves.</span></a>
+<a class="g" href="#misty-skid"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Skid</b><span>One heart. Beat the clock.</span></a>
+<a class="g" href="#tidal-skater"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Skater</b><span>Lamp. Only rocks and ice.</span></a>
+<a class="g" href="#neon-rink"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Rink</b><span>Two in a row. Collect both prizes first.</span></a>
+<a class="g" href="#orbital-no-brakes"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital No Brakes</b><span>Fast. There are holes in the ice.</span></a>
+<a class="g" href="#umbrella-black-ice"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Black Ice</b><span>One heart. You have a limited number of moves.</span></a>
+<a class="g" href="#wind-up-glissade"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Glissade</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#picnic-no-brakes"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic No Brakes</b><span>Two in a row. Only rocks and ice.</span></a>
+<a class="g" href="#glacier-black-ice"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Black Ice</b><span>Fast. Collect both prizes first.</span></a>
+<a class="g" href="#banner-glissade"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Glissade</b><span>One heart. There are holes in the ice.</span></a>
+<a class="g" href="#foggy-curling"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Curling</b><span>Classic. You have a limited number of moves.</span></a>
+<a class="g" href="#downtown-frozen-floor"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Frozen Floor</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#starry-ice-slide"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Ice Slide</b><span>Fast. Only rocks and ice.</span></a>
+<a class="g" href="#sandy-slippery-path"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Slippery Path</b><span>One heart. Collect both prizes first.</span></a>
+<a class="g" href="#marshmallow-skid"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Skid</b><span>Classic. There are holes in the ice.</span></a>
+<a class="g" href="#rover-skater"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Skater</b><span>Lamp. You have a limited number of moves.</span></a>
+<a class="g" href="#blizzard-rink"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Rink</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#quantum-skid"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Skid</b><span>One heart. Only rocks and ice.</span></a>
+<a class="g" href="#maple-skater"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Skater</b><span>Classic. Collect both prizes first.</span></a>
+<a class="g" href="#volcano-rink"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Rink</b><span>Lamp. There are holes in the ice.</span></a>
+<a class="g" href="#dewdrop-no-brakes"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop No Brakes</b><span>Two in a row. You have a limited number of moves.</span></a>
+<a class="g" href="#trench-black-ice"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Black Ice</b><span>Fast. Beat the clock.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#electric-glissade"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Glissade</b><span>Classic. Only rocks and ice.</span></a>
+<a class="g" href="#rusty-curling"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Curling</b><span>Lamp. Collect both prizes first.</span></a>
+<a class="g" href="#oasis-frozen-floor"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Frozen Floor</b><span>Two in a row. There are holes in the ice.</span></a>
+<a class="g" href="#button-ice-slide"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Ice Slide</b><span>Fast. You have a limited number of moves.</span></a>
+<a class="g" href="#acorn-slippery-path"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Slippery Path</b><span>One heart. Beat the clock.</span></a>
+<a class="g" href="#polar-frozen-floor"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Frozen Floor</b><span>Lamp. Only rocks and ice.</span></a>
+<a class="g" href="#early-ice-slide"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Ice Slide</b><span>Two in a row. Collect both prizes first.</span></a>
+<a class="g" href="#anchor-slippery-path"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Slippery Path</b><span>Fast. There are holes in the ice.</span></a>
+<a class="g" href="#backstreet-skid"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Skid</b><span>One heart. You have a limited number of moves.</span></a>
+<a class="g" href="#comet-skater"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Skater</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#seaside-rink"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Rink</b><span>Two in a row. Only rocks and ice.</span></a>
+<a class="g" href="#wooden-no-brakes"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden No Brakes</b><span>Fast. Collect both prizes first.</span></a>
+<a class="g" href="#sunny-black-ice"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Black Ice</b><span>One heart. There are holes in the ice.</span></a>
+<a class="g" href="#sledge-glissade"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Glissade</b><span>Classic. You have a limited number of moves.</span></a>
+<a class="g" href="#dungeon-curling"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Curling</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#cider-black-ice"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Black Ice</b><span>Fast. Only rocks and ice.</span></a>
+<a class="g" href="#rooftop-glissade"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Glissade</b><span>One heart. Collect both prizes first.</span></a>
+<a class="g" href="#lantern-curling"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Curling</b><span>Classic. There are holes in the ice.</span></a>
+<a class="g" href="#submarine-frozen-floor"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Frozen Floor</b><span>Lamp. You have a limited number of moves.</span></a>
+<a class="g" href="#toffee-ice-slide"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Ice Slide</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#canyon-slippery-path"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Slippery Path</b><span>One heart. Only rocks and ice.</span></a>
+<a class="g" href="#snowy-skid"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Skid</b><span>Classic. Collect both prizes first.</span></a>
+<a class="g" href="#bubbling-skater"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Skater</b><span>Lamp. There are holes in the ice.</span></a>
+<a class="g" href="#firefly-rink"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Rink</b><span>Two in a row. You have a limited number of moves.</span></a>
+<a class="g" href="#ember-no-brakes"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember No Brakes</b><span>Fast. Beat the clock.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../tubes/">Next: Sort the tubes</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Sliding on ice</a>
+<div id="game"></div>
+<script>window.GAMES=[["golden-skater","Golden Skater",0,0,0,"🦁","🥇","🐝","dawn",0],["abyss-rink","Abyss Rink",1,0,1,"🐙","💎","🦈","deep",0],["synth-no-brakes","Synth No Brakes",2,0,2,"🕶️","🎵","🔇","neon",0],["galactic-black-ice","Galactic Black Ice",3,0,3,"👽","🌙","🪨","space",0],["cactus-glissade","Cactus Glissade",4,0,4,"🦎","🌺","🐍","desert",0],["marble-curling","Marble Curling",0,0,1,"🤡","🔵","🪨","toy",0],["mossy-frozen-floor","Mossy Frozen Floor",1,0,2,"🦔","🍄","🦡","forest",0],["icicle-ice-slide","Icicle Ice Slide",2,0,3,"🐧","💠","🪨","ice",0],["turret-slippery-path","Turret Slippery Path",3,0,4,"🐲","🪙","🏹","castle",0],["lagoon-skid","Lagoon Skid",4,0,0,"🐬","🐟","🪼","sea",0],["metro-ice-slide","Metro Ice Slide",0,0,2,"🐭","🧀","🐈","city",0],["nebula-slippery-path","Nebula Slippery Path",1,0,3,"🚀","🪐","☄️","space",0],["surfing-skid","Surfing Skid",2,0,4,"🏄","🍍","🦈","beach",0],["jellybean-skater","Jellybean Skater",3,0,0,"🐹","🍫","🍋","candy",0],["daisy-rink","Daisy Rink",4,0,1,"🐝","🌼","🕷️","meadow",0],["avalanche-no-brakes","Avalanche No Brakes",0,0,3,"🦣","🌿","🏔️","snow",0],["drawbridge-black-ice","Drawbridge Black Ice",1,0,4,"🐴","🛡️","🐉","castle",0],["amber-glissade","Amber Glissade",2,0,0,"🐿️","🌰","🦝","autumn",0],["furnace-curling","Furnace Curling",3,0,1,"🐉","💰","🛡️","lava",0],["midnight-frozen-floor","Midnight Frozen Floor",4,0,2,"🐈‍⬛","🐟","🐕","night",0],["kelp-glissade","Kelp Glissade",0,0,4,"🦀","🐚","🐡","deep",0],["sugar-curling","Sugar Curling",1,0,0,"🦄","🍬","🧅","candy",0],["red-dust-frozen-floor","Red Dust Frozen Floor",2,0,1,"👽","🥔","☄️","mars",0],["sandstorm-ice-slide","Sandstorm Ice Slide",3,0,2,"🐎","💧","🪨","desert",0],["gadget-slippery-path","Gadget Slippery Path",4,0,3,"🤖","⚙️","🧲","lab",0],["pinewood-skid","Pinewood Skid",0,1,0,"🐻","🍯","🐝","forest",0],["magma-skater","Magma Skater",1,1,1,"🐲","🍗","🧊","lava",0],["sunrise-rink","Sunrise Rink",2,1,2,"🦩","🦐","🐆","dawn",0],["seahorse-no-brakes","Seahorse No Brakes",3,1,3,"🐡","🌟","🦞","sea",0],["laser-black-ice","Laser Black Ice",4,1,4,"🦾","🔋","💣","neon",0],["cosmic-rink","Cosmic Rink",0,1,1,"🤖","💠","💥","space",0],["dune-no-brakes","Dune No Brakes",1,1,2,"🐪","🌴","🦂","desert",0],["cardboard-black-ice","Cardboard Black Ice",2,1,3,"🐥","🎁","✂️","toy",0],["windmill-glissade","Windmill Glissade",3,1,4,"🐑","🌾","🐺","meadow",0],["frosty-curling","Frosty Curling",4,1,0,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-frozen-floor","Torchlit Frozen Floor",0,1,2,"🧛","🍷","🧄","castle",0],["coral-ice-slide","Coral Ice Slide",1,1,3,"🐠","🦐","🦈","sea",0],["skyline-slippery-path","Skyline Slippery Path",2,1,4,"🦸","🌟","⚡","city",0],["sleepy-skid","Sleepy Skid",3,1,0,"🐨","🌿","🔔","night",0],["palm-skater","Palm Skater",4,1,1,"🦜","🥥","🦂","beach",0],["syrup-slippery-path","Syrup Slippery Path",0,1,3,"🐝","🧁","🧂","candy",0],["clover-skid","Clover Skid",1,1,4,"🐰","🥕","🦊","meadow",0],["alpine-skater","Alpine Skater",2,1,0,"🐐","🧀","🪨","snow",0],["robot-rink","Robot Rink",3,1,1,"🦿","🔧","💧","lab",0],["harvest-no-brakes","Harvest No Brakes",4,1,2,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-black-ice","Ashen Black Ice",0,1,4,"😈","🌶️","🪨","lava",0],["moonlit-glissade","Moonlit Glissade",1,1,0,"🦉","🐭","🦇","night",0],["sunken-curling","Sunken Curling",2,1,1,"🤿","🏺","🪼","deep",0],["midtown-frozen-floor","Midtown Frozen Floor",3,1,2,"🛵","🍣","🚧","neon",0],["crater-ice-slide","Crater Ice Slide",4,1,3,"🧑‍🚀","🧊","🪨","mars",0],["mirage-curling","Mirage Curling",0,2,0,"🧞","🏺","🌪️","desert",0],["static-frozen-floor","Static Frozen Floor",1,2,1,"🧑‍🔬","💡","⚡","lab",0],["fern-ice-slide","Fern Ice Slide",2,2,2,"🦌","🍃","🐺","forest",0],["crystal-slippery-path","Crystal Slippery Path",3,2,3,"🧚","💎","❄️","ice",0],["misty-skid","Misty Skid",4,2,4,"🦢","🌸","🐊","dawn",0],["tidal-skater","Tidal Skater",0,2,1,"🐳","🫧","⚓","sea",0],["neon-rink","Neon Rink",1,2,2,"🤖","💾","⚡","neon",0],["orbital-no-brakes","Orbital No Brakes",2,2,3,"👾","🔋","🌑","space",0],["umbrella-black-ice","Umbrella Black Ice",3,2,4,"🐧","🍦","🌵","beach",0],["wind-up-glissade","Wind-Up Glissade",4,2,0,"🐵","🔑","🔨","toy",0],["picnic-no-brakes","Picnic No Brakes",0,2,2,"🐻","🍓","🐜","meadow",0],["glacier-black-ice","Glacier Black Ice",1,2,3,"🦭","🐟","🧊","ice",0],["banner-glissade","Banner Glissade",2,2,4,"👸","👑","🗡️","castle",0],["foggy-curling","Foggy Curling",3,2,0,"🦡","🍐","🕸️","autumn",0],["downtown-frozen-floor","Downtown Frozen Floor",4,2,1,"🚕","💼","🚧","city",0],["starry-ice-slide","Starry Ice Slide",0,2,3,"🧑‍🚀","⭐","☄️","night",0],["sandy-slippery-path","Sandy Slippery Path",1,2,4,"🦀","🐚","🐦","beach",0],["marshmallow-skid","Marshmallow Skid",2,2,0,"🐰","🍩","🌶️","candy",0],["rover-skater","Rover Skater",3,2,1,"🚙","📡","🕳️","mars",0],["blizzard-rink","Blizzard Rink",4,2,2,"🐺","🍖","🌲","snow",0],["quantum-skid","Quantum Skid",0,2,4,"🐱","🔬","📦","lab",0],["maple-skater","Maple Skater",1,2,0,"🦊","🍁","🌵","autumn",0],["volcano-rink","Volcano Rink",2,2,1,"🦎","🔥","💧","lava",0],["dewdrop-no-brakes","Dewdrop No Brakes",3,2,2,"🐞","🌷","🐸","dawn",0],["trench-black-ice","Trench Black Ice",4,2,3,"🦑","🔮","🪨","deep",0],["electric-glissade","Electric Glissade",0,3,0,"🐼","🍜","🔌","neon",0],["rusty-curling","Rusty Curling",1,3,1,"🤖","🔩","🌋","mars",0],["oasis-frozen-floor","Oasis Frozen Floor",2,3,2,"🦁","🍈","🌵","desert",0],["button-ice-slide","Button Ice Slide",3,3,3,"🐘","🧩","🪡","toy",0],["acorn-slippery-path","Acorn Slippery Path",4,3,4,"🐿️","🌰","🦅","forest",0],["polar-frozen-floor","Polar Frozen Floor",0,3,1,"🦌","🫐","🐺","ice",0],["early-ice-slide","Early Ice Slide",1,3,2,"🐓","🌽","🦊","dawn",0],["anchor-slippery-path","Anchor Slippery Path",2,3,3,"🧜","🐚","🦑","sea",0],["backstreet-skid","Backstreet Skid",3,3,4,"🦝","🍕","👮","city",0],["comet-skater","Comet Skater",4,3,0,"🛸","🌟","🛰️","space",0],["seaside-rink","Seaside Rink",0,3,2,"🐢","🍉","🪨","beach",0],["wooden-no-brakes","Wooden No Brakes",1,3,3,"🧸","🎈","📌","toy",0],["sunny-black-ice","Sunny Black Ice",2,3,4,"🐮","🌻","🐍","meadow",0],["sledge-glissade","Sledge Glissade",3,3,0,"🐕","🦴","🌲","snow",0],["dungeon-curling","Dungeon Curling",4,3,1,"🧝","🗝️","🕷️","castle",0],["cider-black-ice","Cider Black Ice",0,3,3,"🐗","🍎","🐛","autumn",0],["rooftop-glissade","Rooftop Glissade",1,3,4,"🐱","🐟","🐕","city",0],["lantern-curling","Lantern Curling",2,3,0,"🧙","🕯️","👻","night",0],["submarine-frozen-floor","Submarine Frozen Floor",3,3,1,"🐋","💡","💣","deep",0],["toffee-ice-slide","Toffee Ice Slide",4,3,2,"🐻","🍭","🥦","candy",0],["canyon-slippery-path","Canyon Slippery Path",0,3,4,"🦎","💎","🦂","mars",0],["snowy-skid","Snowy Skid",1,3,0,"🐧","🐟","⛄","snow",0],["bubbling-skater","Bubbling Skater",2,3,1,"🐹","🧪","☣️","lab",0],["firefly-rink","Firefly Rink",3,3,2,"🦝","🍇","🦉","forest",0],["ember-no-brakes","Ember No Brakes",4,3,3,"🦖","🥚","🌋","lava",0]];window.KIND="ice"</script>
+<script src="../core.js"></script>
+<script src="../g2.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

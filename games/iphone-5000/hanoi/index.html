@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tower moving: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 tower moving games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/hanoi/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Tower moving: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 tower moving games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/hanoi/">
+<meta property="og:image" content="https://ringovinc.com/apps/img/pancake-accountant.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Tower moving</h1>
+    <p>Move the whole tower to the marked place. Tap a tower, then where the top piece goes. Small on big only. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../code/">Next: Code breakers</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#turret-monastery"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Monastery</b><span>Classic. Three places.</span></a>
+<a class="g" href="#lagoon-pagoda"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Pagoda</b><span>Lamp. Four places: one more to park on.</span></a>
+<a class="g" href="#metro-smallest-on-top"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Smallest on Top</b><span>Two in a row. You have a limited number of moves.</span></a>
+<a class="g" href="#nebula-pyramid"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Pyramid</b><span>Star clock. The pieces start mixed up.</span></a>
+<a class="g" href="#surfing-three-poles"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Three Poles</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#jellybean-relocation"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Relocation</b><span>Lamp. Three places.</span></a>
+<a class="g" href="#daisy-temple-rings"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Temple Rings</b><span>Two in a row. Four places: one more to park on.</span></a>
+<a class="g" href="#avalanche-ring-tower"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Ring Tower</b><span>Star clock. You have a limited number of moves.</span></a>
+<a class="g" href="#drawbridge-pancakes"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Pancakes</b><span>Sprint. The pieces start mixed up.</span></a>
+<a class="g" href="#amber-disc-stack"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Disc Stack</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#furnace-ring-tower"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Ring Tower</b><span>Two in a row. Three places.</span></a>
+<a class="g" href="#midnight-pancakes"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Pancakes</b><span>Star clock. Four places: one more to park on.</span></a>
+<a class="g" href="#kelp-disc-stack"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Disc Stack</b><span>Sprint. You have a limited number of moves.</span></a>
+<a class="g" href="#sugar-monastery"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Monastery</b><span>Classic. The pieces start mixed up.</span></a>
+<a class="g" href="#red-dust-pagoda"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Pagoda</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#sandstorm-smallest-on-top"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Smallest on Top</b><span>Star clock. Three places.</span></a>
+<a class="g" href="#gadget-pyramid"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Pyramid</b><span>Sprint. Four places: one more to park on.</span></a>
+<a class="g" href="#pinewood-three-poles"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Three Poles</b><span>Classic. You have a limited number of moves.</span></a>
+<a class="g" href="#magma-relocation"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Relocation</b><span>Lamp. The pieces start mixed up.</span></a>
+<a class="g" href="#sunrise-temple-rings"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Temple Rings</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#seahorse-three-poles"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Three Poles</b><span>Sprint. Three places.</span></a>
+<a class="g" href="#laser-relocation"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Relocation</b><span>Classic. Four places: one more to park on.</span></a>
+<a class="g" href="#cosmic-temple-rings"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Temple Rings</b><span>Lamp. You have a limited number of moves.</span></a>
+<a class="g" href="#dune-ring-tower"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Ring Tower</b><span>Two in a row. The pieces start mixed up.</span></a>
+<a class="g" href="#cardboard-pancakes"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Pancakes</b><span>Star clock. Beat the clock.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#windmill-disc-stack"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Disc Stack</b><span>Classic. Three places.</span></a>
+<a class="g" href="#frosty-monastery"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Monastery</b><span>Lamp. Four places: one more to park on.</span></a>
+<a class="g" href="#torchlit-pagoda"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Pagoda</b><span>Two in a row. You have a limited number of moves.</span></a>
+<a class="g" href="#coral-smallest-on-top"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Smallest on Top</b><span>Star clock. The pieces start mixed up.</span></a>
+<a class="g" href="#skyline-pyramid"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Pyramid</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#sleepy-pagoda"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Pagoda</b><span>Lamp. Three places.</span></a>
+<a class="g" href="#palm-smallest-on-top"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Smallest on Top</b><span>Two in a row. Four places: one more to park on.</span></a>
+<a class="g" href="#syrup-pyramid"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Pyramid</b><span>Star clock. You have a limited number of moves.</span></a>
+<a class="g" href="#clover-three-poles"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Three Poles</b><span>Sprint. The pieces start mixed up.</span></a>
+<a class="g" href="#alpine-relocation"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Relocation</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#robot-temple-rings"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Temple Rings</b><span>Two in a row. Three places.</span></a>
+<a class="g" href="#harvest-ring-tower"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Ring Tower</b><span>Star clock. Four places: one more to park on.</span></a>
+<a class="g" href="#ashen-pancakes"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Pancakes</b><span>Sprint. You have a limited number of moves.</span></a>
+<a class="g" href="#moonlit-disc-stack"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Disc Stack</b><span>Classic. The pieces start mixed up.</span></a>
+<a class="g" href="#sunken-monastery"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Monastery</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#midtown-pancakes"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Pancakes</b><span>Star clock. Three places.</span></a>
+<a class="g" href="#crater-disc-stack"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Disc Stack</b><span>Sprint. Four places: one more to park on.</span></a>
+<a class="g" href="#mirage-monastery"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Monastery</b><span>Classic. You have a limited number of moves.</span></a>
+<a class="g" href="#static-pagoda"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Pagoda</b><span>Lamp. The pieces start mixed up.</span></a>
+<a class="g" href="#fern-smallest-on-top"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Smallest on Top</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#crystal-pyramid"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Pyramid</b><span>Sprint. Three places.</span></a>
+<a class="g" href="#misty-three-poles"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Three Poles</b><span>Classic. Four places: one more to park on.</span></a>
+<a class="g" href="#tidal-relocation"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Relocation</b><span>Lamp. You have a limited number of moves.</span></a>
+<a class="g" href="#neon-temple-rings"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Temple Rings</b><span>Two in a row. The pieces start mixed up.</span></a>
+<a class="g" href="#orbital-ring-tower"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Ring Tower</b><span>Star clock. Beat the clock.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#umbrella-relocation"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Relocation</b><span>Classic. Three places.</span></a>
+<a class="g" href="#wind-up-temple-rings"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Temple Rings</b><span>Lamp. Four places: one more to park on.</span></a>
+<a class="g" href="#picnic-ring-tower"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Ring Tower</b><span>Two in a row. You have a limited number of moves.</span></a>
+<a class="g" href="#glacier-pancakes"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Pancakes</b><span>Star clock. The pieces start mixed up.</span></a>
+<a class="g" href="#banner-disc-stack"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Disc Stack</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#foggy-monastery"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Monastery</b><span>Lamp. Three places.</span></a>
+<a class="g" href="#downtown-pagoda"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Pagoda</b><span>Two in a row. Four places: one more to park on.</span></a>
+<a class="g" href="#starry-smallest-on-top"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Smallest on Top</b><span>Star clock. You have a limited number of moves.</span></a>
+<a class="g" href="#sandy-pyramid"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Pyramid</b><span>Sprint. The pieces start mixed up.</span></a>
+<a class="g" href="#marshmallow-three-poles"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Three Poles</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#rover-smallest-on-top"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Smallest on Top</b><span>Two in a row. Three places.</span></a>
+<a class="g" href="#blizzard-pyramid"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Pyramid</b><span>Star clock. Four places: one more to park on.</span></a>
+<a class="g" href="#quantum-three-poles"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Three Poles</b><span>Sprint. You have a limited number of moves.</span></a>
+<a class="g" href="#maple-relocation"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Relocation</b><span>Classic. The pieces start mixed up.</span></a>
+<a class="g" href="#volcano-temple-rings"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Temple Rings</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#dewdrop-ring-tower"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Ring Tower</b><span>Star clock. Three places.</span></a>
+<a class="g" href="#trench-pancakes"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Pancakes</b><span>Sprint. Four places: one more to park on.</span></a>
+<a class="g" href="#electric-disc-stack"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Disc Stack</b><span>Classic. You have a limited number of moves.</span></a>
+<a class="g" href="#rusty-monastery"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Monastery</b><span>Lamp. The pieces start mixed up.</span></a>
+<a class="g" href="#oasis-pagoda"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Pagoda</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#button-disc-stack"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Disc Stack</b><span>Sprint. Three places.</span></a>
+<a class="g" href="#acorn-monastery"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Monastery</b><span>Classic. Four places: one more to park on.</span></a>
+<a class="g" href="#polar-pagoda"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Pagoda</b><span>Lamp. You have a limited number of moves.</span></a>
+<a class="g" href="#early-smallest-on-top"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Smallest on Top</b><span>Two in a row. The pieces start mixed up.</span></a>
+<a class="g" href="#anchor-pyramid"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Pyramid</b><span>Star clock. Beat the clock.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#backstreet-three-poles"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Three Poles</b><span>Classic. Three places.</span></a>
+<a class="g" href="#comet-relocation"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Relocation</b><span>Lamp. Four places: one more to park on.</span></a>
+<a class="g" href="#seaside-temple-rings"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Temple Rings</b><span>Two in a row. You have a limited number of moves.</span></a>
+<a class="g" href="#wooden-ring-tower"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Ring Tower</b><span>Star clock. The pieces start mixed up.</span></a>
+<a class="g" href="#sunny-pancakes"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Pancakes</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#sledge-temple-rings"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Temple Rings</b><span>Lamp. Three places.</span></a>
+<a class="g" href="#dungeon-ring-tower"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Ring Tower</b><span>Two in a row. Four places: one more to park on.</span></a>
+<a class="g" href="#cider-pancakes"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Pancakes</b><span>Star clock. You have a limited number of moves.</span></a>
+<a class="g" href="#rooftop-disc-stack"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Disc Stack</b><span>Sprint. The pieces start mixed up.</span></a>
+<a class="g" href="#lantern-monastery"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Monastery</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#submarine-pagoda"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Pagoda</b><span>Two in a row. Three places.</span></a>
+<a class="g" href="#toffee-smallest-on-top"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Smallest on Top</b><span>Star clock. Four places: one more to park on.</span></a>
+<a class="g" href="#canyon-pyramid"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Pyramid</b><span>Sprint. You have a limited number of moves.</span></a>
+<a class="g" href="#snowy-three-poles"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Three Poles</b><span>Classic. The pieces start mixed up.</span></a>
+<a class="g" href="#bubbling-relocation"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Relocation</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#firefly-pyramid"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Pyramid</b><span>Star clock. Three places.</span></a>
+<a class="g" href="#ember-three-poles"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Three Poles</b><span>Sprint. Four places: one more to park on.</span></a>
+<a class="g" href="#golden-relocation"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Relocation</b><span>Classic. You have a limited number of moves.</span></a>
+<a class="g" href="#abyss-temple-rings"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Temple Rings</b><span>Lamp. The pieces start mixed up.</span></a>
+<a class="g" href="#synth-ring-tower"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Ring Tower</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#galactic-pancakes"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Pancakes</b><span>Sprint. Three places.</span></a>
+<a class="g" href="#cactus-disc-stack"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Disc Stack</b><span>Classic. Four places: one more to park on.</span></a>
+<a class="g" href="#marble-monastery"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Monastery</b><span>Lamp. You have a limited number of moves.</span></a>
+<a class="g" href="#mossy-pagoda"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Pagoda</b><span>Two in a row. The pieces start mixed up.</span></a>
+<a class="g" href="#icicle-smallest-on-top"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Smallest on Top</b><span>Star clock. Beat the clock.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../code/">Next: Code breakers</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Tower moving</a>
+<div id="game"></div>
+<script>window.GAMES=[["turret-monastery","Turret Monastery",0,0,0,"🐲","🪙","🏹","castle",0],["lagoon-pagoda","Lagoon Pagoda",1,0,1,"🐬","🐟","🪼","sea",0],["metro-smallest-on-top","Metro Smallest on Top",2,0,2,"🐭","🧀","🐈","city",0],["nebula-pyramid","Nebula Pyramid",3,0,5,"🚀","🪐","☄️","space",90],["surfing-three-poles","Surfing Three Poles",4,0,6,"🏄","🍍","🦈","beach",55],["jellybean-relocation","Jellybean Relocation",0,0,1,"🐹","🍫","🍋","candy",0],["daisy-temple-rings","Daisy Temple Rings",1,0,2,"🐝","🌼","🕷️","meadow",0],["avalanche-ring-tower","Avalanche Ring Tower",2,0,5,"🦣","🌿","🏔️","snow",90],["drawbridge-pancakes","Drawbridge Pancakes",3,0,6,"🐴","🛡️","🐉","castle",55],["amber-disc-stack","Amber Disc Stack",4,0,0,"🐿️","🌰","🦝","autumn",0],["furnace-ring-tower","Furnace Ring Tower",0,0,2,"🐉","💰","🛡️","lava",0],["midnight-pancakes","Midnight Pancakes",1,0,5,"🐈‍⬛","🐟","🐕","night",90],["kelp-disc-stack","Kelp Disc Stack",2,0,6,"🦀","🐚","🐡","deep",55],["sugar-monastery","Sugar Monastery",3,0,0,"🦄","🍬","🧅","candy",0],["red-dust-pagoda","Red Dust Pagoda",4,0,1,"👽","🥔","☄️","mars",0],["sandstorm-smallest-on-top","Sandstorm Smallest on Top",0,0,5,"🐎","💧","🪨","desert",90],["gadget-pyramid","Gadget Pyramid",1,0,6,"🤖","⚙️","🧲","lab",55],["pinewood-three-poles","Pinewood Three Poles",2,0,0,"🐻","🍯","🐝","forest",0],["magma-relocation","Magma Relocation",3,0,1,"🐲","🍗","🧊","lava",0],["sunrise-temple-rings","Sunrise Temple Rings",4,0,2,"🦩","🦐","🐆","dawn",0],["seahorse-three-poles","Seahorse Three Poles",0,0,6,"🐡","🌟","🦞","sea",55],["laser-relocation","Laser Relocation",1,0,0,"🦾","🔋","💣","neon",0],["cosmic-temple-rings","Cosmic Temple Rings",2,0,1,"🤖","💠","💥","space",0],["dune-ring-tower","Dune Ring Tower",3,0,2,"🐪","🌴","🦂","desert",0],["cardboard-pancakes","Cardboard Pancakes",4,0,5,"🐥","🎁","✂️","toy",90],["windmill-disc-stack","Windmill Disc Stack",0,1,0,"🐑","🌾","🐺","meadow",0],["frosty-monastery","Frosty Monastery",1,1,1,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-pagoda","Torchlit Pagoda",2,1,2,"🧛","🍷","🧄","castle",0],["coral-smallest-on-top","Coral Smallest on Top",3,1,5,"🐠","🦐","🦈","sea",115],["skyline-pyramid","Skyline Pyramid",4,1,6,"🦸","🌟","⚡","city",70],["sleepy-pagoda","Sleepy Pagoda",0,1,1,"🐨","🌿","🔔","night",0],["palm-smallest-on-top","Palm Smallest on Top",1,1,2,"🦜","🥥","🦂","beach",0],["syrup-pyramid","Syrup Pyramid",2,1,5,"🐝","🧁","🧂","candy",115],["clover-three-poles","Clover Three Poles",3,1,6,"🐰","🥕","🦊","meadow",70],["alpine-relocation","Alpine Relocation",4,1,0,"🐐","🧀","🪨","snow",0],["robot-temple-rings","Robot Temple Rings",0,1,2,"🦿","🔧","💧","lab",0],["harvest-ring-tower","Harvest Ring Tower",1,1,5,"🐴","🎃","🐦‍⬛","autumn",115],["ashen-pancakes","Ashen Pancakes",2,1,6,"😈","🌶️","🪨","lava",70],["moonlit-disc-stack","Moonlit Disc Stack",3,1,0,"🦉","🐭","🦇","night",0],["sunken-monastery","Sunken Monastery",4,1,1,"🤿","🏺","🪼","deep",0],["midtown-pancakes","Midtown Pancakes",0,1,5,"🛵","🍣","🚧","neon",115],["crater-disc-stack","Crater Disc Stack",1,1,6,"🧑‍🚀","🧊","🪨","mars",70],["mirage-monastery","Mirage Monastery",2,1,0,"🧞","🏺","🌪️","desert",0],["static-pagoda","Static Pagoda",3,1,1,"🧑‍🔬","💡","⚡","lab",0],["fern-smallest-on-top","Fern Smallest on Top",4,1,2,"🦌","🍃","🐺","forest",0],["crystal-pyramid","Crystal Pyramid",0,1,6,"🧚","💎","❄️","ice",70],["misty-three-poles","Misty Three Poles",1,1,0,"🦢","🌸","🐊","dawn",0],["tidal-relocation","Tidal Relocation",2,1,1,"🐳","🫧","⚓","sea",0],["neon-temple-rings","Neon Temple Rings",3,1,2,"🤖","💾","⚡","neon",0],["orbital-ring-tower","Orbital Ring Tower",4,1,5,"👾","🔋","🌑","space",115],["umbrella-relocation","Umbrella Relocation",0,2,0,"🐧","🍦","🌵","beach",0],["wind-up-temple-rings","Wind-Up Temple Rings",1,2,1,"🐵","🔑","🔨","toy",0],["picnic-ring-tower","Picnic Ring Tower",2,2,2,"🐻","🍓","🐜","meadow",0],["glacier-pancakes","Glacier Pancakes",3,2,5,"🦭","🐟","🧊","ice",135],["banner-disc-stack","Banner Disc Stack",4,2,6,"👸","👑","🗡️","castle",85],["foggy-monastery","Foggy Monastery",0,2,1,"🦡","🍐","🕸️","autumn",0],["downtown-pagoda","Downtown Pagoda",1,2,2,"🚕","💼","🚧","city",0],["starry-smallest-on-top","Starry Smallest on Top",2,2,5,"🧑‍🚀","⭐","☄️","night",135],["sandy-pyramid","Sandy Pyramid",3,2,6,"🦀","🐚","🐦","beach",85],["marshmallow-three-poles","Marshmallow Three Poles",4,2,0,"🐰","🍩","🌶️","candy",0],["rover-smallest-on-top","Rover Smallest on Top",0,2,2,"🚙","📡","🕳️","mars",0],["blizzard-pyramid","Blizzard Pyramid",1,2,5,"🐺","🍖","🌲","snow",135],["quantum-three-poles","Quantum Three Poles",2,2,6,"🐱","🔬","📦","lab",85],["maple-relocation","Maple Relocation",3,2,0,"🦊","🍁","🌵","autumn",0],["volcano-temple-rings","Volcano Temple Rings",4,2,1,"🦎","🔥","💧","lava",0],["dewdrop-ring-tower","Dewdrop Ring Tower",0,2,5,"🐞","🌷","🐸","dawn",135],["trench-pancakes","Trench Pancakes",1,2,6,"🦑","🔮","🪨","deep",85],["electric-disc-stack","Electric Disc Stack",2,2,0,"🐼","🍜","🔌","neon",0],["rusty-monastery","Rusty Monastery",3,2,1,"🤖","🔩","🌋","mars",0],["oasis-pagoda","Oasis Pagoda",4,2,2,"🦁","🍈","🌵","desert",0],["button-disc-stack","Button Disc Stack",0,2,6,"🐘","🧩","🪡","toy",85],["acorn-monastery","Acorn Monastery",1,2,0,"🐿️","🌰","🦅","forest",0],["polar-pagoda","Polar Pagoda",2,2,1,"🦌","🫐","🐺","ice",0],["early-smallest-on-top","Early Smallest on Top",3,2,2,"🐓","🌽","🦊","dawn",0],["anchor-pyramid","Anchor Pyramid",4,2,5,"🧜","🐚","🦑","sea",135],["backstreet-three-poles","Backstreet Three Poles",0,3,0,"🦝","🍕","👮","city",0],["comet-relocation","Comet Relocation",1,3,1,"🛸","🌟","🛰️","space",0],["seaside-temple-rings","Seaside Temple Rings",2,3,2,"🐢","🍉","🪨","beach",0],["wooden-ring-tower","Wooden Ring Tower",3,3,5,"🧸","🎈","📌","toy",160],["sunny-pancakes","Sunny Pancakes",4,3,6,"🐮","🌻","🐍","meadow",95],["sledge-temple-rings","Sledge Temple Rings",0,3,1,"🐕","🦴","🌲","snow",0],["dungeon-ring-tower","Dungeon Ring Tower",1,3,2,"🧝","🗝️","🕷️","castle",0],["cider-pancakes","Cider Pancakes",2,3,5,"🐗","🍎","🐛","autumn",160],["rooftop-disc-stack","Rooftop Disc Stack",3,3,6,"🐱","🐟","🐕","city",95],["lantern-monastery","Lantern Monastery",4,3,0,"🧙","🕯️","👻","night",0],["submarine-pagoda","Submarine Pagoda",0,3,2,"🐋","💡","💣","deep",0],["toffee-smallest-on-top","Toffee Smallest on Top",1,3,5,"🐻","🍭","🥦","candy",160],["canyon-pyramid","Canyon Pyramid",2,3,6,"🦎","💎","🦂","mars",95],["snowy-three-poles","Snowy Three Poles",3,3,0,"🐧","🐟","⛄","snow",0],["bubbling-relocation","Bubbling Relocation",4,3,1,"🐹","🧪","☣️","lab",0],["firefly-pyramid","Firefly Pyramid",0,3,5,"🦝","🍇","🦉","forest",160],["ember-three-poles","Ember Three Poles",1,3,6,"🦖","🥚","🌋","lava",95],["golden-relocation","Golden Relocation",2,3,0,"🦁","🥇","🐝","dawn",0],["abyss-temple-rings","Abyss Temple Rings",3,3,1,"🐙","💎","🦈","deep",0],["synth-ring-tower","Synth Ring Tower",4,3,2,"🕶️","🎵","🔇","neon",0],["galactic-pancakes","Galactic Pancakes",0,3,6,"👽","🌙","🪨","space",95],["cactus-disc-stack","Cactus Disc Stack",1,3,0,"🦎","🌺","🐍","desert",0],["marble-monastery","Marble Monastery",2,3,1,"🤡","🔵","🪨","toy",0],["mossy-pagoda","Mossy Pagoda",3,3,2,"🦔","🍄","🦡","forest",0],["icicle-smallest-on-top","Icicle Smallest on Top",4,3,5,"🐧","💠","🪨","ice",160]];window.KIND="hanoi"</script>
+<script src="../core.js"></script>
+<script src="../g2.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

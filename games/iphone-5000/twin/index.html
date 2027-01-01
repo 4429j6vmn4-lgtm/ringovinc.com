@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Steer two at once: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 steer two at once games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/twin/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Steer two at once: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 steer two at once games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/twin/">
+<meta property="og:image" content="https://ringovinc.com/apps/img/milk-run-for-two.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Steer two at once</h1>
+    <p>You steer two at once. Tap the left or the right side to change the lane there. Keys: left and right. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../sortit/">Next: Sort it fast</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#daisy-twin-drive"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Twin Drive</b><span>Classic. Only avoid the dangers.</span></a>
+<a class="g" href="#avalanche-two-hands"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Two Hands</b><span>Lamp. Collect as well: only prizes count.</span></a>
+<a class="g" href="#drawbridge-parallel"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Parallel</b><span>Two in a row. No prize may be missed.</span></a>
+<a class="g" href="#amber-partners"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Partners</b><span>Fast. One tap moves both.</span></a>
+<a class="g" href="#furnace-double-track"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Double Track</b><span>One heart. It is dark ahead.</span></a>
+<a class="g" href="#midnight-duet"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Duet</b><span>Lamp. Only avoid the dangers.</span></a>
+<a class="g" href="#kelp-both-lanes"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Both Lanes</b><span>Two in a row. Collect as well: only prizes count.</span></a>
+<a class="g" href="#sugar-tandem"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Tandem</b><span>Fast. No prize may be missed.</span></a>
+<a class="g" href="#red-dust-side-by-side"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Side by Side</b><span>One heart. One tap moves both.</span></a>
+<a class="g" href="#sandstorm-split-road"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Split Road</b><span>Classic. It is dark ahead.</span></a>
+<a class="g" href="#gadget-tandem"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Tandem</b><span>Two in a row. Only avoid the dangers.</span></a>
+<a class="g" href="#pinewood-side-by-side"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Side by Side</b><span>Fast. Collect as well: only prizes count.</span></a>
+<a class="g" href="#magma-split-road"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Split Road</b><span>One heart. No prize may be missed.</span></a>
+<a class="g" href="#sunrise-twin-drive"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Twin Drive</b><span>Classic. One tap moves both.</span></a>
+<a class="g" href="#seahorse-two-hands"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Two Hands</b><span>Lamp. It is dark ahead.</span></a>
+<a class="g" href="#laser-parallel"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Parallel</b><span>Fast. Only avoid the dangers.</span></a>
+<a class="g" href="#cosmic-partners"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Partners</b><span>One heart. Collect as well: only prizes count.</span></a>
+<a class="g" href="#dune-double-track"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Double Track</b><span>Classic. No prize may be missed.</span></a>
+<a class="g" href="#cardboard-duet"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Duet</b><span>Lamp. One tap moves both.</span></a>
+<a class="g" href="#windmill-both-lanes"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Both Lanes</b><span>Two in a row. It is dark ahead.</span></a>
+<a class="g" href="#frosty-double-track"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Double Track</b><span>One heart. Only avoid the dangers.</span></a>
+<a class="g" href="#torchlit-duet"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Duet</b><span>Classic. Collect as well: only prizes count.</span></a>
+<a class="g" href="#coral-both-lanes"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Both Lanes</b><span>Lamp. No prize may be missed.</span></a>
+<a class="g" href="#skyline-tandem"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Tandem</b><span>Two in a row. One tap moves both.</span></a>
+<a class="g" href="#sleepy-side-by-side"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Side by Side</b><span>Fast. It is dark ahead.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#palm-split-road"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Split Road</b><span>Classic. Only avoid the dangers.</span></a>
+<a class="g" href="#syrup-twin-drive"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Twin Drive</b><span>Lamp. Collect as well: only prizes count.</span></a>
+<a class="g" href="#clover-two-hands"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Two Hands</b><span>Two in a row. No prize may be missed.</span></a>
+<a class="g" href="#alpine-parallel"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Parallel</b><span>Fast. One tap moves both.</span></a>
+<a class="g" href="#robot-partners"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Partners</b><span>One heart. It is dark ahead.</span></a>
+<a class="g" href="#harvest-two-hands"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Two Hands</b><span>Lamp. Only avoid the dangers.</span></a>
+<a class="g" href="#ashen-parallel"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Parallel</b><span>Two in a row. Collect as well: only prizes count.</span></a>
+<a class="g" href="#moonlit-partners"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Partners</b><span>Fast. No prize may be missed.</span></a>
+<a class="g" href="#sunken-double-track"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Double Track</b><span>One heart. One tap moves both.</span></a>
+<a class="g" href="#midtown-duet"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Duet</b><span>Classic. It is dark ahead.</span></a>
+<a class="g" href="#crater-both-lanes"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Both Lanes</b><span>Two in a row. Only avoid the dangers.</span></a>
+<a class="g" href="#mirage-tandem"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Tandem</b><span>Fast. Collect as well: only prizes count.</span></a>
+<a class="g" href="#static-side-by-side"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Side by Side</b><span>One heart. No prize may be missed.</span></a>
+<a class="g" href="#fern-split-road"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Split Road</b><span>Classic. One tap moves both.</span></a>
+<a class="g" href="#crystal-twin-drive"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Twin Drive</b><span>Lamp. It is dark ahead.</span></a>
+<a class="g" href="#misty-side-by-side"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Side by Side</b><span>Fast. Only avoid the dangers.</span></a>
+<a class="g" href="#tidal-split-road"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Split Road</b><span>One heart. Collect as well: only prizes count.</span></a>
+<a class="g" href="#neon-twin-drive"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Twin Drive</b><span>Classic. No prize may be missed.</span></a>
+<a class="g" href="#orbital-two-hands"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Two Hands</b><span>Lamp. One tap moves both.</span></a>
+<a class="g" href="#umbrella-parallel"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Parallel</b><span>Two in a row. It is dark ahead.</span></a>
+<a class="g" href="#wind-up-partners"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Partners</b><span>One heart. Only avoid the dangers.</span></a>
+<a class="g" href="#picnic-double-track"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Double Track</b><span>Classic. Collect as well: only prizes count.</span></a>
+<a class="g" href="#glacier-duet"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Duet</b><span>Lamp. No prize may be missed.</span></a>
+<a class="g" href="#banner-both-lanes"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Both Lanes</b><span>Two in a row. One tap moves both.</span></a>
+<a class="g" href="#foggy-tandem"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Tandem</b><span>Fast. It is dark ahead.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#downtown-duet"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Duet</b><span>Classic. Only avoid the dangers.</span></a>
+<a class="g" href="#starry-both-lanes"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Both Lanes</b><span>Lamp. Collect as well: only prizes count.</span></a>
+<a class="g" href="#sandy-tandem"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Tandem</b><span>Two in a row. No prize may be missed.</span></a>
+<a class="g" href="#marshmallow-side-by-side"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Side by Side</b><span>Fast. One tap moves both.</span></a>
+<a class="g" href="#rover-split-road"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Split Road</b><span>One heart. It is dark ahead.</span></a>
+<a class="g" href="#blizzard-twin-drive"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Twin Drive</b><span>Lamp. Only avoid the dangers.</span></a>
+<a class="g" href="#quantum-two-hands"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Two Hands</b><span>Two in a row. Collect as well: only prizes count.</span></a>
+<a class="g" href="#maple-parallel"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Parallel</b><span>Fast. No prize may be missed.</span></a>
+<a class="g" href="#volcano-partners"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Partners</b><span>One heart. One tap moves both.</span></a>
+<a class="g" href="#dewdrop-double-track"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Double Track</b><span>Classic. It is dark ahead.</span></a>
+<a class="g" href="#trench-parallel"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Parallel</b><span>Two in a row. Only avoid the dangers.</span></a>
+<a class="g" href="#electric-partners"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Partners</b><span>Fast. Collect as well: only prizes count.</span></a>
+<a class="g" href="#rusty-double-track"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Double Track</b><span>One heart. No prize may be missed.</span></a>
+<a class="g" href="#oasis-duet"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Duet</b><span>Classic. One tap moves both.</span></a>
+<a class="g" href="#button-both-lanes"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Both Lanes</b><span>Lamp. It is dark ahead.</span></a>
+<a class="g" href="#acorn-tandem"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Tandem</b><span>Fast. Only avoid the dangers.</span></a>
+<a class="g" href="#polar-side-by-side"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Side by Side</b><span>One heart. Collect as well: only prizes count.</span></a>
+<a class="g" href="#early-split-road"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Split Road</b><span>Classic. No prize may be missed.</span></a>
+<a class="g" href="#anchor-twin-drive"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Twin Drive</b><span>Lamp. One tap moves both.</span></a>
+<a class="g" href="#backstreet-two-hands"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Two Hands</b><span>Two in a row. It is dark ahead.</span></a>
+<a class="g" href="#comet-split-road"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Split Road</b><span>One heart. Only avoid the dangers.</span></a>
+<a class="g" href="#seaside-twin-drive"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Twin Drive</b><span>Classic. Collect as well: only prizes count.</span></a>
+<a class="g" href="#wooden-two-hands"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Two Hands</b><span>Lamp. No prize may be missed.</span></a>
+<a class="g" href="#sunny-parallel"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Parallel</b><span>Two in a row. One tap moves both.</span></a>
+<a class="g" href="#sledge-partners"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Partners</b><span>Fast. It is dark ahead.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#dungeon-double-track"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Double Track</b><span>Classic. Only avoid the dangers.</span></a>
+<a class="g" href="#cider-duet"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Duet</b><span>Lamp. Collect as well: only prizes count.</span></a>
+<a class="g" href="#rooftop-both-lanes"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Both Lanes</b><span>Two in a row. No prize may be missed.</span></a>
+<a class="g" href="#lantern-tandem"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Tandem</b><span>Fast. One tap moves both.</span></a>
+<a class="g" href="#submarine-side-by-side"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Side by Side</b><span>One heart. It is dark ahead.</span></a>
+<a class="g" href="#toffee-both-lanes"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Both Lanes</b><span>Lamp. Only avoid the dangers.</span></a>
+<a class="g" href="#canyon-tandem"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Tandem</b><span>Two in a row. Collect as well: only prizes count.</span></a>
+<a class="g" href="#snowy-side-by-side"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Side by Side</b><span>Fast. No prize may be missed.</span></a>
+<a class="g" href="#bubbling-split-road"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Split Road</b><span>One heart. One tap moves both.</span></a>
+<a class="g" href="#firefly-twin-drive"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Twin Drive</b><span>Classic. It is dark ahead.</span></a>
+<a class="g" href="#ember-two-hands"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Two Hands</b><span>Two in a row. Only avoid the dangers.</span></a>
+<a class="g" href="#golden-parallel"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Parallel</b><span>Fast. Collect as well: only prizes count.</span></a>
+<a class="g" href="#abyss-partners"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Partners</b><span>One heart. No prize may be missed.</span></a>
+<a class="g" href="#synth-double-track"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Double Track</b><span>Classic. One tap moves both.</span></a>
+<a class="g" href="#galactic-duet"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Duet</b><span>Lamp. It is dark ahead.</span></a>
+<a class="g" href="#cactus-partners"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Partners</b><span>Fast. Only avoid the dangers.</span></a>
+<a class="g" href="#marble-double-track"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Double Track</b><span>One heart. Collect as well: only prizes count.</span></a>
+<a class="g" href="#mossy-duet"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Duet</b><span>Classic. No prize may be missed.</span></a>
+<a class="g" href="#icicle-both-lanes"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Both Lanes</b><span>Lamp. One tap moves both.</span></a>
+<a class="g" href="#turret-tandem"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Tandem</b><span>Two in a row. It is dark ahead.</span></a>
+<a class="g" href="#lagoon-side-by-side"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Side by Side</b><span>One heart. Only avoid the dangers.</span></a>
+<a class="g" href="#metro-split-road"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Split Road</b><span>Classic. Collect as well: only prizes count.</span></a>
+<a class="g" href="#nebula-twin-drive"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Twin Drive</b><span>Lamp. No prize may be missed.</span></a>
+<a class="g" href="#surfing-two-hands"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Two Hands</b><span>Two in a row. One tap moves both.</span></a>
+<a class="g" href="#jellybean-parallel"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Parallel</b><span>Fast. It is dark ahead.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../sortit/">Next: Sort it fast</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Steer two at once</a>
+<div id="game"></div>
+<script>window.GAMES=[["daisy-twin-drive","Daisy Twin Drive",0,0,0,"🐝","🌼","🕷️","meadow",0],["avalanche-two-hands","Avalanche Two Hands",1,0,1,"🦣","🌿","🏔️","snow",0],["drawbridge-parallel","Drawbridge Parallel",2,0,2,"🐴","🛡️","🐉","castle",0],["amber-partners","Amber Partners",3,0,3,"🐿️","🌰","🦝","autumn",0],["furnace-double-track","Furnace Double Track",4,0,4,"🐉","💰","🛡️","lava",0],["midnight-duet","Midnight Duet",0,0,1,"🐈‍⬛","🐟","🐕","night",0],["kelp-both-lanes","Kelp Both Lanes",1,0,2,"🦀","🐚","🐡","deep",0],["sugar-tandem","Sugar Tandem",2,0,3,"🦄","🍬","🧅","candy",0],["red-dust-side-by-side","Red Dust Side by Side",3,0,4,"👽","🥔","☄️","mars",0],["sandstorm-split-road","Sandstorm Split Road",4,0,0,"🐎","💧","🪨","desert",0],["gadget-tandem","Gadget Tandem",0,0,2,"🤖","⚙️","🧲","lab",0],["pinewood-side-by-side","Pinewood Side by Side",1,0,3,"🐻","🍯","🐝","forest",0],["magma-split-road","Magma Split Road",2,0,4,"🐲","🍗","🧊","lava",0],["sunrise-twin-drive","Sunrise Twin Drive",3,0,0,"🦩","🦐","🐆","dawn",0],["seahorse-two-hands","Seahorse Two Hands",4,0,1,"🐡","🌟","🦞","sea",0],["laser-parallel","Laser Parallel",0,0,3,"🦾","🔋","💣","neon",0],["cosmic-partners","Cosmic Partners",1,0,4,"🤖","💠","💥","space",0],["dune-double-track","Dune Double Track",2,0,0,"🐪","🌴","🦂","desert",0],["cardboard-duet","Cardboard Duet",3,0,1,"🐥","🎁","✂️","toy",0],["windmill-both-lanes","Windmill Both Lanes",4,0,2,"🐑","🌾","🐺","meadow",0],["frosty-double-track","Frosty Double Track",0,0,4,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-duet","Torchlit Duet",1,0,0,"🧛","🍷","🧄","castle",0],["coral-both-lanes","Coral Both Lanes",2,0,1,"🐠","🦐","🦈","sea",0],["skyline-tandem","Skyline Tandem",3,0,2,"🦸","🌟","⚡","city",0],["sleepy-side-by-side","Sleepy Side by Side",4,0,3,"🐨","🌿","🔔","night",0],["palm-split-road","Palm Split Road",0,1,0,"🦜","🥥","🦂","beach",0],["syrup-twin-drive","Syrup Twin Drive",1,1,1,"🐝","🧁","🧂","candy",0],["clover-two-hands","Clover Two Hands",2,1,2,"🐰","🥕","🦊","meadow",0],["alpine-parallel","Alpine Parallel",3,1,3,"🐐","🧀","🪨","snow",0],["robot-partners","Robot Partners",4,1,4,"🦿","🔧","💧","lab",0],["harvest-two-hands","Harvest Two Hands",0,1,1,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-parallel","Ashen Parallel",1,1,2,"😈","🌶️","🪨","lava",0],["moonlit-partners","Moonlit Partners",2,1,3,"🦉","🐭","🦇","night",0],["sunken-double-track","Sunken Double Track",3,1,4,"🤿","🏺","🪼","deep",0],["midtown-duet","Midtown Duet",4,1,0,"🛵","🍣","🚧","neon",0],["crater-both-lanes","Crater Both Lanes",0,1,2,"🧑‍🚀","🧊","🪨","mars",0],["mirage-tandem","Mirage Tandem",1,1,3,"🧞","🏺","🌪️","desert",0],["static-side-by-side","Static Side by Side",2,1,4,"🧑‍🔬","💡","⚡","lab",0],["fern-split-road","Fern Split Road",3,1,0,"🦌","🍃","🐺","forest",0],["crystal-twin-drive","Crystal Twin Drive",4,1,1,"🧚","💎","❄️","ice",0],["misty-side-by-side","Misty Side by Side",0,1,3,"🦢","🌸","🐊","dawn",0],["tidal-split-road","Tidal Split Road",1,1,4,"🐳","🫧","⚓","sea",0],["neon-twin-drive","Neon Twin Drive",2,1,0,"🤖","💾","⚡","neon",0],["orbital-two-hands","Orbital Two Hands",3,1,1,"👾","🔋","🌑","space",0],["umbrella-parallel","Umbrella Parallel",4,1,2,"🐧","🍦","🌵","beach",0],["wind-up-partners","Wind-Up Partners",0,1,4,"🐵","🔑","🔨","toy",0],["picnic-double-track","Picnic Double Track",1,1,0,"🐻","🍓","🐜","meadow",0],["glacier-duet","Glacier Duet",2,1,1,"🦭","🐟","🧊","ice",0],["banner-both-lanes","Banner Both Lanes",3,1,2,"👸","👑","🗡️","castle",0],["foggy-tandem","Foggy Tandem",4,1,3,"🦡","🍐","🕸️","autumn",0],["downtown-duet","Downtown Duet",0,2,0,"🚕","💼","🚧","city",0],["starry-both-lanes","Starry Both Lanes",1,2,1,"🧑‍🚀","⭐","☄️","night",0],["sandy-tandem","Sandy Tandem",2,2,2,"🦀","🐚","🐦","beach",0],["marshmallow-side-by-side","Marshmallow Side by Side",3,2,3,"🐰","🍩","🌶️","candy",0],["rover-split-road","Rover Split Road",4,2,4,"🚙","📡","🕳️","mars",0],["blizzard-twin-drive","Blizzard Twin Drive",0,2,1,"🐺","🍖","🌲","snow",0],["quantum-two-hands","Quantum Two Hands",1,2,2,"🐱","🔬","📦","lab",0],["maple-parallel","Maple Parallel",2,2,3,"🦊","🍁","🌵","autumn",0],["volcano-partners","Volcano Partners",3,2,4,"🦎","🔥","💧","lava",0],["dewdrop-double-track","Dewdrop Double Track",4,2,0,"🐞","🌷","🐸","dawn",0],["trench-parallel","Trench Parallel",0,2,2,"🦑","🔮","🪨","deep",0],["electric-partners","Electric Partners",1,2,3,"🐼","🍜","🔌","neon",0],["rusty-double-track","Rusty Double Track",2,2,4,"🤖","🔩","🌋","mars",0],["oasis-duet","Oasis Duet",3,2,0,"🦁","🍈","🌵","desert",0],["button-both-lanes","Button Both Lanes",4,2,1,"🐘","🧩","🪡","toy",0],["acorn-tandem","Acorn Tandem",0,2,3,"🐿️","🌰","🦅","forest",0],["polar-side-by-side","Polar Side by Side",1,2,4,"🦌","🫐","🐺","ice",0],["early-split-road","Early Split Road",2,2,0,"🐓","🌽","🦊","dawn",0],["anchor-twin-drive","Anchor Twin Drive",3,2,1,"🧜","🐚","🦑","sea",0],["backstreet-two-hands","Backstreet Two Hands",4,2,2,"🦝","🍕","👮","city",0],["comet-split-road","Comet Split Road",0,2,4,"🛸","🌟","🛰️","space",0],["seaside-twin-drive","Seaside Twin Drive",1,2,0,"🐢","🍉","🪨","beach",0],["wooden-two-hands","Wooden Two Hands",2,2,1,"🧸","🎈","📌","toy",0],["sunny-parallel","Sunny Parallel",3,2,2,"🐮","🌻","🐍","meadow",0],["sledge-partners","Sledge Partners",4,2,3,"🐕","🦴","🌲","snow",0],["dungeon-double-track","Dungeon Double Track",0,3,0,"🧝","🗝️","🕷️","castle",0],["cider-duet","Cider Duet",1,3,1,"🐗","🍎","🐛","autumn",0],["rooftop-both-lanes","Rooftop Both Lanes",2,3,2,"🐱","🐟","🐕","city",0],["lantern-tandem","Lantern Tandem",3,3,3,"🧙","🕯️","👻","night",0],["submarine-side-by-side","Submarine Side by Side",4,3,4,"🐋","💡","💣","deep",0],["toffee-both-lanes","Toffee Both Lanes",0,3,1,"🐻","🍭","🥦","candy",0],["canyon-tandem","Canyon Tandem",1,3,2,"🦎","💎","🦂","mars",0],["snowy-side-by-side","Snowy Side by Side",2,3,3,"🐧","🐟","⛄","snow",0],["bubbling-split-road","Bubbling Split Road",3,3,4,"🐹","🧪","☣️","lab",0],["firefly-twin-drive","Firefly Twin Drive",4,3,0,"🦝","🍇","🦉","forest",0],["ember-two-hands","Ember Two Hands",0,3,2,"🦖","🥚","🌋","lava",0],["golden-parallel","Golden Parallel",1,3,3,"🦁","🥇","🐝","dawn",0],["abyss-partners","Abyss Partners",2,3,4,"🐙","💎","🦈","deep",0],["synth-double-track","Synth Double Track",3,3,0,"🕶️","🎵","🔇","neon",0],["galactic-duet","Galactic Duet",4,3,1,"👽","🌙","🪨","space",0],["cactus-partners","Cactus Partners",0,3,3,"🦎","🌺","🐍","desert",0],["marble-double-track","Marble Double Track",1,3,4,"🤡","🔵","🪨","toy",0],["mossy-duet","Mossy Duet",2,3,0,"🦔","🍄","🦡","forest",0],["icicle-both-lanes","Icicle Both Lanes",3,3,1,"🐧","💠","🪨","ice",0],["turret-tandem","Turret Tandem",4,3,2,"🐲","🪙","🏹","castle",0],["lagoon-side-by-side","Lagoon Side by Side",0,3,4,"🐬","🐟","🪼","sea",0],["metro-split-road","Metro Split Road",1,3,0,"🐭","🧀","🐈","city",0],["nebula-twin-drive","Nebula Twin Drive",2,3,1,"🚀","🪐","☄️","space",0],["surfing-two-hands","Surfing Two Hands",3,3,2,"🏄","🍍","🦈","beach",0],["jellybean-parallel","Jellybean Parallel",4,3,3,"🐹","🍫","🍋","candy",0]];window.KIND="twin"</script>
+<script src="../core.js"></script>
+<script src="../g1.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

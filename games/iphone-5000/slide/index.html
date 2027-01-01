@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sliding pictures: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 sliding pictures games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/slide/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Sliding pictures: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 sliding pictures games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/slide/">
+<meta property="og:image" content="https://ringovinc.com/games/arcade/img/tall-giraffe-frame.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Sliding pictures</h1>
+    <p>Put the picture together. Tap a piece next to the gap, or use the arrow keys. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../pipes/">Next: Connect the pipes</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#dewdrop-slider"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Slider</b><span>Classic. Take your time.</span></a>
+<a class="g" href="#trench-mosaic"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Mosaic</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#electric-postcard"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Postcard</b><span>Two in a row. A tall picture.</span></a>
+<a class="g" href="#rusty-frame"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Frame</b><span>Star clock. You have a fixed number of moves.</span></a>
+<a class="g" href="#oasis-scrambled-picture"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Scrambled Picture</b><span>Sprint. The numbers are hidden.</span></a>
+<a class="g" href="#button-missing-piece"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Missing Piece</b><span>Lamp. Take your time.</span></a>
+<a class="g" href="#acorn-fragments"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Fragments</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#polar-jigsaw"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Jigsaw</b><span>Star clock. A tall picture.</span></a>
+<a class="g" href="#early-shuffle"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Shuffle</b><span>Sprint. You have a fixed number of moves.</span></a>
+<a class="g" href="#anchor-tile-puzzle"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Tile Puzzle</b><span>Classic. The numbers are hidden.</span></a>
+<a class="g" href="#backstreet-jigsaw"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Jigsaw</b><span>Two in a row. Take your time.</span></a>
+<a class="g" href="#comet-shuffle"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Shuffle</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#seaside-tile-puzzle"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Tile Puzzle</b><span>Sprint. A tall picture.</span></a>
+<a class="g" href="#wooden-slider"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Slider</b><span>Classic. You have a fixed number of moves.</span></a>
+<a class="g" href="#sunny-mosaic"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Mosaic</b><span>Lamp. The numbers are hidden.</span></a>
+<a class="g" href="#sledge-postcard"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Postcard</b><span>Star clock. Take your time.</span></a>
+<a class="g" href="#dungeon-frame"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Frame</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#cider-scrambled-picture"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Scrambled Picture</b><span>Classic. A tall picture.</span></a>
+<a class="g" href="#rooftop-missing-piece"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Missing Piece</b><span>Lamp. You have a fixed number of moves.</span></a>
+<a class="g" href="#lantern-fragments"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Fragments</b><span>Two in a row. The numbers are hidden.</span></a>
+<a class="g" href="#submarine-scrambled-picture"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Scrambled Picture</b><span>Sprint. Take your time.</span></a>
+<a class="g" href="#toffee-missing-piece"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Missing Piece</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#canyon-fragments"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Fragments</b><span>Lamp. A tall picture.</span></a>
+<a class="g" href="#snowy-jigsaw"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Jigsaw</b><span>Two in a row. You have a fixed number of moves.</span></a>
+<a class="g" href="#bubbling-shuffle"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Shuffle</b><span>Star clock. The numbers are hidden.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#firefly-tile-puzzle"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Tile Puzzle</b><span>Classic. Take your time.</span></a>
+<a class="g" href="#ember-slider"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Slider</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#golden-mosaic"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Mosaic</b><span>Two in a row. A tall picture.</span></a>
+<a class="g" href="#abyss-postcard"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Postcard</b><span>Star clock. You have a fixed number of moves.</span></a>
+<a class="g" href="#synth-frame"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Frame</b><span>Sprint. The numbers are hidden.</span></a>
+<a class="g" href="#galactic-mosaic"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Mosaic</b><span>Lamp. Take your time.</span></a>
+<a class="g" href="#cactus-postcard"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Postcard</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#marble-frame"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Frame</b><span>Star clock. A tall picture.</span></a>
+<a class="g" href="#mossy-scrambled-picture"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Scrambled Picture</b><span>Sprint. You have a fixed number of moves.</span></a>
+<a class="g" href="#icicle-missing-piece"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Missing Piece</b><span>Classic. The numbers are hidden.</span></a>
+<a class="g" href="#turret-fragments"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Fragments</b><span>Two in a row. Take your time.</span></a>
+<a class="g" href="#lagoon-jigsaw"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Jigsaw</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#metro-shuffle"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Shuffle</b><span>Sprint. A tall picture.</span></a>
+<a class="g" href="#nebula-tile-puzzle"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Tile Puzzle</b><span>Classic. You have a fixed number of moves.</span></a>
+<a class="g" href="#surfing-slider"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Slider</b><span>Lamp. The numbers are hidden.</span></a>
+<a class="g" href="#jellybean-shuffle"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Shuffle</b><span>Star clock. Take your time.</span></a>
+<a class="g" href="#daisy-tile-puzzle"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Tile Puzzle</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#avalanche-slider"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Slider</b><span>Classic. A tall picture.</span></a>
+<a class="g" href="#drawbridge-mosaic"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Mosaic</b><span>Lamp. You have a fixed number of moves.</span></a>
+<a class="g" href="#amber-postcard"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Postcard</b><span>Two in a row. The numbers are hidden.</span></a>
+<a class="g" href="#furnace-frame"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Frame</b><span>Sprint. Take your time.</span></a>
+<a class="g" href="#midnight-scrambled-picture"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Scrambled Picture</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#kelp-missing-piece"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Missing Piece</b><span>Lamp. A tall picture.</span></a>
+<a class="g" href="#sugar-fragments"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Fragments</b><span>Two in a row. You have a fixed number of moves.</span></a>
+<a class="g" href="#red-dust-jigsaw"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Jigsaw</b><span>Star clock. The numbers are hidden.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#sandstorm-missing-piece"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Missing Piece</b><span>Classic. Take your time.</span></a>
+<a class="g" href="#gadget-fragments"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Fragments</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#pinewood-jigsaw"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Jigsaw</b><span>Two in a row. A tall picture.</span></a>
+<a class="g" href="#magma-shuffle"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Shuffle</b><span>Star clock. You have a fixed number of moves.</span></a>
+<a class="g" href="#sunrise-tile-puzzle"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Tile Puzzle</b><span>Sprint. The numbers are hidden.</span></a>
+<a class="g" href="#seahorse-slider"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Slider</b><span>Lamp. Take your time.</span></a>
+<a class="g" href="#laser-mosaic"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Mosaic</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#cosmic-postcard"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Postcard</b><span>Star clock. A tall picture.</span></a>
+<a class="g" href="#dune-frame"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Frame</b><span>Sprint. You have a fixed number of moves.</span></a>
+<a class="g" href="#cardboard-scrambled-picture"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Scrambled Picture</b><span>Classic. The numbers are hidden.</span></a>
+<a class="g" href="#windmill-postcard"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Postcard</b><span>Two in a row. Take your time.</span></a>
+<a class="g" href="#frosty-frame"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Frame</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#torchlit-scrambled-picture"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Scrambled Picture</b><span>Sprint. A tall picture.</span></a>
+<a class="g" href="#coral-missing-piece"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Missing Piece</b><span>Classic. You have a fixed number of moves.</span></a>
+<a class="g" href="#skyline-fragments"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Fragments</b><span>Lamp. The numbers are hidden.</span></a>
+<a class="g" href="#sleepy-jigsaw"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Jigsaw</b><span>Star clock. Take your time.</span></a>
+<a class="g" href="#palm-shuffle"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Shuffle</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#syrup-tile-puzzle"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Tile Puzzle</b><span>Classic. A tall picture.</span></a>
+<a class="g" href="#clover-slider"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Slider</b><span>Lamp. You have a fixed number of moves.</span></a>
+<a class="g" href="#alpine-mosaic"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Mosaic</b><span>Two in a row. The numbers are hidden.</span></a>
+<a class="g" href="#robot-tile-puzzle"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Tile Puzzle</b><span>Sprint. Take your time.</span></a>
+<a class="g" href="#harvest-slider"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Slider</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#ashen-mosaic"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Mosaic</b><span>Lamp. A tall picture.</span></a>
+<a class="g" href="#moonlit-postcard"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Postcard</b><span>Two in a row. You have a fixed number of moves.</span></a>
+<a class="g" href="#sunken-frame"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Frame</b><span>Star clock. The numbers are hidden.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#midtown-scrambled-picture"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Scrambled Picture</b><span>Classic. Take your time.</span></a>
+<a class="g" href="#crater-missing-piece"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Missing Piece</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#mirage-fragments"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Fragments</b><span>Two in a row. A tall picture.</span></a>
+<a class="g" href="#static-jigsaw"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Jigsaw</b><span>Star clock. You have a fixed number of moves.</span></a>
+<a class="g" href="#fern-shuffle"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Shuffle</b><span>Sprint. The numbers are hidden.</span></a>
+<a class="g" href="#crystal-fragments"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Fragments</b><span>Lamp. Take your time.</span></a>
+<a class="g" href="#misty-jigsaw"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Jigsaw</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#tidal-shuffle"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Shuffle</b><span>Star clock. A tall picture.</span></a>
+<a class="g" href="#neon-tile-puzzle"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Tile Puzzle</b><span>Sprint. You have a fixed number of moves.</span></a>
+<a class="g" href="#orbital-slider"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Slider</b><span>Classic. The numbers are hidden.</span></a>
+<a class="g" href="#umbrella-mosaic"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Mosaic</b><span>Two in a row. Take your time.</span></a>
+<a class="g" href="#wind-up-postcard"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Postcard</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#picnic-frame"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Frame</b><span>Sprint. A tall picture.</span></a>
+<a class="g" href="#glacier-scrambled-picture"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Scrambled Picture</b><span>Classic. You have a fixed number of moves.</span></a>
+<a class="g" href="#banner-missing-piece"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Missing Piece</b><span>Lamp. The numbers are hidden.</span></a>
+<a class="g" href="#foggy-frame"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Frame</b><span>Star clock. Take your time.</span></a>
+<a class="g" href="#downtown-scrambled-picture"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Scrambled Picture</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#starry-missing-piece"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Missing Piece</b><span>Classic. A tall picture.</span></a>
+<a class="g" href="#sandy-fragments"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Fragments</b><span>Lamp. You have a fixed number of moves.</span></a>
+<a class="g" href="#marshmallow-jigsaw"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Jigsaw</b><span>Two in a row. The numbers are hidden.</span></a>
+<a class="g" href="#rover-shuffle"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Shuffle</b><span>Sprint. Take your time.</span></a>
+<a class="g" href="#blizzard-tile-puzzle"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Tile Puzzle</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#quantum-slider"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Slider</b><span>Lamp. A tall picture.</span></a>
+<a class="g" href="#maple-mosaic"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Mosaic</b><span>Two in a row. You have a fixed number of moves.</span></a>
+<a class="g" href="#volcano-postcard"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Postcard</b><span>Star clock. The numbers are hidden.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../pipes/">Next: Connect the pipes</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Sliding pictures</a>
+<div id="game"></div>
+<script>window.GAMES=[["dewdrop-slider","Dewdrop Slider",0,0,0,"🐞","🌷","🐸","dawn",0],["trench-mosaic","Trench Mosaic",1,0,1,"🦑","🔮","🪨","deep",0],["electric-postcard","Electric Postcard",2,0,2,"🐼","🍜","🔌","neon",0],["rusty-frame","Rusty Frame",3,0,5,"🤖","🔩","🌋","mars",150],["oasis-scrambled-picture","Oasis Scrambled Picture",4,0,6,"🦁","🍈","🌵","desert",90],["button-missing-piece","Button Missing Piece",0,0,1,"🐘","🧩","🪡","toy",0],["acorn-fragments","Acorn Fragments",1,0,2,"🐿️","🌰","🦅","forest",0],["polar-jigsaw","Polar Jigsaw",2,0,5,"🦌","🫐","🐺","ice",150],["early-shuffle","Early Shuffle",3,0,6,"🐓","🌽","🦊","dawn",90],["anchor-tile-puzzle","Anchor Tile Puzzle",4,0,0,"🧜","🐚","🦑","sea",0],["backstreet-jigsaw","Backstreet Jigsaw",0,0,2,"🦝","🍕","👮","city",0],["comet-shuffle","Comet Shuffle",1,0,5,"🛸","🌟","🛰️","space",150],["seaside-tile-puzzle","Seaside Tile Puzzle",2,0,6,"🐢","🍉","🪨","beach",90],["wooden-slider","Wooden Slider",3,0,0,"🧸","🎈","📌","toy",0],["sunny-mosaic","Sunny Mosaic",4,0,1,"🐮","🌻","🐍","meadow",0],["sledge-postcard","Sledge Postcard",0,0,5,"🐕","🦴","🌲","snow",150],["dungeon-frame","Dungeon Frame",1,0,6,"🧝","🗝️","🕷️","castle",90],["cider-scrambled-picture","Cider Scrambled Picture",2,0,0,"🐗","🍎","🐛","autumn",0],["rooftop-missing-piece","Rooftop Missing Piece",3,0,1,"🐱","🐟","🐕","city",0],["lantern-fragments","Lantern Fragments",4,0,2,"🧙","🕯️","👻","night",0],["submarine-scrambled-picture","Submarine Scrambled Picture",0,0,6,"🐋","💡","💣","deep",90],["toffee-missing-piece","Toffee Missing Piece",1,0,0,"🐻","🍭","🥦","candy",0],["canyon-fragments","Canyon Fragments",2,0,1,"🦎","💎","🦂","mars",0],["snowy-jigsaw","Snowy Jigsaw",3,0,2,"🐧","🐟","⛄","snow",0],["bubbling-shuffle","Bubbling Shuffle",4,0,5,"🐹","🧪","☣️","lab",150],["firefly-tile-puzzle","Firefly Tile Puzzle",0,1,0,"🦝","🍇","🦉","forest",0],["ember-slider","Ember Slider",1,1,1,"🦖","🥚","🌋","lava",0],["golden-mosaic","Golden Mosaic",2,1,2,"🦁","🥇","🐝","dawn",0],["abyss-postcard","Abyss Postcard",3,1,5,"🐙","💎","🦈","deep",190],["synth-frame","Synth Frame",4,1,6,"🕶️","🎵","🔇","neon",115],["galactic-mosaic","Galactic Mosaic",0,1,1,"👽","🌙","🪨","space",0],["cactus-postcard","Cactus Postcard",1,1,2,"🦎","🌺","🐍","desert",0],["marble-frame","Marble Frame",2,1,5,"🤡","🔵","🪨","toy",190],["mossy-scrambled-picture","Mossy Scrambled Picture",3,1,6,"🦔","🍄","🦡","forest",115],["icicle-missing-piece","Icicle Missing Piece",4,1,0,"🐧","💠","🪨","ice",0],["turret-fragments","Turret Fragments",0,1,2,"🐲","🪙","🏹","castle",0],["lagoon-jigsaw","Lagoon Jigsaw",1,1,5,"🐬","🐟","🪼","sea",190],["metro-shuffle","Metro Shuffle",2,1,6,"🐭","🧀","🐈","city",115],["nebula-tile-puzzle","Nebula Tile Puzzle",3,1,0,"🚀","🪐","☄️","space",0],["surfing-slider","Surfing Slider",4,1,1,"🏄","🍍","🦈","beach",0],["jellybean-shuffle","Jellybean Shuffle",0,1,5,"🐹","🍫","🍋","candy",190],["daisy-tile-puzzle","Daisy Tile Puzzle",1,1,6,"🐝","🌼","🕷️","meadow",115],["avalanche-slider","Avalanche Slider",2,1,0,"🦣","🌿","🏔️","snow",0],["drawbridge-mosaic","Drawbridge Mosaic",3,1,1,"🐴","🛡️","🐉","castle",0],["amber-postcard","Amber Postcard",4,1,2,"🐿️","🌰","🦝","autumn",0],["furnace-frame","Furnace Frame",0,1,6,"🐉","💰","🛡️","lava",115],["midnight-scrambled-picture","Midnight Scrambled Picture",1,1,0,"🐈‍⬛","🐟","🐕","night",0],["kelp-missing-piece","Kelp Missing Piece",2,1,1,"🦀","🐚","🐡","deep",0],["sugar-fragments","Sugar Fragments",3,1,2,"🦄","🍬","🧅","candy",0],["red-dust-jigsaw","Red Dust Jigsaw",4,1,5,"👽","🥔","☄️","mars",190],["sandstorm-missing-piece","Sandstorm Missing Piece",0,2,0,"🐎","💧","🪨","desert",0],["gadget-fragments","Gadget Fragments",1,2,1,"🤖","⚙️","🧲","lab",0],["pinewood-jigsaw","Pinewood Jigsaw",2,2,2,"🐻","🍯","🐝","forest",0],["magma-shuffle","Magma Shuffle",3,2,5,"🐲","🍗","🧊","lava",225],["sunrise-tile-puzzle","Sunrise Tile Puzzle",4,2,6,"🦩","🦐","🐆","dawn",135],["seahorse-slider","Seahorse Slider",0,2,1,"🐡","🌟","🦞","sea",0],["laser-mosaic","Laser Mosaic",1,2,2,"🦾","🔋","💣","neon",0],["cosmic-postcard","Cosmic Postcard",2,2,5,"🤖","💠","💥","space",225],["dune-frame","Dune Frame",3,2,6,"🐪","🌴","🦂","desert",135],["cardboard-scrambled-picture","Cardboard Scrambled Picture",4,2,0,"🐥","🎁","✂️","toy",0],["windmill-postcard","Windmill Postcard",0,2,2,"🐑","🌾","🐺","meadow",0],["frosty-frame","Frosty Frame",1,2,5,"🐻‍❄️","🍧","🔥","ice",225],["torchlit-scrambled-picture","Torchlit Scrambled Picture",2,2,6,"🧛","🍷","🧄","castle",135],["coral-missing-piece","Coral Missing Piece",3,2,0,"🐠","🦐","🦈","sea",0],["skyline-fragments","Skyline Fragments",4,2,1,"🦸","🌟","⚡","city",0],["sleepy-jigsaw","Sleepy Jigsaw",0,2,5,"🐨","🌿","🔔","night",225],["palm-shuffle","Palm Shuffle",1,2,6,"🦜","🥥","🦂","beach",135],["syrup-tile-puzzle","Syrup Tile Puzzle",2,2,0,"🐝","🧁","🧂","candy",0],["clover-slider","Clover Slider",3,2,1,"🐰","🥕","🦊","meadow",0],["alpine-mosaic","Alpine Mosaic",4,2,2,"🐐","🧀","🪨","snow",0],["robot-tile-puzzle","Robot Tile Puzzle",0,2,6,"🦿","🔧","💧","lab",135],["harvest-slider","Harvest Slider",1,2,0,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-mosaic","Ashen Mosaic",2,2,1,"😈","🌶️","🪨","lava",0],["moonlit-postcard","Moonlit Postcard",3,2,2,"🦉","🐭","🦇","night",0],["sunken-frame","Sunken Frame",4,2,5,"🤿","🏺","🪼","deep",225],["midtown-scrambled-picture","Midtown Scrambled Picture",0,3,0,"🛵","🍣","🚧","neon",0],["crater-missing-piece","Crater Missing Piece",1,3,1,"🧑‍🚀","🧊","🪨","mars",0],["mirage-fragments","Mirage Fragments",2,3,2,"🧞","🏺","🌪️","desert",0],["static-jigsaw","Static Jigsaw",3,3,5,"🧑‍🔬","💡","⚡","lab",265],["fern-shuffle","Fern Shuffle",4,3,6,"🦌","🍃","🐺","forest",160],["crystal-fragments","Crystal Fragments",0,3,1,"🧚","💎","❄️","ice",0],["misty-jigsaw","Misty Jigsaw",1,3,2,"🦢","🌸","🐊","dawn",0],["tidal-shuffle","Tidal Shuffle",2,3,5,"🐳","🫧","⚓","sea",265],["neon-tile-puzzle","Neon Tile Puzzle",3,3,6,"🤖","💾","⚡","neon",160],["orbital-slider","Orbital Slider",4,3,0,"👾","🔋","🌑","space",0],["umbrella-mosaic","Umbrella Mosaic",0,3,2,"🐧","🍦","🌵","beach",0],["wind-up-postcard","Wind-Up Postcard",1,3,5,"🐵","🔑","🔨","toy",265],["picnic-frame","Picnic Frame",2,3,6,"🐻","🍓","🐜","meadow",160],["glacier-scrambled-picture","Glacier Scrambled Picture",3,3,0,"🦭","🐟","🧊","ice",0],["banner-missing-piece","Banner Missing Piece",4,3,1,"👸","👑","🗡️","castle",0],["foggy-frame","Foggy Frame",0,3,5,"🦡","🍐","🕸️","autumn",265],["downtown-scrambled-picture","Downtown Scrambled Picture",1,3,6,"🚕","💼","🚧","city",160],["starry-missing-piece","Starry Missing Piece",2,3,0,"🧑‍🚀","⭐","☄️","night",0],["sandy-fragments","Sandy Fragments",3,3,1,"🦀","🐚","🐦","beach",0],["marshmallow-jigsaw","Marshmallow Jigsaw",4,3,2,"🐰","🍩","🌶️","candy",0],["rover-shuffle","Rover Shuffle",0,3,6,"🚙","📡","🕳️","mars",160],["blizzard-tile-puzzle","Blizzard Tile Puzzle",1,3,0,"🐺","🍖","🌲","snow",0],["quantum-slider","Quantum Slider",2,3,1,"🐱","🔬","📦","lab",0],["maple-mosaic","Maple Mosaic",3,3,2,"🦊","🍁","🌵","autumn",0],["volcano-postcard","Volcano Postcard",4,3,5,"🦎","🔥","💧","lava",265]];window.KIND="slide"</script>
+<script src="../core.js"></script>
+<script src="../puzzle.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

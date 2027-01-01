@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hook and line: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 hook and line games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/fish/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Hook and line: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 hook and line games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/fish/">
+<meta property="og:image" content="https://ringovinc.com/apps/img/line-cutter-crab.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Hook and line</h1>
+    <p>Move the boat with your finger, the mouse or the arrows. Tap or press space to drop the line. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../hue/">Next: Colour gates</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#drawbridge-fishing"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Fishing</b><span>Classic. Quiet water.</span></a>
+<a class="g" href="#amber-angler"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Angler</b><span>Lamp. They swim faster the deeper they are.</span></a>
+<a class="g" href="#furnace-reel"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Reel</b><span>Two in a row. If a danger touches your line, it breaks.</span></a>
+<a class="g" href="#midnight-tackle-box"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Tackle Box</b><span>Fast. Catch only the kind shown on the boat.</span></a>
+<a class="g" href="#kelp-big-catch"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Big Catch</b><span>One heart. Beat the clock.</span></a>
+<a class="g" href="#sugar-fishing-trip"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Fishing Trip</b><span>Lamp. Quiet water.</span></a>
+<a class="g" href="#red-dust-deep-cast"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Deep Cast</b><span>Two in a row. They swim faster the deeper they are.</span></a>
+<a class="g" href="#sandstorm-hook"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Hook</b><span>Fast. If a danger touches your line, it breaks.</span></a>
+<a class="g" href="#gadget-bait"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Bait</b><span>One heart. Catch only the kind shown on the boat.</span></a>
+<a class="g" href="#pinewood-trawler"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Trawler</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#magma-hook"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Hook</b><span>Two in a row. Quiet water.</span></a>
+<a class="g" href="#sunrise-bait"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Bait</b><span>Fast. They swim faster the deeper they are.</span></a>
+<a class="g" href="#seahorse-trawler"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Trawler</b><span>One heart. If a danger touches your line, it breaks.</span></a>
+<a class="g" href="#laser-fishing"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Fishing</b><span>Classic. Catch only the kind shown on the boat.</span></a>
+<a class="g" href="#cosmic-angler"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Angler</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#dune-reel"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Reel</b><span>Fast. Quiet water.</span></a>
+<a class="g" href="#cardboard-tackle-box"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Tackle Box</b><span>One heart. They swim faster the deeper they are.</span></a>
+<a class="g" href="#windmill-big-catch"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Big Catch</b><span>Classic. If a danger touches your line, it breaks.</span></a>
+<a class="g" href="#frosty-fishing-trip"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Fishing Trip</b><span>Lamp. Catch only the kind shown on the boat.</span></a>
+<a class="g" href="#torchlit-deep-cast"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Deep Cast</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#coral-big-catch"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Big Catch</b><span>One heart. Quiet water.</span></a>
+<a class="g" href="#skyline-fishing-trip"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Fishing Trip</b><span>Classic. They swim faster the deeper they are.</span></a>
+<a class="g" href="#sleepy-deep-cast"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Deep Cast</b><span>Lamp. If a danger touches your line, it breaks.</span></a>
+<a class="g" href="#palm-hook"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Hook</b><span>Two in a row. Catch only the kind shown on the boat.</span></a>
+<a class="g" href="#syrup-bait"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Bait</b><span>Fast. Beat the clock.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#clover-trawler"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Trawler</b><span>Classic. Quiet water.</span></a>
+<a class="g" href="#alpine-fishing"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Fishing</b><span>Lamp. They swim faster the deeper they are.</span></a>
+<a class="g" href="#robot-angler"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Angler</b><span>Two in a row. If a danger touches your line, it breaks.</span></a>
+<a class="g" href="#harvest-reel"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Reel</b><span>Fast. Catch only the kind shown on the boat.</span></a>
+<a class="g" href="#ashen-tackle-box"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Tackle Box</b><span>One heart. Beat the clock.</span></a>
+<a class="g" href="#moonlit-angler"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Angler</b><span>Lamp. Quiet water.</span></a>
+<a class="g" href="#sunken-reel"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Reel</b><span>Two in a row. They swim faster the deeper they are.</span></a>
+<a class="g" href="#midtown-tackle-box"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Tackle Box</b><span>Fast. If a danger touches your line, it breaks.</span></a>
+<a class="g" href="#crater-big-catch"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Big Catch</b><span>One heart. Catch only the kind shown on the boat.</span></a>
+<a class="g" href="#mirage-fishing-trip"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Fishing Trip</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#static-deep-cast"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Deep Cast</b><span>Two in a row. Quiet water.</span></a>
+<a class="g" href="#fern-hook"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Hook</b><span>Fast. They swim faster the deeper they are.</span></a>
+<a class="g" href="#crystal-bait"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Bait</b><span>One heart. If a danger touches your line, it breaks.</span></a>
+<a class="g" href="#misty-trawler"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Trawler</b><span>Classic. Catch only the kind shown on the boat.</span></a>
+<a class="g" href="#tidal-fishing"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Fishing</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#neon-bait"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Bait</b><span>Fast. Quiet water.</span></a>
+<a class="g" href="#orbital-trawler"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Trawler</b><span>One heart. They swim faster the deeper they are.</span></a>
+<a class="g" href="#umbrella-fishing"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Fishing</b><span>Classic. If a danger touches your line, it breaks.</span></a>
+<a class="g" href="#wind-up-angler"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Angler</b><span>Lamp. Catch only the kind shown on the boat.</span></a>
+<a class="g" href="#picnic-reel"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Reel</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#glacier-tackle-box"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Tackle Box</b><span>One heart. Quiet water.</span></a>
+<a class="g" href="#banner-big-catch"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Big Catch</b><span>Classic. They swim faster the deeper they are.</span></a>
+<a class="g" href="#foggy-fishing-trip"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Fishing Trip</b><span>Lamp. If a danger touches your line, it breaks.</span></a>
+<a class="g" href="#downtown-deep-cast"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Deep Cast</b><span>Two in a row. Catch only the kind shown on the boat.</span></a>
+<a class="g" href="#starry-hook"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Hook</b><span>Fast. Beat the clock.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#sandy-fishing-trip"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Fishing Trip</b><span>Classic. Quiet water.</span></a>
+<a class="g" href="#marshmallow-deep-cast"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Deep Cast</b><span>Lamp. They swim faster the deeper they are.</span></a>
+<a class="g" href="#rover-hook"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Hook</b><span>Two in a row. If a danger touches your line, it breaks.</span></a>
+<a class="g" href="#blizzard-bait"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Bait</b><span>Fast. Catch only the kind shown on the boat.</span></a>
+<a class="g" href="#quantum-trawler"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Trawler</b><span>One heart. Beat the clock.</span></a>
+<a class="g" href="#maple-fishing"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Fishing</b><span>Lamp. Quiet water.</span></a>
+<a class="g" href="#volcano-angler"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Angler</b><span>Two in a row. They swim faster the deeper they are.</span></a>
+<a class="g" href="#dewdrop-reel"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Reel</b><span>Fast. If a danger touches your line, it breaks.</span></a>
+<a class="g" href="#trench-tackle-box"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Tackle Box</b><span>One heart. Catch only the kind shown on the boat.</span></a>
+<a class="g" href="#electric-big-catch"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Big Catch</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#rusty-reel"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Reel</b><span>Two in a row. Quiet water.</span></a>
+<a class="g" href="#oasis-tackle-box"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Tackle Box</b><span>Fast. They swim faster the deeper they are.</span></a>
+<a class="g" href="#button-big-catch"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Big Catch</b><span>One heart. If a danger touches your line, it breaks.</span></a>
+<a class="g" href="#acorn-fishing-trip"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Fishing Trip</b><span>Classic. Catch only the kind shown on the boat.</span></a>
+<a class="g" href="#polar-deep-cast"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Deep Cast</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#early-hook"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Hook</b><span>Fast. Quiet water.</span></a>
+<a class="g" href="#anchor-bait"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Bait</b><span>One heart. They swim faster the deeper they are.</span></a>
+<a class="g" href="#backstreet-trawler"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Trawler</b><span>Classic. If a danger touches your line, it breaks.</span></a>
+<a class="g" href="#comet-fishing"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Fishing</b><span>Lamp. Catch only the kind shown on the boat.</span></a>
+<a class="g" href="#seaside-angler"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Angler</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#wooden-trawler"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Trawler</b><span>One heart. Quiet water.</span></a>
+<a class="g" href="#sunny-fishing"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Fishing</b><span>Classic. They swim faster the deeper they are.</span></a>
+<a class="g" href="#sledge-angler"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Angler</b><span>Lamp. If a danger touches your line, it breaks.</span></a>
+<a class="g" href="#dungeon-reel"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Reel</b><span>Two in a row. Catch only the kind shown on the boat.</span></a>
+<a class="g" href="#cider-tackle-box"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Tackle Box</b><span>Fast. Beat the clock.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#rooftop-big-catch"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Big Catch</b><span>Classic. Quiet water.</span></a>
+<a class="g" href="#lantern-fishing-trip"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Fishing Trip</b><span>Lamp. They swim faster the deeper they are.</span></a>
+<a class="g" href="#submarine-deep-cast"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Deep Cast</b><span>Two in a row. If a danger touches your line, it breaks.</span></a>
+<a class="g" href="#toffee-hook"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Hook</b><span>Fast. Catch only the kind shown on the boat.</span></a>
+<a class="g" href="#canyon-bait"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Bait</b><span>One heart. Beat the clock.</span></a>
+<a class="g" href="#snowy-deep-cast"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Deep Cast</b><span>Lamp. Quiet water.</span></a>
+<a class="g" href="#bubbling-hook"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Hook</b><span>Two in a row. They swim faster the deeper they are.</span></a>
+<a class="g" href="#firefly-bait"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Bait</b><span>Fast. If a danger touches your line, it breaks.</span></a>
+<a class="g" href="#ember-trawler"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Trawler</b><span>One heart. Catch only the kind shown on the boat.</span></a>
+<a class="g" href="#golden-fishing"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Fishing</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#abyss-angler"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Angler</b><span>Two in a row. Quiet water.</span></a>
+<a class="g" href="#synth-reel"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Reel</b><span>Fast. They swim faster the deeper they are.</span></a>
+<a class="g" href="#galactic-tackle-box"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Tackle Box</b><span>One heart. If a danger touches your line, it breaks.</span></a>
+<a class="g" href="#cactus-big-catch"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Big Catch</b><span>Classic. Catch only the kind shown on the boat.</span></a>
+<a class="g" href="#marble-fishing-trip"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Fishing Trip</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#mossy-tackle-box"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Tackle Box</b><span>Fast. Quiet water.</span></a>
+<a class="g" href="#icicle-big-catch"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Big Catch</b><span>One heart. They swim faster the deeper they are.</span></a>
+<a class="g" href="#turret-fishing-trip"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Fishing Trip</b><span>Classic. If a danger touches your line, it breaks.</span></a>
+<a class="g" href="#lagoon-deep-cast"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Deep Cast</b><span>Lamp. Catch only the kind shown on the boat.</span></a>
+<a class="g" href="#metro-hook"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Hook</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#nebula-bait"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Bait</b><span>One heart. Quiet water.</span></a>
+<a class="g" href="#surfing-trawler"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Trawler</b><span>Classic. They swim faster the deeper they are.</span></a>
+<a class="g" href="#jellybean-fishing"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Fishing</b><span>Lamp. If a danger touches your line, it breaks.</span></a>
+<a class="g" href="#daisy-angler"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Angler</b><span>Two in a row. Catch only the kind shown on the boat.</span></a>
+<a class="g" href="#avalanche-reel"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Reel</b><span>Fast. Beat the clock.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../hue/">Next: Colour gates</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Hook and line</a>
+<div id="game"></div>
+<script>window.GAMES=[["drawbridge-fishing","Drawbridge Fishing",0,0,0,"🐴","🛡️","🐉","castle",0],["amber-angler","Amber Angler",1,0,1,"🐿️","🌰","🦝","autumn",0],["furnace-reel","Furnace Reel",2,0,2,"🐉","💰","🛡️","lava",0],["midnight-tackle-box","Midnight Tackle Box",3,0,3,"🐈‍⬛","🐟","🐕","night",0],["kelp-big-catch","Kelp Big Catch",4,0,4,"🦀","🐚","🐡","deep",0],["sugar-fishing-trip","Sugar Fishing Trip",0,0,1,"🦄","🍬","🧅","candy",0],["red-dust-deep-cast","Red Dust Deep Cast",1,0,2,"👽","🥔","☄️","mars",0],["sandstorm-hook","Sandstorm Hook",2,0,3,"🐎","💧","🪨","desert",0],["gadget-bait","Gadget Bait",3,0,4,"🤖","⚙️","🧲","lab",0],["pinewood-trawler","Pinewood Trawler",4,0,0,"🐻","🍯","🐝","forest",0],["magma-hook","Magma Hook",0,0,2,"🐲","🍗","🧊","lava",0],["sunrise-bait","Sunrise Bait",1,0,3,"🦩","🦐","🐆","dawn",0],["seahorse-trawler","Seahorse Trawler",2,0,4,"🐡","🌟","🦞","sea",0],["laser-fishing","Laser Fishing",3,0,0,"🦾","🔋","💣","neon",0],["cosmic-angler","Cosmic Angler",4,0,1,"🤖","💠","💥","space",0],["dune-reel","Dune Reel",0,0,3,"🐪","🌴","🦂","desert",0],["cardboard-tackle-box","Cardboard Tackle Box",1,0,4,"🐥","🎁","✂️","toy",0],["windmill-big-catch","Windmill Big Catch",2,0,0,"🐑","🌾","🐺","meadow",0],["frosty-fishing-trip","Frosty Fishing Trip",3,0,1,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-deep-cast","Torchlit Deep Cast",4,0,2,"🧛","🍷","🧄","castle",0],["coral-big-catch","Coral Big Catch",0,0,4,"🐠","🦐","🦈","sea",0],["skyline-fishing-trip","Skyline Fishing Trip",1,0,0,"🦸","🌟","⚡","city",0],["sleepy-deep-cast","Sleepy Deep Cast",2,0,1,"🐨","🌿","🔔","night",0],["palm-hook","Palm Hook",3,0,2,"🦜","🥥","🦂","beach",0],["syrup-bait","Syrup Bait",4,0,3,"🐝","🧁","🧂","candy",0],["clover-trawler","Clover Trawler",0,1,0,"🐰","🥕","🦊","meadow",0],["alpine-fishing","Alpine Fishing",1,1,1,"🐐","🧀","🪨","snow",0],["robot-angler","Robot Angler",2,1,2,"🦿","🔧","💧","lab",0],["harvest-reel","Harvest Reel",3,1,3,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-tackle-box","Ashen Tackle Box",4,1,4,"😈","🌶️","🪨","lava",0],["moonlit-angler","Moonlit Angler",0,1,1,"🦉","🐭","🦇","night",0],["sunken-reel","Sunken Reel",1,1,2,"🤿","🏺","🪼","deep",0],["midtown-tackle-box","Midtown Tackle Box",2,1,3,"🛵","🍣","🚧","neon",0],["crater-big-catch","Crater Big Catch",3,1,4,"🧑‍🚀","🧊","🪨","mars",0],["mirage-fishing-trip","Mirage Fishing Trip",4,1,0,"🧞","🏺","🌪️","desert",0],["static-deep-cast","Static Deep Cast",0,1,2,"🧑‍🔬","💡","⚡","lab",0],["fern-hook","Fern Hook",1,1,3,"🦌","🍃","🐺","forest",0],["crystal-bait","Crystal Bait",2,1,4,"🧚","💎","❄️","ice",0],["misty-trawler","Misty Trawler",3,1,0,"🦢","🌸","🐊","dawn",0],["tidal-fishing","Tidal Fishing",4,1,1,"🐳","🫧","⚓","sea",0],["neon-bait","Neon Bait",0,1,3,"🤖","💾","⚡","neon",0],["orbital-trawler","Orbital Trawler",1,1,4,"👾","🔋","🌑","space",0],["umbrella-fishing","Umbrella Fishing",2,1,0,"🐧","🍦","🌵","beach",0],["wind-up-angler","Wind-Up Angler",3,1,1,"🐵","🔑","🔨","toy",0],["picnic-reel","Picnic Reel",4,1,2,"🐻","🍓","🐜","meadow",0],["glacier-tackle-box","Glacier Tackle Box",0,1,4,"🦭","🐟","🧊","ice",0],["banner-big-catch","Banner Big Catch",1,1,0,"👸","👑","🗡️","castle",0],["foggy-fishing-trip","Foggy Fishing Trip",2,1,1,"🦡","🍐","🕸️","autumn",0],["downtown-deep-cast","Downtown Deep Cast",3,1,2,"🚕","💼","🚧","city",0],["starry-hook","Starry Hook",4,1,3,"🧑‍🚀","⭐","☄️","night",0],["sandy-fishing-trip","Sandy Fishing Trip",0,2,0,"🦀","🐚","🐦","beach",0],["marshmallow-deep-cast","Marshmallow Deep Cast",1,2,1,"🐰","🍩","🌶️","candy",0],["rover-hook","Rover Hook",2,2,2,"🚙","📡","🕳️","mars",0],["blizzard-bait","Blizzard Bait",3,2,3,"🐺","🍖","🌲","snow",0],["quantum-trawler","Quantum Trawler",4,2,4,"🐱","🔬","📦","lab",0],["maple-fishing","Maple Fishing",0,2,1,"🦊","🍁","🌵","autumn",0],["volcano-angler","Volcano Angler",1,2,2,"🦎","🔥","💧","lava",0],["dewdrop-reel","Dewdrop Reel",2,2,3,"🐞","🌷","🐸","dawn",0],["trench-tackle-box","Trench Tackle Box",3,2,4,"🦑","🔮","🪨","deep",0],["electric-big-catch","Electric Big Catch",4,2,0,"🐼","🍜","🔌","neon",0],["rusty-reel","Rusty Reel",0,2,2,"🤖","🔩","🌋","mars",0],["oasis-tackle-box","Oasis Tackle Box",1,2,3,"🦁","🍈","🌵","desert",0],["button-big-catch","Button Big Catch",2,2,4,"🐘","🧩","🪡","toy",0],["acorn-fishing-trip","Acorn Fishing Trip",3,2,0,"🐿️","🌰","🦅","forest",0],["polar-deep-cast","Polar Deep Cast",4,2,1,"🦌","🫐","🐺","ice",0],["early-hook","Early Hook",0,2,3,"🐓","🌽","🦊","dawn",0],["anchor-bait","Anchor Bait",1,2,4,"🧜","🐚","🦑","sea",0],["backstreet-trawler","Backstreet Trawler",2,2,0,"🦝","🍕","👮","city",0],["comet-fishing","Comet Fishing",3,2,1,"🛸","🌟","🛰️","space",0],["seaside-angler","Seaside Angler",4,2,2,"🐢","🍉","🪨","beach",0],["wooden-trawler","Wooden Trawler",0,2,4,"🧸","🎈","📌","toy",0],["sunny-fishing","Sunny Fishing",1,2,0,"🐮","🌻","🐍","meadow",0],["sledge-angler","Sledge Angler",2,2,1,"🐕","🦴","🌲","snow",0],["dungeon-reel","Dungeon Reel",3,2,2,"🧝","🗝️","🕷️","castle",0],["cider-tackle-box","Cider Tackle Box",4,2,3,"🐗","🍎","🐛","autumn",0],["rooftop-big-catch","Rooftop Big Catch",0,3,0,"🐱","🐟","🐕","city",0],["lantern-fishing-trip","Lantern Fishing Trip",1,3,1,"🧙","🕯️","👻","night",0],["submarine-deep-cast","Submarine Deep Cast",2,3,2,"🐋","💡","💣","deep",0],["toffee-hook","Toffee Hook",3,3,3,"🐻","🍭","🥦","candy",0],["canyon-bait","Canyon Bait",4,3,4,"🦎","💎","🦂","mars",0],["snowy-deep-cast","Snowy Deep Cast",0,3,1,"🐧","🐟","⛄","snow",0],["bubbling-hook","Bubbling Hook",1,3,2,"🐹","🧪","☣️","lab",0],["firefly-bait","Firefly Bait",2,3,3,"🦝","🍇","🦉","forest",0],["ember-trawler","Ember Trawler",3,3,4,"🦖","🥚","🌋","lava",0],["golden-fishing","Golden Fishing",4,3,0,"🦁","🥇","🐝","dawn",0],["abyss-angler","Abyss Angler",0,3,2,"🐙","💎","🦈","deep",0],["synth-reel","Synth Reel",1,3,3,"🕶️","🎵","🔇","neon",0],["galactic-tackle-box","Galactic Tackle Box",2,3,4,"👽","🌙","🪨","space",0],["cactus-big-catch","Cactus Big Catch",3,3,0,"🦎","🌺","🐍","desert",0],["marble-fishing-trip","Marble Fishing Trip",4,3,1,"🤡","🔵","🪨","toy",0],["mossy-tackle-box","Mossy Tackle Box",0,3,3,"🦔","🍄","🦡","forest",0],["icicle-big-catch","Icicle Big Catch",1,3,4,"🐧","💠","🪨","ice",0],["turret-fishing-trip","Turret Fishing Trip",2,3,0,"🐲","🪙","🏹","castle",0],["lagoon-deep-cast","Lagoon Deep Cast",3,3,1,"🐬","🐟","🪼","sea",0],["metro-hook","Metro Hook",4,3,2,"🐭","🧀","🐈","city",0],["nebula-bait","Nebula Bait",0,3,4,"🚀","🪐","☄️","space",0],["surfing-trawler","Surfing Trawler",1,3,0,"🏄","🍍","🦈","beach",0],["jellybean-fishing","Jellybean Fishing",2,3,1,"🐹","🍫","🍋","candy",0],["daisy-angler","Daisy Angler",3,3,2,"🐝","🌼","🕷️","meadow",0],["avalanche-reel","Avalanche Reel",4,3,3,"🦣","🌿","🏔️","snow",0]];window.KIND="fish"</script>
+<script src="../core.js"></script>
+<script src="../g1.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

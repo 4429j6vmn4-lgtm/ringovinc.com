@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stop at the right time: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 stop at the right time games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/stopit/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Stop at the right time: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 stop at the right time games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/stopit/">
+<meta property="og:image" content="https://ringovinc.com/apps/img/sliding-bakery.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Stop at the right time</h1>
+    <p>Tap or press space at the right moment: stop the marker inside the bright field. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../notes/">Next: Falling notes</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#surfing-stop-sign"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Stop Sign</b><span>Classic. It goes back and forth.</span></a>
+<a class="g" href="#jellybean-freeze-frame"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Freeze Frame</b><span>Lamp. It runs around a dial.</span></a>
+<a class="g" href="#daisy-dial"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Dial</b><span>Two in a row. The bright field moves as well.</span></a>
+<a class="g" href="#avalanche-standstill"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Standstill</b><span>Fast. The bright field gets smaller.</span></a>
+<a class="g" href="#drawbridge-reflex"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Reflex</b><span>One heart. It gets faster every time.</span></a>
+<a class="g" href="#amber-split-second"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Split Second</b><span>Lamp. It goes back and forth.</span></a>
+<a class="g" href="#furnace-clockwork"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Clockwork</b><span>Two in a row. It runs around a dial.</span></a>
+<a class="g" href="#midnight-perfect-timing"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Perfect Timing</b><span>Fast. The bright field moves as well.</span></a>
+<a class="g" href="#kelp-brake"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Brake</b><span>One heart. The bright field gets smaller.</span></a>
+<a class="g" href="#sugar-on-the-dot"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar On the Dot</b><span>Classic. It gets faster every time.</span></a>
+<a class="g" href="#red-dust-perfect-timing"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Perfect Timing</b><span>Two in a row. It goes back and forth.</span></a>
+<a class="g" href="#sandstorm-brake"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Brake</b><span>Fast. It runs around a dial.</span></a>
+<a class="g" href="#gadget-on-the-dot"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget On the Dot</b><span>One heart. The bright field moves as well.</span></a>
+<a class="g" href="#pinewood-stop-sign"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Stop Sign</b><span>Classic. The bright field gets smaller.</span></a>
+<a class="g" href="#magma-freeze-frame"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Freeze Frame</b><span>Lamp. It gets faster every time.</span></a>
+<a class="g" href="#sunrise-dial"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Dial</b><span>Fast. It goes back and forth.</span></a>
+<a class="g" href="#seahorse-standstill"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Standstill</b><span>One heart. It runs around a dial.</span></a>
+<a class="g" href="#laser-reflex"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Reflex</b><span>Classic. The bright field moves as well.</span></a>
+<a class="g" href="#cosmic-split-second"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Split Second</b><span>Lamp. The bright field gets smaller.</span></a>
+<a class="g" href="#dune-clockwork"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Clockwork</b><span>Two in a row. It gets faster every time.</span></a>
+<a class="g" href="#cardboard-reflex"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Reflex</b><span>One heart. It goes back and forth.</span></a>
+<a class="g" href="#windmill-split-second"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Split Second</b><span>Classic. It runs around a dial.</span></a>
+<a class="g" href="#frosty-clockwork"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Clockwork</b><span>Lamp. The bright field moves as well.</span></a>
+<a class="g" href="#torchlit-perfect-timing"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Perfect Timing</b><span>Two in a row. The bright field gets smaller.</span></a>
+<a class="g" href="#coral-brake"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Brake</b><span>Fast. It gets faster every time.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#skyline-on-the-dot"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline On the Dot</b><span>Classic. It goes back and forth.</span></a>
+<a class="g" href="#sleepy-stop-sign"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Stop Sign</b><span>Lamp. It runs around a dial.</span></a>
+<a class="g" href="#palm-freeze-frame"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Freeze Frame</b><span>Two in a row. The bright field moves as well.</span></a>
+<a class="g" href="#syrup-dial"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Dial</b><span>Fast. The bright field gets smaller.</span></a>
+<a class="g" href="#clover-standstill"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Standstill</b><span>One heart. It gets faster every time.</span></a>
+<a class="g" href="#alpine-freeze-frame"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Freeze Frame</b><span>Lamp. It goes back and forth.</span></a>
+<a class="g" href="#robot-dial"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Dial</b><span>Two in a row. It runs around a dial.</span></a>
+<a class="g" href="#harvest-standstill"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Standstill</b><span>Fast. The bright field moves as well.</span></a>
+<a class="g" href="#ashen-reflex"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Reflex</b><span>One heart. The bright field gets smaller.</span></a>
+<a class="g" href="#moonlit-split-second"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Split Second</b><span>Classic. It gets faster every time.</span></a>
+<a class="g" href="#sunken-clockwork"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Clockwork</b><span>Two in a row. It goes back and forth.</span></a>
+<a class="g" href="#midtown-perfect-timing"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Perfect Timing</b><span>Fast. It runs around a dial.</span></a>
+<a class="g" href="#crater-brake"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Brake</b><span>One heart. The bright field moves as well.</span></a>
+<a class="g" href="#mirage-on-the-dot"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage On the Dot</b><span>Classic. The bright field gets smaller.</span></a>
+<a class="g" href="#static-stop-sign"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Stop Sign</b><span>Lamp. It gets faster every time.</span></a>
+<a class="g" href="#fern-brake"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Brake</b><span>Fast. It goes back and forth.</span></a>
+<a class="g" href="#crystal-on-the-dot"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal On the Dot</b><span>One heart. It runs around a dial.</span></a>
+<a class="g" href="#misty-stop-sign"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Stop Sign</b><span>Classic. The bright field moves as well.</span></a>
+<a class="g" href="#tidal-freeze-frame"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Freeze Frame</b><span>Lamp. The bright field gets smaller.</span></a>
+<a class="g" href="#neon-dial"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Dial</b><span>Two in a row. It gets faster every time.</span></a>
+<a class="g" href="#orbital-standstill"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Standstill</b><span>One heart. It goes back and forth.</span></a>
+<a class="g" href="#umbrella-reflex"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Reflex</b><span>Classic. It runs around a dial.</span></a>
+<a class="g" href="#wind-up-split-second"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Split Second</b><span>Lamp. The bright field moves as well.</span></a>
+<a class="g" href="#picnic-clockwork"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Clockwork</b><span>Two in a row. The bright field gets smaller.</span></a>
+<a class="g" href="#glacier-perfect-timing"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Perfect Timing</b><span>Fast. It gets faster every time.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#banner-split-second"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Split Second</b><span>Classic. It goes back and forth.</span></a>
+<a class="g" href="#foggy-clockwork"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Clockwork</b><span>Lamp. It runs around a dial.</span></a>
+<a class="g" href="#downtown-perfect-timing"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Perfect Timing</b><span>Two in a row. The bright field moves as well.</span></a>
+<a class="g" href="#starry-brake"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Brake</b><span>Fast. The bright field gets smaller.</span></a>
+<a class="g" href="#sandy-on-the-dot"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy On the Dot</b><span>One heart. It gets faster every time.</span></a>
+<a class="g" href="#marshmallow-stop-sign"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Stop Sign</b><span>Lamp. It goes back and forth.</span></a>
+<a class="g" href="#rover-freeze-frame"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Freeze Frame</b><span>Two in a row. It runs around a dial.</span></a>
+<a class="g" href="#blizzard-dial"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Dial</b><span>Fast. The bright field moves as well.</span></a>
+<a class="g" href="#quantum-standstill"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Standstill</b><span>One heart. The bright field gets smaller.</span></a>
+<a class="g" href="#maple-reflex"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Reflex</b><span>Classic. It gets faster every time.</span></a>
+<a class="g" href="#volcano-dial"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Dial</b><span>Two in a row. It goes back and forth.</span></a>
+<a class="g" href="#dewdrop-standstill"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Standstill</b><span>Fast. It runs around a dial.</span></a>
+<a class="g" href="#trench-reflex"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Reflex</b><span>One heart. The bright field moves as well.</span></a>
+<a class="g" href="#electric-split-second"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Split Second</b><span>Classic. The bright field gets smaller.</span></a>
+<a class="g" href="#rusty-clockwork"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Clockwork</b><span>Lamp. It gets faster every time.</span></a>
+<a class="g" href="#oasis-perfect-timing"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Perfect Timing</b><span>Fast. It goes back and forth.</span></a>
+<a class="g" href="#button-brake"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Brake</b><span>One heart. It runs around a dial.</span></a>
+<a class="g" href="#acorn-on-the-dot"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn On the Dot</b><span>Classic. The bright field moves as well.</span></a>
+<a class="g" href="#polar-stop-sign"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Stop Sign</b><span>Lamp. The bright field gets smaller.</span></a>
+<a class="g" href="#early-freeze-frame"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Freeze Frame</b><span>Two in a row. It gets faster every time.</span></a>
+<a class="g" href="#anchor-on-the-dot"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor On the Dot</b><span>One heart. It goes back and forth.</span></a>
+<a class="g" href="#backstreet-stop-sign"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Stop Sign</b><span>Classic. It runs around a dial.</span></a>
+<a class="g" href="#comet-freeze-frame"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Freeze Frame</b><span>Lamp. The bright field moves as well.</span></a>
+<a class="g" href="#seaside-dial"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Dial</b><span>Two in a row. The bright field gets smaller.</span></a>
+<a class="g" href="#wooden-standstill"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Standstill</b><span>Fast. It gets faster every time.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#sunny-reflex"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Reflex</b><span>Classic. It goes back and forth.</span></a>
+<a class="g" href="#sledge-split-second"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Split Second</b><span>Lamp. It runs around a dial.</span></a>
+<a class="g" href="#dungeon-clockwork"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Clockwork</b><span>Two in a row. The bright field moves as well.</span></a>
+<a class="g" href="#cider-perfect-timing"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Perfect Timing</b><span>Fast. The bright field gets smaller.</span></a>
+<a class="g" href="#rooftop-brake"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Brake</b><span>One heart. It gets faster every time.</span></a>
+<a class="g" href="#lantern-clockwork"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Clockwork</b><span>Lamp. It goes back and forth.</span></a>
+<a class="g" href="#submarine-perfect-timing"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Perfect Timing</b><span>Two in a row. It runs around a dial.</span></a>
+<a class="g" href="#toffee-brake"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Brake</b><span>Fast. The bright field moves as well.</span></a>
+<a class="g" href="#canyon-on-the-dot"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon On the Dot</b><span>One heart. The bright field gets smaller.</span></a>
+<a class="g" href="#snowy-stop-sign"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Stop Sign</b><span>Classic. It gets faster every time.</span></a>
+<a class="g" href="#bubbling-freeze-frame"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Freeze Frame</b><span>Two in a row. It goes back and forth.</span></a>
+<a class="g" href="#firefly-dial"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Dial</b><span>Fast. It runs around a dial.</span></a>
+<a class="g" href="#ember-standstill"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Standstill</b><span>One heart. The bright field moves as well.</span></a>
+<a class="g" href="#golden-reflex"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Reflex</b><span>Classic. The bright field gets smaller.</span></a>
+<a class="g" href="#abyss-split-second"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Split Second</b><span>Lamp. It gets faster every time.</span></a>
+<a class="g" href="#synth-standstill"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Standstill</b><span>Fast. It goes back and forth.</span></a>
+<a class="g" href="#galactic-reflex"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Reflex</b><span>One heart. It runs around a dial.</span></a>
+<a class="g" href="#cactus-split-second"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Split Second</b><span>Classic. The bright field moves as well.</span></a>
+<a class="g" href="#marble-clockwork"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Clockwork</b><span>Lamp. The bright field gets smaller.</span></a>
+<a class="g" href="#mossy-perfect-timing"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Perfect Timing</b><span>Two in a row. It gets faster every time.</span></a>
+<a class="g" href="#icicle-brake"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Brake</b><span>One heart. It goes back and forth.</span></a>
+<a class="g" href="#turret-on-the-dot"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret On the Dot</b><span>Classic. It runs around a dial.</span></a>
+<a class="g" href="#lagoon-stop-sign"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Stop Sign</b><span>Lamp. The bright field moves as well.</span></a>
+<a class="g" href="#metro-freeze-frame"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Freeze Frame</b><span>Two in a row. The bright field gets smaller.</span></a>
+<a class="g" href="#nebula-dial"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Dial</b><span>Fast. It gets faster every time.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../notes/">Next: Falling notes</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Stop at the right time</a>
+<div id="game"></div>
+<script>window.GAMES=[["surfing-stop-sign","Surfing Stop Sign",0,0,0,"🏄","🍍","🦈","beach",0],["jellybean-freeze-frame","Jellybean Freeze Frame",1,0,1,"🐹","🍫","🍋","candy",0],["daisy-dial","Daisy Dial",2,0,2,"🐝","🌼","🕷️","meadow",0],["avalanche-standstill","Avalanche Standstill",3,0,3,"🦣","🌿","🏔️","snow",0],["drawbridge-reflex","Drawbridge Reflex",4,0,4,"🐴","🛡️","🐉","castle",0],["amber-split-second","Amber Split Second",0,0,1,"🐿️","🌰","🦝","autumn",0],["furnace-clockwork","Furnace Clockwork",1,0,2,"🐉","💰","🛡️","lava",0],["midnight-perfect-timing","Midnight Perfect Timing",2,0,3,"🐈‍⬛","🐟","🐕","night",0],["kelp-brake","Kelp Brake",3,0,4,"🦀","🐚","🐡","deep",0],["sugar-on-the-dot","Sugar On the Dot",4,0,0,"🦄","🍬","🧅","candy",0],["red-dust-perfect-timing","Red Dust Perfect Timing",0,0,2,"👽","🥔","☄️","mars",0],["sandstorm-brake","Sandstorm Brake",1,0,3,"🐎","💧","🪨","desert",0],["gadget-on-the-dot","Gadget On the Dot",2,0,4,"🤖","⚙️","🧲","lab",0],["pinewood-stop-sign","Pinewood Stop Sign",3,0,0,"🐻","🍯","🐝","forest",0],["magma-freeze-frame","Magma Freeze Frame",4,0,1,"🐲","🍗","🧊","lava",0],["sunrise-dial","Sunrise Dial",0,0,3,"🦩","🦐","🐆","dawn",0],["seahorse-standstill","Seahorse Standstill",1,0,4,"🐡","🌟","🦞","sea",0],["laser-reflex","Laser Reflex",2,0,0,"🦾","🔋","💣","neon",0],["cosmic-split-second","Cosmic Split Second",3,0,1,"🤖","💠","💥","space",0],["dune-clockwork","Dune Clockwork",4,0,2,"🐪","🌴","🦂","desert",0],["cardboard-reflex","Cardboard Reflex",0,0,4,"🐥","🎁","✂️","toy",0],["windmill-split-second","Windmill Split Second",1,0,0,"🐑","🌾","🐺","meadow",0],["frosty-clockwork","Frosty Clockwork",2,0,1,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-perfect-timing","Torchlit Perfect Timing",3,0,2,"🧛","🍷","🧄","castle",0],["coral-brake","Coral Brake",4,0,3,"🐠","🦐","🦈","sea",0],["skyline-on-the-dot","Skyline On the Dot",0,1,0,"🦸","🌟","⚡","city",0],["sleepy-stop-sign","Sleepy Stop Sign",1,1,1,"🐨","🌿","🔔","night",0],["palm-freeze-frame","Palm Freeze Frame",2,1,2,"🦜","🥥","🦂","beach",0],["syrup-dial","Syrup Dial",3,1,3,"🐝","🧁","🧂","candy",0],["clover-standstill","Clover Standstill",4,1,4,"🐰","🥕","🦊","meadow",0],["alpine-freeze-frame","Alpine Freeze Frame",0,1,1,"🐐","🧀","🪨","snow",0],["robot-dial","Robot Dial",1,1,2,"🦿","🔧","💧","lab",0],["harvest-standstill","Harvest Standstill",2,1,3,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-reflex","Ashen Reflex",3,1,4,"😈","🌶️","🪨","lava",0],["moonlit-split-second","Moonlit Split Second",4,1,0,"🦉","🐭","🦇","night",0],["sunken-clockwork","Sunken Clockwork",0,1,2,"🤿","🏺","🪼","deep",0],["midtown-perfect-timing","Midtown Perfect Timing",1,1,3,"🛵","🍣","🚧","neon",0],["crater-brake","Crater Brake",2,1,4,"🧑‍🚀","🧊","🪨","mars",0],["mirage-on-the-dot","Mirage On the Dot",3,1,0,"🧞","🏺","🌪️","desert",0],["static-stop-sign","Static Stop Sign",4,1,1,"🧑‍🔬","💡","⚡","lab",0],["fern-brake","Fern Brake",0,1,3,"🦌","🍃","🐺","forest",0],["crystal-on-the-dot","Crystal On the Dot",1,1,4,"🧚","💎","❄️","ice",0],["misty-stop-sign","Misty Stop Sign",2,1,0,"🦢","🌸","🐊","dawn",0],["tidal-freeze-frame","Tidal Freeze Frame",3,1,1,"🐳","🫧","⚓","sea",0],["neon-dial","Neon Dial",4,1,2,"🤖","💾","⚡","neon",0],["orbital-standstill","Orbital Standstill",0,1,4,"👾","🔋","🌑","space",0],["umbrella-reflex","Umbrella Reflex",1,1,0,"🐧","🍦","🌵","beach",0],["wind-up-split-second","Wind-Up Split Second",2,1,1,"🐵","🔑","🔨","toy",0],["picnic-clockwork","Picnic Clockwork",3,1,2,"🐻","🍓","🐜","meadow",0],["glacier-perfect-timing","Glacier Perfect Timing",4,1,3,"🦭","🐟","🧊","ice",0],["banner-split-second","Banner Split Second",0,2,0,"👸","👑","🗡️","castle",0],["foggy-clockwork","Foggy Clockwork",1,2,1,"🦡","🍐","🕸️","autumn",0],["downtown-perfect-timing","Downtown Perfect Timing",2,2,2,"🚕","💼","🚧","city",0],["starry-brake","Starry Brake",3,2,3,"🧑‍🚀","⭐","☄️","night",0],["sandy-on-the-dot","Sandy On the Dot",4,2,4,"🦀","🐚","🐦","beach",0],["marshmallow-stop-sign","Marshmallow Stop Sign",0,2,1,"🐰","🍩","🌶️","candy",0],["rover-freeze-frame","Rover Freeze Frame",1,2,2,"🚙","📡","🕳️","mars",0],["blizzard-dial","Blizzard Dial",2,2,3,"🐺","🍖","🌲","snow",0],["quantum-standstill","Quantum Standstill",3,2,4,"🐱","🔬","📦","lab",0],["maple-reflex","Maple Reflex",4,2,0,"🦊","🍁","🌵","autumn",0],["volcano-dial","Volcano Dial",0,2,2,"🦎","🔥","💧","lava",0],["dewdrop-standstill","Dewdrop Standstill",1,2,3,"🐞","🌷","🐸","dawn",0],["trench-reflex","Trench Reflex",2,2,4,"🦑","🔮","🪨","deep",0],["electric-split-second","Electric Split Second",3,2,0,"🐼","🍜","🔌","neon",0],["rusty-clockwork","Rusty Clockwork",4,2,1,"🤖","🔩","🌋","mars",0],["oasis-perfect-timing","Oasis Perfect Timing",0,2,3,"🦁","🍈","🌵","desert",0],["button-brake","Button Brake",1,2,4,"🐘","🧩","🪡","toy",0],["acorn-on-the-dot","Acorn On the Dot",2,2,0,"🐿️","🌰","🦅","forest",0],["polar-stop-sign","Polar Stop Sign",3,2,1,"🦌","🫐","🐺","ice",0],["early-freeze-frame","Early Freeze Frame",4,2,2,"🐓","🌽","🦊","dawn",0],["anchor-on-the-dot","Anchor On the Dot",0,2,4,"🧜","🐚","🦑","sea",0],["backstreet-stop-sign","Backstreet Stop Sign",1,2,0,"🦝","🍕","👮","city",0],["comet-freeze-frame","Comet Freeze Frame",2,2,1,"🛸","🌟","🛰️","space",0],["seaside-dial","Seaside Dial",3,2,2,"🐢","🍉","🪨","beach",0],["wooden-standstill","Wooden Standstill",4,2,3,"🧸","🎈","📌","toy",0],["sunny-reflex","Sunny Reflex",0,3,0,"🐮","🌻","🐍","meadow",0],["sledge-split-second","Sledge Split Second",1,3,1,"🐕","🦴","🌲","snow",0],["dungeon-clockwork","Dungeon Clockwork",2,3,2,"🧝","🗝️","🕷️","castle",0],["cider-perfect-timing","Cider Perfect Timing",3,3,3,"🐗","🍎","🐛","autumn",0],["rooftop-brake","Rooftop Brake",4,3,4,"🐱","🐟","🐕","city",0],["lantern-clockwork","Lantern Clockwork",0,3,1,"🧙","🕯️","👻","night",0],["submarine-perfect-timing","Submarine Perfect Timing",1,3,2,"🐋","💡","💣","deep",0],["toffee-brake","Toffee Brake",2,3,3,"🐻","🍭","🥦","candy",0],["canyon-on-the-dot","Canyon On the Dot",3,3,4,"🦎","💎","🦂","mars",0],["snowy-stop-sign","Snowy Stop Sign",4,3,0,"🐧","🐟","⛄","snow",0],["bubbling-freeze-frame","Bubbling Freeze Frame",0,3,2,"🐹","🧪","☣️","lab",0],["firefly-dial","Firefly Dial",1,3,3,"🦝","🍇","🦉","forest",0],["ember-standstill","Ember Standstill",2,3,4,"🦖","🥚","🌋","lava",0],["golden-reflex","Golden Reflex",3,3,0,"🦁","🥇","🐝","dawn",0],["abyss-split-second","Abyss Split Second",4,3,1,"🐙","💎","🦈","deep",0],["synth-standstill","Synth Standstill",0,3,3,"🕶️","🎵","🔇","neon",0],["galactic-reflex","Galactic Reflex",1,3,4,"👽","🌙","🪨","space",0],["cactus-split-second","Cactus Split Second",2,3,0,"🦎","🌺","🐍","desert",0],["marble-clockwork","Marble Clockwork",3,3,1,"🤡","🔵","🪨","toy",0],["mossy-perfect-timing","Mossy Perfect Timing",4,3,2,"🦔","🍄","🦡","forest",0],["icicle-brake","Icicle Brake",0,3,4,"🐧","💠","🪨","ice",0],["turret-on-the-dot","Turret On the Dot",1,3,0,"🐲","🪙","🏹","castle",0],["lagoon-stop-sign","Lagoon Stop Sign",2,3,1,"🐬","🐟","🪼","sea",0],["metro-freeze-frame","Metro Freeze Frame",3,3,2,"🐭","🧀","🐈","city",0],["nebula-dial","Nebula Dial",4,3,3,"🚀","🪐","☄️","space",0]];window.KIND="stopit"</script>
+<script src="../core.js"></script>
+<script src="../g1.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

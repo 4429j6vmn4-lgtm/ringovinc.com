@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Whack them: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 whack them games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/whack/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Whack them: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 whack them games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/whack/">
+<meta property="og:image" content="https://ringovinc.com/games/arcade/img/chimney-gang.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Whack them</h1>
+    <p>Tap them when they come up. With keys: move with the arrows, hit with Space. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../echo/">Next: Repeat the tune</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#magma-whack"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Whack</b><span>Classic. Hit the targets, leave the friends.</span></a>
+<a class="g" href="#sunrise-thump"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Thump</b><span>Lamp. Some wear a helmet: hit them twice.</span></a>
+<a class="g" href="#seahorse-surprise-visit"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Surprise Visit</b><span>Two in a row. They come in groups.</span></a>
+<a class="g" href="#laser-tap-out"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Tap Out</b><span>Fast. Miss three and you lose a heart.</span></a>
+<a class="g" href="#cosmic-peekaboo"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Peekaboo</b><span>One heart. They show up for a very short time.</span></a>
+<a class="g" href="#dune-bonk"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Bonk</b><span>Lamp. Hit the targets, leave the friends.</span></a>
+<a class="g" href="#cardboard-gotcha"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Gotcha</b><span>Two in a row. Some wear a helmet: hit them twice.</span></a>
+<a class="g" href="#windmill-mallet"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Mallet</b><span>Fast. They come in groups.</span></a>
+<a class="g" href="#frosty-pop-up"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Pop Up</b><span>One heart. Miss three and you lose a heart.</span></a>
+<a class="g" href="#torchlit-burrow"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Burrow</b><span>Classic. They show up for a very short time.</span></a>
+<a class="g" href="#coral-mallet"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Mallet</b><span>Two in a row. Hit the targets, leave the friends.</span></a>
+<a class="g" href="#skyline-pop-up"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Pop Up</b><span>Fast. Some wear a helmet: hit them twice.</span></a>
+<a class="g" href="#sleepy-burrow"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Burrow</b><span>One heart. They come in groups.</span></a>
+<a class="g" href="#palm-whack"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Whack</b><span>Classic. Miss three and you lose a heart.</span></a>
+<a class="g" href="#syrup-thump"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Thump</b><span>Lamp. They show up for a very short time.</span></a>
+<a class="g" href="#clover-surprise-visit"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Surprise Visit</b><span>Fast. Hit the targets, leave the friends.</span></a>
+<a class="g" href="#alpine-tap-out"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Tap Out</b><span>One heart. Some wear a helmet: hit them twice.</span></a>
+<a class="g" href="#robot-peekaboo"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Peekaboo</b><span>Classic. They come in groups.</span></a>
+<a class="g" href="#harvest-bonk"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Bonk</b><span>Lamp. Miss three and you lose a heart.</span></a>
+<a class="g" href="#ashen-gotcha"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Gotcha</b><span>Two in a row. They show up for a very short time.</span></a>
+<a class="g" href="#moonlit-peekaboo"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Peekaboo</b><span>One heart. Hit the targets, leave the friends.</span></a>
+<a class="g" href="#sunken-bonk"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Bonk</b><span>Classic. Some wear a helmet: hit them twice.</span></a>
+<a class="g" href="#midtown-gotcha"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Gotcha</b><span>Lamp. They come in groups.</span></a>
+<a class="g" href="#crater-mallet"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Mallet</b><span>Two in a row. Miss three and you lose a heart.</span></a>
+<a class="g" href="#mirage-pop-up"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Pop Up</b><span>Fast. They show up for a very short time.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#static-burrow"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Burrow</b><span>Classic. Hit the targets, leave the friends.</span></a>
+<a class="g" href="#fern-whack"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Whack</b><span>Lamp. Some wear a helmet: hit them twice.</span></a>
+<a class="g" href="#crystal-thump"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Thump</b><span>Two in a row. They come in groups.</span></a>
+<a class="g" href="#misty-surprise-visit"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Surprise Visit</b><span>Fast. Miss three and you lose a heart.</span></a>
+<a class="g" href="#tidal-tap-out"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Tap Out</b><span>One heart. They show up for a very short time.</span></a>
+<a class="g" href="#neon-thump"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Thump</b><span>Lamp. Hit the targets, leave the friends.</span></a>
+<a class="g" href="#orbital-surprise-visit"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Surprise Visit</b><span>Two in a row. Some wear a helmet: hit them twice.</span></a>
+<a class="g" href="#umbrella-tap-out"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Tap Out</b><span>Fast. They come in groups.</span></a>
+<a class="g" href="#wind-up-peekaboo"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Peekaboo</b><span>One heart. Miss three and you lose a heart.</span></a>
+<a class="g" href="#picnic-bonk"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Bonk</b><span>Classic. They show up for a very short time.</span></a>
+<a class="g" href="#glacier-gotcha"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Gotcha</b><span>Two in a row. Hit the targets, leave the friends.</span></a>
+<a class="g" href="#banner-mallet"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Mallet</b><span>Fast. Some wear a helmet: hit them twice.</span></a>
+<a class="g" href="#foggy-pop-up"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Pop Up</b><span>One heart. They come in groups.</span></a>
+<a class="g" href="#downtown-burrow"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Burrow</b><span>Classic. Miss three and you lose a heart.</span></a>
+<a class="g" href="#starry-whack"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Whack</b><span>Lamp. They show up for a very short time.</span></a>
+<a class="g" href="#sandy-pop-up"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Pop Up</b><span>Fast. Hit the targets, leave the friends.</span></a>
+<a class="g" href="#marshmallow-burrow"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Burrow</b><span>One heart. Some wear a helmet: hit them twice.</span></a>
+<a class="g" href="#rover-whack"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Whack</b><span>Classic. They come in groups.</span></a>
+<a class="g" href="#blizzard-thump"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Thump</b><span>Lamp. Miss three and you lose a heart.</span></a>
+<a class="g" href="#quantum-surprise-visit"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Surprise Visit</b><span>Two in a row. They show up for a very short time.</span></a>
+<a class="g" href="#maple-tap-out"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Tap Out</b><span>One heart. Hit the targets, leave the friends.</span></a>
+<a class="g" href="#volcano-peekaboo"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Peekaboo</b><span>Classic. Some wear a helmet: hit them twice.</span></a>
+<a class="g" href="#dewdrop-bonk"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Bonk</b><span>Lamp. They come in groups.</span></a>
+<a class="g" href="#trench-gotcha"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Gotcha</b><span>Two in a row. Miss three and you lose a heart.</span></a>
+<a class="g" href="#electric-mallet"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Mallet</b><span>Fast. They show up for a very short time.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#rusty-bonk"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Bonk</b><span>Classic. Hit the targets, leave the friends.</span></a>
+<a class="g" href="#oasis-gotcha"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Gotcha</b><span>Lamp. Some wear a helmet: hit them twice.</span></a>
+<a class="g" href="#button-mallet"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Mallet</b><span>Two in a row. They come in groups.</span></a>
+<a class="g" href="#acorn-pop-up"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Pop Up</b><span>Fast. Miss three and you lose a heart.</span></a>
+<a class="g" href="#polar-burrow"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Burrow</b><span>One heart. They show up for a very short time.</span></a>
+<a class="g" href="#early-whack"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Whack</b><span>Lamp. Hit the targets, leave the friends.</span></a>
+<a class="g" href="#anchor-thump"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Thump</b><span>Two in a row. Some wear a helmet: hit them twice.</span></a>
+<a class="g" href="#backstreet-surprise-visit"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Surprise Visit</b><span>Fast. They come in groups.</span></a>
+<a class="g" href="#comet-tap-out"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Tap Out</b><span>One heart. Miss three and you lose a heart.</span></a>
+<a class="g" href="#seaside-peekaboo"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Peekaboo</b><span>Classic. They show up for a very short time.</span></a>
+<a class="g" href="#wooden-surprise-visit"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Surprise Visit</b><span>Two in a row. Hit the targets, leave the friends.</span></a>
+<a class="g" href="#sunny-tap-out"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Tap Out</b><span>Fast. Some wear a helmet: hit them twice.</span></a>
+<a class="g" href="#sledge-peekaboo"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Peekaboo</b><span>One heart. They come in groups.</span></a>
+<a class="g" href="#dungeon-bonk"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Bonk</b><span>Classic. Miss three and you lose a heart.</span></a>
+<a class="g" href="#cider-gotcha"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Gotcha</b><span>Lamp. They show up for a very short time.</span></a>
+<a class="g" href="#rooftop-mallet"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Mallet</b><span>Fast. Hit the targets, leave the friends.</span></a>
+<a class="g" href="#lantern-pop-up"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Pop Up</b><span>One heart. Some wear a helmet: hit them twice.</span></a>
+<a class="g" href="#submarine-burrow"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Burrow</b><span>Classic. They come in groups.</span></a>
+<a class="g" href="#toffee-whack"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Whack</b><span>Lamp. Miss three and you lose a heart.</span></a>
+<a class="g" href="#canyon-thump"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Thump</b><span>Two in a row. They show up for a very short time.</span></a>
+<a class="g" href="#snowy-burrow"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Burrow</b><span>One heart. Hit the targets, leave the friends.</span></a>
+<a class="g" href="#bubbling-whack"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Whack</b><span>Classic. Some wear a helmet: hit them twice.</span></a>
+<a class="g" href="#firefly-thump"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Thump</b><span>Lamp. They come in groups.</span></a>
+<a class="g" href="#ember-surprise-visit"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Surprise Visit</b><span>Two in a row. Miss three and you lose a heart.</span></a>
+<a class="g" href="#golden-tap-out"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Tap Out</b><span>Fast. They show up for a very short time.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#abyss-peekaboo"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Peekaboo</b><span>Classic. Hit the targets, leave the friends.</span></a>
+<a class="g" href="#synth-bonk"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Bonk</b><span>Lamp. Some wear a helmet: hit them twice.</span></a>
+<a class="g" href="#galactic-gotcha"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Gotcha</b><span>Two in a row. They come in groups.</span></a>
+<a class="g" href="#cactus-mallet"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Mallet</b><span>Fast. Miss three and you lose a heart.</span></a>
+<a class="g" href="#marble-pop-up"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Pop Up</b><span>One heart. They show up for a very short time.</span></a>
+<a class="g" href="#mossy-gotcha"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Gotcha</b><span>Lamp. Hit the targets, leave the friends.</span></a>
+<a class="g" href="#icicle-mallet"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Mallet</b><span>Two in a row. Some wear a helmet: hit them twice.</span></a>
+<a class="g" href="#turret-pop-up"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Pop Up</b><span>Fast. They come in groups.</span></a>
+<a class="g" href="#lagoon-burrow"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Burrow</b><span>One heart. Miss three and you lose a heart.</span></a>
+<a class="g" href="#metro-whack"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Whack</b><span>Classic. They show up for a very short time.</span></a>
+<a class="g" href="#nebula-thump"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Thump</b><span>Two in a row. Hit the targets, leave the friends.</span></a>
+<a class="g" href="#surfing-surprise-visit"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Surprise Visit</b><span>Fast. Some wear a helmet: hit them twice.</span></a>
+<a class="g" href="#jellybean-tap-out"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Tap Out</b><span>One heart. They come in groups.</span></a>
+<a class="g" href="#daisy-peekaboo"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Peekaboo</b><span>Classic. Miss three and you lose a heart.</span></a>
+<a class="g" href="#avalanche-bonk"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Bonk</b><span>Lamp. They show up for a very short time.</span></a>
+<a class="g" href="#drawbridge-tap-out"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Tap Out</b><span>Fast. Hit the targets, leave the friends.</span></a>
+<a class="g" href="#amber-peekaboo"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Peekaboo</b><span>One heart. Some wear a helmet: hit them twice.</span></a>
+<a class="g" href="#furnace-bonk"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Bonk</b><span>Classic. They come in groups.</span></a>
+<a class="g" href="#midnight-gotcha"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Gotcha</b><span>Lamp. Miss three and you lose a heart.</span></a>
+<a class="g" href="#kelp-mallet"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Mallet</b><span>Two in a row. They show up for a very short time.</span></a>
+<a class="g" href="#sugar-pop-up"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Pop Up</b><span>One heart. Hit the targets, leave the friends.</span></a>
+<a class="g" href="#red-dust-burrow"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Burrow</b><span>Classic. Some wear a helmet: hit them twice.</span></a>
+<a class="g" href="#sandstorm-whack"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Whack</b><span>Lamp. They come in groups.</span></a>
+<a class="g" href="#gadget-thump"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Thump</b><span>Two in a row. Miss three and you lose a heart.</span></a>
+<a class="g" href="#pinewood-surprise-visit"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Surprise Visit</b><span>Fast. They show up for a very short time.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../echo/">Next: Repeat the tune</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Whack them</a>
+<div id="game"></div>
+<script>window.GAMES=[["magma-whack","Magma Whack",0,0,0,"🐲","🍗","🧊","lava",0],["sunrise-thump","Sunrise Thump",1,0,1,"🦩","🦐","🐆","dawn",0],["seahorse-surprise-visit","Seahorse Surprise Visit",2,0,2,"🐡","🌟","🦞","sea",0],["laser-tap-out","Laser Tap Out",3,0,3,"🦾","🔋","💣","neon",0],["cosmic-peekaboo","Cosmic Peekaboo",4,0,4,"🤖","💠","💥","space",0],["dune-bonk","Dune Bonk",0,0,1,"🐪","🌴","🦂","desert",0],["cardboard-gotcha","Cardboard Gotcha",1,0,2,"🐥","🎁","✂️","toy",0],["windmill-mallet","Windmill Mallet",2,0,3,"🐑","🌾","🐺","meadow",0],["frosty-pop-up","Frosty Pop Up",3,0,4,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-burrow","Torchlit Burrow",4,0,0,"🧛","🍷","🧄","castle",0],["coral-mallet","Coral Mallet",0,0,2,"🐠","🦐","🦈","sea",0],["skyline-pop-up","Skyline Pop Up",1,0,3,"🦸","🌟","⚡","city",0],["sleepy-burrow","Sleepy Burrow",2,0,4,"🐨","🌿","🔔","night",0],["palm-whack","Palm Whack",3,0,0,"🦜","🥥","🦂","beach",0],["syrup-thump","Syrup Thump",4,0,1,"🐝","🧁","🧂","candy",0],["clover-surprise-visit","Clover Surprise Visit",0,0,3,"🐰","🥕","🦊","meadow",0],["alpine-tap-out","Alpine Tap Out",1,0,4,"🐐","🧀","🪨","snow",0],["robot-peekaboo","Robot Peekaboo",2,0,0,"🦿","🔧","💧","lab",0],["harvest-bonk","Harvest Bonk",3,0,1,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-gotcha","Ashen Gotcha",4,0,2,"😈","🌶️","🪨","lava",0],["moonlit-peekaboo","Moonlit Peekaboo",0,0,4,"🦉","🐭","🦇","night",0],["sunken-bonk","Sunken Bonk",1,0,0,"🤿","🏺","🪼","deep",0],["midtown-gotcha","Midtown Gotcha",2,0,1,"🛵","🍣","🚧","neon",0],["crater-mallet","Crater Mallet",3,0,2,"🧑‍🚀","🧊","🪨","mars",0],["mirage-pop-up","Mirage Pop Up",4,0,3,"🧞","🏺","🌪️","desert",0],["static-burrow","Static Burrow",0,1,0,"🧑‍🔬","💡","⚡","lab",0],["fern-whack","Fern Whack",1,1,1,"🦌","🍃","🐺","forest",0],["crystal-thump","Crystal Thump",2,1,2,"🧚","💎","❄️","ice",0],["misty-surprise-visit","Misty Surprise Visit",3,1,3,"🦢","🌸","🐊","dawn",0],["tidal-tap-out","Tidal Tap Out",4,1,4,"🐳","🫧","⚓","sea",0],["neon-thump","Neon Thump",0,1,1,"🤖","💾","⚡","neon",0],["orbital-surprise-visit","Orbital Surprise Visit",1,1,2,"👾","🔋","🌑","space",0],["umbrella-tap-out","Umbrella Tap Out",2,1,3,"🐧","🍦","🌵","beach",0],["wind-up-peekaboo","Wind-Up Peekaboo",3,1,4,"🐵","🔑","🔨","toy",0],["picnic-bonk","Picnic Bonk",4,1,0,"🐻","🍓","🐜","meadow",0],["glacier-gotcha","Glacier Gotcha",0,1,2,"🦭","🐟","🧊","ice",0],["banner-mallet","Banner Mallet",1,1,3,"👸","👑","🗡️","castle",0],["foggy-pop-up","Foggy Pop Up",2,1,4,"🦡","🍐","🕸️","autumn",0],["downtown-burrow","Downtown Burrow",3,1,0,"🚕","💼","🚧","city",0],["starry-whack","Starry Whack",4,1,1,"🧑‍🚀","⭐","☄️","night",0],["sandy-pop-up","Sandy Pop Up",0,1,3,"🦀","🐚","🐦","beach",0],["marshmallow-burrow","Marshmallow Burrow",1,1,4,"🐰","🍩","🌶️","candy",0],["rover-whack","Rover Whack",2,1,0,"🚙","📡","🕳️","mars",0],["blizzard-thump","Blizzard Thump",3,1,1,"🐺","🍖","🌲","snow",0],["quantum-surprise-visit","Quantum Surprise Visit",4,1,2,"🐱","🔬","📦","lab",0],["maple-tap-out","Maple Tap Out",0,1,4,"🦊","🍁","🌵","autumn",0],["volcano-peekaboo","Volcano Peekaboo",1,1,0,"🦎","🔥","💧","lava",0],["dewdrop-bonk","Dewdrop Bonk",2,1,1,"🐞","🌷","🐸","dawn",0],["trench-gotcha","Trench Gotcha",3,1,2,"🦑","🔮","🪨","deep",0],["electric-mallet","Electric Mallet",4,1,3,"🐼","🍜","🔌","neon",0],["rusty-bonk","Rusty Bonk",0,2,0,"🤖","🔩","🌋","mars",0],["oasis-gotcha","Oasis Gotcha",1,2,1,"🦁","🍈","🌵","desert",0],["button-mallet","Button Mallet",2,2,2,"🐘","🧩","🪡","toy",0],["acorn-pop-up","Acorn Pop Up",3,2,3,"🐿️","🌰","🦅","forest",0],["polar-burrow","Polar Burrow",4,2,4,"🦌","🫐","🐺","ice",0],["early-whack","Early Whack",0,2,1,"🐓","🌽","🦊","dawn",0],["anchor-thump","Anchor Thump",1,2,2,"🧜","🐚","🦑","sea",0],["backstreet-surprise-visit","Backstreet Surprise Visit",2,2,3,"🦝","🍕","👮","city",0],["comet-tap-out","Comet Tap Out",3,2,4,"🛸","🌟","🛰️","space",0],["seaside-peekaboo","Seaside Peekaboo",4,2,0,"🐢","🍉","🪨","beach",0],["wooden-surprise-visit","Wooden Surprise Visit",0,2,2,"🧸","🎈","📌","toy",0],["sunny-tap-out","Sunny Tap Out",1,2,3,"🐮","🌻","🐍","meadow",0],["sledge-peekaboo","Sledge Peekaboo",2,2,4,"🐕","🦴","🌲","snow",0],["dungeon-bonk","Dungeon Bonk",3,2,0,"🧝","🗝️","🕷️","castle",0],["cider-gotcha","Cider Gotcha",4,2,1,"🐗","🍎","🐛","autumn",0],["rooftop-mallet","Rooftop Mallet",0,2,3,"🐱","🐟","🐕","city",0],["lantern-pop-up","Lantern Pop Up",1,2,4,"🧙","🕯️","👻","night",0],["submarine-burrow","Submarine Burrow",2,2,0,"🐋","💡","💣","deep",0],["toffee-whack","Toffee Whack",3,2,1,"🐻","🍭","🥦","candy",0],["canyon-thump","Canyon Thump",4,2,2,"🦎","💎","🦂","mars",0],["snowy-burrow","Snowy Burrow",0,2,4,"🐧","🐟","⛄","snow",0],["bubbling-whack","Bubbling Whack",1,2,0,"🐹","🧪","☣️","lab",0],["firefly-thump","Firefly Thump",2,2,1,"🦝","🍇","🦉","forest",0],["ember-surprise-visit","Ember Surprise Visit",3,2,2,"🦖","🥚","🌋","lava",0],["golden-tap-out","Golden Tap Out",4,2,3,"🦁","🥇","🐝","dawn",0],["abyss-peekaboo","Abyss Peekaboo",0,3,0,"🐙","💎","🦈","deep",0],["synth-bonk","Synth Bonk",1,3,1,"🕶️","🎵","🔇","neon",0],["galactic-gotcha","Galactic Gotcha",2,3,2,"👽","🌙","🪨","space",0],["cactus-mallet","Cactus Mallet",3,3,3,"🦎","🌺","🐍","desert",0],["marble-pop-up","Marble Pop Up",4,3,4,"🤡","🔵","🪨","toy",0],["mossy-gotcha","Mossy Gotcha",0,3,1,"🦔","🍄","🦡","forest",0],["icicle-mallet","Icicle Mallet",1,3,2,"🐧","💠","🪨","ice",0],["turret-pop-up","Turret Pop Up",2,3,3,"🐲","🪙","🏹","castle",0],["lagoon-burrow","Lagoon Burrow",3,3,4,"🐬","🐟","🪼","sea",0],["metro-whack","Metro Whack",4,3,0,"🐭","🧀","🐈","city",0],["nebula-thump","Nebula Thump",0,3,2,"🚀","🪐","☄️","space",0],["surfing-surprise-visit","Surfing Surprise Visit",1,3,3,"🏄","🍍","🦈","beach",0],["jellybean-tap-out","Jellybean Tap Out",2,3,4,"🐹","🍫","🍋","candy",0],["daisy-peekaboo","Daisy Peekaboo",3,3,0,"🐝","🌼","🕷️","meadow",0],["avalanche-bonk","Avalanche Bonk",4,3,1,"🦣","🌿","🏔️","snow",0],["drawbridge-tap-out","Drawbridge Tap Out",0,3,3,"🐴","🛡️","🐉","castle",0],["amber-peekaboo","Amber Peekaboo",1,3,4,"🐿️","🌰","🦝","autumn",0],["furnace-bonk","Furnace Bonk",2,3,0,"🐉","💰","🛡️","lava",0],["midnight-gotcha","Midnight Gotcha",3,3,1,"🐈‍⬛","🐟","🐕","night",0],["kelp-mallet","Kelp Mallet",4,3,2,"🦀","🐚","🐡","deep",0],["sugar-pop-up","Sugar Pop Up",0,3,4,"🦄","🍬","🧅","candy",0],["red-dust-burrow","Red Dust Burrow",1,3,0,"👽","🥔","☄️","mars",0],["sandstorm-whack","Sandstorm Whack",2,3,1,"🐎","💧","🪨","desert",0],["gadget-thump","Gadget Thump",3,3,2,"🤖","⚙️","🧲","lab",0],["pinewood-surprise-visit","Pinewood Surprise Visit",4,3,3,"🐻","🍯","🐝","forest",0]];window.KIND="whack"</script>
+<script src="../core.js"></script>
+<script src="../puzzle.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

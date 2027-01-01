@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Table tennis: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 table tennis games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/pong/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Table tennis: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 table tennis games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/pong/">
+<meta property="og:image" content="https://ringovinc.com/games/arcade/img/drawbridge-duel.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Table tennis</h1>
+    <p>Move your bat with your finger, the mouse or the arrow keys. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../match/">Next: Three in a row</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#frosty-rally"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Rally</b><span>Classic. First to the target wins the stage.</span></a>
+<a class="g" href="#torchlit-backhand"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Backhand</b><span>Lamp. Two balls at once.</span></a>
+<a class="g" href="#coral-match-point"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Match Point</b><span>Two in a row. A block moves across the middle.</span></a>
+<a class="g" href="#skyline-deuce"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Deuce</b><span>Fast. Every hit makes the ball faster.</span></a>
+<a class="g" href="#sleepy-smash"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Smash</b><span>One heart. The ball curves through the air.</span></a>
+<a class="g" href="#palm-topspin"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Topspin</b><span>Lamp. First to the target wins the stage.</span></a>
+<a class="g" href="#syrup-paddle-duel"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Paddle Duel</b><span>Two in a row. Two balls at once.</span></a>
+<a class="g" href="#clover-table-tennis"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Table Tennis</b><span>Fast. A block moves across the middle.</span></a>
+<a class="g" href="#alpine-volley"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Volley</b><span>One heart. Every hit makes the ball faster.</span></a>
+<a class="g" href="#robot-serve"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Serve</b><span>Classic. The ball curves through the air.</span></a>
+<a class="g" href="#harvest-table-tennis"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Table Tennis</b><span>Two in a row. First to the target wins the stage.</span></a>
+<a class="g" href="#ashen-volley"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Volley</b><span>Fast. Two balls at once.</span></a>
+<a class="g" href="#moonlit-serve"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Serve</b><span>One heart. A block moves across the middle.</span></a>
+<a class="g" href="#sunken-rally"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Rally</b><span>Classic. Every hit makes the ball faster.</span></a>
+<a class="g" href="#midtown-backhand"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Backhand</b><span>Lamp. The ball curves through the air.</span></a>
+<a class="g" href="#crater-match-point"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Match Point</b><span>Fast. First to the target wins the stage.</span></a>
+<a class="g" href="#mirage-deuce"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Deuce</b><span>One heart. Two balls at once.</span></a>
+<a class="g" href="#static-smash"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Smash</b><span>Classic. A block moves across the middle.</span></a>
+<a class="g" href="#fern-topspin"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Topspin</b><span>Lamp. Every hit makes the ball faster.</span></a>
+<a class="g" href="#crystal-paddle-duel"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Paddle Duel</b><span>Two in a row. The ball curves through the air.</span></a>
+<a class="g" href="#misty-smash"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Smash</b><span>One heart. First to the target wins the stage.</span></a>
+<a class="g" href="#tidal-topspin"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Topspin</b><span>Classic. Two balls at once.</span></a>
+<a class="g" href="#neon-paddle-duel"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Paddle Duel</b><span>Lamp. A block moves across the middle.</span></a>
+<a class="g" href="#orbital-table-tennis"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Table Tennis</b><span>Two in a row. Every hit makes the ball faster.</span></a>
+<a class="g" href="#umbrella-volley"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Volley</b><span>Fast. The ball curves through the air.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#wind-up-serve"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Serve</b><span>Classic. First to the target wins the stage.</span></a>
+<a class="g" href="#picnic-rally"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Rally</b><span>Lamp. Two balls at once.</span></a>
+<a class="g" href="#glacier-backhand"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Backhand</b><span>Two in a row. A block moves across the middle.</span></a>
+<a class="g" href="#banner-match-point"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Match Point</b><span>Fast. Every hit makes the ball faster.</span></a>
+<a class="g" href="#foggy-deuce"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Deuce</b><span>One heart. The ball curves through the air.</span></a>
+<a class="g" href="#downtown-backhand"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Backhand</b><span>Lamp. First to the target wins the stage.</span></a>
+<a class="g" href="#starry-match-point"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Match Point</b><span>Two in a row. Two balls at once.</span></a>
+<a class="g" href="#sandy-deuce"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Deuce</b><span>Fast. A block moves across the middle.</span></a>
+<a class="g" href="#marshmallow-smash"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Smash</b><span>One heart. Every hit makes the ball faster.</span></a>
+<a class="g" href="#rover-topspin"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Topspin</b><span>Classic. The ball curves through the air.</span></a>
+<a class="g" href="#blizzard-paddle-duel"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Paddle Duel</b><span>Two in a row. First to the target wins the stage.</span></a>
+<a class="g" href="#quantum-table-tennis"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Table Tennis</b><span>Fast. Two balls at once.</span></a>
+<a class="g" href="#maple-volley"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Volley</b><span>One heart. A block moves across the middle.</span></a>
+<a class="g" href="#volcano-serve"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Serve</b><span>Classic. Every hit makes the ball faster.</span></a>
+<a class="g" href="#dewdrop-rally"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Rally</b><span>Lamp. The ball curves through the air.</span></a>
+<a class="g" href="#trench-volley"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Volley</b><span>Fast. First to the target wins the stage.</span></a>
+<a class="g" href="#electric-serve"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Serve</b><span>One heart. Two balls at once.</span></a>
+<a class="g" href="#rusty-rally"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Rally</b><span>Classic. A block moves across the middle.</span></a>
+<a class="g" href="#oasis-backhand"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Backhand</b><span>Lamp. Every hit makes the ball faster.</span></a>
+<a class="g" href="#button-match-point"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Match Point</b><span>Two in a row. The ball curves through the air.</span></a>
+<a class="g" href="#acorn-deuce"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Deuce</b><span>One heart. First to the target wins the stage.</span></a>
+<a class="g" href="#polar-smash"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Smash</b><span>Classic. Two balls at once.</span></a>
+<a class="g" href="#early-topspin"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Topspin</b><span>Lamp. A block moves across the middle.</span></a>
+<a class="g" href="#anchor-paddle-duel"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Paddle Duel</b><span>Two in a row. Every hit makes the ball faster.</span></a>
+<a class="g" href="#backstreet-table-tennis"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Table Tennis</b><span>Fast. The ball curves through the air.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#comet-topspin"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Topspin</b><span>Classic. First to the target wins the stage.</span></a>
+<a class="g" href="#seaside-paddle-duel"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Paddle Duel</b><span>Lamp. Two balls at once.</span></a>
+<a class="g" href="#wooden-table-tennis"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Table Tennis</b><span>Two in a row. A block moves across the middle.</span></a>
+<a class="g" href="#sunny-volley"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Volley</b><span>Fast. Every hit makes the ball faster.</span></a>
+<a class="g" href="#sledge-serve"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Serve</b><span>One heart. The ball curves through the air.</span></a>
+<a class="g" href="#dungeon-rally"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Rally</b><span>Lamp. First to the target wins the stage.</span></a>
+<a class="g" href="#cider-backhand"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Backhand</b><span>Two in a row. Two balls at once.</span></a>
+<a class="g" href="#rooftop-match-point"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Match Point</b><span>Fast. A block moves across the middle.</span></a>
+<a class="g" href="#lantern-deuce"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Deuce</b><span>One heart. Every hit makes the ball faster.</span></a>
+<a class="g" href="#submarine-smash"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Smash</b><span>Classic. The ball curves through the air.</span></a>
+<a class="g" href="#toffee-match-point"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Match Point</b><span>Two in a row. First to the target wins the stage.</span></a>
+<a class="g" href="#canyon-deuce"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Deuce</b><span>Fast. Two balls at once.</span></a>
+<a class="g" href="#snowy-smash"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Smash</b><span>One heart. A block moves across the middle.</span></a>
+<a class="g" href="#bubbling-topspin"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Topspin</b><span>Classic. Every hit makes the ball faster.</span></a>
+<a class="g" href="#firefly-paddle-duel"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Paddle Duel</b><span>Lamp. The ball curves through the air.</span></a>
+<a class="g" href="#ember-table-tennis"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Table Tennis</b><span>Fast. First to the target wins the stage.</span></a>
+<a class="g" href="#golden-volley"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Volley</b><span>One heart. Two balls at once.</span></a>
+<a class="g" href="#abyss-serve"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Serve</b><span>Classic. A block moves across the middle.</span></a>
+<a class="g" href="#synth-rally"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Rally</b><span>Lamp. Every hit makes the ball faster.</span></a>
+<a class="g" href="#galactic-backhand"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Backhand</b><span>Two in a row. The ball curves through the air.</span></a>
+<a class="g" href="#cactus-serve"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Serve</b><span>One heart. First to the target wins the stage.</span></a>
+<a class="g" href="#marble-rally"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Rally</b><span>Classic. Two balls at once.</span></a>
+<a class="g" href="#mossy-backhand"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Backhand</b><span>Lamp. A block moves across the middle.</span></a>
+<a class="g" href="#icicle-match-point"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Match Point</b><span>Two in a row. Every hit makes the ball faster.</span></a>
+<a class="g" href="#turret-deuce"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Deuce</b><span>Fast. The ball curves through the air.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#lagoon-smash"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Smash</b><span>Classic. First to the target wins the stage.</span></a>
+<a class="g" href="#metro-topspin"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Topspin</b><span>Lamp. Two balls at once.</span></a>
+<a class="g" href="#nebula-paddle-duel"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Paddle Duel</b><span>Two in a row. A block moves across the middle.</span></a>
+<a class="g" href="#surfing-table-tennis"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Table Tennis</b><span>Fast. Every hit makes the ball faster.</span></a>
+<a class="g" href="#jellybean-volley"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Volley</b><span>One heart. The ball curves through the air.</span></a>
+<a class="g" href="#daisy-paddle-duel"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Paddle Duel</b><span>Lamp. First to the target wins the stage.</span></a>
+<a class="g" href="#avalanche-table-tennis"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Table Tennis</b><span>Two in a row. Two balls at once.</span></a>
+<a class="g" href="#drawbridge-volley"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Volley</b><span>Fast. A block moves across the middle.</span></a>
+<a class="g" href="#amber-serve"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Serve</b><span>One heart. Every hit makes the ball faster.</span></a>
+<a class="g" href="#furnace-rally"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Rally</b><span>Classic. The ball curves through the air.</span></a>
+<a class="g" href="#midnight-backhand"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Backhand</b><span>Two in a row. First to the target wins the stage.</span></a>
+<a class="g" href="#kelp-match-point"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Match Point</b><span>Fast. Two balls at once.</span></a>
+<a class="g" href="#sugar-deuce"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Deuce</b><span>One heart. A block moves across the middle.</span></a>
+<a class="g" href="#red-dust-smash"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Smash</b><span>Classic. Every hit makes the ball faster.</span></a>
+<a class="g" href="#sandstorm-topspin"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Topspin</b><span>Lamp. The ball curves through the air.</span></a>
+<a class="g" href="#gadget-deuce"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Deuce</b><span>Fast. First to the target wins the stage.</span></a>
+<a class="g" href="#pinewood-smash"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Smash</b><span>One heart. Two balls at once.</span></a>
+<a class="g" href="#magma-topspin"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Topspin</b><span>Classic. A block moves across the middle.</span></a>
+<a class="g" href="#sunrise-paddle-duel"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Paddle Duel</b><span>Lamp. Every hit makes the ball faster.</span></a>
+<a class="g" href="#seahorse-table-tennis"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Table Tennis</b><span>Two in a row. The ball curves through the air.</span></a>
+<a class="g" href="#laser-volley"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Volley</b><span>One heart. First to the target wins the stage.</span></a>
+<a class="g" href="#cosmic-serve"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Serve</b><span>Classic. Two balls at once.</span></a>
+<a class="g" href="#dune-rally"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Rally</b><span>Lamp. A block moves across the middle.</span></a>
+<a class="g" href="#cardboard-backhand"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Backhand</b><span>Two in a row. Every hit makes the ball faster.</span></a>
+<a class="g" href="#windmill-match-point"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Match Point</b><span>Fast. The ball curves through the air.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../match/">Next: Three in a row</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Table tennis</a>
+<div id="game"></div>
+<script>window.GAMES=[["frosty-rally","Frosty Rally",0,0,0,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-backhand","Torchlit Backhand",1,0,1,"🧛","🍷","🧄","castle",0],["coral-match-point","Coral Match Point",2,0,2,"🐠","🦐","🦈","sea",0],["skyline-deuce","Skyline Deuce",3,0,3,"🦸","🌟","⚡","city",0],["sleepy-smash","Sleepy Smash",4,0,4,"🐨","🌿","🔔","night",0],["palm-topspin","Palm Topspin",0,0,1,"🦜","🥥","🦂","beach",0],["syrup-paddle-duel","Syrup Paddle Duel",1,0,2,"🐝","🧁","🧂","candy",0],["clover-table-tennis","Clover Table Tennis",2,0,3,"🐰","🥕","🦊","meadow",0],["alpine-volley","Alpine Volley",3,0,4,"🐐","🧀","🪨","snow",0],["robot-serve","Robot Serve",4,0,0,"🦿","🔧","💧","lab",0],["harvest-table-tennis","Harvest Table Tennis",0,0,2,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-volley","Ashen Volley",1,0,3,"😈","🌶️","🪨","lava",0],["moonlit-serve","Moonlit Serve",2,0,4,"🦉","🐭","🦇","night",0],["sunken-rally","Sunken Rally",3,0,0,"🤿","🏺","🪼","deep",0],["midtown-backhand","Midtown Backhand",4,0,1,"🛵","🍣","🚧","neon",0],["crater-match-point","Crater Match Point",0,0,3,"🧑‍🚀","🧊","🪨","mars",0],["mirage-deuce","Mirage Deuce",1,0,4,"🧞","🏺","🌪️","desert",0],["static-smash","Static Smash",2,0,0,"🧑‍🔬","💡","⚡","lab",0],["fern-topspin","Fern Topspin",3,0,1,"🦌","🍃","🐺","forest",0],["crystal-paddle-duel","Crystal Paddle Duel",4,0,2,"🧚","💎","❄️","ice",0],["misty-smash","Misty Smash",0,0,4,"🦢","🌸","🐊","dawn",0],["tidal-topspin","Tidal Topspin",1,0,0,"🐳","🫧","⚓","sea",0],["neon-paddle-duel","Neon Paddle Duel",2,0,1,"🤖","💾","⚡","neon",0],["orbital-table-tennis","Orbital Table Tennis",3,0,2,"👾","🔋","🌑","space",0],["umbrella-volley","Umbrella Volley",4,0,3,"🐧","🍦","🌵","beach",0],["wind-up-serve","Wind-Up Serve",0,1,0,"🐵","🔑","🔨","toy",0],["picnic-rally","Picnic Rally",1,1,1,"🐻","🍓","🐜","meadow",0],["glacier-backhand","Glacier Backhand",2,1,2,"🦭","🐟","🧊","ice",0],["banner-match-point","Banner Match Point",3,1,3,"👸","👑","🗡️","castle",0],["foggy-deuce","Foggy Deuce",4,1,4,"🦡","🍐","🕸️","autumn",0],["downtown-backhand","Downtown Backhand",0,1,1,"🚕","💼","🚧","city",0],["starry-match-point","Starry Match Point",1,1,2,"🧑‍🚀","⭐","☄️","night",0],["sandy-deuce","Sandy Deuce",2,1,3,"🦀","🐚","🐦","beach",0],["marshmallow-smash","Marshmallow Smash",3,1,4,"🐰","🍩","🌶️","candy",0],["rover-topspin","Rover Topspin",4,1,0,"🚙","📡","🕳️","mars",0],["blizzard-paddle-duel","Blizzard Paddle Duel",0,1,2,"🐺","🍖","🌲","snow",0],["quantum-table-tennis","Quantum Table Tennis",1,1,3,"🐱","🔬","📦","lab",0],["maple-volley","Maple Volley",2,1,4,"🦊","🍁","🌵","autumn",0],["volcano-serve","Volcano Serve",3,1,0,"🦎","🔥","💧","lava",0],["dewdrop-rally","Dewdrop Rally",4,1,1,"🐞","🌷","🐸","dawn",0],["trench-volley","Trench Volley",0,1,3,"🦑","🔮","🪨","deep",0],["electric-serve","Electric Serve",1,1,4,"🐼","🍜","🔌","neon",0],["rusty-rally","Rusty Rally",2,1,0,"🤖","🔩","🌋","mars",0],["oasis-backhand","Oasis Backhand",3,1,1,"🦁","🍈","🌵","desert",0],["button-match-point","Button Match Point",4,1,2,"🐘","🧩","🪡","toy",0],["acorn-deuce","Acorn Deuce",0,1,4,"🐿️","🌰","🦅","forest",0],["polar-smash","Polar Smash",1,1,0,"🦌","🫐","🐺","ice",0],["early-topspin","Early Topspin",2,1,1,"🐓","🌽","🦊","dawn",0],["anchor-paddle-duel","Anchor Paddle Duel",3,1,2,"🧜","🐚","🦑","sea",0],["backstreet-table-tennis","Backstreet Table Tennis",4,1,3,"🦝","🍕","👮","city",0],["comet-topspin","Comet Topspin",0,2,0,"🛸","🌟","🛰️","space",0],["seaside-paddle-duel","Seaside Paddle Duel",1,2,1,"🐢","🍉","🪨","beach",0],["wooden-table-tennis","Wooden Table Tennis",2,2,2,"🧸","🎈","📌","toy",0],["sunny-volley","Sunny Volley",3,2,3,"🐮","🌻","🐍","meadow",0],["sledge-serve","Sledge Serve",4,2,4,"🐕","🦴","🌲","snow",0],["dungeon-rally","Dungeon Rally",0,2,1,"🧝","🗝️","🕷️","castle",0],["cider-backhand","Cider Backhand",1,2,2,"🐗","🍎","🐛","autumn",0],["rooftop-match-point","Rooftop Match Point",2,2,3,"🐱","🐟","🐕","city",0],["lantern-deuce","Lantern Deuce",3,2,4,"🧙","🕯️","👻","night",0],["submarine-smash","Submarine Smash",4,2,0,"🐋","💡","💣","deep",0],["toffee-match-point","Toffee Match Point",0,2,2,"🐻","🍭","🥦","candy",0],["canyon-deuce","Canyon Deuce",1,2,3,"🦎","💎","🦂","mars",0],["snowy-smash","Snowy Smash",2,2,4,"🐧","🐟","⛄","snow",0],["bubbling-topspin","Bubbling Topspin",3,2,0,"🐹","🧪","☣️","lab",0],["firefly-paddle-duel","Firefly Paddle Duel",4,2,1,"🦝","🍇","🦉","forest",0],["ember-table-tennis","Ember Table Tennis",0,2,3,"🦖","🥚","🌋","lava",0],["golden-volley","Golden Volley",1,2,4,"🦁","🥇","🐝","dawn",0],["abyss-serve","Abyss Serve",2,2,0,"🐙","💎","🦈","deep",0],["synth-rally","Synth Rally",3,2,1,"🕶️","🎵","🔇","neon",0],["galactic-backhand","Galactic Backhand",4,2,2,"👽","🌙","🪨","space",0],["cactus-serve","Cactus Serve",0,2,4,"🦎","🌺","🐍","desert",0],["marble-rally","Marble Rally",1,2,0,"🤡","🔵","🪨","toy",0],["mossy-backhand","Mossy Backhand",2,2,1,"🦔","🍄","🦡","forest",0],["icicle-match-point","Icicle Match Point",3,2,2,"🐧","💠","🪨","ice",0],["turret-deuce","Turret Deuce",4,2,3,"🐲","🪙","🏹","castle",0],["lagoon-smash","Lagoon Smash",0,3,0,"🐬","🐟","🪼","sea",0],["metro-topspin","Metro Topspin",1,3,1,"🐭","🧀","🐈","city",0],["nebula-paddle-duel","Nebula Paddle Duel",2,3,2,"🚀","🪐","☄️","space",0],["surfing-table-tennis","Surfing Table Tennis",3,3,3,"🏄","🍍","🦈","beach",0],["jellybean-volley","Jellybean Volley",4,3,4,"🐹","🍫","🍋","candy",0],["daisy-paddle-duel","Daisy Paddle Duel",0,3,1,"🐝","🌼","🕷️","meadow",0],["avalanche-table-tennis","Avalanche Table Tennis",1,3,2,"🦣","🌿","🏔️","snow",0],["drawbridge-volley","Drawbridge Volley",2,3,3,"🐴","🛡️","🐉","castle",0],["amber-serve","Amber Serve",3,3,4,"🐿️","🌰","🦝","autumn",0],["furnace-rally","Furnace Rally",4,3,0,"🐉","💰","🛡️","lava",0],["midnight-backhand","Midnight Backhand",0,3,2,"🐈‍⬛","🐟","🐕","night",0],["kelp-match-point","Kelp Match Point",1,3,3,"🦀","🐚","🐡","deep",0],["sugar-deuce","Sugar Deuce",2,3,4,"🦄","🍬","🧅","candy",0],["red-dust-smash","Red Dust Smash",3,3,0,"👽","🥔","☄️","mars",0],["sandstorm-topspin","Sandstorm Topspin",4,3,1,"🐎","💧","🪨","desert",0],["gadget-deuce","Gadget Deuce",0,3,3,"🤖","⚙️","🧲","lab",0],["pinewood-smash","Pinewood Smash",1,3,4,"🐻","🍯","🐝","forest",0],["magma-topspin","Magma Topspin",2,3,0,"🐲","🍗","🧊","lava",0],["sunrise-paddle-duel","Sunrise Paddle Duel",3,3,1,"🦩","🦐","🐆","dawn",0],["seahorse-table-tennis","Seahorse Table Tennis",4,3,2,"🐡","🌟","🦞","sea",0],["laser-volley","Laser Volley",0,3,4,"🦾","🔋","💣","neon",0],["cosmic-serve","Cosmic Serve",1,3,0,"🤖","💠","💥","space",0],["dune-rally","Dune Rally",2,3,1,"🐪","🌴","🦂","desert",0],["cardboard-backhand","Cardboard Backhand",3,3,2,"🐥","🎁","✂️","toy",0],["windmill-match-point","Windmill Match Point",4,3,3,"🐑","🌾","🐺","meadow",0]];window.KIND="pong"</script>
+<script src="../core.js"></script>
+<script src="../action.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cut in the air: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 cut in the air games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/slice/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Cut in the air: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 cut in the air games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/slice/">
+<meta property="og:image" content="https://ringovinc.com/apps/img/three-at-once-chef.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Cut in the air</h1>
+    <p>Move over the good things to cut them in the air. Finger, mouse or arrow keys. Leave the bad things alone. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../bow/">Next: Bow and arrow</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#blizzard-slice"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Slice</b><span>Classic. Cut everything good.</span></a>
+<a class="g" href="#quantum-blade"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Blade</b><span>Lamp. Big ones need two cuts.</span></a>
+<a class="g" href="#maple-snip"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Snip</b><span>Two in a row. They fly in groups.</span></a>
+<a class="g" href="#volcano-julienne"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Julienne</b><span>Fast. Nothing good may fall down uncut.</span></a>
+<a class="g" href="#dewdrop-juicer"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Juicer</b><span>One heart. Cut only the kind shown at the top.</span></a>
+<a class="g" href="#trench-cutlery"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Cutlery</b><span>Lamp. Cut everything good.</span></a>
+<a class="g" href="#electric-knife-show"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Knife Show</b><span>Two in a row. Big ones need two cuts.</span></a>
+<a class="g" href="#rusty-chop"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Chop</b><span>Fast. They fly in groups.</span></a>
+<a class="g" href="#oasis-salad"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Salad</b><span>One heart. Nothing good may fall down uncut.</span></a>
+<a class="g" href="#button-carving"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Carving</b><span>Classic. Cut only the kind shown at the top.</span></a>
+<a class="g" href="#acorn-chop"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Chop</b><span>Two in a row. Cut everything good.</span></a>
+<a class="g" href="#polar-salad"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Salad</b><span>Fast. Big ones need two cuts.</span></a>
+<a class="g" href="#early-carving"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Carving</b><span>One heart. They fly in groups.</span></a>
+<a class="g" href="#anchor-slice"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Slice</b><span>Classic. Nothing good may fall down uncut.</span></a>
+<a class="g" href="#backstreet-blade"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Blade</b><span>Lamp. Cut only the kind shown at the top.</span></a>
+<a class="g" href="#comet-snip"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Snip</b><span>Fast. Cut everything good.</span></a>
+<a class="g" href="#seaside-julienne"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Julienne</b><span>One heart. Big ones need two cuts.</span></a>
+<a class="g" href="#wooden-juicer"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Juicer</b><span>Classic. They fly in groups.</span></a>
+<a class="g" href="#sunny-cutlery"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Cutlery</b><span>Lamp. Nothing good may fall down uncut.</span></a>
+<a class="g" href="#sledge-knife-show"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Knife Show</b><span>Two in a row. Cut only the kind shown at the top.</span></a>
+<a class="g" href="#dungeon-juicer"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Juicer</b><span>One heart. Cut everything good.</span></a>
+<a class="g" href="#cider-cutlery"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Cutlery</b><span>Classic. Big ones need two cuts.</span></a>
+<a class="g" href="#rooftop-knife-show"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Knife Show</b><span>Lamp. They fly in groups.</span></a>
+<a class="g" href="#lantern-chop"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Chop</b><span>Two in a row. Nothing good may fall down uncut.</span></a>
+<a class="g" href="#submarine-salad"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Salad</b><span>Fast. Cut only the kind shown at the top.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#toffee-carving"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Carving</b><span>Classic. Cut everything good.</span></a>
+<a class="g" href="#canyon-slice"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Slice</b><span>Lamp. Big ones need two cuts.</span></a>
+<a class="g" href="#snowy-blade"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Blade</b><span>Two in a row. They fly in groups.</span></a>
+<a class="g" href="#bubbling-snip"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Snip</b><span>Fast. Nothing good may fall down uncut.</span></a>
+<a class="g" href="#firefly-julienne"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Julienne</b><span>One heart. Cut only the kind shown at the top.</span></a>
+<a class="g" href="#ember-blade"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Blade</b><span>Lamp. Cut everything good.</span></a>
+<a class="g" href="#golden-snip"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Snip</b><span>Two in a row. Big ones need two cuts.</span></a>
+<a class="g" href="#abyss-julienne"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Julienne</b><span>Fast. They fly in groups.</span></a>
+<a class="g" href="#synth-juicer"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Juicer</b><span>One heart. Nothing good may fall down uncut.</span></a>
+<a class="g" href="#galactic-cutlery"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Cutlery</b><span>Classic. Cut only the kind shown at the top.</span></a>
+<a class="g" href="#cactus-knife-show"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Knife Show</b><span>Two in a row. Cut everything good.</span></a>
+<a class="g" href="#marble-chop"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Chop</b><span>Fast. Big ones need two cuts.</span></a>
+<a class="g" href="#mossy-salad"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Salad</b><span>One heart. They fly in groups.</span></a>
+<a class="g" href="#icicle-carving"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Carving</b><span>Classic. Nothing good may fall down uncut.</span></a>
+<a class="g" href="#turret-slice"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Slice</b><span>Lamp. Cut only the kind shown at the top.</span></a>
+<a class="g" href="#lagoon-salad"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Salad</b><span>Fast. Cut everything good.</span></a>
+<a class="g" href="#metro-carving"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Carving</b><span>One heart. Big ones need two cuts.</span></a>
+<a class="g" href="#nebula-slice"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Slice</b><span>Classic. They fly in groups.</span></a>
+<a class="g" href="#surfing-blade"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Blade</b><span>Lamp. Nothing good may fall down uncut.</span></a>
+<a class="g" href="#jellybean-snip"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Snip</b><span>Two in a row. Cut only the kind shown at the top.</span></a>
+<a class="g" href="#daisy-julienne"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Julienne</b><span>One heart. Cut everything good.</span></a>
+<a class="g" href="#avalanche-juicer"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Juicer</b><span>Classic. Big ones need two cuts.</span></a>
+<a class="g" href="#drawbridge-cutlery"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Cutlery</b><span>Lamp. They fly in groups.</span></a>
+<a class="g" href="#amber-knife-show"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Knife Show</b><span>Two in a row. Nothing good may fall down uncut.</span></a>
+<a class="g" href="#furnace-chop"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Chop</b><span>Fast. Cut only the kind shown at the top.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#midnight-cutlery"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Cutlery</b><span>Classic. Cut everything good.</span></a>
+<a class="g" href="#kelp-knife-show"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Knife Show</b><span>Lamp. Big ones need two cuts.</span></a>
+<a class="g" href="#sugar-chop"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Chop</b><span>Two in a row. They fly in groups.</span></a>
+<a class="g" href="#red-dust-salad"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Salad</b><span>Fast. Nothing good may fall down uncut.</span></a>
+<a class="g" href="#sandstorm-carving"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Carving</b><span>One heart. Cut only the kind shown at the top.</span></a>
+<a class="g" href="#gadget-slice"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Slice</b><span>Lamp. Cut everything good.</span></a>
+<a class="g" href="#pinewood-blade"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Blade</b><span>Two in a row. Big ones need two cuts.</span></a>
+<a class="g" href="#magma-snip"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Snip</b><span>Fast. They fly in groups.</span></a>
+<a class="g" href="#sunrise-julienne"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Julienne</b><span>One heart. Nothing good may fall down uncut.</span></a>
+<a class="g" href="#seahorse-juicer"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Juicer</b><span>Classic. Cut only the kind shown at the top.</span></a>
+<a class="g" href="#laser-snip"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Snip</b><span>Two in a row. Cut everything good.</span></a>
+<a class="g" href="#cosmic-julienne"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Julienne</b><span>Fast. Big ones need two cuts.</span></a>
+<a class="g" href="#dune-juicer"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Juicer</b><span>One heart. They fly in groups.</span></a>
+<a class="g" href="#cardboard-cutlery"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Cutlery</b><span>Classic. Nothing good may fall down uncut.</span></a>
+<a class="g" href="#windmill-knife-show"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Knife Show</b><span>Lamp. Cut only the kind shown at the top.</span></a>
+<a class="g" href="#frosty-chop"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Chop</b><span>Fast. Cut everything good.</span></a>
+<a class="g" href="#torchlit-salad"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Salad</b><span>One heart. Big ones need two cuts.</span></a>
+<a class="g" href="#coral-carving"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Carving</b><span>Classic. They fly in groups.</span></a>
+<a class="g" href="#skyline-slice"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Slice</b><span>Lamp. Nothing good may fall down uncut.</span></a>
+<a class="g" href="#sleepy-blade"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Blade</b><span>Two in a row. Cut only the kind shown at the top.</span></a>
+<a class="g" href="#palm-carving"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Carving</b><span>One heart. Cut everything good.</span></a>
+<a class="g" href="#syrup-slice"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Slice</b><span>Classic. Big ones need two cuts.</span></a>
+<a class="g" href="#clover-blade"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Blade</b><span>Lamp. They fly in groups.</span></a>
+<a class="g" href="#alpine-snip"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Snip</b><span>Two in a row. Nothing good may fall down uncut.</span></a>
+<a class="g" href="#robot-julienne"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Julienne</b><span>Fast. Cut only the kind shown at the top.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#harvest-juicer"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Juicer</b><span>Classic. Cut everything good.</span></a>
+<a class="g" href="#ashen-cutlery"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Cutlery</b><span>Lamp. Big ones need two cuts.</span></a>
+<a class="g" href="#moonlit-knife-show"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Knife Show</b><span>Two in a row. They fly in groups.</span></a>
+<a class="g" href="#sunken-chop"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Chop</b><span>Fast. Nothing good may fall down uncut.</span></a>
+<a class="g" href="#midtown-salad"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Salad</b><span>One heart. Cut only the kind shown at the top.</span></a>
+<a class="g" href="#crater-knife-show"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Knife Show</b><span>Lamp. Cut everything good.</span></a>
+<a class="g" href="#mirage-chop"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Chop</b><span>Two in a row. Big ones need two cuts.</span></a>
+<a class="g" href="#static-salad"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Salad</b><span>Fast. They fly in groups.</span></a>
+<a class="g" href="#fern-carving"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Carving</b><span>One heart. Nothing good may fall down uncut.</span></a>
+<a class="g" href="#crystal-slice"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Slice</b><span>Classic. Cut only the kind shown at the top.</span></a>
+<a class="g" href="#misty-blade"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Blade</b><span>Two in a row. Cut everything good.</span></a>
+<a class="g" href="#tidal-snip"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Snip</b><span>Fast. Big ones need two cuts.</span></a>
+<a class="g" href="#neon-julienne"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Julienne</b><span>One heart. They fly in groups.</span></a>
+<a class="g" href="#orbital-juicer"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Juicer</b><span>Classic. Nothing good may fall down uncut.</span></a>
+<a class="g" href="#umbrella-cutlery"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Cutlery</b><span>Lamp. Cut only the kind shown at the top.</span></a>
+<a class="g" href="#wind-up-julienne"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Julienne</b><span>Fast. Cut everything good.</span></a>
+<a class="g" href="#picnic-juicer"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Juicer</b><span>One heart. Big ones need two cuts.</span></a>
+<a class="g" href="#glacier-cutlery"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Cutlery</b><span>Classic. They fly in groups.</span></a>
+<a class="g" href="#banner-knife-show"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Knife Show</b><span>Lamp. Nothing good may fall down uncut.</span></a>
+<a class="g" href="#foggy-chop"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Chop</b><span>Two in a row. Cut only the kind shown at the top.</span></a>
+<a class="g" href="#downtown-salad"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Salad</b><span>One heart. Cut everything good.</span></a>
+<a class="g" href="#starry-carving"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Carving</b><span>Classic. Big ones need two cuts.</span></a>
+<a class="g" href="#sandy-slice"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Slice</b><span>Lamp. They fly in groups.</span></a>
+<a class="g" href="#marshmallow-blade"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Blade</b><span>Two in a row. Nothing good may fall down uncut.</span></a>
+<a class="g" href="#rover-snip"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Snip</b><span>Fast. Cut only the kind shown at the top.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../bow/">Next: Bow and arrow</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Cut in the air</a>
+<div id="game"></div>
+<script>window.GAMES=[["blizzard-slice","Blizzard Slice",0,0,0,"🐺","🍖","🌲","snow",0],["quantum-blade","Quantum Blade",1,0,1,"🐱","🔬","📦","lab",0],["maple-snip","Maple Snip",2,0,2,"🦊","🍁","🌵","autumn",0],["volcano-julienne","Volcano Julienne",3,0,3,"🦎","🔥","💧","lava",0],["dewdrop-juicer","Dewdrop Juicer",4,0,4,"🐞","🌷","🐸","dawn",0],["trench-cutlery","Trench Cutlery",0,0,1,"🦑","🔮","🪨","deep",0],["electric-knife-show","Electric Knife Show",1,0,2,"🐼","🍜","🔌","neon",0],["rusty-chop","Rusty Chop",2,0,3,"🤖","🔩","🌋","mars",0],["oasis-salad","Oasis Salad",3,0,4,"🦁","🍈","🌵","desert",0],["button-carving","Button Carving",4,0,0,"🐘","🧩","🪡","toy",0],["acorn-chop","Acorn Chop",0,0,2,"🐿️","🌰","🦅","forest",0],["polar-salad","Polar Salad",1,0,3,"🦌","🫐","🐺","ice",0],["early-carving","Early Carving",2,0,4,"🐓","🌽","🦊","dawn",0],["anchor-slice","Anchor Slice",3,0,0,"🧜","🐚","🦑","sea",0],["backstreet-blade","Backstreet Blade",4,0,1,"🦝","🍕","👮","city",0],["comet-snip","Comet Snip",0,0,3,"🛸","🌟","🛰️","space",0],["seaside-julienne","Seaside Julienne",1,0,4,"🐢","🍉","🪨","beach",0],["wooden-juicer","Wooden Juicer",2,0,0,"🧸","🎈","📌","toy",0],["sunny-cutlery","Sunny Cutlery",3,0,1,"🐮","🌻","🐍","meadow",0],["sledge-knife-show","Sledge Knife Show",4,0,2,"🐕","🦴","🌲","snow",0],["dungeon-juicer","Dungeon Juicer",0,0,4,"🧝","🗝️","🕷️","castle",0],["cider-cutlery","Cider Cutlery",1,0,0,"🐗","🍎","🐛","autumn",0],["rooftop-knife-show","Rooftop Knife Show",2,0,1,"🐱","🐟","🐕","city",0],["lantern-chop","Lantern Chop",3,0,2,"🧙","🕯️","👻","night",0],["submarine-salad","Submarine Salad",4,0,3,"🐋","💡","💣","deep",0],["toffee-carving","Toffee Carving",0,1,0,"🐻","🍭","🥦","candy",0],["canyon-slice","Canyon Slice",1,1,1,"🦎","💎","🦂","mars",0],["snowy-blade","Snowy Blade",2,1,2,"🐧","🐟","⛄","snow",0],["bubbling-snip","Bubbling Snip",3,1,3,"🐹","🧪","☣️","lab",0],["firefly-julienne","Firefly Julienne",4,1,4,"🦝","🍇","🦉","forest",0],["ember-blade","Ember Blade",0,1,1,"🦖","🥚","🌋","lava",0],["golden-snip","Golden Snip",1,1,2,"🦁","🥇","🐝","dawn",0],["abyss-julienne","Abyss Julienne",2,1,3,"🐙","💎","🦈","deep",0],["synth-juicer","Synth Juicer",3,1,4,"🕶️","🎵","🔇","neon",0],["galactic-cutlery","Galactic Cutlery",4,1,0,"👽","🌙","🪨","space",0],["cactus-knife-show","Cactus Knife Show",0,1,2,"🦎","🌺","🐍","desert",0],["marble-chop","Marble Chop",1,1,3,"🤡","🔵","🪨","toy",0],["mossy-salad","Mossy Salad",2,1,4,"🦔","🍄","🦡","forest",0],["icicle-carving","Icicle Carving",3,1,0,"🐧","💠","🪨","ice",0],["turret-slice","Turret Slice",4,1,1,"🐲","🪙","🏹","castle",0],["lagoon-salad","Lagoon Salad",0,1,3,"🐬","🐟","🪼","sea",0],["metro-carving","Metro Carving",1,1,4,"🐭","🧀","🐈","city",0],["nebula-slice","Nebula Slice",2,1,0,"🚀","🪐","☄️","space",0],["surfing-blade","Surfing Blade",3,1,1,"🏄","🍍","🦈","beach",0],["jellybean-snip","Jellybean Snip",4,1,2,"🐹","🍫","🍋","candy",0],["daisy-julienne","Daisy Julienne",0,1,4,"🐝","🌼","🕷️","meadow",0],["avalanche-juicer","Avalanche Juicer",1,1,0,"🦣","🌿","🏔️","snow",0],["drawbridge-cutlery","Drawbridge Cutlery",2,1,1,"🐴","🛡️","🐉","castle",0],["amber-knife-show","Amber Knife Show",3,1,2,"🐿️","🌰","🦝","autumn",0],["furnace-chop","Furnace Chop",4,1,3,"🐉","💰","🛡️","lava",0],["midnight-cutlery","Midnight Cutlery",0,2,0,"🐈‍⬛","🐟","🐕","night",0],["kelp-knife-show","Kelp Knife Show",1,2,1,"🦀","🐚","🐡","deep",0],["sugar-chop","Sugar Chop",2,2,2,"🦄","🍬","🧅","candy",0],["red-dust-salad","Red Dust Salad",3,2,3,"👽","🥔","☄️","mars",0],["sandstorm-carving","Sandstorm Carving",4,2,4,"🐎","💧","🪨","desert",0],["gadget-slice","Gadget Slice",0,2,1,"🤖","⚙️","🧲","lab",0],["pinewood-blade","Pinewood Blade",1,2,2,"🐻","🍯","🐝","forest",0],["magma-snip","Magma Snip",2,2,3,"🐲","🍗","🧊","lava",0],["sunrise-julienne","Sunrise Julienne",3,2,4,"🦩","🦐","🐆","dawn",0],["seahorse-juicer","Seahorse Juicer",4,2,0,"🐡","🌟","🦞","sea",0],["laser-snip","Laser Snip",0,2,2,"🦾","🔋","💣","neon",0],["cosmic-julienne","Cosmic Julienne",1,2,3,"🤖","💠","💥","space",0],["dune-juicer","Dune Juicer",2,2,4,"🐪","🌴","🦂","desert",0],["cardboard-cutlery","Cardboard Cutlery",3,2,0,"🐥","🎁","✂️","toy",0],["windmill-knife-show","Windmill Knife Show",4,2,1,"🐑","🌾","🐺","meadow",0],["frosty-chop","Frosty Chop",0,2,3,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-salad","Torchlit Salad",1,2,4,"🧛","🍷","🧄","castle",0],["coral-carving","Coral Carving",2,2,0,"🐠","🦐","🦈","sea",0],["skyline-slice","Skyline Slice",3,2,1,"🦸","🌟","⚡","city",0],["sleepy-blade","Sleepy Blade",4,2,2,"🐨","🌿","🔔","night",0],["palm-carving","Palm Carving",0,2,4,"🦜","🥥","🦂","beach",0],["syrup-slice","Syrup Slice",1,2,0,"🐝","🧁","🧂","candy",0],["clover-blade","Clover Blade",2,2,1,"🐰","🥕","🦊","meadow",0],["alpine-snip","Alpine Snip",3,2,2,"🐐","🧀","🪨","snow",0],["robot-julienne","Robot Julienne",4,2,3,"🦿","🔧","💧","lab",0],["harvest-juicer","Harvest Juicer",0,3,0,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-cutlery","Ashen Cutlery",1,3,1,"😈","🌶️","🪨","lava",0],["moonlit-knife-show","Moonlit Knife Show",2,3,2,"🦉","🐭","🦇","night",0],["sunken-chop","Sunken Chop",3,3,3,"🤿","🏺","🪼","deep",0],["midtown-salad","Midtown Salad",4,3,4,"🛵","🍣","🚧","neon",0],["crater-knife-show","Crater Knife Show",0,3,1,"🧑‍🚀","🧊","🪨","mars",0],["mirage-chop","Mirage Chop",1,3,2,"🧞","🏺","🌪️","desert",0],["static-salad","Static Salad",2,3,3,"🧑‍🔬","💡","⚡","lab",0],["fern-carving","Fern Carving",3,3,4,"🦌","🍃","🐺","forest",0],["crystal-slice","Crystal Slice",4,3,0,"🧚","💎","❄️","ice",0],["misty-blade","Misty Blade",0,3,2,"🦢","🌸","🐊","dawn",0],["tidal-snip","Tidal Snip",1,3,3,"🐳","🫧","⚓","sea",0],["neon-julienne","Neon Julienne",2,3,4,"🤖","💾","⚡","neon",0],["orbital-juicer","Orbital Juicer",3,3,0,"👾","🔋","🌑","space",0],["umbrella-cutlery","Umbrella Cutlery",4,3,1,"🐧","🍦","🌵","beach",0],["wind-up-julienne","Wind-Up Julienne",0,3,3,"🐵","🔑","🔨","toy",0],["picnic-juicer","Picnic Juicer",1,3,4,"🐻","🍓","🐜","meadow",0],["glacier-cutlery","Glacier Cutlery",2,3,0,"🦭","🐟","🧊","ice",0],["banner-knife-show","Banner Knife Show",3,3,1,"👸","👑","🗡️","castle",0],["foggy-chop","Foggy Chop",4,3,2,"🦡","🍐","🕸️","autumn",0],["downtown-salad","Downtown Salad",0,3,4,"🚕","💼","🚧","city",0],["starry-carving","Starry Carving",1,3,0,"🧑‍🚀","⭐","☄️","night",0],["sandy-slice","Sandy Slice",2,3,1,"🦀","🐚","🐦","beach",0],["marshmallow-blade","Marshmallow Blade",3,3,2,"🐰","🍩","🌶️","candy",0],["rover-snip","Rover Snip",4,3,3,"🚙","📡","🕳️","mars",0]];window.KIND="slice"</script>
+<script src="../core.js"></script>
+<script src="../g1.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

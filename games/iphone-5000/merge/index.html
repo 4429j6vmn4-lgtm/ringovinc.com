@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Number merge: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 number merge games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/merge/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Number merge: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 number merge games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/merge/">
+<meta property="og:image" content="https://ringovinc.com/games/arcade/img/pocket-planets.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Number merge</h1>
+    <p>Swipe or use the arrow keys. Equal tiles join and double. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../mines/">Next: Minefields</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#early-merge"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Merge</b><span>Classic. Reach the target tile.</span></a>
+<a class="g" href="#anchor-number-slide"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Number Slide</b><span>Lamp. A rock sits on the board and never moves.</span></a>
+<a class="g" href="#backstreet-double-up"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Double Up</b><span>Two in a row. A small board: think ahead.</span></a>
+<a class="g" href="#comet-sum-tiles"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Sum Tiles</b><span>Star clock. You start with a full half board.</span></a>
+<a class="g" href="#seaside-fusion"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Fusion</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#wooden-powers-of-two"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Powers of Two</b><span>Lamp. Reach the target tile.</span></a>
+<a class="g" href="#sunny-union"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Union</b><span>Two in a row. A rock sits on the board and never moves.</span></a>
+<a class="g" href="#sledge-doubles"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Doubles</b><span>Star clock. A small board: think ahead.</span></a>
+<a class="g" href="#dungeon-combine"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Combine</b><span>Sprint. You start with a full half board.</span></a>
+<a class="g" href="#cider-blend"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Blend</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#rooftop-doubles"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Doubles</b><span>Two in a row. Reach the target tile.</span></a>
+<a class="g" href="#lantern-combine"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Combine</b><span>Star clock. A rock sits on the board and never moves.</span></a>
+<a class="g" href="#submarine-blend"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Blend</b><span>Sprint. A small board: think ahead.</span></a>
+<a class="g" href="#toffee-merge"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Merge</b><span>Classic. You start with a full half board.</span></a>
+<a class="g" href="#canyon-number-slide"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Number Slide</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#snowy-double-up"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Double Up</b><span>Star clock. Reach the target tile.</span></a>
+<a class="g" href="#bubbling-sum-tiles"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Sum Tiles</b><span>Sprint. A rock sits on the board and never moves.</span></a>
+<a class="g" href="#firefly-fusion"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Fusion</b><span>Classic. A small board: think ahead.</span></a>
+<a class="g" href="#ember-powers-of-two"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Powers of Two</b><span>Lamp. You start with a full half board.</span></a>
+<a class="g" href="#golden-union"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Union</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#abyss-fusion"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Fusion</b><span>Sprint. Reach the target tile.</span></a>
+<a class="g" href="#synth-powers-of-two"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Powers of Two</b><span>Classic. A rock sits on the board and never moves.</span></a>
+<a class="g" href="#galactic-union"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Union</b><span>Lamp. A small board: think ahead.</span></a>
+<a class="g" href="#cactus-doubles"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Doubles</b><span>Two in a row. You start with a full half board.</span></a>
+<a class="g" href="#marble-combine"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Combine</b><span>Star clock. Beat the clock.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#mossy-blend"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Blend</b><span>Classic. Reach the target tile.</span></a>
+<a class="g" href="#icicle-merge"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Merge</b><span>Lamp. A rock sits on the board and never moves.</span></a>
+<a class="g" href="#turret-number-slide"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Number Slide</b><span>Two in a row. A small board: think ahead.</span></a>
+<a class="g" href="#lagoon-double-up"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Double Up</b><span>Star clock. You start with a full half board.</span></a>
+<a class="g" href="#metro-sum-tiles"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Sum Tiles</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#nebula-number-slide"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Number Slide</b><span>Lamp. Reach the target tile.</span></a>
+<a class="g" href="#surfing-double-up"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Double Up</b><span>Two in a row. A rock sits on the board and never moves.</span></a>
+<a class="g" href="#jellybean-sum-tiles"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Sum Tiles</b><span>Star clock. A small board: think ahead.</span></a>
+<a class="g" href="#daisy-fusion"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Fusion</b><span>Sprint. You start with a full half board.</span></a>
+<a class="g" href="#avalanche-powers-of-two"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Powers of Two</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#drawbridge-union"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Union</b><span>Two in a row. Reach the target tile.</span></a>
+<a class="g" href="#amber-doubles"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Doubles</b><span>Star clock. A rock sits on the board and never moves.</span></a>
+<a class="g" href="#furnace-combine"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Combine</b><span>Sprint. A small board: think ahead.</span></a>
+<a class="g" href="#midnight-blend"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Blend</b><span>Classic. You start with a full half board.</span></a>
+<a class="g" href="#kelp-merge"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Merge</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#sugar-combine"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Combine</b><span>Star clock. Reach the target tile.</span></a>
+<a class="g" href="#red-dust-blend"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Blend</b><span>Sprint. A rock sits on the board and never moves.</span></a>
+<a class="g" href="#sandstorm-merge"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Merge</b><span>Classic. A small board: think ahead.</span></a>
+<a class="g" href="#gadget-number-slide"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Number Slide</b><span>Lamp. You start with a full half board.</span></a>
+<a class="g" href="#pinewood-double-up"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Double Up</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#magma-sum-tiles"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Sum Tiles</b><span>Sprint. Reach the target tile.</span></a>
+<a class="g" href="#sunrise-fusion"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Fusion</b><span>Classic. A rock sits on the board and never moves.</span></a>
+<a class="g" href="#seahorse-powers-of-two"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Powers of Two</b><span>Lamp. A small board: think ahead.</span></a>
+<a class="g" href="#laser-union"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Union</b><span>Two in a row. You start with a full half board.</span></a>
+<a class="g" href="#cosmic-doubles"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Doubles</b><span>Star clock. Beat the clock.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#dune-powers-of-two"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Powers of Two</b><span>Classic. Reach the target tile.</span></a>
+<a class="g" href="#cardboard-union"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Union</b><span>Lamp. A rock sits on the board and never moves.</span></a>
+<a class="g" href="#windmill-doubles"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Doubles</b><span>Two in a row. A small board: think ahead.</span></a>
+<a class="g" href="#frosty-combine"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Combine</b><span>Star clock. You start with a full half board.</span></a>
+<a class="g" href="#torchlit-blend"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Blend</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#coral-merge"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Merge</b><span>Lamp. Reach the target tile.</span></a>
+<a class="g" href="#skyline-number-slide"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Number Slide</b><span>Two in a row. A rock sits on the board and never moves.</span></a>
+<a class="g" href="#sleepy-double-up"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Double Up</b><span>Star clock. A small board: think ahead.</span></a>
+<a class="g" href="#palm-sum-tiles"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Sum Tiles</b><span>Sprint. You start with a full half board.</span></a>
+<a class="g" href="#syrup-fusion"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Fusion</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#clover-double-up"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Double Up</b><span>Two in a row. Reach the target tile.</span></a>
+<a class="g" href="#alpine-sum-tiles"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Sum Tiles</b><span>Star clock. A rock sits on the board and never moves.</span></a>
+<a class="g" href="#robot-fusion"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Fusion</b><span>Sprint. A small board: think ahead.</span></a>
+<a class="g" href="#harvest-powers-of-two"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Powers of Two</b><span>Classic. You start with a full half board.</span></a>
+<a class="g" href="#ashen-union"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Union</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#moonlit-doubles"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Doubles</b><span>Star clock. Reach the target tile.</span></a>
+<a class="g" href="#sunken-combine"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Combine</b><span>Sprint. A rock sits on the board and never moves.</span></a>
+<a class="g" href="#midtown-blend"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Blend</b><span>Classic. A small board: think ahead.</span></a>
+<a class="g" href="#crater-merge"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Merge</b><span>Lamp. You start with a full half board.</span></a>
+<a class="g" href="#mirage-number-slide"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Number Slide</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#static-blend"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Blend</b><span>Sprint. Reach the target tile.</span></a>
+<a class="g" href="#fern-merge"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Merge</b><span>Classic. A rock sits on the board and never moves.</span></a>
+<a class="g" href="#crystal-number-slide"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Number Slide</b><span>Lamp. A small board: think ahead.</span></a>
+<a class="g" href="#misty-double-up"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Double Up</b><span>Two in a row. You start with a full half board.</span></a>
+<a class="g" href="#tidal-sum-tiles"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Sum Tiles</b><span>Star clock. Beat the clock.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#neon-fusion"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Fusion</b><span>Classic. Reach the target tile.</span></a>
+<a class="g" href="#orbital-powers-of-two"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Powers of Two</b><span>Lamp. A rock sits on the board and never moves.</span></a>
+<a class="g" href="#umbrella-union"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Union</b><span>Two in a row. A small board: think ahead.</span></a>
+<a class="g" href="#wind-up-doubles"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Doubles</b><span>Star clock. You start with a full half board.</span></a>
+<a class="g" href="#picnic-combine"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Combine</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#glacier-union"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Union</b><span>Lamp. Reach the target tile.</span></a>
+<a class="g" href="#banner-doubles"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Doubles</b><span>Two in a row. A rock sits on the board and never moves.</span></a>
+<a class="g" href="#foggy-combine"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Combine</b><span>Star clock. A small board: think ahead.</span></a>
+<a class="g" href="#downtown-blend"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Blend</b><span>Sprint. You start with a full half board.</span></a>
+<a class="g" href="#starry-merge"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Merge</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#sandy-number-slide"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Number Slide</b><span>Two in a row. Reach the target tile.</span></a>
+<a class="g" href="#marshmallow-double-up"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Double Up</b><span>Star clock. A rock sits on the board and never moves.</span></a>
+<a class="g" href="#rover-sum-tiles"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Sum Tiles</b><span>Sprint. A small board: think ahead.</span></a>
+<a class="g" href="#blizzard-fusion"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Fusion</b><span>Classic. You start with a full half board.</span></a>
+<a class="g" href="#quantum-powers-of-two"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Powers of Two</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#maple-sum-tiles"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Sum Tiles</b><span>Star clock. Reach the target tile.</span></a>
+<a class="g" href="#volcano-fusion"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Fusion</b><span>Sprint. A rock sits on the board and never moves.</span></a>
+<a class="g" href="#dewdrop-powers-of-two"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Powers of Two</b><span>Classic. A small board: think ahead.</span></a>
+<a class="g" href="#trench-union"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Union</b><span>Lamp. You start with a full half board.</span></a>
+<a class="g" href="#electric-doubles"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Doubles</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#rusty-combine"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Combine</b><span>Sprint. Reach the target tile.</span></a>
+<a class="g" href="#oasis-blend"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Blend</b><span>Classic. A rock sits on the board and never moves.</span></a>
+<a class="g" href="#button-merge"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Merge</b><span>Lamp. A small board: think ahead.</span></a>
+<a class="g" href="#acorn-number-slide"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Number Slide</b><span>Two in a row. You start with a full half board.</span></a>
+<a class="g" href="#polar-double-up"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Double Up</b><span>Star clock. Beat the clock.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../mines/">Next: Minefields</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Number merge</a>
+<div id="game"></div>
+<script>window.GAMES=[["early-merge","Early Merge",0,0,0,"🐓","🌽","🦊","dawn",0],["anchor-number-slide","Anchor Number Slide",1,0,1,"🧜","🐚","🦑","sea",0],["backstreet-double-up","Backstreet Double Up",2,0,2,"🦝","🍕","👮","city",0],["comet-sum-tiles","Comet Sum Tiles",3,0,5,"🛸","🌟","🛰️","space",90],["seaside-fusion","Seaside Fusion",4,0,6,"🐢","🍉","🪨","beach",55],["wooden-powers-of-two","Wooden Powers of Two",0,0,1,"🧸","🎈","📌","toy",0],["sunny-union","Sunny Union",1,0,2,"🐮","🌻","🐍","meadow",0],["sledge-doubles","Sledge Doubles",2,0,5,"🐕","🦴","🌲","snow",90],["dungeon-combine","Dungeon Combine",3,0,6,"🧝","🗝️","🕷️","castle",55],["cider-blend","Cider Blend",4,0,0,"🐗","🍎","🐛","autumn",0],["rooftop-doubles","Rooftop Doubles",0,0,2,"🐱","🐟","🐕","city",0],["lantern-combine","Lantern Combine",1,0,5,"🧙","🕯️","👻","night",90],["submarine-blend","Submarine Blend",2,0,6,"🐋","💡","💣","deep",55],["toffee-merge","Toffee Merge",3,0,0,"🐻","🍭","🥦","candy",0],["canyon-number-slide","Canyon Number Slide",4,0,1,"🦎","💎","🦂","mars",0],["snowy-double-up","Snowy Double Up",0,0,5,"🐧","🐟","⛄","snow",90],["bubbling-sum-tiles","Bubbling Sum Tiles",1,0,6,"🐹","🧪","☣️","lab",55],["firefly-fusion","Firefly Fusion",2,0,0,"🦝","🍇","🦉","forest",0],["ember-powers-of-two","Ember Powers of Two",3,0,1,"🦖","🥚","🌋","lava",0],["golden-union","Golden Union",4,0,2,"🦁","🥇","🐝","dawn",0],["abyss-fusion","Abyss Fusion",0,0,6,"🐙","💎","🦈","deep",55],["synth-powers-of-two","Synth Powers of Two",1,0,0,"🕶️","🎵","🔇","neon",0],["galactic-union","Galactic Union",2,0,1,"👽","🌙","🪨","space",0],["cactus-doubles","Cactus Doubles",3,0,2,"🦎","🌺","🐍","desert",0],["marble-combine","Marble Combine",4,0,5,"🤡","🔵","🪨","toy",90],["mossy-blend","Mossy Blend",0,1,0,"🦔","🍄","🦡","forest",0],["icicle-merge","Icicle Merge",1,1,1,"🐧","💠","🪨","ice",0],["turret-number-slide","Turret Number Slide",2,1,2,"🐲","🪙","🏹","castle",0],["lagoon-double-up","Lagoon Double Up",3,1,5,"🐬","🐟","🪼","sea",115],["metro-sum-tiles","Metro Sum Tiles",4,1,6,"🐭","🧀","🐈","city",70],["nebula-number-slide","Nebula Number Slide",0,1,1,"🚀","🪐","☄️","space",0],["surfing-double-up","Surfing Double Up",1,1,2,"🏄","🍍","🦈","beach",0],["jellybean-sum-tiles","Jellybean Sum Tiles",2,1,5,"🐹","🍫","🍋","candy",115],["daisy-fusion","Daisy Fusion",3,1,6,"🐝","🌼","🕷️","meadow",70],["avalanche-powers-of-two","Avalanche Powers of Two",4,1,0,"🦣","🌿","🏔️","snow",0],["drawbridge-union","Drawbridge Union",0,1,2,"🐴","🛡️","🐉","castle",0],["amber-doubles","Amber Doubles",1,1,5,"🐿️","🌰","🦝","autumn",115],["furnace-combine","Furnace Combine",2,1,6,"🐉","💰","🛡️","lava",70],["midnight-blend","Midnight Blend",3,1,0,"🐈‍⬛","🐟","🐕","night",0],["kelp-merge","Kelp Merge",4,1,1,"🦀","🐚","🐡","deep",0],["sugar-combine","Sugar Combine",0,1,5,"🦄","🍬","🧅","candy",115],["red-dust-blend","Red Dust Blend",1,1,6,"👽","🥔","☄️","mars",70],["sandstorm-merge","Sandstorm Merge",2,1,0,"🐎","💧","🪨","desert",0],["gadget-number-slide","Gadget Number Slide",3,1,1,"🤖","⚙️","🧲","lab",0],["pinewood-double-up","Pinewood Double Up",4,1,2,"🐻","🍯","🐝","forest",0],["magma-sum-tiles","Magma Sum Tiles",0,1,6,"🐲","🍗","🧊","lava",70],["sunrise-fusion","Sunrise Fusion",1,1,0,"🦩","🦐","🐆","dawn",0],["seahorse-powers-of-two","Seahorse Powers of Two",2,1,1,"🐡","🌟","🦞","sea",0],["laser-union","Laser Union",3,1,2,"🦾","🔋","💣","neon",0],["cosmic-doubles","Cosmic Doubles",4,1,5,"🤖","💠","💥","space",115],["dune-powers-of-two","Dune Powers of Two",0,2,0,"🐪","🌴","🦂","desert",0],["cardboard-union","Cardboard Union",1,2,1,"🐥","🎁","✂️","toy",0],["windmill-doubles","Windmill Doubles",2,2,2,"🐑","🌾","🐺","meadow",0],["frosty-combine","Frosty Combine",3,2,5,"🐻‍❄️","🍧","🔥","ice",135],["torchlit-blend","Torchlit Blend",4,2,6,"🧛","🍷","🧄","castle",85],["coral-merge","Coral Merge",0,2,1,"🐠","🦐","🦈","sea",0],["skyline-number-slide","Skyline Number Slide",1,2,2,"🦸","🌟","⚡","city",0],["sleepy-double-up","Sleepy Double Up",2,2,5,"🐨","🌿","🔔","night",135],["palm-sum-tiles","Palm Sum Tiles",3,2,6,"🦜","🥥","🦂","beach",85],["syrup-fusion","Syrup Fusion",4,2,0,"🐝","🧁","🧂","candy",0],["clover-double-up","Clover Double Up",0,2,2,"🐰","🥕","🦊","meadow",0],["alpine-sum-tiles","Alpine Sum Tiles",1,2,5,"🐐","🧀","🪨","snow",135],["robot-fusion","Robot Fusion",2,2,6,"🦿","🔧","💧","lab",85],["harvest-powers-of-two","Harvest Powers of Two",3,2,0,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-union","Ashen Union",4,2,1,"😈","🌶️","🪨","lava",0],["moonlit-doubles","Moonlit Doubles",0,2,5,"🦉","🐭","🦇","night",135],["sunken-combine","Sunken Combine",1,2,6,"🤿","🏺","🪼","deep",85],["midtown-blend","Midtown Blend",2,2,0,"🛵","🍣","🚧","neon",0],["crater-merge","Crater Merge",3,2,1,"🧑‍🚀","🧊","🪨","mars",0],["mirage-number-slide","Mirage Number Slide",4,2,2,"🧞","🏺","🌪️","desert",0],["static-blend","Static Blend",0,2,6,"🧑‍🔬","💡","⚡","lab",85],["fern-merge","Fern Merge",1,2,0,"🦌","🍃","🐺","forest",0],["crystal-number-slide","Crystal Number Slide",2,2,1,"🧚","💎","❄️","ice",0],["misty-double-up","Misty Double Up",3,2,2,"🦢","🌸","🐊","dawn",0],["tidal-sum-tiles","Tidal Sum Tiles",4,2,5,"🐳","🫧","⚓","sea",135],["neon-fusion","Neon Fusion",0,3,0,"🤖","💾","⚡","neon",0],["orbital-powers-of-two","Orbital Powers of Two",1,3,1,"👾","🔋","🌑","space",0],["umbrella-union","Umbrella Union",2,3,2,"🐧","🍦","🌵","beach",0],["wind-up-doubles","Wind-Up Doubles",3,3,5,"🐵","🔑","🔨","toy",160],["picnic-combine","Picnic Combine",4,3,6,"🐻","🍓","🐜","meadow",95],["glacier-union","Glacier Union",0,3,1,"🦭","🐟","🧊","ice",0],["banner-doubles","Banner Doubles",1,3,2,"👸","👑","🗡️","castle",0],["foggy-combine","Foggy Combine",2,3,5,"🦡","🍐","🕸️","autumn",160],["downtown-blend","Downtown Blend",3,3,6,"🚕","💼","🚧","city",95],["starry-merge","Starry Merge",4,3,0,"🧑‍🚀","⭐","☄️","night",0],["sandy-number-slide","Sandy Number Slide",0,3,2,"🦀","🐚","🐦","beach",0],["marshmallow-double-up","Marshmallow Double Up",1,3,5,"🐰","🍩","🌶️","candy",160],["rover-sum-tiles","Rover Sum Tiles",2,3,6,"🚙","📡","🕳️","mars",95],["blizzard-fusion","Blizzard Fusion",3,3,0,"🐺","🍖","🌲","snow",0],["quantum-powers-of-two","Quantum Powers of Two",4,3,1,"🐱","🔬","📦","lab",0],["maple-sum-tiles","Maple Sum Tiles",0,3,5,"🦊","🍁","🌵","autumn",160],["volcano-fusion","Volcano Fusion",1,3,6,"🦎","🔥","💧","lava",95],["dewdrop-powers-of-two","Dewdrop Powers of Two",2,3,0,"🐞","🌷","🐸","dawn",0],["trench-union","Trench Union",3,3,1,"🦑","🔮","🪨","deep",0],["electric-doubles","Electric Doubles",4,3,2,"🐼","🍜","🔌","neon",0],["rusty-combine","Rusty Combine",0,3,6,"🤖","🔩","🌋","mars",95],["oasis-blend","Oasis Blend",1,3,0,"🦁","🍈","🌵","desert",0],["button-merge","Button Merge",2,3,1,"🐘","🧩","🪡","toy",0],["acorn-number-slide","Acorn Number Slide",3,3,2,"🐿️","🌰","🦅","forest",0],["polar-double-up","Polar Double Up",4,3,5,"🦌","🫐","🐺","ice",160]];window.KIND="merge"</script>
+<script src="../core.js"></script>
+<script src="../puzzle.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

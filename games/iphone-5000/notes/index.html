@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Falling notes: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 falling notes games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/notes/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Falling notes: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 falling notes games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/notes/">
+<meta property="og:image" content="https://ringovinc.com/apps/img/wrong-note-alarm.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Falling notes</h1>
+    <p>Hit each note when it reaches the line: tap its lane, or use the arrow keys left, down, up, right. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../knife/">Next: Turning wheels</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#glacier-piano"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Piano</b><span>Classic. One note at a time.</span></a>
+<a class="g" href="#banner-keys"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Keys</b><span>Lamp. Sometimes two at once.</span></a>
+<a class="g" href="#foggy-jukebox"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Jukebox</b><span>Two in a row. Do not touch the false notes.</span></a>
+<a class="g" href="#downtown-rehearsal"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Rehearsal</b><span>Fast. The song gets faster.</span></a>
+<a class="g" href="#starry-songbook"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Songbook</b><span>Double time. The notes fade before they arrive.</span></a>
+<a class="g" href="#sandy-beat"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Beat</b><span>Lamp. One note at a time.</span></a>
+<a class="g" href="#marshmallow-recital"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Recital</b><span>Two in a row. Sometimes two at once.</span></a>
+<a class="g" href="#rover-rhythm"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Rhythm</b><span>Fast. Do not touch the false notes.</span></a>
+<a class="g" href="#blizzard-concert"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Concert</b><span>Double time. The song gets faster.</span></a>
+<a class="g" href="#quantum-tempo"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Tempo</b><span>Classic. The notes fade before they arrive.</span></a>
+<a class="g" href="#maple-rhythm"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Rhythm</b><span>Two in a row. One note at a time.</span></a>
+<a class="g" href="#volcano-concert"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Concert</b><span>Fast. Sometimes two at once.</span></a>
+<a class="g" href="#dewdrop-tempo"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Tempo</b><span>Double time. Do not touch the false notes.</span></a>
+<a class="g" href="#trench-piano"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Piano</b><span>Classic. The song gets faster.</span></a>
+<a class="g" href="#electric-keys"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Keys</b><span>Lamp. The notes fade before they arrive.</span></a>
+<a class="g" href="#rusty-jukebox"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Jukebox</b><span>Fast. One note at a time.</span></a>
+<a class="g" href="#oasis-rehearsal"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Rehearsal</b><span>Double time. Sometimes two at once.</span></a>
+<a class="g" href="#button-songbook"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Songbook</b><span>Classic. Do not touch the false notes.</span></a>
+<a class="g" href="#acorn-beat"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Beat</b><span>Lamp. The song gets faster.</span></a>
+<a class="g" href="#polar-recital"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Recital</b><span>Two in a row. The notes fade before they arrive.</span></a>
+<a class="g" href="#early-songbook"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Songbook</b><span>Double time. One note at a time.</span></a>
+<a class="g" href="#anchor-beat"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Beat</b><span>Classic. Sometimes two at once.</span></a>
+<a class="g" href="#backstreet-recital"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Recital</b><span>Lamp. Do not touch the false notes.</span></a>
+<a class="g" href="#comet-rhythm"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Rhythm</b><span>Two in a row. The song gets faster.</span></a>
+<a class="g" href="#seaside-concert"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Concert</b><span>Fast. The notes fade before they arrive.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#wooden-tempo"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Tempo</b><span>Classic. One note at a time.</span></a>
+<a class="g" href="#sunny-piano"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Piano</b><span>Lamp. Sometimes two at once.</span></a>
+<a class="g" href="#sledge-keys"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Keys</b><span>Two in a row. Do not touch the false notes.</span></a>
+<a class="g" href="#dungeon-jukebox"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Jukebox</b><span>Fast. The song gets faster.</span></a>
+<a class="g" href="#cider-rehearsal"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Rehearsal</b><span>Double time. The notes fade before they arrive.</span></a>
+<a class="g" href="#rooftop-keys"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Keys</b><span>Lamp. One note at a time.</span></a>
+<a class="g" href="#lantern-jukebox"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Jukebox</b><span>Two in a row. Sometimes two at once.</span></a>
+<a class="g" href="#submarine-rehearsal"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Rehearsal</b><span>Fast. Do not touch the false notes.</span></a>
+<a class="g" href="#toffee-songbook"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Songbook</b><span>Double time. The song gets faster.</span></a>
+<a class="g" href="#canyon-beat"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Beat</b><span>Classic. The notes fade before they arrive.</span></a>
+<a class="g" href="#snowy-recital"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Recital</b><span>Two in a row. One note at a time.</span></a>
+<a class="g" href="#bubbling-rhythm"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Rhythm</b><span>Fast. Sometimes two at once.</span></a>
+<a class="g" href="#firefly-concert"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Concert</b><span>Double time. Do not touch the false notes.</span></a>
+<a class="g" href="#ember-tempo"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Tempo</b><span>Classic. The song gets faster.</span></a>
+<a class="g" href="#golden-piano"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Piano</b><span>Lamp. The notes fade before they arrive.</span></a>
+<a class="g" href="#abyss-concert"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Concert</b><span>Fast. One note at a time.</span></a>
+<a class="g" href="#synth-tempo"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Tempo</b><span>Double time. Sometimes two at once.</span></a>
+<a class="g" href="#galactic-piano"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Piano</b><span>Classic. Do not touch the false notes.</span></a>
+<a class="g" href="#cactus-keys"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Keys</b><span>Lamp. The song gets faster.</span></a>
+<a class="g" href="#marble-jukebox"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Jukebox</b><span>Two in a row. The notes fade before they arrive.</span></a>
+<a class="g" href="#mossy-rehearsal"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Rehearsal</b><span>Double time. One note at a time.</span></a>
+<a class="g" href="#icicle-songbook"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Songbook</b><span>Classic. Sometimes two at once.</span></a>
+<a class="g" href="#turret-beat"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Beat</b><span>Lamp. Do not touch the false notes.</span></a>
+<a class="g" href="#lagoon-recital"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Recital</b><span>Two in a row. The song gets faster.</span></a>
+<a class="g" href="#metro-rhythm"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Rhythm</b><span>Fast. The notes fade before they arrive.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#nebula-beat"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Beat</b><span>Classic. One note at a time.</span></a>
+<a class="g" href="#surfing-recital"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Recital</b><span>Lamp. Sometimes two at once.</span></a>
+<a class="g" href="#jellybean-rhythm"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Rhythm</b><span>Two in a row. Do not touch the false notes.</span></a>
+<a class="g" href="#daisy-concert"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Concert</b><span>Fast. The song gets faster.</span></a>
+<a class="g" href="#avalanche-tempo"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Tempo</b><span>Double time. The notes fade before they arrive.</span></a>
+<a class="g" href="#drawbridge-piano"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Piano</b><span>Lamp. One note at a time.</span></a>
+<a class="g" href="#amber-keys"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Keys</b><span>Two in a row. Sometimes two at once.</span></a>
+<a class="g" href="#furnace-jukebox"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Jukebox</b><span>Fast. Do not touch the false notes.</span></a>
+<a class="g" href="#midnight-rehearsal"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Rehearsal</b><span>Double time. The song gets faster.</span></a>
+<a class="g" href="#kelp-songbook"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Songbook</b><span>Classic. The notes fade before they arrive.</span></a>
+<a class="g" href="#sugar-jukebox"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Jukebox</b><span>Two in a row. One note at a time.</span></a>
+<a class="g" href="#red-dust-rehearsal"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Rehearsal</b><span>Fast. Sometimes two at once.</span></a>
+<a class="g" href="#sandstorm-songbook"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Songbook</b><span>Double time. Do not touch the false notes.</span></a>
+<a class="g" href="#gadget-beat"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Beat</b><span>Classic. The song gets faster.</span></a>
+<a class="g" href="#pinewood-recital"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Recital</b><span>Lamp. The notes fade before they arrive.</span></a>
+<a class="g" href="#magma-rhythm"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Rhythm</b><span>Fast. One note at a time.</span></a>
+<a class="g" href="#sunrise-concert"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Concert</b><span>Double time. Sometimes two at once.</span></a>
+<a class="g" href="#seahorse-tempo"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Tempo</b><span>Classic. Do not touch the false notes.</span></a>
+<a class="g" href="#laser-piano"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Piano</b><span>Lamp. The song gets faster.</span></a>
+<a class="g" href="#cosmic-keys"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Keys</b><span>Two in a row. The notes fade before they arrive.</span></a>
+<a class="g" href="#dune-tempo"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Tempo</b><span>Double time. One note at a time.</span></a>
+<a class="g" href="#cardboard-piano"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Piano</b><span>Classic. Sometimes two at once.</span></a>
+<a class="g" href="#windmill-keys"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Keys</b><span>Lamp. Do not touch the false notes.</span></a>
+<a class="g" href="#frosty-jukebox"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Jukebox</b><span>Two in a row. The song gets faster.</span></a>
+<a class="g" href="#torchlit-rehearsal"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Rehearsal</b><span>Fast. The notes fade before they arrive.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#coral-songbook"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Songbook</b><span>Classic. One note at a time.</span></a>
+<a class="g" href="#skyline-beat"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Beat</b><span>Lamp. Sometimes two at once.</span></a>
+<a class="g" href="#sleepy-recital"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Recital</b><span>Two in a row. Do not touch the false notes.</span></a>
+<a class="g" href="#palm-rhythm"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Rhythm</b><span>Fast. The song gets faster.</span></a>
+<a class="g" href="#syrup-concert"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Concert</b><span>Double time. The notes fade before they arrive.</span></a>
+<a class="g" href="#clover-recital"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Recital</b><span>Lamp. One note at a time.</span></a>
+<a class="g" href="#alpine-rhythm"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Rhythm</b><span>Two in a row. Sometimes two at once.</span></a>
+<a class="g" href="#robot-concert"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Concert</b><span>Fast. Do not touch the false notes.</span></a>
+<a class="g" href="#harvest-tempo"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Tempo</b><span>Double time. The song gets faster.</span></a>
+<a class="g" href="#ashen-piano"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Piano</b><span>Classic. The notes fade before they arrive.</span></a>
+<a class="g" href="#moonlit-keys"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Keys</b><span>Two in a row. One note at a time.</span></a>
+<a class="g" href="#sunken-jukebox"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Jukebox</b><span>Fast. Sometimes two at once.</span></a>
+<a class="g" href="#midtown-rehearsal"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Rehearsal</b><span>Double time. Do not touch the false notes.</span></a>
+<a class="g" href="#crater-songbook"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Songbook</b><span>Classic. The song gets faster.</span></a>
+<a class="g" href="#mirage-beat"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Beat</b><span>Lamp. The notes fade before they arrive.</span></a>
+<a class="g" href="#static-rehearsal"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Rehearsal</b><span>Fast. One note at a time.</span></a>
+<a class="g" href="#fern-songbook"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Songbook</b><span>Double time. Sometimes two at once.</span></a>
+<a class="g" href="#crystal-beat"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Beat</b><span>Classic. Do not touch the false notes.</span></a>
+<a class="g" href="#misty-recital"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Recital</b><span>Lamp. The song gets faster.</span></a>
+<a class="g" href="#tidal-rhythm"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Rhythm</b><span>Two in a row. The notes fade before they arrive.</span></a>
+<a class="g" href="#neon-concert"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Concert</b><span>Double time. One note at a time.</span></a>
+<a class="g" href="#orbital-tempo"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Tempo</b><span>Classic. Sometimes two at once.</span></a>
+<a class="g" href="#umbrella-piano"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Piano</b><span>Lamp. Do not touch the false notes.</span></a>
+<a class="g" href="#wind-up-keys"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Keys</b><span>Two in a row. The song gets faster.</span></a>
+<a class="g" href="#picnic-jukebox"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Jukebox</b><span>Fast. The notes fade before they arrive.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../knife/">Next: Turning wheels</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Falling notes</a>
+<div id="game"></div>
+<script>window.GAMES=[["glacier-piano","Glacier Piano",0,0,0,"🦭","🐟","🧊","ice",0],["banner-keys","Banner Keys",1,0,1,"👸","👑","🗡️","castle",0],["foggy-jukebox","Foggy Jukebox",2,0,2,"🦡","🍐","🕸️","autumn",0],["downtown-rehearsal","Downtown Rehearsal",3,0,3,"🚕","💼","🚧","city",0],["starry-songbook","Starry Songbook",4,0,7,"🧑‍🚀","⭐","☄️","night",0],["sandy-beat","Sandy Beat",0,0,1,"🦀","🐚","🐦","beach",0],["marshmallow-recital","Marshmallow Recital",1,0,2,"🐰","🍩","🌶️","candy",0],["rover-rhythm","Rover Rhythm",2,0,3,"🚙","📡","🕳️","mars",0],["blizzard-concert","Blizzard Concert",3,0,7,"🐺","🍖","🌲","snow",0],["quantum-tempo","Quantum Tempo",4,0,0,"🐱","🔬","📦","lab",0],["maple-rhythm","Maple Rhythm",0,0,2,"🦊","🍁","🌵","autumn",0],["volcano-concert","Volcano Concert",1,0,3,"🦎","🔥","💧","lava",0],["dewdrop-tempo","Dewdrop Tempo",2,0,7,"🐞","🌷","🐸","dawn",0],["trench-piano","Trench Piano",3,0,0,"🦑","🔮","🪨","deep",0],["electric-keys","Electric Keys",4,0,1,"🐼","🍜","🔌","neon",0],["rusty-jukebox","Rusty Jukebox",0,0,3,"🤖","🔩","🌋","mars",0],["oasis-rehearsal","Oasis Rehearsal",1,0,7,"🦁","🍈","🌵","desert",0],["button-songbook","Button Songbook",2,0,0,"🐘","🧩","🪡","toy",0],["acorn-beat","Acorn Beat",3,0,1,"🐿️","🌰","🦅","forest",0],["polar-recital","Polar Recital",4,0,2,"🦌","🫐","🐺","ice",0],["early-songbook","Early Songbook",0,0,7,"🐓","🌽","🦊","dawn",0],["anchor-beat","Anchor Beat",1,0,0,"🧜","🐚","🦑","sea",0],["backstreet-recital","Backstreet Recital",2,0,1,"🦝","🍕","👮","city",0],["comet-rhythm","Comet Rhythm",3,0,2,"🛸","🌟","🛰️","space",0],["seaside-concert","Seaside Concert",4,0,3,"🐢","🍉","🪨","beach",0],["wooden-tempo","Wooden Tempo",0,1,0,"🧸","🎈","📌","toy",0],["sunny-piano","Sunny Piano",1,1,1,"🐮","🌻","🐍","meadow",0],["sledge-keys","Sledge Keys",2,1,2,"🐕","🦴","🌲","snow",0],["dungeon-jukebox","Dungeon Jukebox",3,1,3,"🧝","🗝️","🕷️","castle",0],["cider-rehearsal","Cider Rehearsal",4,1,7,"🐗","🍎","🐛","autumn",0],["rooftop-keys","Rooftop Keys",0,1,1,"🐱","🐟","🐕","city",0],["lantern-jukebox","Lantern Jukebox",1,1,2,"🧙","🕯️","👻","night",0],["submarine-rehearsal","Submarine Rehearsal",2,1,3,"🐋","💡","💣","deep",0],["toffee-songbook","Toffee Songbook",3,1,7,"🐻","🍭","🥦","candy",0],["canyon-beat","Canyon Beat",4,1,0,"🦎","💎","🦂","mars",0],["snowy-recital","Snowy Recital",0,1,2,"🐧","🐟","⛄","snow",0],["bubbling-rhythm","Bubbling Rhythm",1,1,3,"🐹","🧪","☣️","lab",0],["firefly-concert","Firefly Concert",2,1,7,"🦝","🍇","🦉","forest",0],["ember-tempo","Ember Tempo",3,1,0,"🦖","🥚","🌋","lava",0],["golden-piano","Golden Piano",4,1,1,"🦁","🥇","🐝","dawn",0],["abyss-concert","Abyss Concert",0,1,3,"🐙","💎","🦈","deep",0],["synth-tempo","Synth Tempo",1,1,7,"🕶️","🎵","🔇","neon",0],["galactic-piano","Galactic Piano",2,1,0,"👽","🌙","🪨","space",0],["cactus-keys","Cactus Keys",3,1,1,"🦎","🌺","🐍","desert",0],["marble-jukebox","Marble Jukebox",4,1,2,"🤡","🔵","🪨","toy",0],["mossy-rehearsal","Mossy Rehearsal",0,1,7,"🦔","🍄","🦡","forest",0],["icicle-songbook","Icicle Songbook",1,1,0,"🐧","💠","🪨","ice",0],["turret-beat","Turret Beat",2,1,1,"🐲","🪙","🏹","castle",0],["lagoon-recital","Lagoon Recital",3,1,2,"🐬","🐟","🪼","sea",0],["metro-rhythm","Metro Rhythm",4,1,3,"🐭","🧀","🐈","city",0],["nebula-beat","Nebula Beat",0,2,0,"🚀","🪐","☄️","space",0],["surfing-recital","Surfing Recital",1,2,1,"🏄","🍍","🦈","beach",0],["jellybean-rhythm","Jellybean Rhythm",2,2,2,"🐹","🍫","🍋","candy",0],["daisy-concert","Daisy Concert",3,2,3,"🐝","🌼","🕷️","meadow",0],["avalanche-tempo","Avalanche Tempo",4,2,7,"🦣","🌿","🏔️","snow",0],["drawbridge-piano","Drawbridge Piano",0,2,1,"🐴","🛡️","🐉","castle",0],["amber-keys","Amber Keys",1,2,2,"🐿️","🌰","🦝","autumn",0],["furnace-jukebox","Furnace Jukebox",2,2,3,"🐉","💰","🛡️","lava",0],["midnight-rehearsal","Midnight Rehearsal",3,2,7,"🐈‍⬛","🐟","🐕","night",0],["kelp-songbook","Kelp Songbook",4,2,0,"🦀","🐚","🐡","deep",0],["sugar-jukebox","Sugar Jukebox",0,2,2,"🦄","🍬","🧅","candy",0],["red-dust-rehearsal","Red Dust Rehearsal",1,2,3,"👽","🥔","☄️","mars",0],["sandstorm-songbook","Sandstorm Songbook",2,2,7,"🐎","💧","🪨","desert",0],["gadget-beat","Gadget Beat",3,2,0,"🤖","⚙️","🧲","lab",0],["pinewood-recital","Pinewood Recital",4,2,1,"🐻","🍯","🐝","forest",0],["magma-rhythm","Magma Rhythm",0,2,3,"🐲","🍗","🧊","lava",0],["sunrise-concert","Sunrise Concert",1,2,7,"🦩","🦐","🐆","dawn",0],["seahorse-tempo","Seahorse Tempo",2,2,0,"🐡","🌟","🦞","sea",0],["laser-piano","Laser Piano",3,2,1,"🦾","🔋","💣","neon",0],["cosmic-keys","Cosmic Keys",4,2,2,"🤖","💠","💥","space",0],["dune-tempo","Dune Tempo",0,2,7,"🐪","🌴","🦂","desert",0],["cardboard-piano","Cardboard Piano",1,2,0,"🐥","🎁","✂️","toy",0],["windmill-keys","Windmill Keys",2,2,1,"🐑","🌾","🐺","meadow",0],["frosty-jukebox","Frosty Jukebox",3,2,2,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-rehearsal","Torchlit Rehearsal",4,2,3,"🧛","🍷","🧄","castle",0],["coral-songbook","Coral Songbook",0,3,0,"🐠","🦐","🦈","sea",0],["skyline-beat","Skyline Beat",1,3,1,"🦸","🌟","⚡","city",0],["sleepy-recital","Sleepy Recital",2,3,2,"🐨","🌿","🔔","night",0],["palm-rhythm","Palm Rhythm",3,3,3,"🦜","🥥","🦂","beach",0],["syrup-concert","Syrup Concert",4,3,7,"🐝","🧁","🧂","candy",0],["clover-recital","Clover Recital",0,3,1,"🐰","🥕","🦊","meadow",0],["alpine-rhythm","Alpine Rhythm",1,3,2,"🐐","🧀","🪨","snow",0],["robot-concert","Robot Concert",2,3,3,"🦿","🔧","💧","lab",0],["harvest-tempo","Harvest Tempo",3,3,7,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-piano","Ashen Piano",4,3,0,"😈","🌶️","🪨","lava",0],["moonlit-keys","Moonlit Keys",0,3,2,"🦉","🐭","🦇","night",0],["sunken-jukebox","Sunken Jukebox",1,3,3,"🤿","🏺","🪼","deep",0],["midtown-rehearsal","Midtown Rehearsal",2,3,7,"🛵","🍣","🚧","neon",0],["crater-songbook","Crater Songbook",3,3,0,"🧑‍🚀","🧊","🪨","mars",0],["mirage-beat","Mirage Beat",4,3,1,"🧞","🏺","🌪️","desert",0],["static-rehearsal","Static Rehearsal",0,3,3,"🧑‍🔬","💡","⚡","lab",0],["fern-songbook","Fern Songbook",1,3,7,"🦌","🍃","🐺","forest",0],["crystal-beat","Crystal Beat",2,3,0,"🧚","💎","❄️","ice",0],["misty-recital","Misty Recital",3,3,1,"🦢","🌸","🐊","dawn",0],["tidal-rhythm","Tidal Rhythm",4,3,2,"🐳","🫧","⚓","sea",0],["neon-concert","Neon Concert",0,3,7,"🤖","💾","⚡","neon",0],["orbital-tempo","Orbital Tempo",1,3,0,"👾","🔋","🌑","space",0],["umbrella-piano","Umbrella Piano",2,3,1,"🐧","🍦","🌵","beach",0],["wind-up-keys","Wind-Up Keys",3,3,2,"🐵","🔑","🔨","toy",0],["picnic-jukebox","Picnic Jukebox",4,3,3,"🐻","🍓","🐜","meadow",0]];window.KIND="notes"</script>
+<script src="../core.js"></script>
+<script src="../g1.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

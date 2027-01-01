@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crossings: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 crossings games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/cross/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Crossings: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 crossings games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/cross/">
+<meta property="og:image" content="https://ringovinc.com/games/arcade/img/road-river-repeat.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Crossings</h1>
+    <p>Swipe or use the arrow keys to walk. A tap goes one step up. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../turret/">Next: Defend the middle</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#coral-crossing"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Crossing</b><span>Classic. Cross the busy road.</span></a>
+<a class="g" href="#skyline-jaywalk"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Jaywalk</b><span>Lamp. Cross the river: step on what floats.</span></a>
+<a class="g" href="#sleepy-footbridge"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Footbridge</b><span>Two in a row. First the road, then the river.</span></a>
+<a class="g" href="#palm-far-side"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Far Side</b><span>Fast. Fast trains pass through. Watch the red light.</span></a>
+<a class="g" href="#syrup-ford"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Ford</b><span>One heart. Pick up the prizes on your way: they are worth a lot.</span></a>
+<a class="g" href="#clover-road-trip"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Road Trip</b><span>Lamp. Cross the busy road.</span></a>
+<a class="g" href="#alpine-rail-hop"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Rail Hop</b><span>Two in a row. Cross the river: step on what floats.</span></a>
+<a class="g" href="#robot-zebra-walk"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Zebra Walk</b><span>Fast. First the road, then the river.</span></a>
+<a class="g" href="#harvest-ferry-path"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Ferry Path</b><span>One heart. Fast trains pass through. Watch the red light.</span></a>
+<a class="g" href="#ashen-crosswalk"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Crosswalk</b><span>Classic. Pick up the prizes on your way: they are worth a lot.</span></a>
+<a class="g" href="#moonlit-zebra-walk"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Zebra Walk</b><span>Two in a row. Cross the busy road.</span></a>
+<a class="g" href="#sunken-ferry-path"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Ferry Path</b><span>Fast. Cross the river: step on what floats.</span></a>
+<a class="g" href="#midtown-crosswalk"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Crosswalk</b><span>One heart. First the road, then the river.</span></a>
+<a class="g" href="#crater-crossing"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Crossing</b><span>Classic. Fast trains pass through. Watch the red light.</span></a>
+<a class="g" href="#mirage-jaywalk"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Jaywalk</b><span>Lamp. Pick up the prizes on your way: they are worth a lot.</span></a>
+<a class="g" href="#static-footbridge"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Footbridge</b><span>Fast. Cross the busy road.</span></a>
+<a class="g" href="#fern-far-side"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Far Side</b><span>One heart. Cross the river: step on what floats.</span></a>
+<a class="g" href="#crystal-ford"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Ford</b><span>Classic. First the road, then the river.</span></a>
+<a class="g" href="#misty-road-trip"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Road Trip</b><span>Lamp. Fast trains pass through. Watch the red light.</span></a>
+<a class="g" href="#tidal-rail-hop"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Rail Hop</b><span>Two in a row. Pick up the prizes on your way: they are worth a lot.</span></a>
+<a class="g" href="#neon-ford"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Ford</b><span>One heart. Cross the busy road.</span></a>
+<a class="g" href="#orbital-road-trip"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Road Trip</b><span>Classic. Cross the river: step on what floats.</span></a>
+<a class="g" href="#umbrella-rail-hop"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Rail Hop</b><span>Lamp. First the road, then the river.</span></a>
+<a class="g" href="#wind-up-zebra-walk"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Zebra Walk</b><span>Two in a row. Fast trains pass through. Watch the red light.</span></a>
+<a class="g" href="#picnic-ferry-path"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Ferry Path</b><span>Fast. Pick up the prizes on your way: they are worth a lot.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#glacier-crosswalk"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Crosswalk</b><span>Classic. Cross the busy road.</span></a>
+<a class="g" href="#banner-crossing"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Crossing</b><span>Lamp. Cross the river: step on what floats.</span></a>
+<a class="g" href="#foggy-jaywalk"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Jaywalk</b><span>Two in a row. First the road, then the river.</span></a>
+<a class="g" href="#downtown-footbridge"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Footbridge</b><span>Fast. Fast trains pass through. Watch the red light.</span></a>
+<a class="g" href="#starry-far-side"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Far Side</b><span>One heart. Pick up the prizes on your way: they are worth a lot.</span></a>
+<a class="g" href="#sandy-jaywalk"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Jaywalk</b><span>Lamp. Cross the busy road.</span></a>
+<a class="g" href="#marshmallow-footbridge"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Footbridge</b><span>Two in a row. Cross the river: step on what floats.</span></a>
+<a class="g" href="#rover-far-side"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Far Side</b><span>Fast. First the road, then the river.</span></a>
+<a class="g" href="#blizzard-ford"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Ford</b><span>One heart. Fast trains pass through. Watch the red light.</span></a>
+<a class="g" href="#quantum-road-trip"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Road Trip</b><span>Classic. Pick up the prizes on your way: they are worth a lot.</span></a>
+<a class="g" href="#maple-rail-hop"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Rail Hop</b><span>Two in a row. Cross the busy road.</span></a>
+<a class="g" href="#volcano-zebra-walk"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Zebra Walk</b><span>Fast. Cross the river: step on what floats.</span></a>
+<a class="g" href="#dewdrop-ferry-path"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Ferry Path</b><span>One heart. First the road, then the river.</span></a>
+<a class="g" href="#trench-crosswalk"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Crosswalk</b><span>Classic. Fast trains pass through. Watch the red light.</span></a>
+<a class="g" href="#electric-crossing"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Crossing</b><span>Lamp. Pick up the prizes on your way: they are worth a lot.</span></a>
+<a class="g" href="#rusty-ferry-path"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Ferry Path</b><span>Fast. Cross the busy road.</span></a>
+<a class="g" href="#oasis-crosswalk"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Crosswalk</b><span>One heart. Cross the river: step on what floats.</span></a>
+<a class="g" href="#button-crossing"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Crossing</b><span>Classic. First the road, then the river.</span></a>
+<a class="g" href="#acorn-jaywalk"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Jaywalk</b><span>Lamp. Fast trains pass through. Watch the red light.</span></a>
+<a class="g" href="#polar-footbridge"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Footbridge</b><span>Two in a row. Pick up the prizes on your way: they are worth a lot.</span></a>
+<a class="g" href="#early-far-side"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Far Side</b><span>One heart. Cross the busy road.</span></a>
+<a class="g" href="#anchor-ford"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Ford</b><span>Classic. Cross the river: step on what floats.</span></a>
+<a class="g" href="#backstreet-road-trip"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Road Trip</b><span>Lamp. First the road, then the river.</span></a>
+<a class="g" href="#comet-rail-hop"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Rail Hop</b><span>Two in a row. Fast trains pass through. Watch the red light.</span></a>
+<a class="g" href="#seaside-zebra-walk"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Zebra Walk</b><span>Fast. Pick up the prizes on your way: they are worth a lot.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#wooden-road-trip"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Road Trip</b><span>Classic. Cross the busy road.</span></a>
+<a class="g" href="#sunny-rail-hop"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Rail Hop</b><span>Lamp. Cross the river: step on what floats.</span></a>
+<a class="g" href="#sledge-zebra-walk"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Zebra Walk</b><span>Two in a row. First the road, then the river.</span></a>
+<a class="g" href="#dungeon-ferry-path"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Ferry Path</b><span>Fast. Fast trains pass through. Watch the red light.</span></a>
+<a class="g" href="#cider-crosswalk"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Crosswalk</b><span>One heart. Pick up the prizes on your way: they are worth a lot.</span></a>
+<a class="g" href="#rooftop-crossing"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Crossing</b><span>Lamp. Cross the busy road.</span></a>
+<a class="g" href="#lantern-jaywalk"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Jaywalk</b><span>Two in a row. Cross the river: step on what floats.</span></a>
+<a class="g" href="#submarine-footbridge"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Footbridge</b><span>Fast. First the road, then the river.</span></a>
+<a class="g" href="#toffee-far-side"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Far Side</b><span>One heart. Fast trains pass through. Watch the red light.</span></a>
+<a class="g" href="#canyon-ford"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Ford</b><span>Classic. Pick up the prizes on your way: they are worth a lot.</span></a>
+<a class="g" href="#snowy-footbridge"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Footbridge</b><span>Two in a row. Cross the busy road.</span></a>
+<a class="g" href="#bubbling-far-side"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Far Side</b><span>Fast. Cross the river: step on what floats.</span></a>
+<a class="g" href="#firefly-ford"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Ford</b><span>One heart. First the road, then the river.</span></a>
+<a class="g" href="#ember-road-trip"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Road Trip</b><span>Classic. Fast trains pass through. Watch the red light.</span></a>
+<a class="g" href="#golden-rail-hop"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Rail Hop</b><span>Lamp. Pick up the prizes on your way: they are worth a lot.</span></a>
+<a class="g" href="#abyss-zebra-walk"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Zebra Walk</b><span>Fast. Cross the busy road.</span></a>
+<a class="g" href="#synth-ferry-path"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Ferry Path</b><span>One heart. Cross the river: step on what floats.</span></a>
+<a class="g" href="#galactic-crosswalk"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Crosswalk</b><span>Classic. First the road, then the river.</span></a>
+<a class="g" href="#cactus-crossing"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Crossing</b><span>Lamp. Fast trains pass through. Watch the red light.</span></a>
+<a class="g" href="#marble-jaywalk"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Jaywalk</b><span>Two in a row. Pick up the prizes on your way: they are worth a lot.</span></a>
+<a class="g" href="#mossy-crosswalk"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Crosswalk</b><span>One heart. Cross the busy road.</span></a>
+<a class="g" href="#icicle-crossing"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Crossing</b><span>Classic. Cross the river: step on what floats.</span></a>
+<a class="g" href="#turret-jaywalk"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Jaywalk</b><span>Lamp. First the road, then the river.</span></a>
+<a class="g" href="#lagoon-footbridge"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Footbridge</b><span>Two in a row. Fast trains pass through. Watch the red light.</span></a>
+<a class="g" href="#metro-far-side"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Far Side</b><span>Fast. Pick up the prizes on your way: they are worth a lot.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#nebula-ford"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Ford</b><span>Classic. Cross the busy road.</span></a>
+<a class="g" href="#surfing-road-trip"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Road Trip</b><span>Lamp. Cross the river: step on what floats.</span></a>
+<a class="g" href="#jellybean-rail-hop"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Rail Hop</b><span>Two in a row. First the road, then the river.</span></a>
+<a class="g" href="#daisy-zebra-walk"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Zebra Walk</b><span>Fast. Fast trains pass through. Watch the red light.</span></a>
+<a class="g" href="#avalanche-ferry-path"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Ferry Path</b><span>One heart. Pick up the prizes on your way: they are worth a lot.</span></a>
+<a class="g" href="#drawbridge-rail-hop"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Rail Hop</b><span>Lamp. Cross the busy road.</span></a>
+<a class="g" href="#amber-zebra-walk"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Zebra Walk</b><span>Two in a row. Cross the river: step on what floats.</span></a>
+<a class="g" href="#furnace-ferry-path"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Ferry Path</b><span>Fast. First the road, then the river.</span></a>
+<a class="g" href="#midnight-crosswalk"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Crosswalk</b><span>One heart. Fast trains pass through. Watch the red light.</span></a>
+<a class="g" href="#kelp-crossing"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Crossing</b><span>Classic. Pick up the prizes on your way: they are worth a lot.</span></a>
+<a class="g" href="#sugar-jaywalk"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Jaywalk</b><span>Two in a row. Cross the busy road.</span></a>
+<a class="g" href="#red-dust-footbridge"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Footbridge</b><span>Fast. Cross the river: step on what floats.</span></a>
+<a class="g" href="#sandstorm-far-side"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Far Side</b><span>One heart. First the road, then the river.</span></a>
+<a class="g" href="#gadget-ford"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Ford</b><span>Classic. Fast trains pass through. Watch the red light.</span></a>
+<a class="g" href="#pinewood-road-trip"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Road Trip</b><span>Lamp. Pick up the prizes on your way: they are worth a lot.</span></a>
+<a class="g" href="#magma-far-side"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Far Side</b><span>Fast. Cross the busy road.</span></a>
+<a class="g" href="#sunrise-ford"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Ford</b><span>One heart. Cross the river: step on what floats.</span></a>
+<a class="g" href="#seahorse-road-trip"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Road Trip</b><span>Classic. First the road, then the river.</span></a>
+<a class="g" href="#laser-rail-hop"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Rail Hop</b><span>Lamp. Fast trains pass through. Watch the red light.</span></a>
+<a class="g" href="#cosmic-zebra-walk"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Zebra Walk</b><span>Two in a row. Pick up the prizes on your way: they are worth a lot.</span></a>
+<a class="g" href="#dune-ferry-path"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Ferry Path</b><span>One heart. Cross the busy road.</span></a>
+<a class="g" href="#cardboard-crosswalk"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Crosswalk</b><span>Classic. Cross the river: step on what floats.</span></a>
+<a class="g" href="#windmill-crossing"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Crossing</b><span>Lamp. First the road, then the river.</span></a>
+<a class="g" href="#frosty-jaywalk"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Jaywalk</b><span>Two in a row. Fast trains pass through. Watch the red light.</span></a>
+<a class="g" href="#torchlit-footbridge"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Footbridge</b><span>Fast. Pick up the prizes on your way: they are worth a lot.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../turret/">Next: Defend the middle</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Crossings</a>
+<div id="game"></div>
+<script>window.GAMES=[["coral-crossing","Coral Crossing",0,0,0,"🐠","🦐","🦈","sea",0],["skyline-jaywalk","Skyline Jaywalk",1,0,1,"🦸","🌟","⚡","city",0],["sleepy-footbridge","Sleepy Footbridge",2,0,2,"🐨","🌿","🔔","night",0],["palm-far-side","Palm Far Side",3,0,3,"🦜","🥥","🦂","beach",0],["syrup-ford","Syrup Ford",4,0,4,"🐝","🧁","🧂","candy",0],["clover-road-trip","Clover Road Trip",0,0,1,"🐰","🥕","🦊","meadow",0],["alpine-rail-hop","Alpine Rail Hop",1,0,2,"🐐","🧀","🪨","snow",0],["robot-zebra-walk","Robot Zebra Walk",2,0,3,"🦿","🔧","💧","lab",0],["harvest-ferry-path","Harvest Ferry Path",3,0,4,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-crosswalk","Ashen Crosswalk",4,0,0,"😈","🌶️","🪨","lava",0],["moonlit-zebra-walk","Moonlit Zebra Walk",0,0,2,"🦉","🐭","🦇","night",0],["sunken-ferry-path","Sunken Ferry Path",1,0,3,"🤿","🏺","🪼","deep",0],["midtown-crosswalk","Midtown Crosswalk",2,0,4,"🛵","🍣","🚧","neon",0],["crater-crossing","Crater Crossing",3,0,0,"🧑‍🚀","🧊","🪨","mars",0],["mirage-jaywalk","Mirage Jaywalk",4,0,1,"🧞","🏺","🌪️","desert",0],["static-footbridge","Static Footbridge",0,0,3,"🧑‍🔬","💡","⚡","lab",0],["fern-far-side","Fern Far Side",1,0,4,"🦌","🍃","🐺","forest",0],["crystal-ford","Crystal Ford",2,0,0,"🧚","💎","❄️","ice",0],["misty-road-trip","Misty Road Trip",3,0,1,"🦢","🌸","🐊","dawn",0],["tidal-rail-hop","Tidal Rail Hop",4,0,2,"🐳","🫧","⚓","sea",0],["neon-ford","Neon Ford",0,0,4,"🤖","💾","⚡","neon",0],["orbital-road-trip","Orbital Road Trip",1,0,0,"👾","🔋","🌑","space",0],["umbrella-rail-hop","Umbrella Rail Hop",2,0,1,"🐧","🍦","🌵","beach",0],["wind-up-zebra-walk","Wind-Up Zebra Walk",3,0,2,"🐵","🔑","🔨","toy",0],["picnic-ferry-path","Picnic Ferry Path",4,0,3,"🐻","🍓","🐜","meadow",0],["glacier-crosswalk","Glacier Crosswalk",0,1,0,"🦭","🐟","🧊","ice",0],["banner-crossing","Banner Crossing",1,1,1,"👸","👑","🗡️","castle",0],["foggy-jaywalk","Foggy Jaywalk",2,1,2,"🦡","🍐","🕸️","autumn",0],["downtown-footbridge","Downtown Footbridge",3,1,3,"🚕","💼","🚧","city",0],["starry-far-side","Starry Far Side",4,1,4,"🧑‍🚀","⭐","☄️","night",0],["sandy-jaywalk","Sandy Jaywalk",0,1,1,"🦀","🐚","🐦","beach",0],["marshmallow-footbridge","Marshmallow Footbridge",1,1,2,"🐰","🍩","🌶️","candy",0],["rover-far-side","Rover Far Side",2,1,3,"🚙","📡","🕳️","mars",0],["blizzard-ford","Blizzard Ford",3,1,4,"🐺","🍖","🌲","snow",0],["quantum-road-trip","Quantum Road Trip",4,1,0,"🐱","🔬","📦","lab",0],["maple-rail-hop","Maple Rail Hop",0,1,2,"🦊","🍁","🌵","autumn",0],["volcano-zebra-walk","Volcano Zebra Walk",1,1,3,"🦎","🔥","💧","lava",0],["dewdrop-ferry-path","Dewdrop Ferry Path",2,1,4,"🐞","🌷","🐸","dawn",0],["trench-crosswalk","Trench Crosswalk",3,1,0,"🦑","🔮","🪨","deep",0],["electric-crossing","Electric Crossing",4,1,1,"🐼","🍜","🔌","neon",0],["rusty-ferry-path","Rusty Ferry Path",0,1,3,"🤖","🔩","🌋","mars",0],["oasis-crosswalk","Oasis Crosswalk",1,1,4,"🦁","🍈","🌵","desert",0],["button-crossing","Button Crossing",2,1,0,"🐘","🧩","🪡","toy",0],["acorn-jaywalk","Acorn Jaywalk",3,1,1,"🐿️","🌰","🦅","forest",0],["polar-footbridge","Polar Footbridge",4,1,2,"🦌","🫐","🐺","ice",0],["early-far-side","Early Far Side",0,1,4,"🐓","🌽","🦊","dawn",0],["anchor-ford","Anchor Ford",1,1,0,"🧜","🐚","🦑","sea",0],["backstreet-road-trip","Backstreet Road Trip",2,1,1,"🦝","🍕","👮","city",0],["comet-rail-hop","Comet Rail Hop",3,1,2,"🛸","🌟","🛰️","space",0],["seaside-zebra-walk","Seaside Zebra Walk",4,1,3,"🐢","🍉","🪨","beach",0],["wooden-road-trip","Wooden Road Trip",0,2,0,"🧸","🎈","📌","toy",0],["sunny-rail-hop","Sunny Rail Hop",1,2,1,"🐮","🌻","🐍","meadow",0],["sledge-zebra-walk","Sledge Zebra Walk",2,2,2,"🐕","🦴","🌲","snow",0],["dungeon-ferry-path","Dungeon Ferry Path",3,2,3,"🧝","🗝️","🕷️","castle",0],["cider-crosswalk","Cider Crosswalk",4,2,4,"🐗","🍎","🐛","autumn",0],["rooftop-crossing","Rooftop Crossing",0,2,1,"🐱","🐟","🐕","city",0],["lantern-jaywalk","Lantern Jaywalk",1,2,2,"🧙","🕯️","👻","night",0],["submarine-footbridge","Submarine Footbridge",2,2,3,"🐋","💡","💣","deep",0],["toffee-far-side","Toffee Far Side",3,2,4,"🐻","🍭","🥦","candy",0],["canyon-ford","Canyon Ford",4,2,0,"🦎","💎","🦂","mars",0],["snowy-footbridge","Snowy Footbridge",0,2,2,"🐧","🐟","⛄","snow",0],["bubbling-far-side","Bubbling Far Side",1,2,3,"🐹","🧪","☣️","lab",0],["firefly-ford","Firefly Ford",2,2,4,"🦝","🍇","🦉","forest",0],["ember-road-trip","Ember Road Trip",3,2,0,"🦖","🥚","🌋","lava",0],["golden-rail-hop","Golden Rail Hop",4,2,1,"🦁","🥇","🐝","dawn",0],["abyss-zebra-walk","Abyss Zebra Walk",0,2,3,"🐙","💎","🦈","deep",0],["synth-ferry-path","Synth Ferry Path",1,2,4,"🕶️","🎵","🔇","neon",0],["galactic-crosswalk","Galactic Crosswalk",2,2,0,"👽","🌙","🪨","space",0],["cactus-crossing","Cactus Crossing",3,2,1,"🦎","🌺","🐍","desert",0],["marble-jaywalk","Marble Jaywalk",4,2,2,"🤡","🔵","🪨","toy",0],["mossy-crosswalk","Mossy Crosswalk",0,2,4,"🦔","🍄","🦡","forest",0],["icicle-crossing","Icicle Crossing",1,2,0,"🐧","💠","🪨","ice",0],["turret-jaywalk","Turret Jaywalk",2,2,1,"🐲","🪙","🏹","castle",0],["lagoon-footbridge","Lagoon Footbridge",3,2,2,"🐬","🐟","🪼","sea",0],["metro-far-side","Metro Far Side",4,2,3,"🐭","🧀","🐈","city",0],["nebula-ford","Nebula Ford",0,3,0,"🚀","🪐","☄️","space",0],["surfing-road-trip","Surfing Road Trip",1,3,1,"🏄","🍍","🦈","beach",0],["jellybean-rail-hop","Jellybean Rail Hop",2,3,2,"🐹","🍫","🍋","candy",0],["daisy-zebra-walk","Daisy Zebra Walk",3,3,3,"🐝","🌼","🕷️","meadow",0],["avalanche-ferry-path","Avalanche Ferry Path",4,3,4,"🦣","🌿","🏔️","snow",0],["drawbridge-rail-hop","Drawbridge Rail Hop",0,3,1,"🐴","🛡️","🐉","castle",0],["amber-zebra-walk","Amber Zebra Walk",1,3,2,"🐿️","🌰","🦝","autumn",0],["furnace-ferry-path","Furnace Ferry Path",2,3,3,"🐉","💰","🛡️","lava",0],["midnight-crosswalk","Midnight Crosswalk",3,3,4,"🐈‍⬛","🐟","🐕","night",0],["kelp-crossing","Kelp Crossing",4,3,0,"🦀","🐚","🐡","deep",0],["sugar-jaywalk","Sugar Jaywalk",0,3,2,"🦄","🍬","🧅","candy",0],["red-dust-footbridge","Red Dust Footbridge",1,3,3,"👽","🥔","☄️","mars",0],["sandstorm-far-side","Sandstorm Far Side",2,3,4,"🐎","💧","🪨","desert",0],["gadget-ford","Gadget Ford",3,3,0,"🤖","⚙️","🧲","lab",0],["pinewood-road-trip","Pinewood Road Trip",4,3,1,"🐻","🍯","🐝","forest",0],["magma-far-side","Magma Far Side",0,3,3,"🐲","🍗","🧊","lava",0],["sunrise-ford","Sunrise Ford",1,3,4,"🦩","🦐","🐆","dawn",0],["seahorse-road-trip","Seahorse Road Trip",2,3,0,"🐡","🌟","🦞","sea",0],["laser-rail-hop","Laser Rail Hop",3,3,1,"🦾","🔋","💣","neon",0],["cosmic-zebra-walk","Cosmic Zebra Walk",4,3,2,"🤖","💠","💥","space",0],["dune-ferry-path","Dune Ferry Path",0,3,4,"🐪","🌴","🦂","desert",0],["cardboard-crosswalk","Cardboard Crosswalk",1,3,0,"🐥","🎁","✂️","toy",0],["windmill-crossing","Windmill Crossing",2,3,1,"🐑","🌾","🐺","meadow",0],["frosty-jaywalk","Frosty Jaywalk",3,3,2,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-footbridge","Torchlit Footbridge",4,3,3,"🧛","🍷","🧄","castle",0]];window.KIND="cross"</script>
+<script src="../core.js"></script>
+<script src="../action.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

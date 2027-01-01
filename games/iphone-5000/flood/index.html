@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fill with colour: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 fill with colour games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/flood/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Fill with colour: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 fill with colour games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/flood/">
+<meta property="og:image" content="https://ringovinc.com/apps/img/stones-in-the-stream.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Fill with colour</h1>
+    <p>Start from the marked corner. Tap a colour to take over all neighbours of that colour. Fill the whole board. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../pix/">Next: Number pictures</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#tidal-flood"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Flood</b><span>Classic. Five colours.</span></a>
+<a class="g" href="#neon-takeover"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Takeover</b><span>Lamp. You start in the middle.</span></a>
+<a class="g" href="#orbital-ink"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Ink</b><span>Two in a row. Some fields are stone.</span></a>
+<a class="g" href="#umbrella-repaint"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Repaint</b><span>Star clock. Six colours.</span></a>
+<a class="g" href="#wind-up-spill"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Spill</b><span>Sprint. Beat the clock instead of counting moves.</span></a>
+<a class="g" href="#picnic-overflow"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Overflow</b><span>Lamp. Five colours.</span></a>
+<a class="g" href="#glacier-dye-spill"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Dye Spill</b><span>Two in a row. You start in the middle.</span></a>
+<a class="g" href="#banner-paint-bucket"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Paint Bucket</b><span>Star clock. Some fields are stone.</span></a>
+<a class="g" href="#foggy-colour-wash"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Colour Wash</b><span>Sprint. Six colours.</span></a>
+<a class="g" href="#downtown-conquest"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Conquest</b><span>Classic. Beat the clock instead of counting moves.</span></a>
+<a class="g" href="#starry-paint-bucket"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Paint Bucket</b><span>Two in a row. Five colours.</span></a>
+<a class="g" href="#sandy-colour-wash"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Colour Wash</b><span>Star clock. You start in the middle.</span></a>
+<a class="g" href="#marshmallow-conquest"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Conquest</b><span>Sprint. Some fields are stone.</span></a>
+<a class="g" href="#rover-flood"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Flood</b><span>Classic. Six colours.</span></a>
+<a class="g" href="#blizzard-takeover"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Takeover</b><span>Lamp. Beat the clock instead of counting moves.</span></a>
+<a class="g" href="#quantum-ink"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Ink</b><span>Star clock. Five colours.</span></a>
+<a class="g" href="#maple-repaint"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Repaint</b><span>Sprint. You start in the middle.</span></a>
+<a class="g" href="#volcano-spill"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Spill</b><span>Classic. Some fields are stone.</span></a>
+<a class="g" href="#dewdrop-overflow"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Overflow</b><span>Lamp. Six colours.</span></a>
+<a class="g" href="#trench-dye-spill"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Dye Spill</b><span>Two in a row. Beat the clock instead of counting moves.</span></a>
+<a class="g" href="#electric-spill"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Spill</b><span>Sprint. Five colours.</span></a>
+<a class="g" href="#rusty-overflow"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Overflow</b><span>Classic. You start in the middle.</span></a>
+<a class="g" href="#oasis-dye-spill"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Dye Spill</b><span>Lamp. Some fields are stone.</span></a>
+<a class="g" href="#button-paint-bucket"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Paint Bucket</b><span>Two in a row. Six colours.</span></a>
+<a class="g" href="#acorn-colour-wash"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Colour Wash</b><span>Star clock. Beat the clock instead of counting moves.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#polar-conquest"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Conquest</b><span>Classic. Five colours.</span></a>
+<a class="g" href="#early-flood"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Flood</b><span>Lamp. You start in the middle.</span></a>
+<a class="g" href="#anchor-takeover"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Takeover</b><span>Two in a row. Some fields are stone.</span></a>
+<a class="g" href="#backstreet-ink"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Ink</b><span>Star clock. Six colours.</span></a>
+<a class="g" href="#comet-repaint"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Repaint</b><span>Sprint. Beat the clock instead of counting moves.</span></a>
+<a class="g" href="#seaside-takeover"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Takeover</b><span>Lamp. Five colours.</span></a>
+<a class="g" href="#wooden-ink"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Ink</b><span>Two in a row. You start in the middle.</span></a>
+<a class="g" href="#sunny-repaint"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Repaint</b><span>Star clock. Some fields are stone.</span></a>
+<a class="g" href="#sledge-spill"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Spill</b><span>Sprint. Six colours.</span></a>
+<a class="g" href="#dungeon-overflow"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Overflow</b><span>Classic. Beat the clock instead of counting moves.</span></a>
+<a class="g" href="#cider-dye-spill"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Dye Spill</b><span>Two in a row. Five colours.</span></a>
+<a class="g" href="#rooftop-paint-bucket"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Paint Bucket</b><span>Star clock. You start in the middle.</span></a>
+<a class="g" href="#lantern-colour-wash"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Colour Wash</b><span>Sprint. Some fields are stone.</span></a>
+<a class="g" href="#submarine-conquest"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Conquest</b><span>Classic. Six colours.</span></a>
+<a class="g" href="#toffee-flood"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Flood</b><span>Lamp. Beat the clock instead of counting moves.</span></a>
+<a class="g" href="#canyon-colour-wash"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Colour Wash</b><span>Star clock. Five colours.</span></a>
+<a class="g" href="#snowy-conquest"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Conquest</b><span>Sprint. You start in the middle.</span></a>
+<a class="g" href="#bubbling-flood"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Flood</b><span>Classic. Some fields are stone.</span></a>
+<a class="g" href="#firefly-takeover"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Takeover</b><span>Lamp. Six colours.</span></a>
+<a class="g" href="#ember-ink"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Ink</b><span>Two in a row. Beat the clock instead of counting moves.</span></a>
+<a class="g" href="#golden-repaint"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Repaint</b><span>Sprint. Five colours.</span></a>
+<a class="g" href="#abyss-spill"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Spill</b><span>Classic. You start in the middle.</span></a>
+<a class="g" href="#synth-overflow"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Overflow</b><span>Lamp. Some fields are stone.</span></a>
+<a class="g" href="#galactic-dye-spill"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Dye Spill</b><span>Two in a row. Six colours.</span></a>
+<a class="g" href="#cactus-paint-bucket"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Paint Bucket</b><span>Star clock. Beat the clock instead of counting moves.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#marble-overflow"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Overflow</b><span>Classic. Five colours.</span></a>
+<a class="g" href="#mossy-dye-spill"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Dye Spill</b><span>Lamp. You start in the middle.</span></a>
+<a class="g" href="#icicle-paint-bucket"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Paint Bucket</b><span>Two in a row. Some fields are stone.</span></a>
+<a class="g" href="#turret-colour-wash"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Colour Wash</b><span>Star clock. Six colours.</span></a>
+<a class="g" href="#lagoon-conquest"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Conquest</b><span>Sprint. Beat the clock instead of counting moves.</span></a>
+<a class="g" href="#metro-flood"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Flood</b><span>Lamp. Five colours.</span></a>
+<a class="g" href="#nebula-takeover"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Takeover</b><span>Two in a row. You start in the middle.</span></a>
+<a class="g" href="#surfing-ink"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Ink</b><span>Star clock. Some fields are stone.</span></a>
+<a class="g" href="#jellybean-repaint"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Repaint</b><span>Sprint. Six colours.</span></a>
+<a class="g" href="#daisy-spill"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Spill</b><span>Classic. Beat the clock instead of counting moves.</span></a>
+<a class="g" href="#avalanche-ink"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Ink</b><span>Two in a row. Five colours.</span></a>
+<a class="g" href="#drawbridge-repaint"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Repaint</b><span>Star clock. You start in the middle.</span></a>
+<a class="g" href="#amber-spill"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Spill</b><span>Sprint. Some fields are stone.</span></a>
+<a class="g" href="#furnace-overflow"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Overflow</b><span>Classic. Six colours.</span></a>
+<a class="g" href="#midnight-dye-spill"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Dye Spill</b><span>Lamp. Beat the clock instead of counting moves.</span></a>
+<a class="g" href="#kelp-paint-bucket"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Paint Bucket</b><span>Star clock. Five colours.</span></a>
+<a class="g" href="#sugar-colour-wash"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Colour Wash</b><span>Sprint. You start in the middle.</span></a>
+<a class="g" href="#red-dust-conquest"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Conquest</b><span>Classic. Some fields are stone.</span></a>
+<a class="g" href="#sandstorm-flood"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Flood</b><span>Lamp. Six colours.</span></a>
+<a class="g" href="#gadget-takeover"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Takeover</b><span>Two in a row. Beat the clock instead of counting moves.</span></a>
+<a class="g" href="#pinewood-conquest"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Conquest</b><span>Sprint. Five colours.</span></a>
+<a class="g" href="#magma-flood"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Flood</b><span>Classic. You start in the middle.</span></a>
+<a class="g" href="#sunrise-takeover"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Takeover</b><span>Lamp. Some fields are stone.</span></a>
+<a class="g" href="#seahorse-ink"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Ink</b><span>Two in a row. Six colours.</span></a>
+<a class="g" href="#laser-repaint"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Repaint</b><span>Star clock. Beat the clock instead of counting moves.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#cosmic-spill"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Spill</b><span>Classic. Five colours.</span></a>
+<a class="g" href="#dune-overflow"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Overflow</b><span>Lamp. You start in the middle.</span></a>
+<a class="g" href="#cardboard-dye-spill"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Dye Spill</b><span>Two in a row. Some fields are stone.</span></a>
+<a class="g" href="#windmill-paint-bucket"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Paint Bucket</b><span>Star clock. Six colours.</span></a>
+<a class="g" href="#frosty-colour-wash"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Colour Wash</b><span>Sprint. Beat the clock instead of counting moves.</span></a>
+<a class="g" href="#torchlit-dye-spill"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Dye Spill</b><span>Lamp. Five colours.</span></a>
+<a class="g" href="#coral-paint-bucket"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Paint Bucket</b><span>Two in a row. You start in the middle.</span></a>
+<a class="g" href="#skyline-colour-wash"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Colour Wash</b><span>Star clock. Some fields are stone.</span></a>
+<a class="g" href="#sleepy-conquest"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Conquest</b><span>Sprint. Six colours.</span></a>
+<a class="g" href="#palm-flood"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Flood</b><span>Classic. Beat the clock instead of counting moves.</span></a>
+<a class="g" href="#syrup-takeover"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Takeover</b><span>Two in a row. Five colours.</span></a>
+<a class="g" href="#clover-ink"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Ink</b><span>Star clock. You start in the middle.</span></a>
+<a class="g" href="#alpine-repaint"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Repaint</b><span>Sprint. Some fields are stone.</span></a>
+<a class="g" href="#robot-spill"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Spill</b><span>Classic. Six colours.</span></a>
+<a class="g" href="#harvest-overflow"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Overflow</b><span>Lamp. Beat the clock instead of counting moves.</span></a>
+<a class="g" href="#ashen-repaint"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Repaint</b><span>Star clock. Five colours.</span></a>
+<a class="g" href="#moonlit-spill"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Spill</b><span>Sprint. You start in the middle.</span></a>
+<a class="g" href="#sunken-overflow"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Overflow</b><span>Classic. Some fields are stone.</span></a>
+<a class="g" href="#midtown-dye-spill"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Dye Spill</b><span>Lamp. Six colours.</span></a>
+<a class="g" href="#crater-paint-bucket"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Paint Bucket</b><span>Two in a row. Beat the clock instead of counting moves.</span></a>
+<a class="g" href="#mirage-colour-wash"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Colour Wash</b><span>Sprint. Five colours.</span></a>
+<a class="g" href="#static-conquest"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Conquest</b><span>Classic. You start in the middle.</span></a>
+<a class="g" href="#fern-flood"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Flood</b><span>Lamp. Some fields are stone.</span></a>
+<a class="g" href="#crystal-takeover"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Takeover</b><span>Two in a row. Six colours.</span></a>
+<a class="g" href="#misty-ink"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Ink</b><span>Star clock. Beat the clock instead of counting moves.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../pix/">Next: Number pictures</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Fill with colour</a>
+<div id="game"></div>
+<script>window.GAMES=[["tidal-flood","Tidal Flood",0,0,0,"🐳","🫧","⚓","sea",0],["neon-takeover","Neon Takeover",1,0,1,"🤖","💾","⚡","neon",0],["orbital-ink","Orbital Ink",2,0,2,"👾","🔋","🌑","space",0],["umbrella-repaint","Umbrella Repaint",3,0,5,"🐧","🍦","🌵","beach",60],["wind-up-spill","Wind-Up Spill",4,0,6,"🐵","🔑","🔨","toy",40],["picnic-overflow","Picnic Overflow",0,0,1,"🐻","🍓","🐜","meadow",0],["glacier-dye-spill","Glacier Dye Spill",1,0,2,"🦭","🐟","🧊","ice",0],["banner-paint-bucket","Banner Paint Bucket",2,0,5,"👸","👑","🗡️","castle",60],["foggy-colour-wash","Foggy Colour Wash",3,0,6,"🦡","🍐","🕸️","autumn",40],["downtown-conquest","Downtown Conquest",4,0,0,"🚕","💼","🚧","city",0],["starry-paint-bucket","Starry Paint Bucket",0,0,2,"🧑‍🚀","⭐","☄️","night",0],["sandy-colour-wash","Sandy Colour Wash",1,0,5,"🦀","🐚","🐦","beach",60],["marshmallow-conquest","Marshmallow Conquest",2,0,6,"🐰","🍩","🌶️","candy",40],["rover-flood","Rover Flood",3,0,0,"🚙","📡","🕳️","mars",0],["blizzard-takeover","Blizzard Takeover",4,0,1,"🐺","🍖","🌲","snow",0],["quantum-ink","Quantum Ink",0,0,5,"🐱","🔬","📦","lab",60],["maple-repaint","Maple Repaint",1,0,6,"🦊","🍁","🌵","autumn",40],["volcano-spill","Volcano Spill",2,0,0,"🦎","🔥","💧","lava",0],["dewdrop-overflow","Dewdrop Overflow",3,0,1,"🐞","🌷","🐸","dawn",0],["trench-dye-spill","Trench Dye Spill",4,0,2,"🦑","🔮","🪨","deep",0],["electric-spill","Electric Spill",0,0,6,"🐼","🍜","🔌","neon",40],["rusty-overflow","Rusty Overflow",1,0,0,"🤖","🔩","🌋","mars",0],["oasis-dye-spill","Oasis Dye Spill",2,0,1,"🦁","🍈","🌵","desert",0],["button-paint-bucket","Button Paint Bucket",3,0,2,"🐘","🧩","🪡","toy",0],["acorn-colour-wash","Acorn Colour Wash",4,0,5,"🐿️","🌰","🦅","forest",60],["polar-conquest","Polar Conquest",0,1,0,"🦌","🫐","🐺","ice",0],["early-flood","Early Flood",1,1,1,"🐓","🌽","🦊","dawn",0],["anchor-takeover","Anchor Takeover",2,1,2,"🧜","🐚","🦑","sea",0],["backstreet-ink","Backstreet Ink",3,1,5,"🦝","🍕","👮","city",75],["comet-repaint","Comet Repaint",4,1,6,"🛸","🌟","🛰️","space",45],["seaside-takeover","Seaside Takeover",0,1,1,"🐢","🍉","🪨","beach",0],["wooden-ink","Wooden Ink",1,1,2,"🧸","🎈","📌","toy",0],["sunny-repaint","Sunny Repaint",2,1,5,"🐮","🌻","🐍","meadow",75],["sledge-spill","Sledge Spill",3,1,6,"🐕","🦴","🌲","snow",45],["dungeon-overflow","Dungeon Overflow",4,1,0,"🧝","🗝️","🕷️","castle",0],["cider-dye-spill","Cider Dye Spill",0,1,2,"🐗","🍎","🐛","autumn",0],["rooftop-paint-bucket","Rooftop Paint Bucket",1,1,5,"🐱","🐟","🐕","city",75],["lantern-colour-wash","Lantern Colour Wash",2,1,6,"🧙","🕯️","👻","night",45],["submarine-conquest","Submarine Conquest",3,1,0,"🐋","💡","💣","deep",0],["toffee-flood","Toffee Flood",4,1,1,"🐻","🍭","🥦","candy",0],["canyon-colour-wash","Canyon Colour Wash",0,1,5,"🦎","💎","🦂","mars",75],["snowy-conquest","Snowy Conquest",1,1,6,"🐧","🐟","⛄","snow",45],["bubbling-flood","Bubbling Flood",2,1,0,"🐹","🧪","☣️","lab",0],["firefly-takeover","Firefly Takeover",3,1,1,"🦝","🍇","🦉","forest",0],["ember-ink","Ember Ink",4,1,2,"🦖","🥚","🌋","lava",0],["golden-repaint","Golden Repaint",0,1,6,"🦁","🥇","🐝","dawn",45],["abyss-spill","Abyss Spill",1,1,0,"🐙","💎","🦈","deep",0],["synth-overflow","Synth Overflow",2,1,1,"🕶️","🎵","🔇","neon",0],["galactic-dye-spill","Galactic Dye Spill",3,1,2,"👽","🌙","🪨","space",0],["cactus-paint-bucket","Cactus Paint Bucket",4,1,5,"🦎","🌺","🐍","desert",75],["marble-overflow","Marble Overflow",0,2,0,"🤡","🔵","🪨","toy",0],["mossy-dye-spill","Mossy Dye Spill",1,2,1,"🦔","🍄","🦡","forest",0],["icicle-paint-bucket","Icicle Paint Bucket",2,2,2,"🐧","💠","🪨","ice",0],["turret-colour-wash","Turret Colour Wash",3,2,5,"🐲","🪙","🏹","castle",90],["lagoon-conquest","Lagoon Conquest",4,2,6,"🐬","🐟","🪼","sea",55],["metro-flood","Metro Flood",0,2,1,"🐭","🧀","🐈","city",0],["nebula-takeover","Nebula Takeover",1,2,2,"🚀","🪐","☄️","space",0],["surfing-ink","Surfing Ink",2,2,5,"🏄","🍍","🦈","beach",90],["jellybean-repaint","Jellybean Repaint",3,2,6,"🐹","🍫","🍋","candy",55],["daisy-spill","Daisy Spill",4,2,0,"🐝","🌼","🕷️","meadow",0],["avalanche-ink","Avalanche Ink",0,2,2,"🦣","🌿","🏔️","snow",0],["drawbridge-repaint","Drawbridge Repaint",1,2,5,"🐴","🛡️","🐉","castle",90],["amber-spill","Amber Spill",2,2,6,"🐿️","🌰","🦝","autumn",55],["furnace-overflow","Furnace Overflow",3,2,0,"🐉","💰","🛡️","lava",0],["midnight-dye-spill","Midnight Dye Spill",4,2,1,"🐈‍⬛","🐟","🐕","night",0],["kelp-paint-bucket","Kelp Paint Bucket",0,2,5,"🦀","🐚","🐡","deep",90],["sugar-colour-wash","Sugar Colour Wash",1,2,6,"🦄","🍬","🧅","candy",55],["red-dust-conquest","Red Dust Conquest",2,2,0,"👽","🥔","☄️","mars",0],["sandstorm-flood","Sandstorm Flood",3,2,1,"🐎","💧","🪨","desert",0],["gadget-takeover","Gadget Takeover",4,2,2,"🤖","⚙️","🧲","lab",0],["pinewood-conquest","Pinewood Conquest",0,2,6,"🐻","🍯","🐝","forest",55],["magma-flood","Magma Flood",1,2,0,"🐲","🍗","🧊","lava",0],["sunrise-takeover","Sunrise Takeover",2,2,1,"🦩","🦐","🐆","dawn",0],["seahorse-ink","Seahorse Ink",3,2,2,"🐡","🌟","🦞","sea",0],["laser-repaint","Laser Repaint",4,2,5,"🦾","🔋","💣","neon",90],["cosmic-spill","Cosmic Spill",0,3,0,"🤖","💠","💥","space",0],["dune-overflow","Dune Overflow",1,3,1,"🐪","🌴","🦂","desert",0],["cardboard-dye-spill","Cardboard Dye Spill",2,3,2,"🐥","🎁","✂️","toy",0],["windmill-paint-bucket","Windmill Paint Bucket",3,3,5,"🐑","🌾","🐺","meadow",105],["frosty-colour-wash","Frosty Colour Wash",4,3,6,"🐻‍❄️","🍧","🔥","ice",65],["torchlit-dye-spill","Torchlit Dye Spill",0,3,1,"🧛","🍷","🧄","castle",0],["coral-paint-bucket","Coral Paint Bucket",1,3,2,"🐠","🦐","🦈","sea",0],["skyline-colour-wash","Skyline Colour Wash",2,3,5,"🦸","🌟","⚡","city",105],["sleepy-conquest","Sleepy Conquest",3,3,6,"🐨","🌿","🔔","night",65],["palm-flood","Palm Flood",4,3,0,"🦜","🥥","🦂","beach",0],["syrup-takeover","Syrup Takeover",0,3,2,"🐝","🧁","🧂","candy",0],["clover-ink","Clover Ink",1,3,5,"🐰","🥕","🦊","meadow",105],["alpine-repaint","Alpine Repaint",2,3,6,"🐐","🧀","🪨","snow",65],["robot-spill","Robot Spill",3,3,0,"🦿","🔧","💧","lab",0],["harvest-overflow","Harvest Overflow",4,3,1,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-repaint","Ashen Repaint",0,3,5,"😈","🌶️","🪨","lava",105],["moonlit-spill","Moonlit Spill",1,3,6,"🦉","🐭","🦇","night",65],["sunken-overflow","Sunken Overflow",2,3,0,"🤿","🏺","🪼","deep",0],["midtown-dye-spill","Midtown Dye Spill",3,3,1,"🛵","🍣","🚧","neon",0],["crater-paint-bucket","Crater Paint Bucket",4,3,2,"🧑‍🚀","🧊","🪨","mars",0],["mirage-colour-wash","Mirage Colour Wash",0,3,6,"🧞","🏺","🌪️","desert",65],["static-conquest","Static Conquest",1,3,0,"🧑‍🔬","💡","⚡","lab",0],["fern-flood","Fern Flood",2,3,1,"🦌","🍃","🐺","forest",0],["crystal-takeover","Crystal Takeover",3,3,2,"🧚","💎","❄️","ice",0],["misty-ink","Misty Ink",4,3,5,"🦢","🌸","🐊","dawn",105]];window.KIND="flood"</script>
+<script src="../core.js"></script>
+<script src="../g2.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

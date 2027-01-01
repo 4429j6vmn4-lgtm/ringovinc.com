@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bubble shooters: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 bubble shooters games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/bubble/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Bubble shooters: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 bubble shooters games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/bubble/">
+<meta property="og:image" content="https://ringovinc.com/games/arcade/img/soda-pop-clock.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Bubble shooters</h1>
+    <p>Aim with your finger, the mouse or the arrow keys, let go or press Space to shoot. Join three of a kind. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../golf/">Next: Mini golf</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#seahorse-bubbles"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Bubbles</b><span>Classic. You have a fixed number of shots.</span></a>
+<a class="g" href="#laser-ceiling"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Ceiling</b><span>Lamp. The ceiling comes down step by step.</span></a>
+<a class="g" href="#cosmic-foam"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Foam</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#dune-bubble-bath"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Bubble Bath</b><span>Star clock. Only four kinds, but a full field.</span></a>
+<a class="g" href="#cardboard-froth"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Froth</b><span>Sprint. Stones cannot be joined: cut them off from above.</span></a>
+<a class="g" href="#windmill-popper"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Popper</b><span>Lamp. You have a fixed number of shots.</span></a>
+<a class="g" href="#frosty-fizz"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Fizz</b><span>Two in a row. The ceiling comes down step by step.</span></a>
+<a class="g" href="#torchlit-pop"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Pop</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#coral-burst"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Burst</b><span>Sprint. Only four kinds, but a full field.</span></a>
+<a class="g" href="#skyline-soapsuds"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Soapsuds</b><span>Classic. Stones cannot be joined: cut them off from above.</span></a>
+<a class="g" href="#sleepy-pop"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Pop</b><span>Two in a row. You have a fixed number of shots.</span></a>
+<a class="g" href="#palm-burst"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Burst</b><span>Star clock. The ceiling comes down step by step.</span></a>
+<a class="g" href="#syrup-soapsuds"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Soapsuds</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#clover-bubbles"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Bubbles</b><span>Classic. Only four kinds, but a full field.</span></a>
+<a class="g" href="#alpine-ceiling"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Ceiling</b><span>Lamp. Stones cannot be joined: cut them off from above.</span></a>
+<a class="g" href="#robot-foam"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Foam</b><span>Star clock. You have a fixed number of shots.</span></a>
+<a class="g" href="#harvest-bubble-bath"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Bubble Bath</b><span>Sprint. The ceiling comes down step by step.</span></a>
+<a class="g" href="#ashen-froth"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Froth</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#moonlit-popper"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Popper</b><span>Lamp. Only four kinds, but a full field.</span></a>
+<a class="g" href="#sunken-fizz"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Fizz</b><span>Two in a row. Stones cannot be joined: cut them off from above.</span></a>
+<a class="g" href="#midtown-froth"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Froth</b><span>Sprint. You have a fixed number of shots.</span></a>
+<a class="g" href="#crater-popper"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Popper</b><span>Classic. The ceiling comes down step by step.</span></a>
+<a class="g" href="#mirage-fizz"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Fizz</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#static-pop"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Pop</b><span>Two in a row. Only four kinds, but a full field.</span></a>
+<a class="g" href="#fern-burst"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Burst</b><span>Star clock. Stones cannot be joined: cut them off from above.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#crystal-soapsuds"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Soapsuds</b><span>Classic. You have a fixed number of shots.</span></a>
+<a class="g" href="#misty-bubbles"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Bubbles</b><span>Lamp. The ceiling comes down step by step.</span></a>
+<a class="g" href="#tidal-ceiling"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Ceiling</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#neon-foam"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Foam</b><span>Star clock. Only four kinds, but a full field.</span></a>
+<a class="g" href="#orbital-bubble-bath"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Bubble Bath</b><span>Sprint. Stones cannot be joined: cut them off from above.</span></a>
+<a class="g" href="#umbrella-ceiling"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Ceiling</b><span>Lamp. You have a fixed number of shots.</span></a>
+<a class="g" href="#wind-up-foam"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Foam</b><span>Two in a row. The ceiling comes down step by step.</span></a>
+<a class="g" href="#picnic-bubble-bath"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Bubble Bath</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#glacier-froth"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Froth</b><span>Sprint. Only four kinds, but a full field.</span></a>
+<a class="g" href="#banner-popper"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Popper</b><span>Classic. Stones cannot be joined: cut them off from above.</span></a>
+<a class="g" href="#foggy-fizz"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Fizz</b><span>Two in a row. You have a fixed number of shots.</span></a>
+<a class="g" href="#downtown-pop"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Pop</b><span>Star clock. The ceiling comes down step by step.</span></a>
+<a class="g" href="#starry-burst"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Burst</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#sandy-soapsuds"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Soapsuds</b><span>Classic. Only four kinds, but a full field.</span></a>
+<a class="g" href="#marshmallow-bubbles"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Bubbles</b><span>Lamp. Stones cannot be joined: cut them off from above.</span></a>
+<a class="g" href="#rover-burst"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Burst</b><span>Star clock. You have a fixed number of shots.</span></a>
+<a class="g" href="#blizzard-soapsuds"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Soapsuds</b><span>Sprint. The ceiling comes down step by step.</span></a>
+<a class="g" href="#quantum-bubbles"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Bubbles</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#maple-ceiling"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Ceiling</b><span>Lamp. Only four kinds, but a full field.</span></a>
+<a class="g" href="#volcano-foam"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Foam</b><span>Two in a row. Stones cannot be joined: cut them off from above.</span></a>
+<a class="g" href="#dewdrop-bubble-bath"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Bubble Bath</b><span>Sprint. You have a fixed number of shots.</span></a>
+<a class="g" href="#trench-froth"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Froth</b><span>Classic. The ceiling comes down step by step.</span></a>
+<a class="g" href="#electric-popper"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Popper</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#rusty-fizz"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Fizz</b><span>Two in a row. Only four kinds, but a full field.</span></a>
+<a class="g" href="#oasis-pop"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Pop</b><span>Star clock. Stones cannot be joined: cut them off from above.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#button-popper"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Popper</b><span>Classic. You have a fixed number of shots.</span></a>
+<a class="g" href="#acorn-fizz"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Fizz</b><span>Lamp. The ceiling comes down step by step.</span></a>
+<a class="g" href="#polar-pop"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Pop</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#early-burst"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Burst</b><span>Star clock. Only four kinds, but a full field.</span></a>
+<a class="g" href="#anchor-soapsuds"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Soapsuds</b><span>Sprint. Stones cannot be joined: cut them off from above.</span></a>
+<a class="g" href="#backstreet-bubbles"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Bubbles</b><span>Lamp. You have a fixed number of shots.</span></a>
+<a class="g" href="#comet-ceiling"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Ceiling</b><span>Two in a row. The ceiling comes down step by step.</span></a>
+<a class="g" href="#seaside-foam"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Foam</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#wooden-bubble-bath"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Bubble Bath</b><span>Sprint. Only four kinds, but a full field.</span></a>
+<a class="g" href="#sunny-froth"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Froth</b><span>Classic. Stones cannot be joined: cut them off from above.</span></a>
+<a class="g" href="#sledge-foam"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Foam</b><span>Two in a row. You have a fixed number of shots.</span></a>
+<a class="g" href="#dungeon-bubble-bath"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Bubble Bath</b><span>Star clock. The ceiling comes down step by step.</span></a>
+<a class="g" href="#cider-froth"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Froth</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#rooftop-popper"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Popper</b><span>Classic. Only four kinds, but a full field.</span></a>
+<a class="g" href="#lantern-fizz"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Fizz</b><span>Lamp. Stones cannot be joined: cut them off from above.</span></a>
+<a class="g" href="#submarine-pop"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Pop</b><span>Star clock. You have a fixed number of shots.</span></a>
+<a class="g" href="#toffee-burst"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Burst</b><span>Sprint. The ceiling comes down step by step.</span></a>
+<a class="g" href="#canyon-soapsuds"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Soapsuds</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#snowy-bubbles"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Bubbles</b><span>Lamp. Only four kinds, but a full field.</span></a>
+<a class="g" href="#bubbling-ceiling"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Ceiling</b><span>Two in a row. Stones cannot be joined: cut them off from above.</span></a>
+<a class="g" href="#firefly-soapsuds"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Soapsuds</b><span>Sprint. You have a fixed number of shots.</span></a>
+<a class="g" href="#ember-bubbles"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Bubbles</b><span>Classic. The ceiling comes down step by step.</span></a>
+<a class="g" href="#golden-ceiling"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Ceiling</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#abyss-foam"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Foam</b><span>Two in a row. Only four kinds, but a full field.</span></a>
+<a class="g" href="#synth-bubble-bath"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Bubble Bath</b><span>Star clock. Stones cannot be joined: cut them off from above.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#galactic-froth"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Froth</b><span>Classic. You have a fixed number of shots.</span></a>
+<a class="g" href="#cactus-popper"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Popper</b><span>Lamp. The ceiling comes down step by step.</span></a>
+<a class="g" href="#marble-fizz"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Fizz</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#mossy-pop"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Pop</b><span>Star clock. Only four kinds, but a full field.</span></a>
+<a class="g" href="#icicle-burst"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Burst</b><span>Sprint. Stones cannot be joined: cut them off from above.</span></a>
+<a class="g" href="#turret-fizz"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Fizz</b><span>Lamp. You have a fixed number of shots.</span></a>
+<a class="g" href="#lagoon-pop"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Pop</b><span>Two in a row. The ceiling comes down step by step.</span></a>
+<a class="g" href="#metro-burst"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Burst</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#nebula-soapsuds"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Soapsuds</b><span>Sprint. Only four kinds, but a full field.</span></a>
+<a class="g" href="#surfing-bubbles"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Bubbles</b><span>Classic. Stones cannot be joined: cut them off from above.</span></a>
+<a class="g" href="#jellybean-ceiling"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Ceiling</b><span>Two in a row. You have a fixed number of shots.</span></a>
+<a class="g" href="#daisy-foam"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Foam</b><span>Star clock. The ceiling comes down step by step.</span></a>
+<a class="g" href="#avalanche-bubble-bath"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Bubble Bath</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#drawbridge-froth"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Froth</b><span>Classic. Only four kinds, but a full field.</span></a>
+<a class="g" href="#amber-popper"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Popper</b><span>Lamp. Stones cannot be joined: cut them off from above.</span></a>
+<a class="g" href="#furnace-bubble-bath"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Bubble Bath</b><span>Star clock. You have a fixed number of shots.</span></a>
+<a class="g" href="#midnight-froth"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Froth</b><span>Sprint. The ceiling comes down step by step.</span></a>
+<a class="g" href="#kelp-popper"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Popper</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#sugar-fizz"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Fizz</b><span>Lamp. Only four kinds, but a full field.</span></a>
+<a class="g" href="#red-dust-pop"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Pop</b><span>Two in a row. Stones cannot be joined: cut them off from above.</span></a>
+<a class="g" href="#sandstorm-burst"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Burst</b><span>Sprint. You have a fixed number of shots.</span></a>
+<a class="g" href="#gadget-soapsuds"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Soapsuds</b><span>Classic. The ceiling comes down step by step.</span></a>
+<a class="g" href="#pinewood-bubbles"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Bubbles</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#magma-ceiling"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Ceiling</b><span>Two in a row. Only four kinds, but a full field.</span></a>
+<a class="g" href="#sunrise-foam"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Foam</b><span>Star clock. Stones cannot be joined: cut them off from above.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../golf/">Next: Mini golf</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Bubble shooters</a>
+<div id="game"></div>
+<script>window.GAMES=[["seahorse-bubbles","Seahorse Bubbles",0,0,0,"🐡","🌟","🦞","sea",0],["laser-ceiling","Laser Ceiling",1,0,1,"🦾","🔋","💣","neon",0],["cosmic-foam","Cosmic Foam",2,0,2,"🤖","💠","💥","space",0],["dune-bubble-bath","Dune Bubble Bath",3,0,5,"🐪","🌴","🦂","desert",60],["cardboard-froth","Cardboard Froth",4,0,6,"🐥","🎁","✂️","toy",40],["windmill-popper","Windmill Popper",0,0,1,"🐑","🌾","🐺","meadow",0],["frosty-fizz","Frosty Fizz",1,0,2,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-pop","Torchlit Pop",2,0,5,"🧛","🍷","🧄","castle",60],["coral-burst","Coral Burst",3,0,6,"🐠","🦐","🦈","sea",40],["skyline-soapsuds","Skyline Soapsuds",4,0,0,"🦸","🌟","⚡","city",0],["sleepy-pop","Sleepy Pop",0,0,2,"🐨","🌿","🔔","night",0],["palm-burst","Palm Burst",1,0,5,"🦜","🥥","🦂","beach",60],["syrup-soapsuds","Syrup Soapsuds",2,0,6,"🐝","🧁","🧂","candy",40],["clover-bubbles","Clover Bubbles",3,0,0,"🐰","🥕","🦊","meadow",0],["alpine-ceiling","Alpine Ceiling",4,0,1,"🐐","🧀","🪨","snow",0],["robot-foam","Robot Foam",0,0,5,"🦿","🔧","💧","lab",60],["harvest-bubble-bath","Harvest Bubble Bath",1,0,6,"🐴","🎃","🐦‍⬛","autumn",40],["ashen-froth","Ashen Froth",2,0,0,"😈","🌶️","🪨","lava",0],["moonlit-popper","Moonlit Popper",3,0,1,"🦉","🐭","🦇","night",0],["sunken-fizz","Sunken Fizz",4,0,2,"🤿","🏺","🪼","deep",0],["midtown-froth","Midtown Froth",0,0,6,"🛵","🍣","🚧","neon",40],["crater-popper","Crater Popper",1,0,0,"🧑‍🚀","🧊","🪨","mars",0],["mirage-fizz","Mirage Fizz",2,0,1,"🧞","🏺","🌪️","desert",0],["static-pop","Static Pop",3,0,2,"🧑‍🔬","💡","⚡","lab",0],["fern-burst","Fern Burst",4,0,5,"🦌","🍃","🐺","forest",60],["crystal-soapsuds","Crystal Soapsuds",0,1,0,"🧚","💎","❄️","ice",0],["misty-bubbles","Misty Bubbles",1,1,1,"🦢","🌸","🐊","dawn",0],["tidal-ceiling","Tidal Ceiling",2,1,2,"🐳","🫧","⚓","sea",0],["neon-foam","Neon Foam",3,1,5,"🤖","💾","⚡","neon",75],["orbital-bubble-bath","Orbital Bubble Bath",4,1,6,"👾","🔋","🌑","space",45],["umbrella-ceiling","Umbrella Ceiling",0,1,1,"🐧","🍦","🌵","beach",0],["wind-up-foam","Wind-Up Foam",1,1,2,"🐵","🔑","🔨","toy",0],["picnic-bubble-bath","Picnic Bubble Bath",2,1,5,"🐻","🍓","🐜","meadow",75],["glacier-froth","Glacier Froth",3,1,6,"🦭","🐟","🧊","ice",45],["banner-popper","Banner Popper",4,1,0,"👸","👑","🗡️","castle",0],["foggy-fizz","Foggy Fizz",0,1,2,"🦡","🍐","🕸️","autumn",0],["downtown-pop","Downtown Pop",1,1,5,"🚕","💼","🚧","city",75],["starry-burst","Starry Burst",2,1,6,"🧑‍🚀","⭐","☄️","night",45],["sandy-soapsuds","Sandy Soapsuds",3,1,0,"🦀","🐚","🐦","beach",0],["marshmallow-bubbles","Marshmallow Bubbles",4,1,1,"🐰","🍩","🌶️","candy",0],["rover-burst","Rover Burst",0,1,5,"🚙","📡","🕳️","mars",75],["blizzard-soapsuds","Blizzard Soapsuds",1,1,6,"🐺","🍖","🌲","snow",45],["quantum-bubbles","Quantum Bubbles",2,1,0,"🐱","🔬","📦","lab",0],["maple-ceiling","Maple Ceiling",3,1,1,"🦊","🍁","🌵","autumn",0],["volcano-foam","Volcano Foam",4,1,2,"🦎","🔥","💧","lava",0],["dewdrop-bubble-bath","Dewdrop Bubble Bath",0,1,6,"🐞","🌷","🐸","dawn",45],["trench-froth","Trench Froth",1,1,0,"🦑","🔮","🪨","deep",0],["electric-popper","Electric Popper",2,1,1,"🐼","🍜","🔌","neon",0],["rusty-fizz","Rusty Fizz",3,1,2,"🤖","🔩","🌋","mars",0],["oasis-pop","Oasis Pop",4,1,5,"🦁","🍈","🌵","desert",75],["button-popper","Button Popper",0,2,0,"🐘","🧩","🪡","toy",0],["acorn-fizz","Acorn Fizz",1,2,1,"🐿️","🌰","🦅","forest",0],["polar-pop","Polar Pop",2,2,2,"🦌","🫐","🐺","ice",0],["early-burst","Early Burst",3,2,5,"🐓","🌽","🦊","dawn",90],["anchor-soapsuds","Anchor Soapsuds",4,2,6,"🧜","🐚","🦑","sea",55],["backstreet-bubbles","Backstreet Bubbles",0,2,1,"🦝","🍕","👮","city",0],["comet-ceiling","Comet Ceiling",1,2,2,"🛸","🌟","🛰️","space",0],["seaside-foam","Seaside Foam",2,2,5,"🐢","🍉","🪨","beach",90],["wooden-bubble-bath","Wooden Bubble Bath",3,2,6,"🧸","🎈","📌","toy",55],["sunny-froth","Sunny Froth",4,2,0,"🐮","🌻","🐍","meadow",0],["sledge-foam","Sledge Foam",0,2,2,"🐕","🦴","🌲","snow",0],["dungeon-bubble-bath","Dungeon Bubble Bath",1,2,5,"🧝","🗝️","🕷️","castle",90],["cider-froth","Cider Froth",2,2,6,"🐗","🍎","🐛","autumn",55],["rooftop-popper","Rooftop Popper",3,2,0,"🐱","🐟","🐕","city",0],["lantern-fizz","Lantern Fizz",4,2,1,"🧙","🕯️","👻","night",0],["submarine-pop","Submarine Pop",0,2,5,"🐋","💡","💣","deep",90],["toffee-burst","Toffee Burst",1,2,6,"🐻","🍭","🥦","candy",55],["canyon-soapsuds","Canyon Soapsuds",2,2,0,"🦎","💎","🦂","mars",0],["snowy-bubbles","Snowy Bubbles",3,2,1,"🐧","🐟","⛄","snow",0],["bubbling-ceiling","Bubbling Ceiling",4,2,2,"🐹","🧪","☣️","lab",0],["firefly-soapsuds","Firefly Soapsuds",0,2,6,"🦝","🍇","🦉","forest",55],["ember-bubbles","Ember Bubbles",1,2,0,"🦖","🥚","🌋","lava",0],["golden-ceiling","Golden Ceiling",2,2,1,"🦁","🥇","🐝","dawn",0],["abyss-foam","Abyss Foam",3,2,2,"🐙","💎","🦈","deep",0],["synth-bubble-bath","Synth Bubble Bath",4,2,5,"🕶️","🎵","🔇","neon",90],["galactic-froth","Galactic Froth",0,3,0,"👽","🌙","🪨","space",0],["cactus-popper","Cactus Popper",1,3,1,"🦎","🌺","🐍","desert",0],["marble-fizz","Marble Fizz",2,3,2,"🤡","🔵","🪨","toy",0],["mossy-pop","Mossy Pop",3,3,5,"🦔","🍄","🦡","forest",105],["icicle-burst","Icicle Burst",4,3,6,"🐧","💠","🪨","ice",65],["turret-fizz","Turret Fizz",0,3,1,"🐲","🪙","🏹","castle",0],["lagoon-pop","Lagoon Pop",1,3,2,"🐬","🐟","🪼","sea",0],["metro-burst","Metro Burst",2,3,5,"🐭","🧀","🐈","city",105],["nebula-soapsuds","Nebula Soapsuds",3,3,6,"🚀","🪐","☄️","space",65],["surfing-bubbles","Surfing Bubbles",4,3,0,"🏄","🍍","🦈","beach",0],["jellybean-ceiling","Jellybean Ceiling",0,3,2,"🐹","🍫","🍋","candy",0],["daisy-foam","Daisy Foam",1,3,5,"🐝","🌼","🕷️","meadow",105],["avalanche-bubble-bath","Avalanche Bubble Bath",2,3,6,"🦣","🌿","🏔️","snow",65],["drawbridge-froth","Drawbridge Froth",3,3,0,"🐴","🛡️","🐉","castle",0],["amber-popper","Amber Popper",4,3,1,"🐿️","🌰","🦝","autumn",0],["furnace-bubble-bath","Furnace Bubble Bath",0,3,5,"🐉","💰","🛡️","lava",105],["midnight-froth","Midnight Froth",1,3,6,"🐈‍⬛","🐟","🐕","night",65],["kelp-popper","Kelp Popper",2,3,0,"🦀","🐚","🐡","deep",0],["sugar-fizz","Sugar Fizz",3,3,1,"🦄","🍬","🧅","candy",0],["red-dust-pop","Red Dust Pop",4,3,2,"👽","🥔","☄️","mars",0],["sandstorm-burst","Sandstorm Burst",0,3,6,"🐎","💧","🪨","desert",65],["gadget-soapsuds","Gadget Soapsuds",1,3,0,"🤖","⚙️","🧲","lab",0],["pinewood-bubbles","Pinewood Bubbles",2,3,1,"🐻","🍯","🐝","forest",0],["magma-ceiling","Magma Ceiling",3,3,2,"🐲","🍗","🧊","lava",0],["sunrise-foam","Sunrise Foam",4,3,5,"🦩","🦐","🐆","dawn",105]];window.KIND="bubble"</script>
+<script src="../core.js"></script>
+<script src="../puzzle.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

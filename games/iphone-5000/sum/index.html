@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Add it up: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 add it up games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/sum/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Add it up: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 add it up games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/sum/">
+<meta property="og:image" content="https://ringovinc.com/apps/img/three-little-numbers.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Add it up</h1>
+    <p>Tap numbers that add up to the number at the top. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../ice/">Next: Sliding on ice</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#static-sums"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Sums</b><span>Classic. Exactly two numbers.</span></a>
+<a class="g" href="#fern-cash-register"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Cash Register</b><span>Lamp. As many numbers as you like.</span></a>
+<a class="g" href="#crystal-number-hunt"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Number Hunt</b><span>Two in a row. Exactly three numbers.</span></a>
+<a class="g" href="#misty-tally"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Tally</b><span>Star clock. The numbers must be neighbours, one after the other.</span></a>
+<a class="g" href="#tidal-add-up"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Add Up</b><span>Sprint. Two numbers, against the clock.</span></a>
+<a class="g" href="#neon-abacus"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Abacus</b><span>Lamp. Exactly two numbers.</span></a>
+<a class="g" href="#orbital-plus-sign"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Plus Sign</b><span>Two in a row. As many numbers as you like.</span></a>
+<a class="g" href="#umbrella-arithmetic"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Arithmetic</b><span>Star clock. Exactly three numbers.</span></a>
+<a class="g" href="#wind-up-total"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Total</b><span>Sprint. The numbers must be neighbours, one after the other.</span></a>
+<a class="g" href="#picnic-bookkeeper"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Bookkeeper</b><span>Classic. Two numbers, against the clock.</span></a>
+<a class="g" href="#glacier-arithmetic"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Arithmetic</b><span>Two in a row. Exactly two numbers.</span></a>
+<a class="g" href="#banner-total"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Total</b><span>Star clock. As many numbers as you like.</span></a>
+<a class="g" href="#foggy-bookkeeper"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Bookkeeper</b><span>Sprint. Exactly three numbers.</span></a>
+<a class="g" href="#downtown-sums"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Sums</b><span>Classic. The numbers must be neighbours, one after the other.</span></a>
+<a class="g" href="#starry-cash-register"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Cash Register</b><span>Lamp. Two numbers, against the clock.</span></a>
+<a class="g" href="#sandy-number-hunt"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Number Hunt</b><span>Star clock. Exactly two numbers.</span></a>
+<a class="g" href="#marshmallow-tally"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Tally</b><span>Sprint. As many numbers as you like.</span></a>
+<a class="g" href="#rover-add-up"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Add Up</b><span>Classic. Exactly three numbers.</span></a>
+<a class="g" href="#blizzard-abacus"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Abacus</b><span>Lamp. The numbers must be neighbours, one after the other.</span></a>
+<a class="g" href="#quantum-plus-sign"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Plus Sign</b><span>Two in a row. Two numbers, against the clock.</span></a>
+<a class="g" href="#maple-add-up"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Add Up</b><span>Sprint. Exactly two numbers.</span></a>
+<a class="g" href="#volcano-abacus"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Abacus</b><span>Classic. As many numbers as you like.</span></a>
+<a class="g" href="#dewdrop-plus-sign"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Plus Sign</b><span>Lamp. Exactly three numbers.</span></a>
+<a class="g" href="#trench-arithmetic"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Arithmetic</b><span>Two in a row. The numbers must be neighbours, one after the other.</span></a>
+<a class="g" href="#electric-total"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Total</b><span>Star clock. Two numbers, against the clock.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#rusty-bookkeeper"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Bookkeeper</b><span>Classic. Exactly two numbers.</span></a>
+<a class="g" href="#oasis-sums"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Sums</b><span>Lamp. As many numbers as you like.</span></a>
+<a class="g" href="#button-cash-register"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Cash Register</b><span>Two in a row. Exactly three numbers.</span></a>
+<a class="g" href="#acorn-number-hunt"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Number Hunt</b><span>Star clock. The numbers must be neighbours, one after the other.</span></a>
+<a class="g" href="#polar-tally"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Tally</b><span>Sprint. Two numbers, against the clock.</span></a>
+<a class="g" href="#early-cash-register"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Cash Register</b><span>Lamp. Exactly two numbers.</span></a>
+<a class="g" href="#anchor-number-hunt"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Number Hunt</b><span>Two in a row. As many numbers as you like.</span></a>
+<a class="g" href="#backstreet-tally"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Tally</b><span>Star clock. Exactly three numbers.</span></a>
+<a class="g" href="#comet-add-up"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Add Up</b><span>Sprint. The numbers must be neighbours, one after the other.</span></a>
+<a class="g" href="#seaside-abacus"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Abacus</b><span>Classic. Two numbers, against the clock.</span></a>
+<a class="g" href="#wooden-plus-sign"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Plus Sign</b><span>Two in a row. Exactly two numbers.</span></a>
+<a class="g" href="#sunny-arithmetic"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Arithmetic</b><span>Star clock. As many numbers as you like.</span></a>
+<a class="g" href="#sledge-total"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Total</b><span>Sprint. Exactly three numbers.</span></a>
+<a class="g" href="#dungeon-bookkeeper"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Bookkeeper</b><span>Classic. The numbers must be neighbours, one after the other.</span></a>
+<a class="g" href="#cider-sums"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Sums</b><span>Lamp. Two numbers, against the clock.</span></a>
+<a class="g" href="#rooftop-total"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Total</b><span>Star clock. Exactly two numbers.</span></a>
+<a class="g" href="#lantern-bookkeeper"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Bookkeeper</b><span>Sprint. As many numbers as you like.</span></a>
+<a class="g" href="#submarine-sums"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Sums</b><span>Classic. Exactly three numbers.</span></a>
+<a class="g" href="#toffee-cash-register"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Cash Register</b><span>Lamp. The numbers must be neighbours, one after the other.</span></a>
+<a class="g" href="#canyon-number-hunt"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Number Hunt</b><span>Two in a row. Two numbers, against the clock.</span></a>
+<a class="g" href="#snowy-tally"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Tally</b><span>Sprint. Exactly two numbers.</span></a>
+<a class="g" href="#bubbling-add-up"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Add Up</b><span>Classic. As many numbers as you like.</span></a>
+<a class="g" href="#firefly-abacus"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Abacus</b><span>Lamp. Exactly three numbers.</span></a>
+<a class="g" href="#ember-plus-sign"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Plus Sign</b><span>Two in a row. The numbers must be neighbours, one after the other.</span></a>
+<a class="g" href="#golden-arithmetic"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Arithmetic</b><span>Star clock. Two numbers, against the clock.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#abyss-abacus"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Abacus</b><span>Classic. Exactly two numbers.</span></a>
+<a class="g" href="#synth-plus-sign"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Plus Sign</b><span>Lamp. As many numbers as you like.</span></a>
+<a class="g" href="#galactic-arithmetic"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Arithmetic</b><span>Two in a row. Exactly three numbers.</span></a>
+<a class="g" href="#cactus-total"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Total</b><span>Star clock. The numbers must be neighbours, one after the other.</span></a>
+<a class="g" href="#marble-bookkeeper"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Bookkeeper</b><span>Sprint. Two numbers, against the clock.</span></a>
+<a class="g" href="#mossy-sums"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Sums</b><span>Lamp. Exactly two numbers.</span></a>
+<a class="g" href="#icicle-cash-register"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Cash Register</b><span>Two in a row. As many numbers as you like.</span></a>
+<a class="g" href="#turret-number-hunt"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Number Hunt</b><span>Star clock. Exactly three numbers.</span></a>
+<a class="g" href="#lagoon-tally"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Tally</b><span>Sprint. The numbers must be neighbours, one after the other.</span></a>
+<a class="g" href="#metro-add-up"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Add Up</b><span>Classic. Two numbers, against the clock.</span></a>
+<a class="g" href="#nebula-number-hunt"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Number Hunt</b><span>Two in a row. Exactly two numbers.</span></a>
+<a class="g" href="#surfing-tally"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Tally</b><span>Star clock. As many numbers as you like.</span></a>
+<a class="g" href="#jellybean-add-up"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Add Up</b><span>Sprint. Exactly three numbers.</span></a>
+<a class="g" href="#daisy-abacus"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Abacus</b><span>Classic. The numbers must be neighbours, one after the other.</span></a>
+<a class="g" href="#avalanche-plus-sign"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Plus Sign</b><span>Lamp. Two numbers, against the clock.</span></a>
+<a class="g" href="#drawbridge-arithmetic"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Arithmetic</b><span>Star clock. Exactly two numbers.</span></a>
+<a class="g" href="#amber-total"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Total</b><span>Sprint. As many numbers as you like.</span></a>
+<a class="g" href="#furnace-bookkeeper"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Bookkeeper</b><span>Classic. Exactly three numbers.</span></a>
+<a class="g" href="#midnight-sums"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Sums</b><span>Lamp. The numbers must be neighbours, one after the other.</span></a>
+<a class="g" href="#kelp-cash-register"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Cash Register</b><span>Two in a row. Two numbers, against the clock.</span></a>
+<a class="g" href="#sugar-bookkeeper"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Bookkeeper</b><span>Sprint. Exactly two numbers.</span></a>
+<a class="g" href="#red-dust-sums"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Sums</b><span>Classic. As many numbers as you like.</span></a>
+<a class="g" href="#sandstorm-cash-register"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Cash Register</b><span>Lamp. Exactly three numbers.</span></a>
+<a class="g" href="#gadget-number-hunt"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Number Hunt</b><span>Two in a row. The numbers must be neighbours, one after the other.</span></a>
+<a class="g" href="#pinewood-tally"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Tally</b><span>Star clock. Two numbers, against the clock.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#magma-add-up"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Add Up</b><span>Classic. Exactly two numbers.</span></a>
+<a class="g" href="#sunrise-abacus"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Abacus</b><span>Lamp. As many numbers as you like.</span></a>
+<a class="g" href="#seahorse-plus-sign"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Plus Sign</b><span>Two in a row. Exactly three numbers.</span></a>
+<a class="g" href="#laser-arithmetic"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Arithmetic</b><span>Star clock. The numbers must be neighbours, one after the other.</span></a>
+<a class="g" href="#cosmic-total"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Total</b><span>Sprint. Two numbers, against the clock.</span></a>
+<a class="g" href="#dune-plus-sign"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Plus Sign</b><span>Lamp. Exactly two numbers.</span></a>
+<a class="g" href="#cardboard-arithmetic"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Arithmetic</b><span>Two in a row. As many numbers as you like.</span></a>
+<a class="g" href="#windmill-total"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Total</b><span>Star clock. Exactly three numbers.</span></a>
+<a class="g" href="#frosty-bookkeeper"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Bookkeeper</b><span>Sprint. The numbers must be neighbours, one after the other.</span></a>
+<a class="g" href="#torchlit-sums"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Sums</b><span>Classic. Two numbers, against the clock.</span></a>
+<a class="g" href="#coral-cash-register"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Cash Register</b><span>Two in a row. Exactly two numbers.</span></a>
+<a class="g" href="#skyline-number-hunt"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Number Hunt</b><span>Star clock. As many numbers as you like.</span></a>
+<a class="g" href="#sleepy-tally"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Tally</b><span>Sprint. Exactly three numbers.</span></a>
+<a class="g" href="#palm-add-up"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Add Up</b><span>Classic. The numbers must be neighbours, one after the other.</span></a>
+<a class="g" href="#syrup-abacus"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Abacus</b><span>Lamp. Two numbers, against the clock.</span></a>
+<a class="g" href="#clover-tally"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Tally</b><span>Star clock. Exactly two numbers.</span></a>
+<a class="g" href="#alpine-add-up"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Add Up</b><span>Sprint. As many numbers as you like.</span></a>
+<a class="g" href="#robot-abacus"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Abacus</b><span>Classic. Exactly three numbers.</span></a>
+<a class="g" href="#harvest-plus-sign"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Plus Sign</b><span>Lamp. The numbers must be neighbours, one after the other.</span></a>
+<a class="g" href="#ashen-arithmetic"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Arithmetic</b><span>Two in a row. Two numbers, against the clock.</span></a>
+<a class="g" href="#moonlit-total"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Total</b><span>Sprint. Exactly two numbers.</span></a>
+<a class="g" href="#sunken-bookkeeper"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Bookkeeper</b><span>Classic. As many numbers as you like.</span></a>
+<a class="g" href="#midtown-sums"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Sums</b><span>Lamp. Exactly three numbers.</span></a>
+<a class="g" href="#crater-cash-register"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Cash Register</b><span>Two in a row. The numbers must be neighbours, one after the other.</span></a>
+<a class="g" href="#mirage-number-hunt"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Number Hunt</b><span>Star clock. Two numbers, against the clock.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../ice/">Next: Sliding on ice</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Add it up</a>
+<div id="game"></div>
+<script>window.GAMES=[["static-sums","Static Sums",0,0,0,"🧑‍🔬","💡","⚡","lab",0],["fern-cash-register","Fern Cash Register",1,0,1,"🦌","🍃","🐺","forest",0],["crystal-number-hunt","Crystal Number Hunt",2,0,2,"🧚","💎","❄️","ice",0],["misty-tally","Misty Tally",3,0,5,"🦢","🌸","🐊","dawn",60],["tidal-add-up","Tidal Add Up",4,0,6,"🐳","🫧","⚓","sea",40],["neon-abacus","Neon Abacus",0,0,1,"🤖","💾","⚡","neon",0],["orbital-plus-sign","Orbital Plus Sign",1,0,2,"👾","🔋","🌑","space",0],["umbrella-arithmetic","Umbrella Arithmetic",2,0,5,"🐧","🍦","🌵","beach",60],["wind-up-total","Wind-Up Total",3,0,6,"🐵","🔑","🔨","toy",40],["picnic-bookkeeper","Picnic Bookkeeper",4,0,0,"🐻","🍓","🐜","meadow",0],["glacier-arithmetic","Glacier Arithmetic",0,0,2,"🦭","🐟","🧊","ice",0],["banner-total","Banner Total",1,0,5,"👸","👑","🗡️","castle",60],["foggy-bookkeeper","Foggy Bookkeeper",2,0,6,"🦡","🍐","🕸️","autumn",40],["downtown-sums","Downtown Sums",3,0,0,"🚕","💼","🚧","city",0],["starry-cash-register","Starry Cash Register",4,0,1,"🧑‍🚀","⭐","☄️","night",0],["sandy-number-hunt","Sandy Number Hunt",0,0,5,"🦀","🐚","🐦","beach",60],["marshmallow-tally","Marshmallow Tally",1,0,6,"🐰","🍩","🌶️","candy",40],["rover-add-up","Rover Add Up",2,0,0,"🚙","📡","🕳️","mars",0],["blizzard-abacus","Blizzard Abacus",3,0,1,"🐺","🍖","🌲","snow",0],["quantum-plus-sign","Quantum Plus Sign",4,0,2,"🐱","🔬","📦","lab",0],["maple-add-up","Maple Add Up",0,0,6,"🦊","🍁","🌵","autumn",40],["volcano-abacus","Volcano Abacus",1,0,0,"🦎","🔥","💧","lava",0],["dewdrop-plus-sign","Dewdrop Plus Sign",2,0,1,"🐞","🌷","🐸","dawn",0],["trench-arithmetic","Trench Arithmetic",3,0,2,"🦑","🔮","🪨","deep",0],["electric-total","Electric Total",4,0,5,"🐼","🍜","🔌","neon",60],["rusty-bookkeeper","Rusty Bookkeeper",0,1,0,"🤖","🔩","🌋","mars",0],["oasis-sums","Oasis Sums",1,1,1,"🦁","🍈","🌵","desert",0],["button-cash-register","Button Cash Register",2,1,2,"🐘","🧩","🪡","toy",0],["acorn-number-hunt","Acorn Number Hunt",3,1,5,"🐿️","🌰","🦅","forest",75],["polar-tally","Polar Tally",4,1,6,"🦌","🫐","🐺","ice",45],["early-cash-register","Early Cash Register",0,1,1,"🐓","🌽","🦊","dawn",0],["anchor-number-hunt","Anchor Number Hunt",1,1,2,"🧜","🐚","🦑","sea",0],["backstreet-tally","Backstreet Tally",2,1,5,"🦝","🍕","👮","city",75],["comet-add-up","Comet Add Up",3,1,6,"🛸","🌟","🛰️","space",45],["seaside-abacus","Seaside Abacus",4,1,0,"🐢","🍉","🪨","beach",0],["wooden-plus-sign","Wooden Plus Sign",0,1,2,"🧸","🎈","📌","toy",0],["sunny-arithmetic","Sunny Arithmetic",1,1,5,"🐮","🌻","🐍","meadow",75],["sledge-total","Sledge Total",2,1,6,"🐕","🦴","🌲","snow",45],["dungeon-bookkeeper","Dungeon Bookkeeper",3,1,0,"🧝","🗝️","🕷️","castle",0],["cider-sums","Cider Sums",4,1,1,"🐗","🍎","🐛","autumn",0],["rooftop-total","Rooftop Total",0,1,5,"🐱","🐟","🐕","city",75],["lantern-bookkeeper","Lantern Bookkeeper",1,1,6,"🧙","🕯️","👻","night",45],["submarine-sums","Submarine Sums",2,1,0,"🐋","💡","💣","deep",0],["toffee-cash-register","Toffee Cash Register",3,1,1,"🐻","🍭","🥦","candy",0],["canyon-number-hunt","Canyon Number Hunt",4,1,2,"🦎","💎","🦂","mars",0],["snowy-tally","Snowy Tally",0,1,6,"🐧","🐟","⛄","snow",45],["bubbling-add-up","Bubbling Add Up",1,1,0,"🐹","🧪","☣️","lab",0],["firefly-abacus","Firefly Abacus",2,1,1,"🦝","🍇","🦉","forest",0],["ember-plus-sign","Ember Plus Sign",3,1,2,"🦖","🥚","🌋","lava",0],["golden-arithmetic","Golden Arithmetic",4,1,5,"🦁","🥇","🐝","dawn",75],["abyss-abacus","Abyss Abacus",0,2,0,"🐙","💎","🦈","deep",0],["synth-plus-sign","Synth Plus Sign",1,2,1,"🕶️","🎵","🔇","neon",0],["galactic-arithmetic","Galactic Arithmetic",2,2,2,"👽","🌙","🪨","space",0],["cactus-total","Cactus Total",3,2,5,"🦎","🌺","🐍","desert",90],["marble-bookkeeper","Marble Bookkeeper",4,2,6,"🤡","🔵","🪨","toy",55],["mossy-sums","Mossy Sums",0,2,1,"🦔","🍄","🦡","forest",0],["icicle-cash-register","Icicle Cash Register",1,2,2,"🐧","💠","🪨","ice",0],["turret-number-hunt","Turret Number Hunt",2,2,5,"🐲","🪙","🏹","castle",90],["lagoon-tally","Lagoon Tally",3,2,6,"🐬","🐟","🪼","sea",55],["metro-add-up","Metro Add Up",4,2,0,"🐭","🧀","🐈","city",0],["nebula-number-hunt","Nebula Number Hunt",0,2,2,"🚀","🪐","☄️","space",0],["surfing-tally","Surfing Tally",1,2,5,"🏄","🍍","🦈","beach",90],["jellybean-add-up","Jellybean Add Up",2,2,6,"🐹","🍫","🍋","candy",55],["daisy-abacus","Daisy Abacus",3,2,0,"🐝","🌼","🕷️","meadow",0],["avalanche-plus-sign","Avalanche Plus Sign",4,2,1,"🦣","🌿","🏔️","snow",0],["drawbridge-arithmetic","Drawbridge Arithmetic",0,2,5,"🐴","🛡️","🐉","castle",90],["amber-total","Amber Total",1,2,6,"🐿️","🌰","🦝","autumn",55],["furnace-bookkeeper","Furnace Bookkeeper",2,2,0,"🐉","💰","🛡️","lava",0],["midnight-sums","Midnight Sums",3,2,1,"🐈‍⬛","🐟","🐕","night",0],["kelp-cash-register","Kelp Cash Register",4,2,2,"🦀","🐚","🐡","deep",0],["sugar-bookkeeper","Sugar Bookkeeper",0,2,6,"🦄","🍬","🧅","candy",55],["red-dust-sums","Red Dust Sums",1,2,0,"👽","🥔","☄️","mars",0],["sandstorm-cash-register","Sandstorm Cash Register",2,2,1,"🐎","💧","🪨","desert",0],["gadget-number-hunt","Gadget Number Hunt",3,2,2,"🤖","⚙️","🧲","lab",0],["pinewood-tally","Pinewood Tally",4,2,5,"🐻","🍯","🐝","forest",90],["magma-add-up","Magma Add Up",0,3,0,"🐲","🍗","🧊","lava",0],["sunrise-abacus","Sunrise Abacus",1,3,1,"🦩","🦐","🐆","dawn",0],["seahorse-plus-sign","Seahorse Plus Sign",2,3,2,"🐡","🌟","🦞","sea",0],["laser-arithmetic","Laser Arithmetic",3,3,5,"🦾","🔋","💣","neon",105],["cosmic-total","Cosmic Total",4,3,6,"🤖","💠","💥","space",65],["dune-plus-sign","Dune Plus Sign",0,3,1,"🐪","🌴","🦂","desert",0],["cardboard-arithmetic","Cardboard Arithmetic",1,3,2,"🐥","🎁","✂️","toy",0],["windmill-total","Windmill Total",2,3,5,"🐑","🌾","🐺","meadow",105],["frosty-bookkeeper","Frosty Bookkeeper",3,3,6,"🐻‍❄️","🍧","🔥","ice",65],["torchlit-sums","Torchlit Sums",4,3,0,"🧛","🍷","🧄","castle",0],["coral-cash-register","Coral Cash Register",0,3,2,"🐠","🦐","🦈","sea",0],["skyline-number-hunt","Skyline Number Hunt",1,3,5,"🦸","🌟","⚡","city",105],["sleepy-tally","Sleepy Tally",2,3,6,"🐨","🌿","🔔","night",65],["palm-add-up","Palm Add Up",3,3,0,"🦜","🥥","🦂","beach",0],["syrup-abacus","Syrup Abacus",4,3,1,"🐝","🧁","🧂","candy",0],["clover-tally","Clover Tally",0,3,5,"🐰","🥕","🦊","meadow",105],["alpine-add-up","Alpine Add Up",1,3,6,"🐐","🧀","🪨","snow",65],["robot-abacus","Robot Abacus",2,3,0,"🦿","🔧","💧","lab",0],["harvest-plus-sign","Harvest Plus Sign",3,3,1,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-arithmetic","Ashen Arithmetic",4,3,2,"😈","🌶️","🪨","lava",0],["moonlit-total","Moonlit Total",0,3,6,"🦉","🐭","🦇","night",65],["sunken-bookkeeper","Sunken Bookkeeper",1,3,0,"🤿","🏺","🪼","deep",0],["midtown-sums","Midtown Sums",2,3,1,"🛵","🍣","🚧","neon",0],["crater-cash-register","Crater Cash Register",3,3,2,"🧑‍🚀","🧊","🪨","mars",0],["mirage-number-hunt","Mirage Number Hunt",4,3,5,"🧞","🏺","🌪️","desert",105]];window.KIND="sum"</script>
+<script src="../core.js"></script>
+<script src="../g2.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

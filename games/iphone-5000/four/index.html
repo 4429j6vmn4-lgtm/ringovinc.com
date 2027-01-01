@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Four in a row: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 four in a row games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/four/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Four in a row: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 four in a row games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/four/">
+<meta property="og:image" content="https://ringovinc.com/apps/img/after-you-sir.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Four in a row</h1>
+    <p>Drop your pieces. Get four in a row before the other side does: across, down or diagonal. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../flood/">Next: Fill with colour</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#mossy-four-in-a-row"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Four in a Row</b><span>Classic. You start.</span></a>
+<a class="g" href="#icicle-diagonal"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Diagonal</b><span>Lamp. A small board, and three in a row win.</span></a>
+<a class="g" href="#turret-lineup"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Lineup</b><span>Two in a row. The other side starts.</span></a>
+<a class="g" href="#lagoon-connection"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Connection</b><span>Fast. Some fields are blocked.</span></a>
+<a class="g" href="#metro-showdown"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Showdown</b><span>One heart. Beat the clock.</span></a>
+<a class="g" href="#nebula-rivals"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Rivals</b><span>Lamp. You start.</span></a>
+<a class="g" href="#surfing-face-off"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Face Off</b><span>Two in a row. A small board, and three in a row win.</span></a>
+<a class="g" href="#jellybean-drop-four"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Drop Four</b><span>Fast. The other side starts.</span></a>
+<a class="g" href="#daisy-strategy"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Strategy</b><span>One heart. Some fields are blocked.</span></a>
+<a class="g" href="#avalanche-quartet"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Quartet</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#drawbridge-drop-four"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Drop Four</b><span>Two in a row. You start.</span></a>
+<a class="g" href="#amber-strategy"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Strategy</b><span>Fast. A small board, and three in a row win.</span></a>
+<a class="g" href="#furnace-quartet"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Quartet</b><span>One heart. The other side starts.</span></a>
+<a class="g" href="#midnight-four-in-a-row"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Four in a Row</b><span>Classic. Some fields are blocked.</span></a>
+<a class="g" href="#kelp-diagonal"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Diagonal</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#sugar-lineup"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Lineup</b><span>Fast. You start.</span></a>
+<a class="g" href="#red-dust-connection"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Connection</b><span>One heart. A small board, and three in a row win.</span></a>
+<a class="g" href="#sandstorm-showdown"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Showdown</b><span>Classic. The other side starts.</span></a>
+<a class="g" href="#gadget-rivals"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Rivals</b><span>Lamp. Some fields are blocked.</span></a>
+<a class="g" href="#pinewood-face-off"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Face Off</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#magma-showdown"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Showdown</b><span>One heart. You start.</span></a>
+<a class="g" href="#sunrise-rivals"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Rivals</b><span>Classic. A small board, and three in a row win.</span></a>
+<a class="g" href="#seahorse-face-off"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Face Off</b><span>Lamp. The other side starts.</span></a>
+<a class="g" href="#laser-drop-four"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Drop Four</b><span>Two in a row. Some fields are blocked.</span></a>
+<a class="g" href="#cosmic-strategy"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Strategy</b><span>Fast. Beat the clock.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#dune-quartet"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Quartet</b><span>Classic. You start.</span></a>
+<a class="g" href="#cardboard-four-in-a-row"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Four in a Row</b><span>Lamp. A small board, and three in a row win.</span></a>
+<a class="g" href="#windmill-diagonal"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Diagonal</b><span>Two in a row. The other side starts.</span></a>
+<a class="g" href="#frosty-lineup"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Lineup</b><span>Fast. Some fields are blocked.</span></a>
+<a class="g" href="#torchlit-connection"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Connection</b><span>One heart. Beat the clock.</span></a>
+<a class="g" href="#coral-diagonal"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Diagonal</b><span>Lamp. You start.</span></a>
+<a class="g" href="#skyline-lineup"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Lineup</b><span>Two in a row. A small board, and three in a row win.</span></a>
+<a class="g" href="#sleepy-connection"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Connection</b><span>Fast. The other side starts.</span></a>
+<a class="g" href="#palm-showdown"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Showdown</b><span>One heart. Some fields are blocked.</span></a>
+<a class="g" href="#syrup-rivals"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Rivals</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#clover-face-off"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Face Off</b><span>Two in a row. You start.</span></a>
+<a class="g" href="#alpine-drop-four"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Drop Four</b><span>Fast. A small board, and three in a row win.</span></a>
+<a class="g" href="#robot-strategy"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Strategy</b><span>One heart. The other side starts.</span></a>
+<a class="g" href="#harvest-quartet"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Quartet</b><span>Classic. Some fields are blocked.</span></a>
+<a class="g" href="#ashen-four-in-a-row"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Four in a Row</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#moonlit-strategy"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Strategy</b><span>Fast. You start.</span></a>
+<a class="g" href="#sunken-quartet"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Quartet</b><span>One heart. A small board, and three in a row win.</span></a>
+<a class="g" href="#midtown-four-in-a-row"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Four in a Row</b><span>Classic. The other side starts.</span></a>
+<a class="g" href="#crater-diagonal"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Diagonal</b><span>Lamp. Some fields are blocked.</span></a>
+<a class="g" href="#mirage-lineup"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Lineup</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#static-connection"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Connection</b><span>One heart. You start.</span></a>
+<a class="g" href="#fern-showdown"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Showdown</b><span>Classic. A small board, and three in a row win.</span></a>
+<a class="g" href="#crystal-rivals"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Rivals</b><span>Lamp. The other side starts.</span></a>
+<a class="g" href="#misty-face-off"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Face Off</b><span>Two in a row. Some fields are blocked.</span></a>
+<a class="g" href="#tidal-drop-four"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Drop Four</b><span>Fast. Beat the clock.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#neon-rivals"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Rivals</b><span>Classic. You start.</span></a>
+<a class="g" href="#orbital-face-off"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Face Off</b><span>Lamp. A small board, and three in a row win.</span></a>
+<a class="g" href="#umbrella-drop-four"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Drop Four</b><span>Two in a row. The other side starts.</span></a>
+<a class="g" href="#wind-up-strategy"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Strategy</b><span>Fast. Some fields are blocked.</span></a>
+<a class="g" href="#picnic-quartet"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Quartet</b><span>One heart. Beat the clock.</span></a>
+<a class="g" href="#glacier-four-in-a-row"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Four in a Row</b><span>Lamp. You start.</span></a>
+<a class="g" href="#banner-diagonal"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Diagonal</b><span>Two in a row. A small board, and three in a row win.</span></a>
+<a class="g" href="#foggy-lineup"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Lineup</b><span>Fast. The other side starts.</span></a>
+<a class="g" href="#downtown-connection"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Connection</b><span>One heart. Some fields are blocked.</span></a>
+<a class="g" href="#starry-showdown"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Showdown</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#sandy-lineup"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Lineup</b><span>Two in a row. You start.</span></a>
+<a class="g" href="#marshmallow-connection"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Connection</b><span>Fast. A small board, and three in a row win.</span></a>
+<a class="g" href="#rover-showdown"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Showdown</b><span>One heart. The other side starts.</span></a>
+<a class="g" href="#blizzard-rivals"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Rivals</b><span>Classic. Some fields are blocked.</span></a>
+<a class="g" href="#quantum-face-off"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Face Off</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#maple-drop-four"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Drop Four</b><span>Fast. You start.</span></a>
+<a class="g" href="#volcano-strategy"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Strategy</b><span>One heart. A small board, and three in a row win.</span></a>
+<a class="g" href="#dewdrop-quartet"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Quartet</b><span>Classic. The other side starts.</span></a>
+<a class="g" href="#trench-four-in-a-row"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Four in a Row</b><span>Lamp. Some fields are blocked.</span></a>
+<a class="g" href="#electric-diagonal"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Diagonal</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#rusty-quartet"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Quartet</b><span>One heart. You start.</span></a>
+<a class="g" href="#oasis-four-in-a-row"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Four in a Row</b><span>Classic. A small board, and three in a row win.</span></a>
+<a class="g" href="#button-diagonal"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Diagonal</b><span>Lamp. The other side starts.</span></a>
+<a class="g" href="#acorn-lineup"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Lineup</b><span>Two in a row. Some fields are blocked.</span></a>
+<a class="g" href="#polar-connection"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Connection</b><span>Fast. Beat the clock.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#early-showdown"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Showdown</b><span>Classic. You start.</span></a>
+<a class="g" href="#anchor-rivals"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Rivals</b><span>Lamp. A small board, and three in a row win.</span></a>
+<a class="g" href="#backstreet-face-off"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Face Off</b><span>Two in a row. The other side starts.</span></a>
+<a class="g" href="#comet-drop-four"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Drop Four</b><span>Fast. Some fields are blocked.</span></a>
+<a class="g" href="#seaside-strategy"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Strategy</b><span>One heart. Beat the clock.</span></a>
+<a class="g" href="#wooden-face-off"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Face Off</b><span>Lamp. You start.</span></a>
+<a class="g" href="#sunny-drop-four"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Drop Four</b><span>Two in a row. A small board, and three in a row win.</span></a>
+<a class="g" href="#sledge-strategy"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Strategy</b><span>Fast. The other side starts.</span></a>
+<a class="g" href="#dungeon-quartet"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Quartet</b><span>One heart. Some fields are blocked.</span></a>
+<a class="g" href="#cider-four-in-a-row"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Four in a Row</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#rooftop-diagonal"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Diagonal</b><span>Two in a row. You start.</span></a>
+<a class="g" href="#lantern-lineup"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Lineup</b><span>Fast. A small board, and three in a row win.</span></a>
+<a class="g" href="#submarine-connection"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Connection</b><span>One heart. The other side starts.</span></a>
+<a class="g" href="#toffee-showdown"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Showdown</b><span>Classic. Some fields are blocked.</span></a>
+<a class="g" href="#canyon-rivals"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Rivals</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#snowy-connection"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Connection</b><span>Fast. You start.</span></a>
+<a class="g" href="#bubbling-showdown"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Showdown</b><span>One heart. A small board, and three in a row win.</span></a>
+<a class="g" href="#firefly-rivals"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Rivals</b><span>Classic. The other side starts.</span></a>
+<a class="g" href="#ember-face-off"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Face Off</b><span>Lamp. Some fields are blocked.</span></a>
+<a class="g" href="#golden-drop-four"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Drop Four</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#abyss-strategy"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Strategy</b><span>One heart. You start.</span></a>
+<a class="g" href="#synth-quartet"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Quartet</b><span>Classic. A small board, and three in a row win.</span></a>
+<a class="g" href="#galactic-four-in-a-row"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Four in a Row</b><span>Lamp. The other side starts.</span></a>
+<a class="g" href="#cactus-diagonal"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Diagonal</b><span>Two in a row. Some fields are blocked.</span></a>
+<a class="g" href="#marble-lineup"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Lineup</b><span>Fast. Beat the clock.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../flood/">Next: Fill with colour</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Four in a row</a>
+<div id="game"></div>
+<script>window.GAMES=[["mossy-four-in-a-row","Mossy Four in a Row",0,0,0,"🦔","🍄","🦡","forest",0],["icicle-diagonal","Icicle Diagonal",1,0,1,"🐧","💠","🪨","ice",0],["turret-lineup","Turret Lineup",2,0,2,"🐲","🪙","🏹","castle",0],["lagoon-connection","Lagoon Connection",3,0,3,"🐬","🐟","🪼","sea",0],["metro-showdown","Metro Showdown",4,0,4,"🐭","🧀","🐈","city",0],["nebula-rivals","Nebula Rivals",0,0,1,"🚀","🪐","☄️","space",0],["surfing-face-off","Surfing Face Off",1,0,2,"🏄","🍍","🦈","beach",0],["jellybean-drop-four","Jellybean Drop Four",2,0,3,"🐹","🍫","🍋","candy",0],["daisy-strategy","Daisy Strategy",3,0,4,"🐝","🌼","🕷️","meadow",0],["avalanche-quartet","Avalanche Quartet",4,0,0,"🦣","🌿","🏔️","snow",0],["drawbridge-drop-four","Drawbridge Drop Four",0,0,2,"🐴","🛡️","🐉","castle",0],["amber-strategy","Amber Strategy",1,0,3,"🐿️","🌰","🦝","autumn",0],["furnace-quartet","Furnace Quartet",2,0,4,"🐉","💰","🛡️","lava",0],["midnight-four-in-a-row","Midnight Four in a Row",3,0,0,"🐈‍⬛","🐟","🐕","night",0],["kelp-diagonal","Kelp Diagonal",4,0,1,"🦀","🐚","🐡","deep",0],["sugar-lineup","Sugar Lineup",0,0,3,"🦄","🍬","🧅","candy",0],["red-dust-connection","Red Dust Connection",1,0,4,"👽","🥔","☄️","mars",0],["sandstorm-showdown","Sandstorm Showdown",2,0,0,"🐎","💧","🪨","desert",0],["gadget-rivals","Gadget Rivals",3,0,1,"🤖","⚙️","🧲","lab",0],["pinewood-face-off","Pinewood Face Off",4,0,2,"🐻","🍯","🐝","forest",0],["magma-showdown","Magma Showdown",0,0,4,"🐲","🍗","🧊","lava",0],["sunrise-rivals","Sunrise Rivals",1,0,0,"🦩","🦐","🐆","dawn",0],["seahorse-face-off","Seahorse Face Off",2,0,1,"🐡","🌟","🦞","sea",0],["laser-drop-four","Laser Drop Four",3,0,2,"🦾","🔋","💣","neon",0],["cosmic-strategy","Cosmic Strategy",4,0,3,"🤖","💠","💥","space",0],["dune-quartet","Dune Quartet",0,1,0,"🐪","🌴","🦂","desert",0],["cardboard-four-in-a-row","Cardboard Four in a Row",1,1,1,"🐥","🎁","✂️","toy",0],["windmill-diagonal","Windmill Diagonal",2,1,2,"🐑","🌾","🐺","meadow",0],["frosty-lineup","Frosty Lineup",3,1,3,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-connection","Torchlit Connection",4,1,4,"🧛","🍷","🧄","castle",0],["coral-diagonal","Coral Diagonal",0,1,1,"🐠","🦐","🦈","sea",0],["skyline-lineup","Skyline Lineup",1,1,2,"🦸","🌟","⚡","city",0],["sleepy-connection","Sleepy Connection",2,1,3,"🐨","🌿","🔔","night",0],["palm-showdown","Palm Showdown",3,1,4,"🦜","🥥","🦂","beach",0],["syrup-rivals","Syrup Rivals",4,1,0,"🐝","🧁","🧂","candy",0],["clover-face-off","Clover Face Off",0,1,2,"🐰","🥕","🦊","meadow",0],["alpine-drop-four","Alpine Drop Four",1,1,3,"🐐","🧀","🪨","snow",0],["robot-strategy","Robot Strategy",2,1,4,"🦿","🔧","💧","lab",0],["harvest-quartet","Harvest Quartet",3,1,0,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-four-in-a-row","Ashen Four in a Row",4,1,1,"😈","🌶️","🪨","lava",0],["moonlit-strategy","Moonlit Strategy",0,1,3,"🦉","🐭","🦇","night",0],["sunken-quartet","Sunken Quartet",1,1,4,"🤿","🏺","🪼","deep",0],["midtown-four-in-a-row","Midtown Four in a Row",2,1,0,"🛵","🍣","🚧","neon",0],["crater-diagonal","Crater Diagonal",3,1,1,"🧑‍🚀","🧊","🪨","mars",0],["mirage-lineup","Mirage Lineup",4,1,2,"🧞","🏺","🌪️","desert",0],["static-connection","Static Connection",0,1,4,"🧑‍🔬","💡","⚡","lab",0],["fern-showdown","Fern Showdown",1,1,0,"🦌","🍃","🐺","forest",0],["crystal-rivals","Crystal Rivals",2,1,1,"🧚","💎","❄️","ice",0],["misty-face-off","Misty Face Off",3,1,2,"🦢","🌸","🐊","dawn",0],["tidal-drop-four","Tidal Drop Four",4,1,3,"🐳","🫧","⚓","sea",0],["neon-rivals","Neon Rivals",0,2,0,"🤖","💾","⚡","neon",0],["orbital-face-off","Orbital Face Off",1,2,1,"👾","🔋","🌑","space",0],["umbrella-drop-four","Umbrella Drop Four",2,2,2,"🐧","🍦","🌵","beach",0],["wind-up-strategy","Wind-Up Strategy",3,2,3,"🐵","🔑","🔨","toy",0],["picnic-quartet","Picnic Quartet",4,2,4,"🐻","🍓","🐜","meadow",0],["glacier-four-in-a-row","Glacier Four in a Row",0,2,1,"🦭","🐟","🧊","ice",0],["banner-diagonal","Banner Diagonal",1,2,2,"👸","👑","🗡️","castle",0],["foggy-lineup","Foggy Lineup",2,2,3,"🦡","🍐","🕸️","autumn",0],["downtown-connection","Downtown Connection",3,2,4,"🚕","💼","🚧","city",0],["starry-showdown","Starry Showdown",4,2,0,"🧑‍🚀","⭐","☄️","night",0],["sandy-lineup","Sandy Lineup",0,2,2,"🦀","🐚","🐦","beach",0],["marshmallow-connection","Marshmallow Connection",1,2,3,"🐰","🍩","🌶️","candy",0],["rover-showdown","Rover Showdown",2,2,4,"🚙","📡","🕳️","mars",0],["blizzard-rivals","Blizzard Rivals",3,2,0,"🐺","🍖","🌲","snow",0],["quantum-face-off","Quantum Face Off",4,2,1,"🐱","🔬","📦","lab",0],["maple-drop-four","Maple Drop Four",0,2,3,"🦊","🍁","🌵","autumn",0],["volcano-strategy","Volcano Strategy",1,2,4,"🦎","🔥","💧","lava",0],["dewdrop-quartet","Dewdrop Quartet",2,2,0,"🐞","🌷","🐸","dawn",0],["trench-four-in-a-row","Trench Four in a Row",3,2,1,"🦑","🔮","🪨","deep",0],["electric-diagonal","Electric Diagonal",4,2,2,"🐼","🍜","🔌","neon",0],["rusty-quartet","Rusty Quartet",0,2,4,"🤖","🔩","🌋","mars",0],["oasis-four-in-a-row","Oasis Four in a Row",1,2,0,"🦁","🍈","🌵","desert",0],["button-diagonal","Button Diagonal",2,2,1,"🐘","🧩","🪡","toy",0],["acorn-lineup","Acorn Lineup",3,2,2,"🐿️","🌰","🦅","forest",0],["polar-connection","Polar Connection",4,2,3,"🦌","🫐","🐺","ice",0],["early-showdown","Early Showdown",0,3,0,"🐓","🌽","🦊","dawn",0],["anchor-rivals","Anchor Rivals",1,3,1,"🧜","🐚","🦑","sea",0],["backstreet-face-off","Backstreet Face Off",2,3,2,"🦝","🍕","👮","city",0],["comet-drop-four","Comet Drop Four",3,3,3,"🛸","🌟","🛰️","space",0],["seaside-strategy","Seaside Strategy",4,3,4,"🐢","🍉","🪨","beach",0],["wooden-face-off","Wooden Face Off",0,3,1,"🧸","🎈","📌","toy",0],["sunny-drop-four","Sunny Drop Four",1,3,2,"🐮","🌻","🐍","meadow",0],["sledge-strategy","Sledge Strategy",2,3,3,"🐕","🦴","🌲","snow",0],["dungeon-quartet","Dungeon Quartet",3,3,4,"🧝","🗝️","🕷️","castle",0],["cider-four-in-a-row","Cider Four in a Row",4,3,0,"🐗","🍎","🐛","autumn",0],["rooftop-diagonal","Rooftop Diagonal",0,3,2,"🐱","🐟","🐕","city",0],["lantern-lineup","Lantern Lineup",1,3,3,"🧙","🕯️","👻","night",0],["submarine-connection","Submarine Connection",2,3,4,"🐋","💡","💣","deep",0],["toffee-showdown","Toffee Showdown",3,3,0,"🐻","🍭","🥦","candy",0],["canyon-rivals","Canyon Rivals",4,3,1,"🦎","💎","🦂","mars",0],["snowy-connection","Snowy Connection",0,3,3,"🐧","🐟","⛄","snow",0],["bubbling-showdown","Bubbling Showdown",1,3,4,"🐹","🧪","☣️","lab",0],["firefly-rivals","Firefly Rivals",2,3,0,"🦝","🍇","🦉","forest",0],["ember-face-off","Ember Face Off",3,3,1,"🦖","🥚","🌋","lava",0],["golden-drop-four","Golden Drop Four",4,3,2,"🦁","🥇","🐝","dawn",0],["abyss-strategy","Abyss Strategy",0,3,4,"🐙","💎","🦈","deep",0],["synth-quartet","Synth Quartet",1,3,0,"🕶️","🎵","🔇","neon",0],["galactic-four-in-a-row","Galactic Four in a Row",2,3,1,"👽","🌙","🪨","space",0],["cactus-diagonal","Cactus Diagonal",3,3,2,"🦎","🌺","🐍","desert",0],["marble-lineup","Marble Lineup",4,3,3,"🤡","🔵","🪨","toy",0]];window.KIND="four"</script>
+<script src="../core.js"></script>
+<script src="../g2.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

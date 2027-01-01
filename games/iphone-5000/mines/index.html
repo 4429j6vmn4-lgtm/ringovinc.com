@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Minefields: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 minefields games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/mines/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Minefields: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 minefields games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/mines/">
+<meta property="og:image" content="https://ringovinc.com/games/arcade/img/three-lost-rings.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Minefields</h1>
+    <p>Open every free field. The number shows how many dangers touch it. Use the flag button to mark. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../maze/">Next: Mazes</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#cosmic-minefield"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Minefield</b><span>Classic. The first tap is always safe.</span></a>
+<a class="g" href="#dune-tiptoe"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Tiptoe</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#cardboard-safe-path"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Safe Path</b><span>Two in a row. Find the three prizes. You do not have to open the rest.</span></a>
+<a class="g" href="#windmill-probe"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Probe</b><span>Star clock. You start with a part already open.</span></a>
+<a class="g" href="#frosty-flags"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Flags</b><span>Sprint. A prize field shows one danger nearby.</span></a>
+<a class="g" href="#torchlit-sweeper"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Sweeper</b><span>Lamp. The first tap is always safe.</span></a>
+<a class="g" href="#coral-hunch"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Hunch</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#skyline-careful-steps"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Careful Steps</b><span>Star clock. Find the three prizes. You do not have to open the rest.</span></a>
+<a class="g" href="#sleepy-hidden-danger"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Hidden Danger</b><span>Sprint. You start with a part already open.</span></a>
+<a class="g" href="#palm-warning-signs"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Warning Signs</b><span>Classic. A prize field shows one danger nearby.</span></a>
+<a class="g" href="#syrup-careful-steps"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Careful Steps</b><span>Two in a row. The first tap is always safe.</span></a>
+<a class="g" href="#clover-hidden-danger"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Hidden Danger</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#alpine-warning-signs"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Warning Signs</b><span>Sprint. Find the three prizes. You do not have to open the rest.</span></a>
+<a class="g" href="#robot-minefield"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Minefield</b><span>Classic. You start with a part already open.</span></a>
+<a class="g" href="#harvest-tiptoe"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Tiptoe</b><span>Lamp. A prize field shows one danger nearby.</span></a>
+<a class="g" href="#ashen-safe-path"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Safe Path</b><span>Star clock. The first tap is always safe.</span></a>
+<a class="g" href="#moonlit-probe"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Probe</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#sunken-flags"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Flags</b><span>Classic. Find the three prizes. You do not have to open the rest.</span></a>
+<a class="g" href="#midtown-sweeper"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Sweeper</b><span>Lamp. You start with a part already open.</span></a>
+<a class="g" href="#crater-hunch"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Hunch</b><span>Two in a row. A prize field shows one danger nearby.</span></a>
+<a class="g" href="#mirage-flags"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Flags</b><span>Sprint. The first tap is always safe.</span></a>
+<a class="g" href="#static-sweeper"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Sweeper</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#fern-hunch"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Hunch</b><span>Lamp. Find the three prizes. You do not have to open the rest.</span></a>
+<a class="g" href="#crystal-careful-steps"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Careful Steps</b><span>Two in a row. You start with a part already open.</span></a>
+<a class="g" href="#misty-hidden-danger"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Hidden Danger</b><span>Star clock. A prize field shows one danger nearby.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#tidal-warning-signs"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Warning Signs</b><span>Classic. The first tap is always safe.</span></a>
+<a class="g" href="#neon-minefield"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Minefield</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#orbital-tiptoe"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Tiptoe</b><span>Two in a row. Find the three prizes. You do not have to open the rest.</span></a>
+<a class="g" href="#umbrella-safe-path"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Safe Path</b><span>Star clock. You start with a part already open.</span></a>
+<a class="g" href="#wind-up-probe"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Probe</b><span>Sprint. A prize field shows one danger nearby.</span></a>
+<a class="g" href="#picnic-tiptoe"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Tiptoe</b><span>Lamp. The first tap is always safe.</span></a>
+<a class="g" href="#glacier-safe-path"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Safe Path</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#banner-probe"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Probe</b><span>Star clock. Find the three prizes. You do not have to open the rest.</span></a>
+<a class="g" href="#foggy-flags"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Flags</b><span>Sprint. You start with a part already open.</span></a>
+<a class="g" href="#downtown-sweeper"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Sweeper</b><span>Classic. A prize field shows one danger nearby.</span></a>
+<a class="g" href="#starry-hunch"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Hunch</b><span>Two in a row. The first tap is always safe.</span></a>
+<a class="g" href="#sandy-careful-steps"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Careful Steps</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#marshmallow-hidden-danger"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Hidden Danger</b><span>Sprint. Find the three prizes. You do not have to open the rest.</span></a>
+<a class="g" href="#rover-warning-signs"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Warning Signs</b><span>Classic. You start with a part already open.</span></a>
+<a class="g" href="#blizzard-minefield"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Minefield</b><span>Lamp. A prize field shows one danger nearby.</span></a>
+<a class="g" href="#quantum-hidden-danger"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Hidden Danger</b><span>Star clock. The first tap is always safe.</span></a>
+<a class="g" href="#maple-warning-signs"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Warning Signs</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#volcano-minefield"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Minefield</b><span>Classic. Find the three prizes. You do not have to open the rest.</span></a>
+<a class="g" href="#dewdrop-tiptoe"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Tiptoe</b><span>Lamp. You start with a part already open.</span></a>
+<a class="g" href="#trench-safe-path"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Safe Path</b><span>Two in a row. A prize field shows one danger nearby.</span></a>
+<a class="g" href="#electric-probe"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Probe</b><span>Sprint. The first tap is always safe.</span></a>
+<a class="g" href="#rusty-flags"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Flags</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#oasis-sweeper"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Sweeper</b><span>Lamp. Find the three prizes. You do not have to open the rest.</span></a>
+<a class="g" href="#button-hunch"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Hunch</b><span>Two in a row. You start with a part already open.</span></a>
+<a class="g" href="#acorn-careful-steps"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Careful Steps</b><span>Star clock. A prize field shows one danger nearby.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#polar-sweeper"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Sweeper</b><span>Classic. The first tap is always safe.</span></a>
+<a class="g" href="#early-hunch"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Hunch</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#anchor-careful-steps"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Careful Steps</b><span>Two in a row. Find the three prizes. You do not have to open the rest.</span></a>
+<a class="g" href="#backstreet-hidden-danger"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Hidden Danger</b><span>Star clock. You start with a part already open.</span></a>
+<a class="g" href="#comet-warning-signs"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Warning Signs</b><span>Sprint. A prize field shows one danger nearby.</span></a>
+<a class="g" href="#seaside-minefield"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Minefield</b><span>Lamp. The first tap is always safe.</span></a>
+<a class="g" href="#wooden-tiptoe"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Tiptoe</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#sunny-safe-path"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Safe Path</b><span>Star clock. Find the three prizes. You do not have to open the rest.</span></a>
+<a class="g" href="#sledge-probe"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Probe</b><span>Sprint. You start with a part already open.</span></a>
+<a class="g" href="#dungeon-flags"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Flags</b><span>Classic. A prize field shows one danger nearby.</span></a>
+<a class="g" href="#cider-safe-path"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Safe Path</b><span>Two in a row. The first tap is always safe.</span></a>
+<a class="g" href="#rooftop-probe"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Probe</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#lantern-flags"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Flags</b><span>Sprint. Find the three prizes. You do not have to open the rest.</span></a>
+<a class="g" href="#submarine-sweeper"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Sweeper</b><span>Classic. You start with a part already open.</span></a>
+<a class="g" href="#toffee-hunch"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Hunch</b><span>Lamp. A prize field shows one danger nearby.</span></a>
+<a class="g" href="#canyon-careful-steps"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Careful Steps</b><span>Star clock. The first tap is always safe.</span></a>
+<a class="g" href="#snowy-hidden-danger"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Hidden Danger</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#bubbling-warning-signs"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Warning Signs</b><span>Classic. Find the three prizes. You do not have to open the rest.</span></a>
+<a class="g" href="#firefly-minefield"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Minefield</b><span>Lamp. You start with a part already open.</span></a>
+<a class="g" href="#ember-tiptoe"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Tiptoe</b><span>Two in a row. A prize field shows one danger nearby.</span></a>
+<a class="g" href="#golden-warning-signs"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Warning Signs</b><span>Sprint. The first tap is always safe.</span></a>
+<a class="g" href="#abyss-minefield"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Minefield</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#synth-tiptoe"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Tiptoe</b><span>Lamp. Find the three prizes. You do not have to open the rest.</span></a>
+<a class="g" href="#galactic-safe-path"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Safe Path</b><span>Two in a row. You start with a part already open.</span></a>
+<a class="g" href="#cactus-probe"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Probe</b><span>Star clock. A prize field shows one danger nearby.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#marble-flags"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Flags</b><span>Classic. The first tap is always safe.</span></a>
+<a class="g" href="#mossy-sweeper"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Sweeper</b><span>Lamp. Beat the clock.</span></a>
+<a class="g" href="#icicle-hunch"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Hunch</b><span>Two in a row. Find the three prizes. You do not have to open the rest.</span></a>
+<a class="g" href="#turret-careful-steps"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Careful Steps</b><span>Star clock. You start with a part already open.</span></a>
+<a class="g" href="#lagoon-hidden-danger"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Hidden Danger</b><span>Sprint. A prize field shows one danger nearby.</span></a>
+<a class="g" href="#metro-hunch"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Hunch</b><span>Lamp. The first tap is always safe.</span></a>
+<a class="g" href="#nebula-careful-steps"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Careful Steps</b><span>Two in a row. Beat the clock.</span></a>
+<a class="g" href="#surfing-hidden-danger"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Hidden Danger</b><span>Star clock. Find the three prizes. You do not have to open the rest.</span></a>
+<a class="g" href="#jellybean-warning-signs"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Warning Signs</b><span>Sprint. You start with a part already open.</span></a>
+<a class="g" href="#daisy-minefield"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Minefield</b><span>Classic. A prize field shows one danger nearby.</span></a>
+<a class="g" href="#avalanche-tiptoe"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Tiptoe</b><span>Two in a row. The first tap is always safe.</span></a>
+<a class="g" href="#drawbridge-safe-path"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Safe Path</b><span>Star clock. Beat the clock.</span></a>
+<a class="g" href="#amber-probe"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Probe</b><span>Sprint. Find the three prizes. You do not have to open the rest.</span></a>
+<a class="g" href="#furnace-flags"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Flags</b><span>Classic. You start with a part already open.</span></a>
+<a class="g" href="#midnight-sweeper"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Sweeper</b><span>Lamp. A prize field shows one danger nearby.</span></a>
+<a class="g" href="#kelp-probe"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Probe</b><span>Star clock. The first tap is always safe.</span></a>
+<a class="g" href="#sugar-flags"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Flags</b><span>Sprint. Beat the clock.</span></a>
+<a class="g" href="#red-dust-sweeper"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Sweeper</b><span>Classic. Find the three prizes. You do not have to open the rest.</span></a>
+<a class="g" href="#sandstorm-hunch"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Hunch</b><span>Lamp. You start with a part already open.</span></a>
+<a class="g" href="#gadget-careful-steps"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Careful Steps</b><span>Two in a row. A prize field shows one danger nearby.</span></a>
+<a class="g" href="#pinewood-hidden-danger"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Hidden Danger</b><span>Sprint. The first tap is always safe.</span></a>
+<a class="g" href="#magma-warning-signs"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Warning Signs</b><span>Classic. Beat the clock.</span></a>
+<a class="g" href="#sunrise-minefield"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Minefield</b><span>Lamp. Find the three prizes. You do not have to open the rest.</span></a>
+<a class="g" href="#seahorse-tiptoe"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Tiptoe</b><span>Two in a row. You start with a part already open.</span></a>
+<a class="g" href="#laser-safe-path"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Safe Path</b><span>Star clock. A prize field shows one danger nearby.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../maze/">Next: Mazes</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Minefields</a>
+<div id="game"></div>
+<script>window.GAMES=[["cosmic-minefield","Cosmic Minefield",0,0,0,"🤖","💠","💥","space",0],["dune-tiptoe","Dune Tiptoe",1,0,1,"🐪","🌴","🦂","desert",0],["cardboard-safe-path","Cardboard Safe Path",2,0,2,"🐥","🎁","✂️","toy",0],["windmill-probe","Windmill Probe",3,0,5,"🐑","🌾","🐺","meadow",90],["frosty-flags","Frosty Flags",4,0,6,"🐻‍❄️","🍧","🔥","ice",55],["torchlit-sweeper","Torchlit Sweeper",0,0,1,"🧛","🍷","🧄","castle",0],["coral-hunch","Coral Hunch",1,0,2,"🐠","🦐","🦈","sea",0],["skyline-careful-steps","Skyline Careful Steps",2,0,5,"🦸","🌟","⚡","city",90],["sleepy-hidden-danger","Sleepy Hidden Danger",3,0,6,"🐨","🌿","🔔","night",55],["palm-warning-signs","Palm Warning Signs",4,0,0,"🦜","🥥","🦂","beach",0],["syrup-careful-steps","Syrup Careful Steps",0,0,2,"🐝","🧁","🧂","candy",0],["clover-hidden-danger","Clover Hidden Danger",1,0,5,"🐰","🥕","🦊","meadow",90],["alpine-warning-signs","Alpine Warning Signs",2,0,6,"🐐","🧀","🪨","snow",55],["robot-minefield","Robot Minefield",3,0,0,"🦿","🔧","💧","lab",0],["harvest-tiptoe","Harvest Tiptoe",4,0,1,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-safe-path","Ashen Safe Path",0,0,5,"😈","🌶️","🪨","lava",90],["moonlit-probe","Moonlit Probe",1,0,6,"🦉","🐭","🦇","night",55],["sunken-flags","Sunken Flags",2,0,0,"🤿","🏺","🪼","deep",0],["midtown-sweeper","Midtown Sweeper",3,0,1,"🛵","🍣","🚧","neon",0],["crater-hunch","Crater Hunch",4,0,2,"🧑‍🚀","🧊","🪨","mars",0],["mirage-flags","Mirage Flags",0,0,6,"🧞","🏺","🌪️","desert",55],["static-sweeper","Static Sweeper",1,0,0,"🧑‍🔬","💡","⚡","lab",0],["fern-hunch","Fern Hunch",2,0,1,"🦌","🍃","🐺","forest",0],["crystal-careful-steps","Crystal Careful Steps",3,0,2,"🧚","💎","❄️","ice",0],["misty-hidden-danger","Misty Hidden Danger",4,0,5,"🦢","🌸","🐊","dawn",90],["tidal-warning-signs","Tidal Warning Signs",0,1,0,"🐳","🫧","⚓","sea",0],["neon-minefield","Neon Minefield",1,1,1,"🤖","💾","⚡","neon",0],["orbital-tiptoe","Orbital Tiptoe",2,1,2,"👾","🔋","🌑","space",0],["umbrella-safe-path","Umbrella Safe Path",3,1,5,"🐧","🍦","🌵","beach",115],["wind-up-probe","Wind-Up Probe",4,1,6,"🐵","🔑","🔨","toy",70],["picnic-tiptoe","Picnic Tiptoe",0,1,1,"🐻","🍓","🐜","meadow",0],["glacier-safe-path","Glacier Safe Path",1,1,2,"🦭","🐟","🧊","ice",0],["banner-probe","Banner Probe",2,1,5,"👸","👑","🗡️","castle",115],["foggy-flags","Foggy Flags",3,1,6,"🦡","🍐","🕸️","autumn",70],["downtown-sweeper","Downtown Sweeper",4,1,0,"🚕","💼","🚧","city",0],["starry-hunch","Starry Hunch",0,1,2,"🧑‍🚀","⭐","☄️","night",0],["sandy-careful-steps","Sandy Careful Steps",1,1,5,"🦀","🐚","🐦","beach",115],["marshmallow-hidden-danger","Marshmallow Hidden Danger",2,1,6,"🐰","🍩","🌶️","candy",70],["rover-warning-signs","Rover Warning Signs",3,1,0,"🚙","📡","🕳️","mars",0],["blizzard-minefield","Blizzard Minefield",4,1,1,"🐺","🍖","🌲","snow",0],["quantum-hidden-danger","Quantum Hidden Danger",0,1,5,"🐱","🔬","📦","lab",115],["maple-warning-signs","Maple Warning Signs",1,1,6,"🦊","🍁","🌵","autumn",70],["volcano-minefield","Volcano Minefield",2,1,0,"🦎","🔥","💧","lava",0],["dewdrop-tiptoe","Dewdrop Tiptoe",3,1,1,"🐞","🌷","🐸","dawn",0],["trench-safe-path","Trench Safe Path",4,1,2,"🦑","🔮","🪨","deep",0],["electric-probe","Electric Probe",0,1,6,"🐼","🍜","🔌","neon",70],["rusty-flags","Rusty Flags",1,1,0,"🤖","🔩","🌋","mars",0],["oasis-sweeper","Oasis Sweeper",2,1,1,"🦁","🍈","🌵","desert",0],["button-hunch","Button Hunch",3,1,2,"🐘","🧩","🪡","toy",0],["acorn-careful-steps","Acorn Careful Steps",4,1,5,"🐿️","🌰","🦅","forest",115],["polar-sweeper","Polar Sweeper",0,2,0,"🦌","🫐","🐺","ice",0],["early-hunch","Early Hunch",1,2,1,"🐓","🌽","🦊","dawn",0],["anchor-careful-steps","Anchor Careful Steps",2,2,2,"🧜","🐚","🦑","sea",0],["backstreet-hidden-danger","Backstreet Hidden Danger",3,2,5,"🦝","🍕","👮","city",135],["comet-warning-signs","Comet Warning Signs",4,2,6,"🛸","🌟","🛰️","space",85],["seaside-minefield","Seaside Minefield",0,2,1,"🐢","🍉","🪨","beach",0],["wooden-tiptoe","Wooden Tiptoe",1,2,2,"🧸","🎈","📌","toy",0],["sunny-safe-path","Sunny Safe Path",2,2,5,"🐮","🌻","🐍","meadow",135],["sledge-probe","Sledge Probe",3,2,6,"🐕","🦴","🌲","snow",85],["dungeon-flags","Dungeon Flags",4,2,0,"🧝","🗝️","🕷️","castle",0],["cider-safe-path","Cider Safe Path",0,2,2,"🐗","🍎","🐛","autumn",0],["rooftop-probe","Rooftop Probe",1,2,5,"🐱","🐟","🐕","city",135],["lantern-flags","Lantern Flags",2,2,6,"🧙","🕯️","👻","night",85],["submarine-sweeper","Submarine Sweeper",3,2,0,"🐋","💡","💣","deep",0],["toffee-hunch","Toffee Hunch",4,2,1,"🐻","🍭","🥦","candy",0],["canyon-careful-steps","Canyon Careful Steps",0,2,5,"🦎","💎","🦂","mars",135],["snowy-hidden-danger","Snowy Hidden Danger",1,2,6,"🐧","🐟","⛄","snow",85],["bubbling-warning-signs","Bubbling Warning Signs",2,2,0,"🐹","🧪","☣️","lab",0],["firefly-minefield","Firefly Minefield",3,2,1,"🦝","🍇","🦉","forest",0],["ember-tiptoe","Ember Tiptoe",4,2,2,"🦖","🥚","🌋","lava",0],["golden-warning-signs","Golden Warning Signs",0,2,6,"🦁","🥇","🐝","dawn",85],["abyss-minefield","Abyss Minefield",1,2,0,"🐙","💎","🦈","deep",0],["synth-tiptoe","Synth Tiptoe",2,2,1,"🕶️","🎵","🔇","neon",0],["galactic-safe-path","Galactic Safe Path",3,2,2,"👽","🌙","🪨","space",0],["cactus-probe","Cactus Probe",4,2,5,"🦎","🌺","🐍","desert",135],["marble-flags","Marble Flags",0,3,0,"🤡","🔵","🪨","toy",0],["mossy-sweeper","Mossy Sweeper",1,3,1,"🦔","🍄","🦡","forest",0],["icicle-hunch","Icicle Hunch",2,3,2,"🐧","💠","🪨","ice",0],["turret-careful-steps","Turret Careful Steps",3,3,5,"🐲","🪙","🏹","castle",160],["lagoon-hidden-danger","Lagoon Hidden Danger",4,3,6,"🐬","🐟","🪼","sea",95],["metro-hunch","Metro Hunch",0,3,1,"🐭","🧀","🐈","city",0],["nebula-careful-steps","Nebula Careful Steps",1,3,2,"🚀","🪐","☄️","space",0],["surfing-hidden-danger","Surfing Hidden Danger",2,3,5,"🏄","🍍","🦈","beach",160],["jellybean-warning-signs","Jellybean Warning Signs",3,3,6,"🐹","🍫","🍋","candy",95],["daisy-minefield","Daisy Minefield",4,3,0,"🐝","🌼","🕷️","meadow",0],["avalanche-tiptoe","Avalanche Tiptoe",0,3,2,"🦣","🌿","🏔️","snow",0],["drawbridge-safe-path","Drawbridge Safe Path",1,3,5,"🐴","🛡️","🐉","castle",160],["amber-probe","Amber Probe",2,3,6,"🐿️","🌰","🦝","autumn",95],["furnace-flags","Furnace Flags",3,3,0,"🐉","💰","🛡️","lava",0],["midnight-sweeper","Midnight Sweeper",4,3,1,"🐈‍⬛","🐟","🐕","night",0],["kelp-probe","Kelp Probe",0,3,5,"🦀","🐚","🐡","deep",160],["sugar-flags","Sugar Flags",1,3,6,"🦄","🍬","🧅","candy",95],["red-dust-sweeper","Red Dust Sweeper",2,3,0,"👽","🥔","☄️","mars",0],["sandstorm-hunch","Sandstorm Hunch",3,3,1,"🐎","💧","🪨","desert",0],["gadget-careful-steps","Gadget Careful Steps",4,3,2,"🤖","⚙️","🧲","lab",0],["pinewood-hidden-danger","Pinewood Hidden Danger",0,3,6,"🐻","🍯","🐝","forest",95],["magma-warning-signs","Magma Warning Signs",1,3,0,"🐲","🍗","🧊","lava",0],["sunrise-minefield","Sunrise Minefield",2,3,1,"🦩","🦐","🐆","dawn",0],["seahorse-tiptoe","Seahorse Tiptoe",3,3,2,"🐡","🌟","🦞","sea",0],["laser-safe-path","Laser Safe Path",4,3,5,"🦾","🔋","💣","neon",160]];window.KIND="mines"</script>
+<script src="../core.js"></script>
+<script src="../puzzle.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Snakes: 100 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="100 snakes games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-5000/snake/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Snakes: 100 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="100 snakes games in four levels. Try a free preview of each one on your iPhone or computer, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-5000/snake/">
+<meta property="og:image" content="https://ringovinc.com/games/arcade/img/rocky-supper.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All 5000 games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>Snakes</h1>
+    <p>Swipe or use the arrow keys to steer. Eat to grow. Each of the 100 games has its own mix of rules, level and way to play. The full pack of 100 will cost $10 USD. It is not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search these 100 games" aria-label="Search these 100 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <nav class="chips" aria-label="Levels"><a href="#level-easy">Easy</a><a href="#level-medium">Medium</a><a href="#level-hard">Hard</a><a href="#level-expert">Expert</a><a href="../brick/">Next: Brick breakers</a></nav>
+  <p id="none" hidden>No game found. Try another word.</p>
+  <section class="row" id="level-easy"><div class="section-head"><h2>Easy</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#moonlit-nibbler"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐭</small>🦉<small>🦇</small></i><b>Moonlit Nibbler</b><span>Classic. Do not touch the edges.</span></a>
+<a class="g" href="#sunken-coil"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🏺</small>🤿<small>🪼</small></i><b>Sunken Coil</b><span>Lamp. Leave on one side and come back on the other.</span></a>
+<a class="g" href="#midtown-supper-line"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍣</small>🛵<small>🚧</small></i><b>Midtown Supper Line</b><span>Two in a row. Rocks block the way.</span></a>
+<a class="g" href="#crater-parade"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🧊</small>🧑‍🚀<small>🪨</small></i><b>Crater Parade</b><span>Fast. Some of the food is bad: leave it.</span></a>
+<a class="g" href="#mirage-long-lunch"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🏺</small>🧞<small>🌪️</small></i><b>Mirage Long Lunch</b><span>One heart. Something walks around the field. Keep away from it.</span></a>
+<a class="g" href="#static-slither"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>💡</small>🧑‍🔬<small>⚡</small></i><b>Static Slither</b><span>Lamp. Do not touch the edges.</span></a>
+<a class="g" href="#fern-crawl"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍃</small>🦌<small>🐺</small></i><b>Fern Crawl</b><span>Two in a row. Leave on one side and come back on the other.</span></a>
+<a class="g" href="#crystal-wiggle"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💎</small>🧚<small>❄️</small></i><b>Crystal Wiggle</b><span>Fast. Rocks block the way.</span></a>
+<a class="g" href="#misty-tail-trail"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌸</small>🦢<small>🐊</small></i><b>Misty Tail Trail</b><span>One heart. Some of the food is bad: leave it.</span></a>
+<a class="g" href="#tidal-loop"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🫧</small>🐳<small>⚓</small></i><b>Tidal Loop</b><span>Classic. Something walks around the field. Keep away from it.</span></a>
+<a class="g" href="#neon-wiggle"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>💾</small>🤖<small>⚡</small></i><b>Neon Wiggle</b><span>Two in a row. Do not touch the edges.</span></a>
+<a class="g" href="#orbital-tail-trail"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🔋</small>👾<small>🌑</small></i><b>Orbital Tail Trail</b><span>Fast. Leave on one side and come back on the other.</span></a>
+<a class="g" href="#umbrella-loop"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍦</small>🐧<small>🌵</small></i><b>Umbrella Loop</b><span>One heart. Rocks block the way.</span></a>
+<a class="g" href="#wind-up-nibbler"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔑</small>🐵<small>🔨</small></i><b>Wind-Up Nibbler</b><span>Classic. Some of the food is bad: leave it.</span></a>
+<a class="g" href="#picnic-coil"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🍓</small>🐻<small>🐜</small></i><b>Picnic Coil</b><span>Lamp. Something walks around the field. Keep away from it.</span></a>
+<a class="g" href="#glacier-supper-line"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🐟</small>🦭<small>🧊</small></i><b>Glacier Supper Line</b><span>Fast. Do not touch the edges.</span></a>
+<a class="g" href="#banner-parade"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>👑</small>👸<small>🗡️</small></i><b>Banner Parade</b><span>One heart. Leave on one side and come back on the other.</span></a>
+<a class="g" href="#foggy-long-lunch"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍐</small>🦡<small>🕸️</small></i><b>Foggy Long Lunch</b><span>Classic. Rocks block the way.</span></a>
+<a class="g" href="#downtown-slither"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>💼</small>🚕<small>🚧</small></i><b>Downtown Slither</b><span>Lamp. Some of the food is bad: leave it.</span></a>
+<a class="g" href="#starry-crawl"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>⭐</small>🧑‍🚀<small>☄️</small></i><b>Starry Crawl</b><span>Two in a row. Something walks around the field. Keep away from it.</span></a>
+<a class="g" href="#sandy-long-lunch"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🐚</small>🦀<small>🐦</small></i><b>Sandy Long Lunch</b><span>One heart. Do not touch the edges.</span></a>
+<a class="g" href="#marshmallow-slither"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍩</small>🐰<small>🌶️</small></i><b>Marshmallow Slither</b><span>Classic. Leave on one side and come back on the other.</span></a>
+<a class="g" href="#rover-crawl"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>📡</small>🚙<small>🕳️</small></i><b>Rover Crawl</b><span>Lamp. Rocks block the way.</span></a>
+<a class="g" href="#blizzard-wiggle"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🍖</small>🐺<small>🌲</small></i><b>Blizzard Wiggle</b><span>Two in a row. Some of the food is bad: leave it.</span></a>
+<a class="g" href="#quantum-tail-trail"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔬</small>🐱<small>📦</small></i><b>Quantum Tail Trail</b><span>Fast. Something walks around the field. Keep away from it.</span></a>
+</div></section>
+  <section class="row" id="level-medium"><div class="section-head"><h2>Medium</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#maple-loop"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍁</small>🦊<small>🌵</small></i><b>Maple Loop</b><span>Classic. Do not touch the edges.</span></a>
+<a class="g" href="#volcano-nibbler"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🔥</small>🦎<small>💧</small></i><b>Volcano Nibbler</b><span>Lamp. Leave on one side and come back on the other.</span></a>
+<a class="g" href="#dewdrop-coil"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌷</small>🐞<small>🐸</small></i><b>Dewdrop Coil</b><span>Two in a row. Rocks block the way.</span></a>
+<a class="g" href="#trench-supper-line"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🔮</small>🦑<small>🪨</small></i><b>Trench Supper Line</b><span>Fast. Some of the food is bad: leave it.</span></a>
+<a class="g" href="#electric-parade"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🍜</small>🐼<small>🔌</small></i><b>Electric Parade</b><span>One heart. Something walks around the field. Keep away from it.</span></a>
+<a class="g" href="#rusty-coil"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🔩</small>🤖<small>🌋</small></i><b>Rusty Coil</b><span>Lamp. Do not touch the edges.</span></a>
+<a class="g" href="#oasis-supper-line"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🍈</small>🦁<small>🌵</small></i><b>Oasis Supper Line</b><span>Two in a row. Leave on one side and come back on the other.</span></a>
+<a class="g" href="#button-parade"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🧩</small>🐘<small>🪡</small></i><b>Button Parade</b><span>Fast. Rocks block the way.</span></a>
+<a class="g" href="#acorn-long-lunch"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🌰</small>🐿️<small>🦅</small></i><b>Acorn Long Lunch</b><span>One heart. Some of the food is bad: leave it.</span></a>
+<a class="g" href="#polar-slither"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🫐</small>🦌<small>🐺</small></i><b>Polar Slither</b><span>Classic. Something walks around the field. Keep away from it.</span></a>
+<a class="g" href="#early-crawl"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🌽</small>🐓<small>🦊</small></i><b>Early Crawl</b><span>Two in a row. Do not touch the edges.</span></a>
+<a class="g" href="#anchor-wiggle"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐚</small>🧜<small>🦑</small></i><b>Anchor Wiggle</b><span>Fast. Leave on one side and come back on the other.</span></a>
+<a class="g" href="#backstreet-tail-trail"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🍕</small>🦝<small>👮</small></i><b>Backstreet Tail Trail</b><span>One heart. Rocks block the way.</span></a>
+<a class="g" href="#comet-loop"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌟</small>🛸<small>🛰️</small></i><b>Comet Loop</b><span>Classic. Some of the food is bad: leave it.</span></a>
+<a class="g" href="#seaside-nibbler"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍉</small>🐢<small>🪨</small></i><b>Seaside Nibbler</b><span>Lamp. Something walks around the field. Keep away from it.</span></a>
+<a class="g" href="#wooden-tail-trail"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎈</small>🧸<small>📌</small></i><b>Wooden Tail Trail</b><span>Fast. Do not touch the edges.</span></a>
+<a class="g" href="#sunny-loop"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌻</small>🐮<small>🐍</small></i><b>Sunny Loop</b><span>One heart. Leave on one side and come back on the other.</span></a>
+<a class="g" href="#sledge-nibbler"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🦴</small>🐕<small>🌲</small></i><b>Sledge Nibbler</b><span>Classic. Rocks block the way.</span></a>
+<a class="g" href="#dungeon-coil"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🗝️</small>🧝<small>🕷️</small></i><b>Dungeon Coil</b><span>Lamp. Some of the food is bad: leave it.</span></a>
+<a class="g" href="#cider-supper-line"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🍎</small>🐗<small>🐛</small></i><b>Cider Supper Line</b><span>Two in a row. Something walks around the field. Keep away from it.</span></a>
+<a class="g" href="#rooftop-parade"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🐟</small>🐱<small>🐕</small></i><b>Rooftop Parade</b><span>One heart. Do not touch the edges.</span></a>
+<a class="g" href="#lantern-long-lunch"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🕯️</small>🧙<small>👻</small></i><b>Lantern Long Lunch</b><span>Classic. Leave on one side and come back on the other.</span></a>
+<a class="g" href="#submarine-slither"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💡</small>🐋<small>💣</small></i><b>Submarine Slither</b><span>Lamp. Rocks block the way.</span></a>
+<a class="g" href="#toffee-crawl"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍭</small>🐻<small>🥦</small></i><b>Toffee Crawl</b><span>Two in a row. Some of the food is bad: leave it.</span></a>
+<a class="g" href="#canyon-wiggle"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>💎</small>🦎<small>🦂</small></i><b>Canyon Wiggle</b><span>Fast. Something walks around the field. Keep away from it.</span></a>
+</div></section>
+  <section class="row" id="level-hard"><div class="section-head"><h2>Hard</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#snowy-slither"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🐟</small>🐧<small>⛄</small></i><b>Snowy Slither</b><span>Classic. Do not touch the edges.</span></a>
+<a class="g" href="#bubbling-crawl"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🧪</small>🐹<small>☣️</small></i><b>Bubbling Crawl</b><span>Lamp. Leave on one side and come back on the other.</span></a>
+<a class="g" href="#firefly-wiggle"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍇</small>🦝<small>🦉</small></i><b>Firefly Wiggle</b><span>Two in a row. Rocks block the way.</span></a>
+<a class="g" href="#ember-tail-trail"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🥚</small>🦖<small>🌋</small></i><b>Ember Tail Trail</b><span>Fast. Some of the food is bad: leave it.</span></a>
+<a class="g" href="#golden-loop"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🥇</small>🦁<small>🐝</small></i><b>Golden Loop</b><span>One heart. Something walks around the field. Keep away from it.</span></a>
+<a class="g" href="#abyss-nibbler"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>💎</small>🐙<small>🦈</small></i><b>Abyss Nibbler</b><span>Lamp. Do not touch the edges.</span></a>
+<a class="g" href="#synth-coil"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🎵</small>🕶️<small>🔇</small></i><b>Synth Coil</b><span>Two in a row. Leave on one side and come back on the other.</span></a>
+<a class="g" href="#galactic-supper-line"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🌙</small>👽<small>🪨</small></i><b>Galactic Supper Line</b><span>Fast. Rocks block the way.</span></a>
+<a class="g" href="#cactus-parade"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌺</small>🦎<small>🐍</small></i><b>Cactus Parade</b><span>One heart. Some of the food is bad: leave it.</span></a>
+<a class="g" href="#marble-long-lunch"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🔵</small>🤡<small>🪨</small></i><b>Marble Long Lunch</b><span>Classic. Something walks around the field. Keep away from it.</span></a>
+<a class="g" href="#mossy-supper-line"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍄</small>🦔<small>🦡</small></i><b>Mossy Supper Line</b><span>Two in a row. Do not touch the edges.</span></a>
+<a class="g" href="#icicle-parade"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>💠</small>🐧<small>🪨</small></i><b>Icicle Parade</b><span>Fast. Leave on one side and come back on the other.</span></a>
+<a class="g" href="#turret-long-lunch"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🪙</small>🐲<small>🏹</small></i><b>Turret Long Lunch</b><span>One heart. Rocks block the way.</span></a>
+<a class="g" href="#lagoon-slither"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🐟</small>🐬<small>🪼</small></i><b>Lagoon Slither</b><span>Classic. Some of the food is bad: leave it.</span></a>
+<a class="g" href="#metro-crawl"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🧀</small>🐭<small>🐈</small></i><b>Metro Crawl</b><span>Lamp. Something walks around the field. Keep away from it.</span></a>
+<a class="g" href="#nebula-wiggle"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>🪐</small>🚀<small>☄️</small></i><b>Nebula Wiggle</b><span>Fast. Do not touch the edges.</span></a>
+<a class="g" href="#surfing-tail-trail"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🍍</small>🏄<small>🦈</small></i><b>Surfing Tail Trail</b><span>One heart. Leave on one side and come back on the other.</span></a>
+<a class="g" href="#jellybean-loop"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍫</small>🐹<small>🍋</small></i><b>Jellybean Loop</b><span>Classic. Rocks block the way.</span></a>
+<a class="g" href="#daisy-nibbler"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌼</small>🐝<small>🕷️</small></i><b>Daisy Nibbler</b><span>Lamp. Some of the food is bad: leave it.</span></a>
+<a class="g" href="#avalanche-coil"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🌿</small>🦣<small>🏔️</small></i><b>Avalanche Coil</b><span>Two in a row. Something walks around the field. Keep away from it.</span></a>
+<a class="g" href="#drawbridge-loop"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🛡️</small>🐴<small>🐉</small></i><b>Drawbridge Loop</b><span>One heart. Do not touch the edges.</span></a>
+<a class="g" href="#amber-nibbler"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🌰</small>🐿️<small>🦝</small></i><b>Amber Nibbler</b><span>Classic. Leave on one side and come back on the other.</span></a>
+<a class="g" href="#furnace-coil"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>💰</small>🐉<small>🛡️</small></i><b>Furnace Coil</b><span>Lamp. Rocks block the way.</span></a>
+<a class="g" href="#midnight-supper-line"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🐟</small>🐈‍⬛<small>🐕</small></i><b>Midnight Supper Line</b><span>Two in a row. Some of the food is bad: leave it.</span></a>
+<a class="g" href="#kelp-parade"><i aria-hidden="true" style="background:linear-gradient(#03142c,#0b3f6a)"><small>🐚</small>🦀<small>🐡</small></i><b>Kelp Parade</b><span>Fast. Something walks around the field. Keep away from it.</span></a>
+</div></section>
+  <section class="row" id="level-expert"><div class="section-head"><h2>Expert</h2><p>25 previews</p></div><div class="gs">
+<a class="g" href="#sugar-long-lunch"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🍬</small>🦄<small>🧅</small></i><b>Sugar Long Lunch</b><span>Classic. Do not touch the edges.</span></a>
+<a class="g" href="#red-dust-slither"><i aria-hidden="true" style="background:linear-gradient(#4a1420,#c05a36)"><small>🥔</small>👽<small>☄️</small></i><b>Red Dust Slither</b><span>Lamp. Leave on one side and come back on the other.</span></a>
+<a class="g" href="#sandstorm-crawl"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>💧</small>🐎<small>🪨</small></i><b>Sandstorm Crawl</b><span>Two in a row. Rocks block the way.</span></a>
+<a class="g" href="#gadget-wiggle"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>⚙️</small>🤖<small>🧲</small></i><b>Gadget Wiggle</b><span>Fast. Some of the food is bad: leave it.</span></a>
+<a class="g" href="#pinewood-tail-trail"><i aria-hidden="true" style="background:linear-gradient(#123c34,#3f8a5a)"><small>🍯</small>🐻<small>🐝</small></i><b>Pinewood Tail Trail</b><span>One heart. Something walks around the field. Keep away from it.</span></a>
+<a class="g" href="#magma-crawl"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🍗</small>🐲<small>🧊</small></i><b>Magma Crawl</b><span>Lamp. Do not touch the edges.</span></a>
+<a class="g" href="#sunrise-wiggle"><i aria-hidden="true" style="background:linear-gradient(#5a4aa8,#ffb8a0)"><small>🦐</small>🦩<small>🐆</small></i><b>Sunrise Wiggle</b><span>Two in a row. Leave on one side and come back on the other.</span></a>
+<a class="g" href="#seahorse-tail-trail"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🌟</small>🐡<small>🦞</small></i><b>Seahorse Tail Trail</b><span>Fast. Rocks block the way.</span></a>
+<a class="g" href="#laser-loop"><i aria-hidden="true" style="background:linear-gradient(#0b0620,#3a0f5a)"><small>🔋</small>🦾<small>💣</small></i><b>Laser Loop</b><span>One heart. Some of the food is bad: leave it.</span></a>
+<a class="g" href="#cosmic-nibbler"><i aria-hidden="true" style="background:linear-gradient(#05060f,#1b1440)"><small>💠</small>🤖<small>💥</small></i><b>Cosmic Nibbler</b><span>Classic. Something walks around the field. Keep away from it.</span></a>
+<a class="g" href="#dune-coil"><i aria-hidden="true" style="background:linear-gradient(#e88a4a,#ffd890)"><small>🌴</small>🐪<small>🦂</small></i><b>Dune Coil</b><span>Two in a row. Do not touch the edges.</span></a>
+<a class="g" href="#cardboard-supper-line"><i aria-hidden="true" style="background:linear-gradient(#4a5ae8,#a0c0ff)"><small>🎁</small>🐥<small>✂️</small></i><b>Cardboard Supper Line</b><span>Fast. Leave on one side and come back on the other.</span></a>
+<a class="g" href="#windmill-parade"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🌾</small>🐑<small>🐺</small></i><b>Windmill Parade</b><span>One heart. Rocks block the way.</span></a>
+<a class="g" href="#frosty-long-lunch"><i aria-hidden="true" style="background:linear-gradient(#123a6a,#6ac0e8)"><small>🍧</small>🐻‍❄️<small>🔥</small></i><b>Frosty Long Lunch</b><span>Classic. Some of the food is bad: leave it.</span></a>
+<a class="g" href="#torchlit-slither"><i aria-hidden="true" style="background:linear-gradient(#2a2440,#8a6a9a)"><small>🍷</small>🧛<small>🧄</small></i><b>Torchlit Slither</b><span>Lamp. Something walks around the field. Keep away from it.</span></a>
+<a class="g" href="#coral-parade"><i aria-hidden="true" style="background:linear-gradient(#0a4a7a,#0fa0b0)"><small>🦐</small>🐠<small>🦈</small></i><b>Coral Parade</b><span>Fast. Do not touch the edges.</span></a>
+<a class="g" href="#skyline-long-lunch"><i aria-hidden="true" style="background:linear-gradient(#1a1640,#e0607a)"><small>🌟</small>🦸<small>⚡</small></i><b>Skyline Long Lunch</b><span>One heart. Leave on one side and come back on the other.</span></a>
+<a class="g" href="#sleepy-slither"><i aria-hidden="true" style="background:linear-gradient(#141a4a,#3b2a6e)"><small>🌿</small>🐨<small>🔔</small></i><b>Sleepy Slither</b><span>Classic. Rocks block the way.</span></a>
+<a class="g" href="#palm-crawl"><i aria-hidden="true" style="background:linear-gradient(#3ab0e8,#ffe2a8)"><small>🥥</small>🦜<small>🦂</small></i><b>Palm Crawl</b><span>Lamp. Some of the food is bad: leave it.</span></a>
+<a class="g" href="#syrup-wiggle"><i aria-hidden="true" style="background:linear-gradient(#ff8ac0,#ffd8ec)"><small>🧁</small>🐝<small>🧂</small></i><b>Syrup Wiggle</b><span>Two in a row. Something walks around the field. Keep away from it.</span></a>
+<a class="g" href="#clover-tail-trail"><i aria-hidden="true" style="background:linear-gradient(#4aa8e8,#bfe9c4)"><small>🥕</small>🐰<small>🦊</small></i><b>Clover Tail Trail</b><span>One heart. Do not touch the edges.</span></a>
+<a class="g" href="#alpine-loop"><i aria-hidden="true" style="background:linear-gradient(#5a8ac8,#e2f0ff)"><small>🧀</small>🐐<small>🪨</small></i><b>Alpine Loop</b><span>Classic. Leave on one side and come back on the other.</span></a>
+<a class="g" href="#robot-nibbler"><i aria-hidden="true" style="background:linear-gradient(#0e2a30,#1f6a68)"><small>🔧</small>🦿<small>💧</small></i><b>Robot Nibbler</b><span>Lamp. Rocks block the way.</span></a>
+<a class="g" href="#harvest-coil"><i aria-hidden="true" style="background:linear-gradient(#7a3b2a,#f0a050)"><small>🎃</small>🐴<small>🐦‍⬛</small></i><b>Harvest Coil</b><span>Two in a row. Some of the food is bad: leave it.</span></a>
+<a class="g" href="#ashen-supper-line"><i aria-hidden="true" style="background:linear-gradient(#1c0808,#8a2210)"><small>🌶️</small>😈<small>🪨</small></i><b>Ashen Supper Line</b><span>Fast. Something walks around the field. Keep away from it.</span></a>
+</div></section>
+  <nav class="chips" aria-label="More games"><a href="../brick/">Next: Brick breakers</a><a href="../">All 50 kinds</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a></div></footer>
+</div>
+<a class="back" href="./">&larr; Snakes</a>
+<div id="game"></div>
+<script>window.GAMES=[["moonlit-nibbler","Moonlit Nibbler",0,0,0,"🦉","🐭","🦇","night",0],["sunken-coil","Sunken Coil",1,0,1,"🤿","🏺","🪼","deep",0],["midtown-supper-line","Midtown Supper Line",2,0,2,"🛵","🍣","🚧","neon",0],["crater-parade","Crater Parade",3,0,3,"🧑‍🚀","🧊","🪨","mars",0],["mirage-long-lunch","Mirage Long Lunch",4,0,4,"🧞","🏺","🌪️","desert",0],["static-slither","Static Slither",0,0,1,"🧑‍🔬","💡","⚡","lab",0],["fern-crawl","Fern Crawl",1,0,2,"🦌","🍃","🐺","forest",0],["crystal-wiggle","Crystal Wiggle",2,0,3,"🧚","💎","❄️","ice",0],["misty-tail-trail","Misty Tail Trail",3,0,4,"🦢","🌸","🐊","dawn",0],["tidal-loop","Tidal Loop",4,0,0,"🐳","🫧","⚓","sea",0],["neon-wiggle","Neon Wiggle",0,0,2,"🤖","💾","⚡","neon",0],["orbital-tail-trail","Orbital Tail Trail",1,0,3,"👾","🔋","🌑","space",0],["umbrella-loop","Umbrella Loop",2,0,4,"🐧","🍦","🌵","beach",0],["wind-up-nibbler","Wind-Up Nibbler",3,0,0,"🐵","🔑","🔨","toy",0],["picnic-coil","Picnic Coil",4,0,1,"🐻","🍓","🐜","meadow",0],["glacier-supper-line","Glacier Supper Line",0,0,3,"🦭","🐟","🧊","ice",0],["banner-parade","Banner Parade",1,0,4,"👸","👑","🗡️","castle",0],["foggy-long-lunch","Foggy Long Lunch",2,0,0,"🦡","🍐","🕸️","autumn",0],["downtown-slither","Downtown Slither",3,0,1,"🚕","💼","🚧","city",0],["starry-crawl","Starry Crawl",4,0,2,"🧑‍🚀","⭐","☄️","night",0],["sandy-long-lunch","Sandy Long Lunch",0,0,4,"🦀","🐚","🐦","beach",0],["marshmallow-slither","Marshmallow Slither",1,0,0,"🐰","🍩","🌶️","candy",0],["rover-crawl","Rover Crawl",2,0,1,"🚙","📡","🕳️","mars",0],["blizzard-wiggle","Blizzard Wiggle",3,0,2,"🐺","🍖","🌲","snow",0],["quantum-tail-trail","Quantum Tail Trail",4,0,3,"🐱","🔬","📦","lab",0],["maple-loop","Maple Loop",0,1,0,"🦊","🍁","🌵","autumn",0],["volcano-nibbler","Volcano Nibbler",1,1,1,"🦎","🔥","💧","lava",0],["dewdrop-coil","Dewdrop Coil",2,1,2,"🐞","🌷","🐸","dawn",0],["trench-supper-line","Trench Supper Line",3,1,3,"🦑","🔮","🪨","deep",0],["electric-parade","Electric Parade",4,1,4,"🐼","🍜","🔌","neon",0],["rusty-coil","Rusty Coil",0,1,1,"🤖","🔩","🌋","mars",0],["oasis-supper-line","Oasis Supper Line",1,1,2,"🦁","🍈","🌵","desert",0],["button-parade","Button Parade",2,1,3,"🐘","🧩","🪡","toy",0],["acorn-long-lunch","Acorn Long Lunch",3,1,4,"🐿️","🌰","🦅","forest",0],["polar-slither","Polar Slither",4,1,0,"🦌","🫐","🐺","ice",0],["early-crawl","Early Crawl",0,1,2,"🐓","🌽","🦊","dawn",0],["anchor-wiggle","Anchor Wiggle",1,1,3,"🧜","🐚","🦑","sea",0],["backstreet-tail-trail","Backstreet Tail Trail",2,1,4,"🦝","🍕","👮","city",0],["comet-loop","Comet Loop",3,1,0,"🛸","🌟","🛰️","space",0],["seaside-nibbler","Seaside Nibbler",4,1,1,"🐢","🍉","🪨","beach",0],["wooden-tail-trail","Wooden Tail Trail",0,1,3,"🧸","🎈","📌","toy",0],["sunny-loop","Sunny Loop",1,1,4,"🐮","🌻","🐍","meadow",0],["sledge-nibbler","Sledge Nibbler",2,1,0,"🐕","🦴","🌲","snow",0],["dungeon-coil","Dungeon Coil",3,1,1,"🧝","🗝️","🕷️","castle",0],["cider-supper-line","Cider Supper Line",4,1,2,"🐗","🍎","🐛","autumn",0],["rooftop-parade","Rooftop Parade",0,1,4,"🐱","🐟","🐕","city",0],["lantern-long-lunch","Lantern Long Lunch",1,1,0,"🧙","🕯️","👻","night",0],["submarine-slither","Submarine Slither",2,1,1,"🐋","💡","💣","deep",0],["toffee-crawl","Toffee Crawl",3,1,2,"🐻","🍭","🥦","candy",0],["canyon-wiggle","Canyon Wiggle",4,1,3,"🦎","💎","🦂","mars",0],["snowy-slither","Snowy Slither",0,2,0,"🐧","🐟","⛄","snow",0],["bubbling-crawl","Bubbling Crawl",1,2,1,"🐹","🧪","☣️","lab",0],["firefly-wiggle","Firefly Wiggle",2,2,2,"🦝","🍇","🦉","forest",0],["ember-tail-trail","Ember Tail Trail",3,2,3,"🦖","🥚","🌋","lava",0],["golden-loop","Golden Loop",4,2,4,"🦁","🥇","🐝","dawn",0],["abyss-nibbler","Abyss Nibbler",0,2,1,"🐙","💎","🦈","deep",0],["synth-coil","Synth Coil",1,2,2,"🕶️","🎵","🔇","neon",0],["galactic-supper-line","Galactic Supper Line",2,2,3,"👽","🌙","🪨","space",0],["cactus-parade","Cactus Parade",3,2,4,"🦎","🌺","🐍","desert",0],["marble-long-lunch","Marble Long Lunch",4,2,0,"🤡","🔵","🪨","toy",0],["mossy-supper-line","Mossy Supper Line",0,2,2,"🦔","🍄","🦡","forest",0],["icicle-parade","Icicle Parade",1,2,3,"🐧","💠","🪨","ice",0],["turret-long-lunch","Turret Long Lunch",2,2,4,"🐲","🪙","🏹","castle",0],["lagoon-slither","Lagoon Slither",3,2,0,"🐬","🐟","🪼","sea",0],["metro-crawl","Metro Crawl",4,2,1,"🐭","🧀","🐈","city",0],["nebula-wiggle","Nebula Wiggle",0,2,3,"🚀","🪐","☄️","space",0],["surfing-tail-trail","Surfing Tail Trail",1,2,4,"🏄","🍍","🦈","beach",0],["jellybean-loop","Jellybean Loop",2,2,0,"🐹","🍫","🍋","candy",0],["daisy-nibbler","Daisy Nibbler",3,2,1,"🐝","🌼","🕷️","meadow",0],["avalanche-coil","Avalanche Coil",4,2,2,"🦣","🌿","🏔️","snow",0],["drawbridge-loop","Drawbridge Loop",0,2,4,"🐴","🛡️","🐉","castle",0],["amber-nibbler","Amber Nibbler",1,2,0,"🐿️","🌰","🦝","autumn",0],["furnace-coil","Furnace Coil",2,2,1,"🐉","💰","🛡️","lava",0],["midnight-supper-line","Midnight Supper Line",3,2,2,"🐈‍⬛","🐟","🐕","night",0],["kelp-parade","Kelp Parade",4,2,3,"🦀","🐚","🐡","deep",0],["sugar-long-lunch","Sugar Long Lunch",0,3,0,"🦄","🍬","🧅","candy",0],["red-dust-slither","Red Dust Slither",1,3,1,"👽","🥔","☄️","mars",0],["sandstorm-crawl","Sandstorm Crawl",2,3,2,"🐎","💧","🪨","desert",0],["gadget-wiggle","Gadget Wiggle",3,3,3,"🤖","⚙️","🧲","lab",0],["pinewood-tail-trail","Pinewood Tail Trail",4,3,4,"🐻","🍯","🐝","forest",0],["magma-crawl","Magma Crawl",0,3,1,"🐲","🍗","🧊","lava",0],["sunrise-wiggle","Sunrise Wiggle",1,3,2,"🦩","🦐","🐆","dawn",0],["seahorse-tail-trail","Seahorse Tail Trail",2,3,3,"🐡","🌟","🦞","sea",0],["laser-loop","Laser Loop",3,3,4,"🦾","🔋","💣","neon",0],["cosmic-nibbler","Cosmic Nibbler",4,3,0,"🤖","💠","💥","space",0],["dune-coil","Dune Coil",0,3,2,"🐪","🌴","🦂","desert",0],["cardboard-supper-line","Cardboard Supper Line",1,3,3,"🐥","🎁","✂️","toy",0],["windmill-parade","Windmill Parade",2,3,4,"🐑","🌾","🐺","meadow",0],["frosty-long-lunch","Frosty Long Lunch",3,3,0,"🐻‍❄️","🍧","🔥","ice",0],["torchlit-slither","Torchlit Slither",4,3,1,"🧛","🍷","🧄","castle",0],["coral-parade","Coral Parade",0,3,3,"🐠","🦐","🦈","sea",0],["skyline-long-lunch","Skyline Long Lunch",1,3,4,"🦸","🌟","⚡","city",0],["sleepy-slither","Sleepy Slither",2,3,0,"🐨","🌿","🔔","night",0],["palm-crawl","Palm Crawl",3,3,1,"🦜","🥥","🦂","beach",0],["syrup-wiggle","Syrup Wiggle",4,3,2,"🐝","🧁","🧂","candy",0],["clover-tail-trail","Clover Tail Trail",0,3,4,"🐰","🥕","🦊","meadow",0],["alpine-loop","Alpine Loop",1,3,0,"🐐","🧀","🪨","snow",0],["robot-nibbler","Robot Nibbler",2,3,1,"🦿","🔧","💧","lab",0],["harvest-coil","Harvest Coil",3,3,2,"🐴","🎃","🐦‍⬛","autumn",0],["ashen-supper-line","Ashen Supper Line",4,3,3,"😈","🌶️","🪨","lava",0]];window.KIND="snake"</script>
+<script src="../core.js"></script>
+<script src="../action.js"></script>
+<script src="../play.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>
