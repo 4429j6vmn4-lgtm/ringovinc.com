@@ -86,7 +86,7 @@
       '<div class="hud"><div class="hud-c"><b class="main"></b><span class="sub"></span></div>' +
       '<div class="hud-l"><b class="spd"></b><span class="unit">km/h</span><span class="meter"><i></i></span><span class="meterlbl"></span></div>' +
       '<div class="hud-r"><b class="side"></b></div></div>' +
-      '<div class="touch"><button data-k="L" aria-label="Steer left">&#9664;</button><button data-k="R" aria-label="Steer right">&#9654;</button>' +
+      '<div class="touch"><button data-k="L" aria-label="Steer left">&#9664;&#xFE0E;</button><button data-k="R" aria-label="Steer right">&#9654;&#xFE0E;</button>' +
       '<button data-k="B" aria-label="Brake">Brake</button><button data-k="G" aria-label="Accelerate">Gas</button>' +
       (spLabel ? '<button data-k="X">' + spLabel + '</button>' : '') + '<button data-k="P" aria-label="Pause">II</button></div>' +
       '<div class="screen"></div>';
@@ -600,7 +600,7 @@
       const f = bx.querySelector('.primary'); if (f) f.focus();
     }
     function hideScreen() { ui.screen.style.display = 'none'; ui.screen.innerHTML = ''; ui.hud.style.visibility = ''; if (isTouch) ui.touch.classList.add('on'); }
-    const controls = () => isTouch ? '<p class="controls"><b>&#9664; &#9654;</b> steer · <b>Gas</b> and <b>Brake</b> on the right' + (spLabel ? ' · <b>' + spLabel + '</b> ' + (cfg.mode === 'rally' ? 'for tight corners' : 'for extra speed') : '') + '</p>' : '<p class="controls"><b>&uarr; / W</b> gas · <b>&darr; / S</b> brake · <b>&larr; &rarr; / A D</b> steer' +
+    const controls = () => isTouch ? '<p class="controls"><b>&#9664;&#xFE0E; &#9654;&#xFE0E;</b> steer · <b>Gas</b> and <b>Brake</b> on the right' + (spLabel ? ' · <b>' + spLabel + '</b> ' + (cfg.mode === 'rally' ? 'for tight corners' : 'for extra speed') : '') + '</p>' : '<p class="controls"><b>&uarr; / W</b> gas · <b>&darr; / S</b> brake · <b>&larr; &rarr; / A D</b> steer' +
       (cfg.mode === 'rally' ? ' · <b>Space</b> hand brake' : cfg.mode === 'race' || cfg.mode === 'hunt' ? ' · <b>Space</b> boost' : '') + ' · <b>Esc</b> pause · <b>M</b> sound' +
       (isTouch ? '<br>On a touch screen use the buttons on screen.' : '') + '</p>';
     // Demo only: straight to this game's checkout, plus the shop page for PayPal.
