@@ -23,7 +23,9 @@
   const put = () => {
     const p = scr.querySelector('.panel'); if (!p || p.querySelector('.subl')) return;
     const k = (p.querySelector('.kicker') || {}).textContent || '';
-    if (p.querySelector('h1')) p.appendChild(line('Games and music by Dino Ringov'));
+    if (p.dataset.sub) p.appendChild(line(p.dataset.sub));
+    else if (p.dataset.sub === '') return;
+    else if (p.querySelector('h1')) p.appendChild(line('Games and music by Dino Ringov'));
     else if (/preview complete|demo complete/i.test(k)) p.appendChild(line('Liked it? Subscribing is free.'));
   };
   put(); new MutationObserver(put).observe(scr, { childList: true, subtree: true });
