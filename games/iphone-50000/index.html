@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>50,000 small iPhone games to try, by Ringov Inc</title>
+<meta name="description" content="50,000 small games in 50 kinds: runners, puzzles, mazes, shooters, word and number games. Try a free preview of each one on your iPhone, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/iphone-50000/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="50,000 small iPhone games to try, by Ringov Inc">
+<meta property="og:description" content="50,000 small games in 50 kinds: runners, puzzles, mazes, shooters, word and number games. Try a free preview of each one on your iPhone, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/iphone-50000/">
+<meta property="og:image" content="https://ringovinc.com/games/arcade/img/moonwalk-rescue.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="list.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="../../">Ringov Inc</a><nav aria-label="Site"><a href="../../">Home</a><a href="../">Browser games</a><a href="../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1>50,000 games for iPhone</h1>
+    <p>Fifty kinds of small games, a thousand of each, from easy to expert. They play right here in the browser of an iPhone, an iPad or a computer, without a download or a sign-up. The previews are free. The full games are not on sale yet.</p>
+  </div>
+  <div class="find"><input id="q" type="search" placeholder="Search 50,000 games: lunar, golf, maze…" aria-label="Search all 50,000 games"><button class="pay" id="any" type="button">Surprise me</button></div>
+  <p class="count" id="count" role="status" hidden></p>
+  <nav class="chips" id="hits" aria-label="Games found" hidden></nav>
+  <p class="tip"><b>On an iPhone:</b> open a page in Safari, tap Share and then Add to Home Screen. It then opens like an app.</p>
+  <div class="gs" style="padding-bottom:3rem">
+<a class="g" href="snake/"><img src="../arcade/img/rocky-supper.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Snakes</b><span>1000 games</span></a>
+<a class="g" href="brick/"><img src="../arcade/img/ice-breaker-bay.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Brick breakers</b><span>1000 games</span></a>
+<a class="g" href="flap/"><img src="../arcade/img/balloon-school.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Flying</b><span>1000 games</span></a>
+<a class="g" href="run/"><img src="../arcade/img/moonwalk-rescue.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Runners</b><span>1000 games</span></a>
+<a class="g" href="shoot/"><img src="../arcade/img/owl-patrol.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Sky shooters</b><span>1000 games</span></a>
+<a class="g" href="dodge/"><img src="../arcade/img/ghost-magnet.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Dodging</b><span>1000 games</span></a>
+<a class="g" href="grab/"><img src="../arcade/img/two-scoop-rush.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Catching</b><span>1000 games</span></a>
+<a class="g" href="lane/"><img src="../arcade/img/swerve-school.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Lane driving</b><span>1000 games</span></a>
+<a class="g" href="hop/"><img src="../arcade/img/crumbly-castle.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Jumping up</b><span>1000 games</span></a>
+<a class="g" href="stack/"><img src="../arcade/img/nervous-builder.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Tower building</b><span>1000 games</span></a>
+<a class="g" href="cross/"><img src="../arcade/img/road-river-repeat.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Crossings</b><span>1000 games</span></a>
+<a class="g" href="turret/"><img src="../arcade/img/turtle-fortress.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Defend the middle</b><span>1000 games</span></a>
+<a class="g" href="pong/"><img src="../arcade/img/drawbridge-duel.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Table tennis</b><span>1000 games</span></a>
+<a class="g" href="match/"><img src="../arcade/img/only-the-oysters.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Three in a row</b><span>1000 games</span></a>
+<a class="g" href="pairs/"><img src="../arcade/img/triplets-of-the-reef.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Find the pairs</b><span>1000 games</span></a>
+<a class="g" href="merge/"><img src="../arcade/img/pocket-planets.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Number merge</b><span>1000 games</span></a>
+<a class="g" href="mines/"><img src="../arcade/img/three-lost-rings.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Minefields</b><span>1000 games</span></a>
+<a class="g" href="maze/"><img src="../arcade/img/hedge-wolf.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Mazes</b><span>1000 games</span></a>
+<a class="g" href="bubble/"><img src="../arcade/img/soda-pop-clock.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Bubble shooters</b><span>1000 games</span></a>
+<a class="g" href="golf/"><img src="../arcade/img/camel-bunker.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Mini golf</b><span>1000 games</span></a>
+<a class="g" href="whack/"><img src="../arcade/img/chimney-gang.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Whack them</b><span>1000 games</span></a>
+<a class="g" href="echo/"><img src="../arcade/img/six-string-sea.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Repeat the tune</b><span>1000 games</span></a>
+<a class="g" href="lights/"><img src="../arcade/img/round-the-world-lamps.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Lights on</b><span>1000 games</span></a>
+<a class="g" href="slide/"><img src="../arcade/img/tall-giraffe-frame.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Sliding pictures</b><span>1000 games</span></a>
+<a class="g" href="pipes/"><img src="../arcade/img/cocoa-network.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Connect the pipes</b><span>1000 games</span></a>
+<a class="g" href="lander/"><img src="../../apps/img/ferry-for-a-helicopter.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Soft landings</b><span>1000 games</span></a>
+<a class="g" href="orbit/"><img src="../../apps/img/shark-carousel.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Round and round</b><span>1000 games</span></a>
+<a class="g" href="slice/"><img src="../../apps/img/three-at-once-chef.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Cut in the air</b><span>1000 games</span></a>
+<a class="g" href="bow/"><img src="../../apps/img/windy-cliff-archer.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Bow and arrow</b><span>1000 games</span></a>
+<a class="g" href="hoop/"><img src="../../apps/img/over-the-goalkeeper.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Hoops</b><span>1000 games</span></a>
+<a class="g" href="fish/"><img src="../../apps/img/line-cutter-crab.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Hook and line</b><span>1000 games</span></a>
+<a class="g" href="hue/"><img src="../../apps/img/four-flavour-ice.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Colour gates</b><span>1000 games</span></a>
+<a class="g" href="twin/"><img src="../../apps/img/milk-run-for-two.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Steer two at once</b><span>1000 games</span></a>
+<a class="g" href="sortit/"><img src="../../apps/img/shelves-that-swap.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Sort it fast</b><span>1000 games</span></a>
+<a class="g" href="stopit/"><img src="../../apps/img/sliding-bakery.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Stop at the right time</b><span>1000 games</span></a>
+<a class="g" href="notes/"><img src="../../apps/img/wrong-note-alarm.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Falling notes</b><span>1000 games</span></a>
+<a class="g" href="knife/"><img src="../../apps/img/porcupine-practice.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Turning wheels</b><span>1000 games</span></a>
+<a class="g" href="push/"><img src="../../apps/img/battery-low-forklift.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Push the boxes</b><span>1000 games</span></a>
+<a class="g" href="hanoi/"><img src="../../apps/img/pancake-accountant.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Tower moving</b><span>1000 games</span></a>
+<a class="g" href="code/"><img src="../../apps/img/five-seals.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Code breakers</b><span>1000 games</span></a>
+<a class="g" href="four/"><img src="../../apps/img/after-you-sir.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Four in a row</b><span>1000 games</span></a>
+<a class="g" href="flood/"><img src="../../apps/img/stones-in-the-stream.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Fill with colour</b><span>1000 games</span></a>
+<a class="g" href="pix/"><img src="../../apps/img/tall-windows.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Number pictures</b><span>1000 games</span></a>
+<a class="g" href="sudo/"><img src="../../apps/img/six-by-breakfast.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Number squares</b><span>1000 games</span></a>
+<a class="g" href="word/"><img src="../../apps/img/first-letter-first.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Word builders</b><span>1000 games</span></a>
+<a class="g" href="sum/"><img src="../../apps/img/three-little-numbers.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Add it up</b><span>1000 games</span></a>
+<a class="g" href="ice/"><img src="../../apps/img/thin-ice-warning.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Sliding on ice</b><span>1000 games</span></a>
+<a class="g" href="tubes/"><img src="../../apps/img/rush-hour-smoothies.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Sort the tubes</b><span>1000 games</span></a>
+<a class="g" href="line/"><img src="../../apps/img/lawn-mower-deadline.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>One line</b><span>1000 games</span></a>
+<a class="g" href="odd/"><img src="../../apps/img/smaller-cousin.webp" alt="" width="240" height="180" loading="lazy" decoding="async"><b>Find the odd one</b><span>1000 games</span></a>
+  </div>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../">ringovinc.com</a></div></footer>
+<script src="names.js"></script>
+<script src="hub.js"></script>
+<script src="../subscribe.js" defer></script>
+</body>
+</html>
