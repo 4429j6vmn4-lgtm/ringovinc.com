@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ringovinc.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Disaster movies: ten invented films, 500 small games, by Ringov Inc</title>
+<meta name="description" content="The scientist warned them in the first scene. Ten invented films with 50 playable scenes each. Free previews in the browser, no download.">
+<link rel="canonical" href="https://ringovinc.com/games/movies/disaster/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ringov Inc">
+<meta property="og:title" content="Disaster movies: ten invented films, 500 small games, by Ringov Inc">
+<meta property="og:description" content="The scientist warned them in the first scene. Ten invented films with 50 playable scenes each. Free previews in the browser, no download.">
+<meta property="og:url" content="https://ringovinc.com/games/movies/disaster/">
+<meta property="og:image" content="https://ringovinc.com/games/movies/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #08080b; --surface: #121218; --line: #22222b; --line-2: #33333f;
+    --text: #f3f0ea; --muted: #9b97a3; --accent: #ff3d8b;
+    --display: "Space Grotesk", Inter, system-ui, sans-serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; }
+  .brand { font: 700 1.05rem/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+  .top nav a { color: var(--muted); text-decoration: none; font-size: .92rem; margin-left: 1.2rem; }
+  .top nav a:hover { color: var(--text); }
+  .label { margin: 0; color: var(--accent); font: 600 .75rem/1 var(--body); letter-spacing: .18em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-spacing: -.02em; }
+  .hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); margin-top: .7rem; max-width: 16ch; }
+  .hero p { color: var(--muted); max-width: 40rem; font-size: 1.08rem; margin: 1.1rem 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+  .game { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+  .game:target { border-color: var(--c); box-shadow: 0 0 0 1px var(--c); }
+  .art { aspect-ratio: 16 / 9; display: block; width: 100%; }
+  .body { padding: 1.3rem 1.35rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  .game h2 { font-size: 1.6rem; color: var(--c); }
+  .kind { color: var(--muted); font-size: .85rem; margin: -.4rem 0 0; }
+  .game p { margin: 0; color: #d8d4dd; }
+  .game ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; }
+  .game li { margin-top: .2rem; }
+  .price { display: flex; align-items: baseline; gap: .5rem; margin-top: auto; padding-top: .4rem; }
+  .price b { font: 700 1.9rem/1 var(--display); }
+  .price span { color: var(--muted); font-size: .85rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .btn, .pay { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font: 600 .95rem/1 var(--body); text-decoration: none; border: 1px solid var(--line-2); color: var(--text); transition: transform .15s, border-color .15s; }
+  .btn:hover { border-color: var(--text); }
+  .pay { background: var(--c); border-color: var(--c); color: var(--ink); }
+  .pay:hover { transform: translateY(-1px); }
+  .pay[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section.info { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+  section.info h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+  section.info p, section.info li { color: var(--muted); font-size: .95rem; }
+  section.info ol, section.info ul { margin: 0; padding-left: 1.1rem; }
+  button.btn { background: transparent; cursor: pointer; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem 0 1.2rem; border-top: 1px solid var(--line); margin-top: .5rem; }
+  .section-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); padding-top: 1.6rem; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+</style>
+<link rel="stylesheet" href="../list.css">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body>
+<div id="list">
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Ringov Inc</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../">All movie games</a><a href="../../">Browser games</a><a href="../../arcade/">500 free games</a></nav></div></header>
+<main class="wrap">
+  <div class="hero" data-sub="The maker of these games also makes music.">
+    <p class="label">Free previews</p>
+    <h1 id="h">Disaster movies</h1>
+    <p id="p">The scientist warned them in the first scene. Here are ten invented films. Each has 50 scenes, and every scene is a small game. The previews are free. Each full set of ten films with 500 games will cost $20 USD. The sets are not on sale yet.</p>
+  </div>
+  <div class="find"><button class="pay" id="any" type="button">Play a surprise scene</button><a class="btn" id="all" href="./" hidden>All ten films</a></div>
+  <div class="gs" id="gs"></div>
+  <noscript><p>These games need JavaScript. Please turn it on in your browser.</p></noscript>
+  <nav class="chips" aria-label="More films"><a href="../jungle/">Next: Jungle adventures</a><a href="../">All 20 kinds of film</a></nav>
+</main>
+<footer><div class="wrap">© 2027 Ringov Inc · <a href="../../../">ringovinc.com</a><br>All films here are invented. They are not connected to any film studio, streaming service or game company.</div></footer>
+</div>
+<a class="back" id="back" href="./">&larr; Disaster movies</a>
+<div id="game"></div>
+<script>window.GENRE=8;window.LIST=[0,0,3135,135,750,0,790,0,1345,290,515,0,300,0,1336,435,406,0,705,0,700,0,355,0,1300,240,662,0,3132,205,1315,240,312,0,806,0,3107,135,2208,375,505,0,422,0,32,0,687,0,88,0,3095,85,1285,145,460,0,415,0,1275,360,320,0,630,0,2236,270,756,0,3115,85,500,0,430,0,500,0,427,0,2182,105,730,0,92,0,326,0,3092,65,1313,340,365,0,727,0,417,0,607,0,318,0,686,0,86,0,171,0,1286,120,461,0,406,0,1276,100,322,0,632,0,2236,270,3126,270,736,0,2226,300,723,0,503,0,426,0,2183,115,2202,150,93,0,329,0,3091,115,623,0,368,0,3123,90,799,0,396,0,391,0,3111,220,486,0,691,0,1341,435,111,0,37,0,817,0,3086,55,2186,90,421,0,1,0,393,0,753,0,791,0,13,0,2217,265,303,0,499,0,2191,105,708,0,703,0,3148,285,659,0,3122,110,417,0,607,0,1292,160,447,0,487,0,692,0,1343,435,2223,120,37,0,817,0,3087,90,48,0,424,0,444,0,352,0,1339,270,523,0,3104,180,515,0,302,0,1304,240,409,0,709,0,700,0,3147,165,2212,180,662,0,747,0,427,0,312,0,807,0,83,0,448,0,507,0,362,0,387,0,688,0,89,0,2234,475,802,0,464,0,418,0,494,0,2225,395,632,0,1324,505,3144,190,739,0,390,0,708,0,703,0,3148,270,659,0,663,0,2209,120,349,0,424,0,434,0,439,0,604,0,509,0,1285,100,30,0,685,0,88,0,2233,225,2240,225,460,0,418,0,3119,70,323,0,630,0,41,0,3143,170,738,0,393,0,413,0,504,0,428,0,1314,435,734,0,94,0,329,0,789,0,1294,180,369,0,2195,135,3080,65,605,0,318,0,1308,505,3135,475,690,0,2188,175,114,0,38,0,815,0,1336,760,2248,315,1320,385,755,0,735,0,2201,120,720,0,500,0,425,0,1310,195,1280,100,90,0,325,0,395,0,621,0,369,0,729,0,3084,60,609,0,319,0,1309,240,489,0,690,0,2189,115,111,0,37,0,819,0,715,0,2245,340,420,0,2216,270,1325,435,750,0,790,0,3130,245,1315,720,300,0,2210,300,405,0,706,0,704,0,424,0,1334,505,664,0,749,0,3099,160,314,0,805,0,409,0,601,0,2232,240,519,0,36,0,816,0,1336,220,47,0,421,0,1,0,1326,360,751,0,791,0,3131,110,516,0,301,0,2212,180,405,0,705,0,700,0,355,0,1330,450,660,0,445,0,3096,45,310,0,807,0,408,0,1275,300,506,0,2241,450,31,0,687,0,86,0,2226,405,431,0,461,0,416,0,2181,225,321,0,631,0,1297,145,755,0,1310,255,305,0,3120,255,500,0,425,0,1290,170,731,0,90,0,327,0,1343,505,2220,210,407,0,602,0,507,0,2243,270,32,0,687,0,87,0,172,0,432,0,462,0,3142,165,2182,60,323,0,631,0,1296,180,3091,115,736,0,1281,200,721,0,501,0,427,0,1291,180,3113,90,94,0,326,0,1342,1080,622,0,367,0,3138,165,797,0,2187,70,447,0,442,0,487,0,692,0,2247,270,112,0,38,0,816,0,1301,340,2191,105,421,0,1,0,3146,145,751,0,792,0,11,0,428,0,304,0,496,0,93,0,3083,55,1343,290,624,0,368,0,3138,165,3088,90,608,0,1348,480,448,0,488,0,693,0,2249,270,3102,90,37,0,817,0,1302,600,47,0,422,0,1317,240,353,0,2212,115,559,0,2205,300,517,0,303,0,1333,435,408,0,709,0,703,0,1288,145,388,0,663,0,748,0,2233,205,313,0,808,0,84,0,3117,160,507,0,362,0,1322,340,687,0,87,0,2202,315,803,0,462,0,419,0,490,0,1282,210,14,0,519,0,304,0,1330,435,439,0,709,0,704,0,1289,240,655,0,664,0,1275,100,345,0,2240,135,513,0,3128,270,603,0,508,0,433,0,33,0,688,0,89,0,2204,150,413,0,463,0,419,0,1314,220,324,0,634,0,40,0,399,0,739,0,394,0,2199,90,500,0,429,0,2220,270,730,0,90,0,328,0,788,0,1348,630,368,0,393,0,1338,505,608,0,319,0,2219,315,1328,1260,693,0,2194,175,460,0,3091,40,491,0,1281,75,570,0,416,0,756,0,736,0,3112,75,721,0,501,0,426,0,2221,120,1309,240,94,0,325,0,2185,60,624,0,365,0,725,0,1335,450,605,0,315,0,2215,150,485,0,690,0,2191,135,111,0,36,0,815,0,716,0,3106,135,421,0,427,0,421,0,751,0,791,0,446,0,3099,160,304,0,385,0,405,0,709,0,700,0,2240,475,2235,315,660,0,745,0,2225,790,310,0]</script>
+<script src="../names.js"></script>
+<script src="../movie.js"></script>
+<script src="../genre.js"></script>
+<script src="../../subscribe.js" defer></script>
+</body>
+</html>
